@@ -250,3 +250,14 @@
 - Checked PiGCL's public implementation: the loss retains a GRACE-like two-view contrastive objective and updates a pairwise negative mask from changes in pairwise similarity; the mask is not a node-level learning-quality measurement.
 - Recorded task-fit caveats: class-count-dependent clustering in ImGCL; class-count-dependent block count in HEATS; label-derived information in the degree-bias paper; domain shifts in temporal/text-attributed/heterophilic settings; and negative-free or reconstruction-based methods as adjacent references rather than direct candidates.
 - No method or research direction selected. Phase 1 remains open; continue broad retrieval and primary-source method checks.
+
+---
+
+## 2026-11-25 — 候选一第一阶段第二轮：扩展与整体机制综合
+
+- 恢复历史 v0.4 文献母库（289 条），按候选一的相关性初筛；保留原 30 条索引编号，增加 82 条条目，形成 112 条唯一索引。共 101 条来自 2023—2026 年，11 条经典论文；13 条 method_verified、1 条 code_checked、39 条 abstract_read、59 条 unread，含历史继承状态，不夸大精读数量。
+- 原文核查 GRADE、CSGCL、UGCL、NML-GCL 的核心框架，补足社区机制、节点条件化视图/目标、关系学习反馈、编码与正样本相互作用、训练动态及表示几何等认识。
+- 修正 NML-GCL、NegAmplify、SGRL、CaliGCL 历史身份/简称；MIRAGE 主要来源受限，降级为待核线索，第三方镜像显示提交实现中的标签派生辅助选项需要核对；IRGCL 仅确认投稿信息。
+- 在 PHASE1_INITIAL_SURVEY.md 第 6 节记录文献来源、核心机制比较、任务边界、整体分析和未完成事项。更新 STATE.md 与 INDEX.csv；不增加冗余论文总表。
+- 不认定节点差异必然有害，不把损失、梯度贡献、表示变化及分类结果等同。尚未形成方向决策，无方法和实验变更。
+- 局限：部分原文受限，59 条题录级候选尚待机制核查，若干近期工作需确认类别数、节点级负样本及冻结评价协议。仍处于第一阶段。
