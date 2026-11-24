@@ -29,7 +29,7 @@ The following groups are temporary retrieval/indexing categories only. They are 
 2. **HCHSM: Hierarchically Contrastive Hard Sample Mining for Graph Self-Supervised Pretraining** (IEEE TNNLS 2024) — estimates hard nodes using mutual-information agreement and gives selected hard nodes additional hierarchical objectives. It is a direct hard-node precedent, but its MI/corrupted-graph objective is not a drop-in preservation of standard GRACE InfoNCE negatives.
 3. **ImGCL: Revisiting Graph Contrastive Learning on Imbalanced Node Classification** (AAAI 2023) — class-imbalance-focused sampling and pseudo-clustering; its cluster count is tied to the number of classes in the reported setup, so it is not directly compatible with the no-class-count constraint.
 4. **G2CL: Gradient-guided Graph Contrastive Learning for Eliminating Message Contrastive Conflict** (Neural Networks 2026) — relates message/contrastive conflict to degree imbalance and under-training of low-degree nodes.
-5. **MIRAGE: Hierarchical MI-Surrogate Regulation for Graph Contrastive Learning** (NeurIPS 2026) — assigns anchor-wise mutual-information surrogate setpoints and regulates per-node alignment budgets. Its core pretraining is label-free, but validation labels are used for global model selection; its node setpoints should not be conflated with an independently measured notion of learning quality.
+5. **MIRAGE: Hierarchical MI-Surrogate Regulation for Graph Contrastive Learning** (2026 submission; official publication status unverified) — highly relevant search lead on anchor-wise MI surrogate setpoints. The primary page was inaccessible in the second sweep. A third-party reproduction of author responses indicates two label-derived auxiliary options in the submitted implementation; the strict label-free path and actual selection protocol require primary-source confirmation. Do not treat this paper as a confirmed admissible precedent.
 6. **ASPECT: Robust Graph Representation Learning via Adaptive Spectral Contrast** (2026 preprint) — node-level adaptive spectral fusion; a close example of per-node adaptation, but it adapts frequency mixtures rather than directly measuring each node's overall learning effectiveness.
 7. **Enhanced Sample Selection in Graph Contrastive Learning with Attribute-Structure Fusion** (2026) — selects node-specific positive samples using attribute and structural evidence, with deep-clustering-based self-correction; cluster-count assumptions still need checking.
 8. **Stage-Aware Graph Contrastive Learning with Node-oriented Mixture of Experts** (AAAI 2026) — node-oriented expert routing, but in text-attributed graphs; domain-specific adjacent evidence.
@@ -49,7 +49,7 @@ The following groups are temporary retrieval/indexing categories only. They are 
 19. **Graph Contrastive Learning with Cohesive Subgraph Awareness (CTAug)** (WWW 2024) — uses cohesive subgraph structure to guide view construction, especially for high-degree graphs.
 20. **Graph Contrastive Learning with Joint Spectral Augmentation of Attribute and Topology (GCL-JAM)** (AAAI 2025) — changes graph views through joint spectral treatment of attributes and topology.
 21. **Beyond Homophily: Graph Contrastive Learning with Macro-Micro Message Passing (M3P-GCL)** (AAAI 2025) — changes message passing and the roles of macro/micro information.
-22. **Smoothed Graph Contrastive Learning via Seamless Proximity Integration (SGCL)** (LoG 2025) — uses graph proximity to smooth pairwise contrastive penalties.
+22. **Smoothed Graph Contrastive Learning via Seamless Proximity Integration (SGCL)** (LoG 2024; PMLR 2025) — uses graph proximity to smooth pairwise contrastive penalties.
 
 ### C. Negative-sample selection, pairwise reliability, and anchor-specific contrast
 
@@ -57,20 +57,20 @@ The following groups are temporary retrieval/indexing categories only. They are 
 24. **Affinity Uncertainty-Based Hard Negative Mining in Graph Contrastive Learning (AUGCL)** (IEEE TNNLS 2024) — estimates pairwise affinity uncertainty and changes the contribution of anchor-negative pairs.
 25. **Towards Expansive and Adaptive Hard Negative Mining: Graph Contrastive Learning via Subspace Preserving (GRAPE)** (WWW 2024) — uses cross-layer subspace-preserving evidence to identify likely false negatives; offers masking and positive-expansion variants while retaining a node-level contrastive framework.
 26. **A New Mechanism for Eliminating Implicit Conflict in Graph Contrastive Learning (PiGCL)** (AAAI 2024) — code inspection shows a pairwise negative mask updated from changes in pairwise similarity, with a global compensation factor; it retains a GRACE-like two-view encoder and InfoNCE-style objective.
-27. **NML-GCL (historical shorthand; identity pending)** — this name appeared in prior research notes, but its authoritative title and publication record have not yet been re-identified; do not count it as a verified candidate until resolved.
+27. **NML-GCL: Negative Metric Learning for Graphs** (IJCAI 2025) — historical ADD-053, confirmed via https://ijcai.org/proceedings/2025/794. Alternating negative-metric network and encoder optimization; retains node-level negatives.
 28. **Does Graph Contrastive Learning Need a Large Number of Negative Samples? (E2Neg)** (AAAI 2025) — selects a smaller representative negative set; negatives remain, but their number and selection are changed.
-29. **NegAmplify (historical shorthand; identity pending)** — the exact paper title and authoritative publication record still need verification; keep it as a search lead rather than a confirmed candidate.
+29. **NegAmplify: From Overfitting to Robustness: Quantity, Quality, and Variety Oriented Negative Sample Selection in Graph Contrastive Learning** (Applied Soft Computing 2025) — historical ADD-054; https://doi.org/10.1016/j.asoc.2024.112672. Adjusts quantities across negative difficulty pools.
 30. **Pairwise Uncertainty-Based Graph Contrastive Learning (PUGCL)** (IEEE TCSS 2026) — estimates uncertainty for anchor-node pairs and adjusts pairwise contrastive contributions.
 31. **Negative Relational Smoothing for Graph Contrastive Learning (NeRS)** (Pattern Recognition 2026) — smooths unreliable relational contrastive signals and uses local multi-hop relations.
 
 ### D. Message passing, gradients, optimization, and representation geometry
 
 32. **ReGCL: Rethinking Message Passing in Graph Contrastive Learning** (AAAI 2024) — identifies conflicts between GNN message passing and the contrastive objective; changes both graph structure learning and pairwise InfoNCE weighting.
-33. **GradGCL (historical shorthand; identity pending)** — this name appears in prior notes, but its authoritative title and publication record have not yet been re-identified; keep it as a verification task, not a confirmed paper.
+33. **GradGCL: Gradient Graph Contrastive Learning** (historical GCL-094, 2024) — formal title recovered from the historical index; primary source and mechanism remain unverified in this sweep.
 34. **Incorporating Dynamic Temperature Estimation into Contrastive Learning on Graphs (GLATE)** (ICDE 2024) — adapts the contrastive temperature; the temperature is global, although its effect can differ across anchors with different similarity distributions.
 35. **Feedback Control for Multi-Objective Graph Self-Supervision (ControlG)** (ICML 2026) — allocates training effort across objectives; objective-level rather than node-level adaptation.
-36. **Exploitation of a Latent Mechanism in Graph Contrastive Learning: Representation Scattering** (NeurIPS 2024) — changes representation-space geometry and topology constraints; use the formal title until an acronym is verified.
-37. **Uncertainty-guided Graph Contrastive Learning from a Unified Perspective** (IJCAI 2025) — models sample uncertainty and changes the contribution of contrastive pairs; full-method verification remains pending.
+36. **Exploitation of a Latent Mechanism in Graph Contrastive Learning: Representation Scattering (SGRL)** (NeurIPS 2024) — changes representation-space geometry and topology constraints; https://proceedings.neurips.cc/paper_files/paper/2024/hash/d0ffb35aaa7faa894afe5060c694d674-Abstract-Conference.html.
+37. **Uncertainty-guided Graph Contrastive Learning from a Unified Perspective** (IJCAI 2025) — UGCL coordinates uncertainty-guided graph construction and contrastive weighting; core method checked in the second sweep, K-means cluster-count dependency remains to be checked.
 38. **Boosting Graph Contrastive Learning via Manifold-Guided Representation Disentanglement (MGRD)** (NeurIPS 2026) — separates shared and complementary representation components; relevant to representation geometry, not explicitly node-wise.
 39. **Adaptive Multi-view Graph Contrastive Learning via Fractional Continuous Dynamics** (NeurIPS 2026) — generates views through different diffusion dynamics; global dynamics can still affect nodes differently due to local structure.
 40. **Architecture Matters: Uncovering Implicit Mechanisms in Graph Contrastive Learning** (NeurIPS 2023) — mechanism-analysis work on the role of the encoder and contrastive objective.
@@ -106,3 +106,49 @@ The following groups are temporary retrieval/indexing categories only. They are 
 ## 5. Next work within Phase 1
 
 Continue broad retrieval rather than selecting a method now. Prioritize completing full-method checks for MIRAGE, ASPECT, G2CL, SPGCL, ASFS, PUGCL, NeRS, and the positive/negative sampling papers. In parallel, keep searching for additional 2023–2026 work that changes node-wise training exposure, pairwise contrastive signals, message passing, or representation formation. Do not treat the temporary categories above as fixed directions, and do not begin method design until the literature pool is sufficiently broad and the mechanisms have been compared.
+
+
+---
+
+## 6. 2026-11-25 第二轮：候选池扩展与整体机制比较
+
+### 6.1 本轮完成的工作及证据边界
+
+- 恢复历史文件 GCL_论文主表_第一阶段整合_v0.4.csv：289 条，2023—2026 年记录 252 条。历史分类仅用于检索，不作为研究方向或全部已读的依据。
+- 在唯一论文索引 [literature/INDEX.csv](../literature/INDEX.csv) 保留原有 30 条及其编号，增补 79 条经主题初筛的历史记录和 3 条额外核查记录，共 112 条。题录标准化后无完全同名重复。该数量不是已精读论文数，也不是 112 个符合硬约束的方法。
+- 阅读状态：13 条 method_verified（含此前记录），1 条 code_checked（此前 PiGCL），39 条 abstract_read（含前轮），59 条 unread（待复核的题录线索）。13 条并不表示已经完整核查所有训练条件。2023/2024/2025/2026 分别 17/26/34/24 条，经典工作 11 条。部分旧 metadata_verified 仍继承历史状态，后续按官方源补齐；MIRAGE/GradGCL 已降级。
+- 本轮原文重点核查 GRADE、CSGCL、UGCL、NML-GCL 的核心框架和机制，摘要/官方页面补足多项工作；没有运行新实验或复现。AAAI/CVF 部分原文、G2CL 出版商页面及 MIRAGE 官方页面访问受限。
+- 不建立新论文总表、不迁移完整历史母库、不预设研究方向。
+
+### 6.2 已核查核心机制（论文本身事实与分析分开）
+
+| 工作与来源 | 基础及保留机制 | 具体改动及相互作用 | 本主题关联/限制 |
+|---|---|---|---|
+| [GRADE, NeurIPS 2022](https://proceedings.neurips.cc/paper_files/paper/2022/hash/d13565c82d1e44eda2da3bd00b35ca11-Abstract-Conference.html) | 双图增强、编码、对比学习 | 对低度节点融合相似节点邻域分布，对高度节点进行相似性引导的邻居筛减；首先改变编码的结构条件 | 作者分析度数与社区集中/散布；不能直接推广为所有节点学习差异均是公平性缺陷 |
+| [CSGCL, IJCAI 2023](https://www.ijcai.org/proceedings/2023/0229) | 共享 GCN、投影器、同节点正对及视图内/间负对 | CAV、CED 依据社区强度调节属性与边增强；训练中逐步启用社区强度修正相似度，改变节点关系的相对竞争 | 社区条件贯穿视图和目标；社区强度不是独立节点学习效果测量 |
+| [UGCL, IJCAI 2025](https://www.ijcai.org/proceedings/2025/629) | 共享编码器、多视图、同节点正对和节点负对 | 基于原图表示的聚类距离离散性估计不确定性，结合属性相似度生成多尺度图结构；不确定性同时调节对比中的节点对贡献 | 结构构造与损失协调；K-means 的 K 是否依赖真实类别数待核，不能先认定任务适配 |
+| [NML-GCL, IJCAI 2025](https://ijcai.org/proceedings/2025/794) | 双增强、共享编码、显式节点负样本 | 负度量网络输出归一化的节点对权重，KL 正则约束；编码器和度量网络交替更新，对比分母调整 | 学习信号与表示互为条件；不等于直接解决节点整体学习效果差异 |
+
+共同观察（本研究分析）：同一节点状态可以同时影响结构输入和对比目标，也可能形成反馈。关系估计在早期不可靠时是否引起误差放大，是待验证假设而不是论文共识。
+
+### 6.3 其他机制覆盖与原始来源
+
+下列条目主要来自题录/摘要与历史记录，不称为逐篇完整精读。它们补足整体认识，不是固定研究方向。
+
+- 编码器与正对相互作用：[Architecture Matters](https://papers.nips.cc/paper_files/paper/2023/hash/5acf5a0ee5c17d372bfe7fdaeffd6e33-Abstract-Conference.html)、[SPGCL](https://proceedings.mlr.press/v306/shan26b.html)。消息传递已有隐式对齐作用；SPGCL 按特征的 Dirichlet 能量分工传播与正样本构造。结合历史 ReGCL、PiGCL、G2CL 看传播与对比优化的相互作用，而非将这些机制统称梯度冲突。
+- 训练代理与最终表示：[Perfect Alignment May be Poisonous](https://proceedings.mlr.press/v235/liu24bd.html)、[Contrast-Reg](https://openreview.net/forum?id=LdSP6cvTS4)、[SGRL](https://proceedings.neurips.cc/paper_files/paper/2024/hash/d0ffb35aaa7faa894afe5060c694d674-Abstract-Conference.html)。对齐、散开、拓扑及下游泛化不等价，不能把节点损失低视为表示质量高。
+- 关系定义及学习单位：[CaliGCL](https://proceedings.neurips.cc/paper_files/paper/2025/hash/b84cbefc3bebbb88811e2ead03c9ef0c-Abstract-Conference.html)、[GALE](https://proceedings.mlr.press/v267/wang25ez.html)、[RELGCL](https://www.ijcai.org/proceedings/2025/358)、[ML²-GCL](https://proceedings.mlr.press/v267/liang25h.html)、[CL-GCL](https://proceedings.mlr.press/v306/liang26y.html)、[Improving GCL with Community Structure](https://proceedings.mlr.press/v286/chen25a.html)。从分块相似度、节点等价关系、相对关系、局部流形到社区表示；需要区分传统节点负对、群体对比和替代目标。
+- 难度及训练过程：[HCHSM](https://doi.org/10.1109/TNNLS.2023.3297607)、[Curriculum-guided dynamic division](https://doi.org/10.1016/j.knosys.2024.112163)、[DAMR](https://doi.org/10.1016/j.knosys.2025.114482)、[NegAmplify](https://doi.org/10.1016/j.asoc.2024.112672)、[GRAIL](https://doi.org/10.1016/j.ipm.2025.104211)。分别改变困难节点的训练信号、参与训练样本、增强调整、不同难度池及伪簇间负样本；类别不平衡、节点难度和结构条件是不同问题。
+- 近期节点条件化：[ASPECT](https://arxiv.org/abs/2604.01878)、[ASTRA](https://doi.org/10.1016/j.knosys.2026.116803)、[HAGCL](https://doi.org/10.1016/j.patcog.2026.113328)、[NeRS](https://doi.org/10.1016/j.patcog.2026.113714)、[IRGCL](https://openreview.net/forum?id=ALz0Vyf6rh)。分别涉及节点谱信息融合、结构语义证据与温度、同质性/关系/频率适配、关系平滑及度感知目标。IRGCL 仅核实投稿信息，接收状态未确认。MIRAGE 仍为重要但未核实的线索。
+- 表示几何和目标：[OS-GCL](https://www.ijcai.org/proceedings/2025/330)、[Fuzzy Boundaries](https://proceedings.mlr.press/v267/lin25b.html)、[BES](https://proceedings.mlr.press/v306/chen26fu.html)。实例分类代理、局部子簇和边界表示，提示应关注最终表示结构及线性分类；后两项任务适配及训练方式需明确核对。
+- 其他新发现的检索线索（未按简称另建重复题录）：[CLEAR](https://www.sciencedirect.com/science/article/abs/pii/S0957417425038825) 的可学习数据相关排斥场和动态中心；[FDAGCL](https://doi.org/10.1007/s11063-026-11834-5) 的强弱特征视图；[COIN](https://doi.org/10.1007/s41019-025-00333-7) 的连续增强与一致性/多样性平衡；[GMNI](https://doi.org/10.1016/j.neunet.2024.106804) 的 InfoMin 对抗增强。后续核对正式题录、负样本与训练任务后决定是否增补索引。此前初筛报告中未迁移的条目仍保留为检索线索，不能视为全部排除。
+
+### 6.4 整体理解（本研究的分析，不是已证实的新问题或方法）
+
+节点级目标 L = (1/N) sum_a l_a。即使每个 anchor 的系数相同，InfoNCE 中节点对相似度梯度仍依赖各自正负相似度和 softmax 分布，而不相等。同一节点不仅是自己的 anchor，也是其他 anchor 的正负关系参与者，还是 GNN 邻域消息来源。设共享参数下节点表示为 z_i(θ)，一步更新的一阶近似为 Δz_i ≈ −η J_i sum_a ∇_θ l_a/N。J_i 是该节点表示对参数的 Jacobian。这说明单节点 loss、该节点梯度贡献、共享更新造成的表示变化以及最终冻结表示分类表现不能直接互换。它不是声称这种差异必然有害，也不推出应当均衡梯度或学习效果。
+
+把 GCL 论文放回整个过程：图结构与属性及节点可获得的信息 → 视图和传播 → 表示及节点关系 → 对比目标和训练更新 → 随训练变化的表示与关系 → 冻结表示的分类判别能力。已有工作既改变前端学习条件，也改变关系定义、学习单位、对比目标、优化反馈与表示几何；同一项设计可能同时涉及多个位置。不同工作中的不确定性、节点度数、对齐、正负关系质量、社区强度和梯度冲突，不是统一的学习效果指标。
+
+### 6.5 第一阶段当前状态和下一步
+
+已经形成有依据的广覆盖候选池及初步整体框架认识，但尚未把 112 条候选全部落实到完整训练框架。下一轮仍处于第一阶段：利用已有历史核心阅读记录，补核关键未读论文的真实目标、结构与编码机制、正负样本、训练策略、标签/类别数依赖及冻结评价。重点不是无限扩充篇数，也不是提前确定方向；当不同机制的比较已有充分支撑后，再自然归纳值得探索的问题。暂不进行方法设计、实验或方向决策。
