@@ -26,7 +26,7 @@ The following groups are temporary retrieval/indexing categories only. They are 
 ### A. Papers that directly discuss node-wise learning difficulty, imbalance, or adaptation
 
 1. **POT: Provable Training for Graph Contrastive Learning** (NeurIPS 2023) — node compactness and node-level training imbalance.
-2. **HCHSM: Hierarchically Contrastive Hard Sample Mining for Graph Self-Supervised Pretraining** (IEEE TNNLS 2024) — estimates hard nodes using mutual-information agreement and gives selected hard nodes additional hierarchical contrastive objectives.
+2. **HCHSM: Hierarchically Contrastive Hard Sample Mining for Graph Self-Supervised Pretraining** (IEEE TNNLS 2024) — estimates hard nodes using mutual-information agreement and gives selected hard nodes additional hierarchical objectives. It is a direct hard-node precedent, but its MI/corrupted-graph objective is not a drop-in preservation of standard GRACE InfoNCE negatives.
 3. **ImGCL: Revisiting Graph Contrastive Learning on Imbalanced Node Classification** (AAAI 2023) — class-imbalance-focused sampling and pseudo-clustering; its cluster count is tied to the number of classes in the reported setup, so it is not directly compatible with the no-class-count constraint.
 4. **G2CL: Gradient-guided Graph Contrastive Learning for Eliminating Message Contrastive Conflict** (Neural Networks 2026) — relates message/contrastive conflict to degree imbalance and under-training of low-degree nodes.
 5. **MIRAGE: Hierarchical MI-Surrogate Regulation for Graph Contrastive Learning** (NeurIPS 2026) — assigns anchor-wise mutual-information surrogate setpoints and regulates per-node alignment budgets. Its core pretraining is label-free, but validation labels are used for global model selection; its node setpoints should not be conflated with an independently measured notion of learning quality.
@@ -38,7 +38,7 @@ The following groups are temporary retrieval/indexing categories only. They are 
 
 ### B. Node-specific positive samples, neighborhoods, and structural relations
 
-11. **Contrastive Learning Meets Homophily: Two Birds with One Stone (NeCo)** (ICML 2023) — learns node-specific neighbor sets and uses them both for message passing and group discrimination; it changes the graph/positive-set construction rather than merely adding a loss term.
+11. **Contrastive Learning Meets Homophily: Two Birds with One Stone (NeCo)** (ICML 2023) — learns node-specific neighbor sets and uses them both for message passing and group discrimination; it changes the graph/positive-set construction rather than merely adding a loss term. It uses negative nodes, but its single-view group-discrimination objective is not the standard two-view GRACE formulation.
 12. **HomoGCL: Rethinking Homophily in Graph Contrastive Learning** (KDD 2023) — assigns different significance to neighboring nodes and expands the positive set; can be combined with a conventional contrastive objective.
 13. **Neighbor Contrastive Learning on Learnable Graph Augmentation (NCLA)** (AAAI 2023) — learns graph views with attention and uses neighborhood-aware multi-positive contrast.
 14. **Graph Contrastive Learning Reimagined: Exploring Universality (ROSEN)** (WWW 2024) — infers homophilic structure inside each node's ego network and uses the inferred graph for both encoding and localized contrast.
@@ -101,7 +101,7 @@ The following groups are temporary retrieval/indexing categories only. They are 
 
 5. **Full-framework comparison is essential.** For each paper, continue recording its encoder, graph views/augmentations, positive construction, negative construction, objective, additional regularizers, optimization schedule, and evaluation protocol. The same mechanism can behave differently depending on what the paper retains from GRACE/InfoNCE and where it changes the pipeline.
 
-6. **Task compatibility must be explicit.** Some relevant papers use the class count, real labels, pseudo-label clustering, temporal graphs, text-attributed graphs, heterophilic graphs, graph clustering, hypergraphs, negative-free objectives, or reconstruction branches. These remain useful for understanding mechanisms, but are not automatically valid candidate solutions for this project.
+6. **Task compatibility must be explicit.** Some relevant papers use the class count, real labels, pseudo-label clustering, temporal graphs, text-attributed graphs, heterophilic graphs, graph clustering, hypergraphs, negative-free objectives, or reconstruction branches. Other papers retain negative nodes but replace standard two-view InfoNCE with group discrimination, mutual-information estimation, or relative-similarity objectives; these are mechanism references, not automatically drop-in compatible baselines. These remain useful for understanding mechanisms, but are not automatically valid candidate solutions for this project.
 
 ## 5. Next work within Phase 1
 
