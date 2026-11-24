@@ -55,11 +55,11 @@ The following groups are temporary retrieval/indexing categories only. They are 
 
 23. **AdaS: Boosting Graph Contrastive Learning via Adaptive Sampling** (IEEE TNNLS 2024) — adaptively weights negative samples and regulates the negative-sampling distribution.
 24. **Affinity Uncertainty-Based Hard Negative Mining in Graph Contrastive Learning (AUGCL)** (IEEE TNNLS 2024) — estimates pairwise affinity uncertainty and changes the contribution of anchor-negative pairs.
-25. **Graph Contrastive Learning via Subspace Preserving (GRAPE)** (WWW 2024) — uses cross-layer subspace-preserving evidence to identify likely false negatives; offers masking and positive-expansion variants while retaining a node-level contrastive framework.
+25. **Towards Expansive and Adaptive Hard Negative Mining: Graph Contrastive Learning via Subspace Preserving (GRAPE)** (WWW 2024) — uses cross-layer subspace-preserving evidence to identify likely false negatives; offers masking and positive-expansion variants while retaining a node-level contrastive framework.
 26. **A New Mechanism for Eliminating Implicit Conflict in Graph Contrastive Learning (PiGCL)** (AAAI 2024) — code inspection shows a pairwise negative mask updated from changes in pairwise similarity, with a global compensation factor; it retains a GRACE-like two-view encoder and InfoNCE-style objective.
-27. **Negative Metric Learning for Graph Contrastive Learning (NML-GCL)** (IJCAI 2025) — learns a metric for anchor-negative relations rather than treating all negatives identically.
+27. **NML-GCL (historical shorthand; identity pending)** — this name appeared in prior research notes, but its authoritative title and publication record have not yet been re-identified; do not count it as a verified candidate until resolved.
 28. **Does Graph Contrastive Learning Need a Large Number of Negative Samples? (E2Neg)** (AAAI 2025) — selects a smaller representative negative set; negatives remain, but their number and selection are changed.
-29. **NegAmplify: Quantity-, Quality-, and Variety-Oriented Negative Sample Selection** (2025) — treats negative-sample quantity, quality, and diversity as separate design factors.
+29. **NegAmplify (historical shorthand; identity pending)** — the exact paper title and authoritative publication record still need verification; keep it as a search lead rather than a confirmed candidate.
 30. **Pairwise Uncertainty-Based Graph Contrastive Learning (PUGCL)** (IEEE TCSS 2026) — estimates uncertainty for anchor-node pairs and adjusts pairwise contrastive contributions.
 31. **Negative Relational Smoothing for Graph Contrastive Learning (NeRS)** (Pattern Recognition 2026) — smooths unreliable relational contrastive signals and uses local multi-hop relations.
 
@@ -69,8 +69,8 @@ The following groups are temporary retrieval/indexing categories only. They are 
 33. **GradGCL: Gradient Graph Contrastive Learning** (ICDE 2024) — uses gradient information to address representation-learning issues; relevant to optimization, but not a direct node-effect measure.
 34. **Incorporating Dynamic Temperature Estimation into Contrastive Learning on Graphs (GLATE)** (ICDE 2024) — adapts the contrastive temperature; the temperature is global, although its effect can differ across anchors with different similarity distributions.
 35. **Feedback Control for Multi-Objective Graph Self-Supervision (ControlG)** (ICML 2026) — allocates training effort across objectives; objective-level rather than node-level adaptation.
-36. **Exploitation of a Latent Mechanism in Graph Contrastive Learning: Representation Scattering (SGRL)** (NeurIPS 2024) — changes representation-space geometry and topology constraints.
-37. **Calibrated Graph Contrastive Learning (CaliGCL)** (NeurIPS 2025) — partitions similarity information and uses semantic-consistency discrimination to regulate pairwise signals.
+36. **Exploitation of a Latent Mechanism in Graph Contrastive Learning: Representation Scattering** (NeurIPS 2024) — changes representation-space geometry and topology constraints; use the formal title until an acronym is verified.
+37. **Uncertainty-guided Graph Contrastive Learning from a Unified Perspective** (IJCAI 2025) — models sample uncertainty and changes the contribution of contrastive pairs; full-method verification remains pending.
 38. **Boosting Graph Contrastive Learning via Manifold-Guided Representation Disentanglement (MGRD)** (NeurIPS 2026) — separates shared and complementary representation components; relevant to representation geometry, not explicitly node-wise.
 39. **Adaptive Multi-view Graph Contrastive Learning via Fractional Continuous Dynamics** (NeurIPS 2026) — generates views through different diffusion dynamics; global dynamics can still affect nodes differently due to local structure.
 40. **Architecture Matters: Uncovering Implicit Mechanisms in Graph Contrastive Learning** (NeurIPS 2023) — mechanism-analysis work on the role of the encoder and contrastive objective.
