@@ -66,7 +66,7 @@ The following groups are temporary retrieval/indexing categories only. They are 
 ### D. Message passing, gradients, optimization, and representation geometry
 
 32. **ReGCL: Rethinking Message Passing in Graph Contrastive Learning** (AAAI 2024) — identifies conflicts between GNN message passing and the contrastive objective; changes both graph structure learning and pairwise InfoNCE weighting.
-33. **GradGCL: Gradient Graph Contrastive Learning** (ICDE 2024) — uses gradient information to address representation-learning issues; relevant to optimization, but not a direct node-effect measure.
+33. **GradGCL (historical shorthand; identity pending)** — this name appears in prior notes, but its authoritative title and publication record have not yet been re-identified; keep it as a verification task, not a confirmed paper.
 34. **Incorporating Dynamic Temperature Estimation into Contrastive Learning on Graphs (GLATE)** (ICDE 2024) — adapts the contrastive temperature; the temperature is global, although its effect can differ across anchors with different similarity distributions.
 35. **Feedback Control for Multi-Objective Graph Self-Supervision (ControlG)** (ICML 2026) — allocates training effort across objectives; objective-level rather than node-level adaptation.
 36. **Exploitation of a Latent Mechanism in Graph Contrastive Learning: Representation Scattering** (NeurIPS 2024) — changes representation-space geometry and topology constraints; use the formal title until an acronym is verified.
