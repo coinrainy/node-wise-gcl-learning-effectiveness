@@ -8,7 +8,7 @@
 
 仓库建设已完成。候选一正式研究采用“整体认识 → 方向发现 → 具体阅读 → 综合比较 → 方法形成”的开放式推进方式。
 
-当前准备进入第一阶段：建立候选一相关 GCL 研究的整体认识。
+当前处于第一阶段：已建立初步整体认识和广覆盖候选池，正在补核重要机制及任务适配条件。
 
 ## 已完成工作
 
@@ -49,11 +49,10 @@
 
 开展第一阶段：利用已有研究积累，针对性补充候选一相关 GCL 工作，建立整体方法认识。先展示初步认识和自然归纳的研究方向，再决定哪些方向值得深入阅读。
 
+## 当前第一阶段进展 — 2026-11-25
 
-## Current status — 2026-11-25
-
-Phase 1 has begun with a broad 2023–2026 GCL literature sweep. The initial survey is recorded in `research/PHASE1_INITIAL_SURVEY.md`. The pool now spans direct node-wise learning difficulty/imbalance, node-specific positive sampling and neighborhood relations, pairwise negative-sample quality, message-passing/contrastive-gradient interactions, representation geometry, and training dynamics. These are temporary retrieval categories, not selected research directions.
-
-Highest-priority close precedents identified so far: POT, HCHSM, G2CL, MIRAGE, and ASPECT. Important adjacent mechanisms include NeCo, HomoGCL, NCLA, ROSEN, HEATS, GPS, RELGCL, GRAPE, ReGCL, PiGCL, SPGCL, AdaS, AUGCL, PUGCL, and NeRS.
-
-Phase 1 is **not complete**. Several 2026 papers are currently abstract-level or have only partial method verification. Continue broad retrieval and primary-source checks before choosing papers for deep reading or designing a method. Do not treat any candidate as the selected direction.
+- 研究依据：[第一阶段文献研究记录](PHASE1_INITIAL_SURVEY.md)（第 6 节为第二轮扩展、核查和综合）、[唯一论文索引](../literature/INDEX.csv)。
+- 索引共 112 条候选（2023—2026 年 101 条，经典工作 11 条），包括 13 条核心机制已核查、1 条代码已查、39 条摘要阅读、59 条题录线索。状态包括历史继承和本轮核查，不能理解为本轮精读全部文献。
+- 新一轮核心原文比较 GRADE、CSGCL、UGCL、NML-GCL；补充编码器隐式对齐、对比目标校准、谱与频率适配、社区关系、动态训练及表示几何等机制。NML-GCL、NegAmplify、CaliGCL 等历史身份已恢复；MIRAGE、IRGCL 的发表/训练协议需进一步核实。
+- 当前理解：节点学习条件、对比信号、节点在共享参数更新中的作用及最终冻结表示质量彼此关联但不等价；不是所有差异都需要消除。不同机制共同放回整个 GCL 流程理解，不固定研究方向。
+- **第一阶段仍在进行。** 后续优先恢复已有历史阅读、补核代表性机制及真实任务适配条件，不机械重读所有题录。未进入方向选择或方法设计，未运行新实验。
