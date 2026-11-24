@@ -48,3 +48,12 @@
 ## 下一步
 
 开展第一阶段：利用已有研究积累，针对性补充候选一相关 GCL 工作，建立整体方法认识。先展示初步认识和自然归纳的研究方向，再决定哪些方向值得深入阅读。
+
+
+## Current status — 2026-11-25
+
+Phase 1 has begun with a broad 2023–2026 GCL literature sweep. The initial survey is recorded in `research/PHASE1_INITIAL_SURVEY.md`. The pool now spans direct node-wise learning difficulty/imbalance, node-specific positive sampling and neighborhood relations, pairwise negative-sample quality, message-passing/contrastive-gradient interactions, representation geometry, and training dynamics. These are temporary retrieval categories, not selected research directions.
+
+Highest-priority close precedents identified so far: POT, HCHSM, G2CL, MIRAGE, and ASPECT. Important adjacent mechanisms include NeCo, HomoGCL, NCLA, ROSEN, HEATS, GPS, RELGCL, GRAPE, ReGCL, PiGCL, SPGCL, AdaS, AUGCL, PUGCL, and NeRS.
+
+Phase 1 is **not complete**. Several 2026 papers are currently abstract-level or have only partial method verification. Continue broad retrieval and primary-source checks before choosing papers for deep reading or designing a method. Do not treat any candidate as the selected direction.
