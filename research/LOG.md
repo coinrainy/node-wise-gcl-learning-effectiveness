@@ -240,3 +240,13 @@
 ### 下一步
 
 开展第一阶段：利用已有研究积累，针对性补充候选一相关 GCL 工作，建立整体方法认识；在此基础上展示自然归纳的研究方向，再决定深入研究对象。
+
+
+## 2026-11-25 — Candidate One Phase 1: initial broad literature sweep
+
+- Restored the active topic and constraints from the current repository; the earlier literature master was treated as historical evidence, not copied wholesale.
+- Created `research/PHASE1_INITIAL_SURVEY.md` with an initial broad pool across node-wise difficulty/imbalance, positive/negative sampling, neighborhood relations, message-passing conflict, representation geometry, and optimization.
+- Identified direct/close precedents: POT, HCHSM, G2CL, MIRAGE, ASPECT; and a wider mechanism pool including NeCo, HomoGCL, NCLA, ROSEN, HEATS, GPS, RELGCL, GRAPE, ReGCL, PiGCL, SPGCL, AdaS, AUGCL, PUGCL, and NeRS.
+- Checked PiGCL's public implementation: the loss retains a GRACE-like two-view contrastive objective and updates a pairwise negative mask from changes in pairwise similarity; the mask is not a node-level learning-quality measurement.
+- Recorded task-fit caveats: class-count-dependent clustering in ImGCL; class-count-dependent block count in HEATS; label-derived information in the degree-bias paper; domain shifts in temporal/text-attributed/heterophilic settings; and negative-free or reconstruction-based methods as adjacent references rather than direct candidates.
+- No method or research direction selected. Phase 1 remains open; continue broad retrieval and primary-source method checks.
