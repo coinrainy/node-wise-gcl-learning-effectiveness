@@ -270,3 +270,8 @@
 - 重点核查 SPGCL 官方同配图脚本、ASPECT v2、CaliGCL 原文；补查 Architecture Matters、G2CL、NeRS、ASFS、PaGCL、FA-GCL、Sp2GCL 等。以完整框架比较编码、表示构造、关系与学习目标之间的相互作用。
 - 核实 NeurIPS 2026 会议名单五条题名及 MIRAGE 身份；不将会议题名当已发表全文。不掩盖标签协议、完整损失/原文缺失等未核项。
 - 更新 PHASE1_INITIAL_SURVEY.md 第 7 节、INDEX.csv、STATE.md；无新实验、方法及研究方向决策。第一阶段继续，补查困难节点及训练动态等机制。
+
+### 2026-11-25｜第一阶段第四轮
+- 恢复第三轮124条候选，扩展去重10条至134条；累积机制21、代码2、摘要58、未读53。
+- 重点核查POT/HCHSM/GradGCL/G2CL、训练动态、多粒度表示、FDAGCL/COIN及标签依赖边界。对MIRAGE、G2CL等未取得完整原文保持待核查状态。详见SURVEY第8节。
+- 无方法决策和实验；继续第一阶段。
