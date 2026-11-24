@@ -225,3 +225,34 @@ HCHSM细粒度任务参与范围随训练缩小；Curriculum-guided dynamic divi
 3. 下一轮继续补查已有索引中未阅读的关系构造、表示目标、结构传播、信息保留、难负样本等工作，尤其2025—2026原文；明确标签/类别数、真实节点负对和冻结线性评价。逐步评估第一阶段的机制覆盖，不以候选数作为完成标准。仍不进入方向选择、方法设计和实验。
 
 累计索引：134条；2023—2026 123条，经典11条；核心机制核查21条，官方代码检查2条，摘要58条，未读53条。
+
+## 9. 第五轮：节点参与、对比关系与整体覆盖度复盘（2026-11-25）
+
+### 9.1 本轮实际工作及证据
+从第四轮134条唯一索引恢复进度，静态检查E2Neg、SGCL、GALE、ML²-GCL、CL-GCL和SGRL的官方代码；核查IFL-GCL、MTGCL原文机制；补查8条未读工作摘要和5条新增工作摘要/局部正文。新增候选7条：C1-135 InfoNCE is a Free Lunch for Semantically Guided Graph Contrastive Learning；C1-136 Multi-scale tree-guided contrastive learning for structure-aware graph representation；C1-137 B2-Sampling: Fusing Balanced and Biased Sampling for Graph Contrastive Learning；C1-138 Similarity Preserving Adversarial Graph Contrastive Learning；C1-139 Beyond Smoothing: Unsupervised Graph Representation Learning with Edge Heterophily Discriminating；C1-140 Graph Contrastive Learning with Contextual Integration: Dual Random Walks for Contrastive Views；C1-141 Never judge a node by its neighbors: adaptive multi-perspective contrastive learning for heterogeneous graphs。累计141条（2023—2026 130条，经典11条）；核心机制23、官方代码检查8、摘要65、未读45。状态是累积证据层级，代码检查不等于运行验证或全文精读。无实验、无方向或方法决策。
+
+### 9.2 完整学习框架和实质变化
+| 工作、来源 | 保留/改变机制及任务边界 |
+|---|---|
+| [E2Neg](https://arxiv.org/abs/2503.17908)，[实现](https://github.com/hedongxiao-tju/E2Neg) | 谱聚类选代表节点、重组中心邻域，GCN编码并只在中心集合双向InfoNCE；非中心可作为传播来源而不直接作为对比对象。代码cluster=50默认独立于类别数，原图表示冻结线性评价10/10/80。公开augment原地修改，先改sub_x再编码sub_x和返回值，二者可能相同；svds未显式指定最小谱分量，与论文低频描述需核对。非实际复现。 |
+| [ML²-GCL](https://proceedings.mlr.press/v267/liang25h.html)，[实现](https://github.com/a-hou/ML2-GCL) | 原属性局部拟合，权重非负归一化并在训练前生成；单图GCN/dropout，指数余弦加权多正对，零权重节点负对。节点专属关系≠动态反馈。代码稠密矩阵、self mask和best_loss更新变量需核实。 |
+| [CL-GCL](https://proceedings.mlr.press/v306/liang26y.html)，[实现](https://github.com/a-hou/CL-GCL) | 原图与粗化图共享GCN，社区—成员正对、社区—社区负对，改变对比单位，不直接符合传统节点负样本。weight.py的单标量除以自身和或回退1，可能恒为1；不以此推断论文结果错误。 |
+| [SGCL](https://arxiv.org/abs/2402.15270)，[实现](https://github.com/maysambehmanesh/SGCL) | 双增强与编码，图邻近性平滑正对掩码，负对掩码取补集；真实异节点排斥通过平方误差而不是InfoNCE分母实现，跨视图双向计算。代码节点批归一化、内积与掩码平方细节不同于论文的相似度简述。 |
+| [IFL-GCL](https://arxiv.org/abs/2505.06282) | GRACE/GCA预训练，当前相似度周期性筛选潜在正对，修改多正样本目标并继续编码训练。不能把相似度排名当成真实语义概率，具体分母与算法正负集合语义须区分；冻结线性评价见原文，代码尚未核。 |
+| [GALE](https://proceedings.mlr.press/v267/wang25ez.html)，[实现](https://github.com/fulowl/GALE) | 单图编码，以结构轨道等价及属性距离定义正对，其补集为负对，softplus内积对比，直接改变学习关系而非视图。结构等价、属性等价与真类等价不同。 |
+| [SGRL](https://proceedings.neurips.cc/paper_files/paper/2024/hash/d0ffb35aaa7faa894afe5060c694d674-Abstract-Conference.html)，[实现](https://github.com/hedongxiao-tju/SGRL) | 目标编码器独立散开、在线编码器结构聚合及预测头对齐停止梯度目标，EMA连接，无显式传统节点负对。论文逐epoch测试取最好与本项目协议不同；公开脚本的损失检查点及线性划分也不同。单位向量平均平方散开=1-均值范数平方，不能独立保证均匀或类别可分（本研究数学分析，不否定整体方法）。 |
+| [MTGCL](https://doi.org/10.1007/s40747-025-02219-7) | BFS多尺度树参与编码，结构/属性扰动、共享GCN及投影，全图跨视图同节点正对与异节点负对；辅助局部结构目标直接邻居正对，非邻居负对，边权重调节。两个目标可能赋予同一节点关系不同角色，但未证明实际梯度冲突。 |
+
+E2Neg的代表节点参与和传播分工、HCHSM的困难节点多尺度任务分配不同；ML²静态关系、SGCL软关系、IFL/CaliGCL/PiGCL/NML的动态关系改变也不是一种机制。真实节点负对允许不同损失形式，但不将社区负样本、属性负样本、扰乱负例及完全无负样本等同于任务边界。
+
+### 9.3 第一阶段整体复盘（覆盖诊断，不是方向划分）
+| 学习过程 | 已有代表证据 | 未核实边界 |
+|---|---|---|
+| 原图/节点条件、增强 | GRADE、CSGCL、POT、ASPECT、FDAGCL、SP-AGCL | 近期方法标签或图类型依赖；增强稳定性不能代替分类效果。 |
+| 编码与传播 | SPGCL、M3P-GCL、E2Neg、MTGCL、Architecture Matters | G2CL原文及实际梯度/传播交互；传播结构和训练评价一致性。 |
+| 关系、对比对象与任务 | HomoGCL、NeCo、UGCL、NML-GCL、PiGCL、CaliGCL、IFL、ML²、CL、GALE、SGCL、HCHSM | PUGCL/NeRS完整损失；聚类数、节点负样本及标签边界；不同对象不能合并。 |
+| 学习反馈、训练动态 | POT、HCHSM、GradGCL、ASPECT、IFL、PaGCL、ControlG | MIRAGE原文、G2CL全文及最新工作的直接证据；节点难度、损失、梯度贡献、表示变化与结果不是同一量。 |
+| 表示与评价 | SGRL、ASPECT、CaliGCL、FDAGCL等 | 节点分类而非仅总体散开、对齐、损失改善；冻结线性评价与验证集/测试集检查点选择，具体机制与收益证据分开。 |
+
+前五轮覆盖了相当多相关GCL学习机制，且已识别大量任务边界；不必无目标扩充索引或要求所有141条完整重读。现阶段仍建议一次聚焦收束补核：直接工作G2CL/MIRAGE/PUGCL/NeRS等原始证据，重要代表方法的类别数/标签/真实节点负样本/冻结评价条件，以及近期官方来源尚未发表全文的条目。分清可直接比较的任务内机制与可借鉴的邻近机制，不把已有关键词作为创新空间耗尽的证据。下一阶段的具体方向由后续综合发现、用户确认；本轮维持第一阶段，无实验或方法设计。论文全文/PDF部分访问受限，ML²/CL/GALE以摘要及代码为主；静态代码问题需要运行或作者版本核实。未穷尽全部GCL论文。
+
