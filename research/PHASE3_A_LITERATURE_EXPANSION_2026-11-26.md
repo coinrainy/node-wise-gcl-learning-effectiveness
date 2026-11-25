@@ -42,7 +42,7 @@
 ### A-NEW-02 — Contrastive Disentangled Learning on Graph for Node Classification（CDLG）
 
 - **作者**：Xiaojuan Zhang, Jun Fu, Shuang Li
-- **年份 / venue**：2023，arXiv / CoRR 预印本；本轮未核实到正式发表 venue
+- **年份 / venue**：2023，IEEE 13th International Conference on CYBER Technology in Automation, Control, and Intelligent Systems（CYBER 2023），pp. 23–28；DOI：10.1109/CYBER59472.2023.10256657
 - **链接**：[论文](https://arxiv.org/abs/2306.11344) · [官方实现](https://github.com/xiaomi4356/CDLG)
 - **主要问题**：单一节点向量可能混合多种潜在因素，导致节点间的判别信息与不同因素之间的独立性难以兼顾。
 - **核心机制**：把每个节点表示拆成 K 个通道，通过通道化的邻居信息聚合形成节点表示。训练包含两类对比约束：节点特异性对比和通道独立性对比。前者让不同视图中同一节点的对应通道接近，并将其他节点作为负样本；后者通过通道置换构造通道级负关系，避免不同通道学成相似表示。
@@ -51,7 +51,7 @@
 - **标签 / 类别数**：预训练不使用真实标签或类别数。K 是表示通道数超参数，不是类别数。
 - **负样本**：保留节点级负样本，并额外引入通道级负关系。官方实现通过节点随机置换和通道随机置换构造两类负样本。
 - **评价**：在预训练后使用逻辑回归分类器评价节点表示，标签只用于下游分类；论文采用少量标注节点训练分类器。官方代码将编码器训练和逻辑回归评价分开。
-- **核查状态 / 注意事项**：已检查论文和官方代码。代码的 `cos_loss` 中，通道负样本累加语句疑似复用了前一段节点负样本循环中的 `loss` 变量，而非当前通道损失；主训练脚本确实调用该函数。该处应作为实现疑点单独核查，不能直接把官方代码行为视为论文机制的无误实现。模型使用边 dropout 和特征 dropout 构造视图，但核心贡献是通道解耦和两类对比约束，而非增强策略本身。
+- **核查状态 / 注意事项**：已检查论文和官方代码。官方代码库 README 确认其正式发表于 IEEE CYBER 2023。代码的 `cos_loss` 中，通道负样本累加语句疑似复用了前一段节点负样本循环中的 `loss` 变量，而非当前通道损失；主训练脚本确实调用该函数。该处应作为实现疑点单独核查，不能直接把官方代码行为视为论文机制的无误实现。模型使用边 dropout 和特征 dropout 构造视图，但核心贡献是通道解耦和两类对比约束，而非增强策略本身。
 
 ### A-NEW-03 — Heterogeneous Graph Neural Networks using Self-supervised Reciprocally Contrastive Learning（HGCL）
 
