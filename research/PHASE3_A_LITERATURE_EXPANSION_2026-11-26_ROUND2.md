@@ -49,6 +49,7 @@
 - **负样本**：四类多尺度对比目标已确认；每个目标的负样本池、是否完整保留传统全节点级负样本尚待核实。
 - **评价**：节点分类和链路预测；冻结编码器后的线性评价协议尚未核实。
 - **证据边界**：已核对出版社摘要和可访问的方法说明。图增强、KNN 全局结构图和 PPR 子图是重要支撑机制；本轮保留它的核心参考价值在于局部节点、子图和全局节点表示之间的多层次交互。
+- **2026-11-26 第二轮深入核查**：正式预览确认 KNN 保证至少 k 邻居、两个图层级分别以 PPR 生成语义子图、共享 GNN/MLP、四类对比对象；正式全文与 SSRN 16 页预印本下载均受限，GitHub 未找到可验证官方代码。具体 KNN 距离、正负样本、损失、最终读出、消融和冻结协议仍待核；不能推断为 InfoNCE。补读同作者 LS-GCL v1（三类 margin triplet 关系、PPR 子图），区分前序论文与 GL-GCL 的事实。详见 [GL-GCL 机制与证据报告](PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md)。
 
 ### A-NEW-12 — Simultaneously Local and Global Contrastive Learning of Graph Representations（SLGGCL）
 
