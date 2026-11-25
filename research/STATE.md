@@ -56,17 +56,28 @@
 
 ## 下一步
 
-第三阶段当前专题为**属性—结构关系协同学习**。第一轮已完成问题导向的研究恢复，新增报告 [PHASE3_PROBLEM_CENTRIC_RESEARCH_2026-11-25.md](PHASE3_PROBLEM_CENTRIC_RESEARCH_2026-11-25.md)，并更新整体整合报告第18节和学习机制索引 M 节。
+第三阶段当前专题为**属性—结构关系协同学习**，现已沿两条路线并行开展研究：
+- **A：** 属性与结构关系如何共同参与节点表示学习，包括视图构造、跨视图对齐、表示聚合/融合和结构关系目标；
+- **B：** 属性与结构关系如何影响节点正负样本，包括正样本不足、假负样本、模糊关系、困难负样本和关系概率估计。
 
-本轮确认该方向并非单一“融合”问题，而包含属性关系利用不足、跨视图一致性与互补性、视图兼容性、正负样本采样偏差、文本语义关系利用和显式结构规律等不同 GCL 问题。它们发生在视图构造、表示组织、对比目标和辅助学习信号等不同环节。
+已完成：
+- 第一轮问题导向研究：恢复论文真正解决的 GCL 问题和各机制作用环节；
+- 第二轮 A/B 文献扩展：补充 HNGCL、GraphTP、LocWGCL、PMGCL、GCL-GATH、h-GCL、DCFSG、ASHGCL 等；
+- 第二轮补充核查：新建 [PHASE3_A_B_VERIFICATION_2026-11-25.md](PHASE3_A_B_VERIFICATION_2026-11-25.md)，核查 GCL-GATH、h-GCL、MTGCL、FD4GCL、GRAPE、CGDS、LocWGCL、PMGCL，并对 HNGCL/NegAmplify 进行官方代码训练与评价路径审查。
 
-下一轮建议分别深入比较：
-1. **视图一致性与互补性：** ASP 2023/2025、FB-GCL、LAGraph、GCL-JAM。重点理解各方法针对的具体问题、视图如何组织、保留哪些原有目标及实验依据。
-2. **节点正负关系真实性：** Node Similarity、GPS、GCLPS、ASFS。重点补足 GPS/ASFS 的全文或实现证据，并比较正样本、负样本和 anchor 关系如何组织。
+当前判断：
+- A/B 两条路线都保持开放；没有证据支持关闭任何一条。
+- A/B 交叉已有多种先例，不能将“同时使用属性和结构”本身当作创新。
+- B 不只是假负样本检测，还包括正样本不足、fuzzy zone、局部 false hard negatives、潜在关系概率和负样本难度/多样性。
+- h-GCL 的传统节点负样本机制尚未确认；HNGCL、NegAmplify 公开脚本有测试集参与 epoch 选择的风险；MTGCL 有树边定义和“adaptive augmentation”表述不一致；这些边界必须在后续判断中保留。
 
-这两组问题相互联系但不预先合并。当前不设计完整方法、不运行实验；完成进一步比较后再判断哪条路径更值得推进。Str-GCL 保留为辅助规律学习的交叉参考；TACL 仅作为属性图聚类邻近参考。
+**下一步不建议继续无边界扩充论文。** 建议开展一轮 A/B 交叉机制的集中比较：
+1. 对比属性/结构证据如何进入视图构造、表示组织和节点正负关系；
+2. 比较 FD4GCL、CGDS、GraphTP、GRAPE、LocWGCL、PMGCL 等如何处理不确定节点关系，以及关系状态是否随训练变化；
+3. 以 HNGCL、GCL-GATH、GraphTP、CGDS 等交叉案例，判断关系组织和表示形成之间的相互作用；
+4. 在任务适配、保留节点级负样本和冻结线性评价证据基础上，形成值得继续发展的具体问题，再由用户决定是否进入方法构思。
 
-本轮无新方法、无实验。论文索引新增 TACL 邻近参考后为153条；保持 main 和两个原始专题分支不变。
+当前不设计方法、不运行实验、不关闭 A 或 B。论文索引当前为163条（method_verified 41、code_checked 20、abstract_read 72、unread 30）。未修改 main 和两个原始专题分支。
 
 ## 第二阶段第一轮 — 2026-11-25
 
@@ -179,4 +190,18 @@
 - 新建 \`PHASE3_PROBLEM_CENTRIC_RESEARCH_2026-11-25.md\`；更新 \`PHASE2_INTEGRATED_REVIEW.md\` 第18节、\`LEARNING_MECHANISM_INDEX.md\` M节、\`STATE.md\` 和 \`LOG.md\`。
 - 新增 C1-153 TACL（2026）作为摘要级邻近参考；不新增其他论文条目或实验。
 - 未设计方法、未运行实验、未作正式子方向选择；未修改 main、phase2/direction-2、phase2/direction-3。
+
+
+
+## 第三阶段第二轮 — A/B 两条路线的补充核查（2026-11-25）
+
+- 沿 A（属性/结构关系如何参与节点表示）和 B（属性/结构关系如何组织正负样本）两条路线继续研究，恢复前序 A/B 扩展报告，避免重复阅读。
+- 补查 GCL-GATH、h-GCL、MTGCL（2026）、FD4GCL、GRAPE、CGDS、LocWGCL、PMGCL；通过后续论文恢复 LocWGCL 的一阶/二阶局部 false hard negative 机制。
+- 对 HNGCL、NegAmplify 官方代码检查训练和评价调用；发现二者均保留节点级负样本，但公开脚本均存在测试集参与预训练 epoch 选择的风险；NegAmplify 的 middle mask 切片也有边界疑问。
+- GRAPE 官方代码检查确认 \`true_Y\` 未进入训练路径，子空间自表达候选可增加正关系或从负样本分母屏蔽，其他节点负样本保留。
+- GCL-GATH 算法预览无标签/类别数输入，但源码只有 ZIP；h-GCL 算法预览未明确列传统节点级负样本，官方代码仍未发布。
+- MTGCL 新增 C1-163：开放全文核查确认全局 InfoNCE 和局部结构目标均保留节点负样本；论文内部树边定义/局部正负定义存在不一致，且实际使用固定扰动概率。
+- 新建 \`PHASE3_A_B_VERIFICATION_2026-11-25.md\`；更新 A/B 扩展报告第9节、整体整合报告第20节、机制索引 O 节、论文索引、STATE 和 LOG。
+- 当前论文索引163条：method_verified 41、code_checked 20、abstract_read 72、unread 30。
+- 本轮没有设计方法、没有运行实验、没有正式关闭 A/B；未修改 main 和两个原始专题分支。
 
