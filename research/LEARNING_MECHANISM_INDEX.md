@@ -41,6 +41,9 @@
 | 二阶节点关系模式 | GCHCL | 将二阶关系模式作为学习对象 | PARTIAL | 传统节点负样本适配需核查 |
 | 层间节点表示对比 | LCN | 同一节点浅层/深层表示为正，其他节点的层内和跨层表示为负 | ESTABLISHED | 原文方法与消融已读取；冻结实现细节仍可按需要核对 |
 
+| PPR + 属性余弦的 anchor-aware 正负分布 | Node Similarity（KDD 2024） | PPR 与原始属性余弦融合；分别用递增/递减变换估计正样本和负样本权重 | ESTABLISHED | 全文方法和消融已核；无标签/类别数训练，保留节点负样本，冻结逻辑回归评价；未检查代码 |
+| 全局自表达正样本矩阵 | HEATS（CVPR 2024） | 块对角/幂等 affinity matrix；非零关系为额外正样本，剩余节点为负样本；矩阵与对比训练交替更新 | ESTABLISHED / TASK MISMATCH | 论文k搜索范围依赖真实类别数；矩阵构造本身独立于图拓扑，见本轮报告 |
+
 **专题证据：**
 - [方向二机制比较](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/MECHANISM_COMPARISON.md)
 - [方向二群体关系研究](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/GROUP_RELATION_REVIEW.md)
@@ -193,3 +196,22 @@ Anchor、positive、negative 和 message source 必须分开分析。减少 anch
 - **结构关系不是单一尺度**：邻接、局部/高阶传播、WL结构模式和hop集合相对关系具有不同训练作用。
 - **属性/结构联合正样本选择已被多篇论文直接研究**：GPS、WLGCL、ASFS；不能仅把这一机制当作未覆盖方向。
 - 以上是机制索引，不是固定方向分类或创新空白清单。
+
+
+## J. 联合图表达与关系级补充机制（2026-11-25）
+
+| 论文/机制 | 实际学习方式 | 当前覆盖判断 | 主要边界 |
+|---|---|---|---|
+| GCL-JAM（AAAI 2025） | 将属性维度作为额外节点，与原始拓扑组成扩展图；联合谱增强后进行同节点跨视图InfoNCE | ESTABLISHED | 增强是主要贡献，谱计算开销较高；可作为图表达路线参考，不是当前首选入口 |
+| Node Similarity（KDD 2024） | PPR结构相似与属性余弦融合，分别估计anchor-aware正/负分布 | ESTABLISHED | 直接覆盖结构+属性相似度进入节点级正负权重；不能只更换相似度指标 |
+| HEATS（CVPR 2024） | GNN表示上的自表达学习构造全局块对角正样本矩阵，交替优化矩阵和InfoNCE | ESTABLISHED / TASK MISMATCH | k的搜索范围依赖真实类别数；正样本矩阵独立于底层拓扑，不是显式结构—属性融合 |
+| M3P-GCL（AAAI 2025） | 原始拓扑与属性kNN图结合宏/微消息传播及跨尺度对比 | ADJACENT / EXCLUDED ROUTE | 传播—对比协同已由用户排除；图级同配角色选择依赖标签派生边同配率 |
+
+### 本轮新增的关系组织认识
+
+- **提前融合关系证据**：Node Similarity、GPS、WLGCL、ASFS等将多种关系依据转换成anchor级正负样本分布、候选集或筛选结果。
+- **保留多来源表示再聚合**：ASP 2025、FB-GCL等先分别编码不同来源，再按节点融合表示或聚合不同尺度。
+- **联合表达属性和拓扑**：GCL-JAM把属性作为额外图节点，直接在扩展图上联合构造视图。
+- **全局关系矩阵**：HEATS从当前表示构造全局正样本矩阵，但其类别数依赖使其不符合当前任务约束。
+
+这些路线说明，属性—结构协同不等同于“两个视图做一致性对齐”。不同方法选择在何时合并关系证据、是否保留不同来源的独立作用，以及如何组织节点级负样本，都会改变实际学习机制。

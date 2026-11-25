@@ -413,3 +413,15 @@
 - 修正上一轮 WLGCL 代码审计结论：PyGCL L2L基础正对为同节点跨视图；topN_pos默认None，extra_pos未用于正样本；extra_neg用于合成负样本来源。论文提出的扩展正样本与当前官方代码实现不一致。
 - 更新新报告、整体整合报告、机制索引、STATE、LOG和论文索引。新增 C1-149 MUL、C1-150 FB-GCL、C1-151 IDEAL；C1-030 ASFS未重复登记。索引148→151，状态method_verified 33、code_checked 14、abstract_read 65、unread 39。
 - 无实验、无方法设计、无最终方向决策；未修改 main、phase2/direction-2、phase2/direction-3。
+
+
+## 2026-11-25 — 属性—结构协同方向的关系级先例补核
+
+- 继续核查上一轮未充分覆盖的关系级和联合图表达路线，避免将属性—结构协同误认为只有多视图融合。
+- 阅读 Node Similarity（KDD 2024，arXiv 2022）：PPR与属性余弦融合，形成anchor-aware正/负样本分布；使用独立单调变换分别调整正、负权重，保留节点级负样本；作者消融显示图相似和特征相似各有作用，联合优于单独使用；冻结逻辑回归评价。C1-072由abstract_read升级为method_verified。
+- 阅读 HEATS（CVPR 2024）：自表达矩阵块对角/幂等约束、正样本矩阵与对比目标交替更新；保留GRACE式负样本，但k的搜索范围依赖真实类别数，且作者明确矩阵构造独立于底层拓扑，因此是邻近全局关系参考，不是任务匹配的属性—拓扑融合方法。
+- 阅读 GCL-JAM（AAAI 2025）：属性作为额外节点与原始拓扑共同构成扩展图，联合谱增强后使用标准节点级跨视图InfoNCE；增强为主创新，计算开销较高。C1-024由abstract_read升级为method_verified。
+- M3P-GCL仅作为相关边界：其宏/微传播—对比协同路线已被用户排除，且使用标签派生边同配率，不作为候选。
+- 更新属性—结构研究报告、机制索引、STATE、LOG、整体整合报告和论文索引。索引总数仍151，method_verified 35、code_checked 14、abstract_read 63、unread 39。
+- 当前研究判断：结构—属性关系联合正负样本学习已有Node Similarity、GPS、WLGCL、ASFS等多条直接先例；视图组织路线则包括MUL、ASP、FB-GCL、LAGraph等。研究方向仍开放，但不能仅将PPR/余弦、节点权重、正样本阈值或属性kNN替换当作创新。
+- 无方法设计、无实验、无正式方向决策；未修改 main、phase2/direction-2、phase2/direction-3。
