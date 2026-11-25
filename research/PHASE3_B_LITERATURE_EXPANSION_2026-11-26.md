@@ -158,6 +158,8 @@ HGMS 有两个主要机制：
 
 值得进一步核查自表达矩阵到底是作为软正样本关系、负样本可信度，还是额外视图参与损失。当前不应将其简单归类为又一种相似度阈值筛选。
 
+**深读更新（2026-11-26，C1-200）：** [完整报告](PHASE3_B_HGMS_MECHANISM_REVIEW_2026-11-26.md)。正式 SIGIR 题录与同工作 arXiv v1 全文、官方源码已核；ACM 最终全文未得，未运行。S 自表达关系实际构造第三视图，公开负项 A*(1-pos*S) 对原有负样本恒权1，默认 ACM/IMDB FNF 路径退化普通跨视图 InfoNCE；不能按摘要认定真实负样本降权有效。预训练标签/类别数未进入损失，冻结原图融合表示、验证选择分类器但每轮计算 test，外部 pos 文件未逐字节核。异构图邻近机制；B 第一批已完成，后续内部综合。
+
 ### B-NEW-05 — Triple-supervised Progressive Contrastive Learning for Heterogeneous Graph Embedding（TSPCL）
 
 - 作者：Huan Xu, Jia Liu, Xipeng Yuan, Wei Huang, Yajun Du, Tianrui Li
