@@ -95,11 +95,11 @@
 - **评价**：节点分类、节点聚类、可视化和变体分析；节点分类使用下游分类器，聚类使用 K-means。
 - **核查状态 / 注意事项**：已阅读论文全文。该工作是“共享因素 + 视图特异因素”同时学习的明确先例，但其两个视图分别是异构图 network schema 和 meta-path，不是属性视图与拓扑视图的简单对应。
 
-### A-NEW-06 — Augmentation-Free Hierarchical Graph Contrastive Learning with Cross-Granularity Pooling（HPoolGCL）
+### A-NEW-06 — HPoolGCL: Augmentation-Free Cross-Granularity Graph Contrastive Learning With Hierarchical Pooling（HPoolGCL）
 
 - **作者**：Fenglin Cen, Shijie Liu, Quan Feng, Tiantian He, Ji Xu
 - **年份 / venue**：2026，CAAI Transactions on Intelligence Technology
-- **链接**：[论文全文](https://doi.org/10.1049/cit2.70012)
+- **链接**：[论文全文](https://doi.org/10.1049/cit2.70096)
 - **主要问题**：常规图增强可能破坏原图结构；只在单一粒度对比也难以利用节点在不同图尺度下的关系。
 - **核心机制**：使用 SAGPool 根据节点表示和图结构计算重要性分数，逐层池化形成不同粒度的图。跨粒度对比将保留节点在不同尺度中的表示作为正关系，并通过层间一致性与去冗余约束联合训练。
 - **如何改变节点表示**：节点表示同时受到原图和多个池化尺度下关系的影响；节点重要性决定其是否进入更粗粒度图，进而改变它参与后续对比的方式。
@@ -141,7 +141,7 @@
 
 - **作者**：Haoran Zheng, Renchi Yang, Hongtao Wang, Jianliang Xu
 - **年份 / venue**：2025 arXiv 预印本；论文页面注明已被 SIGKDD 2026 接收
-- **链接**：[arXiv 全文](https://arxiv.org/abs/2511.20030) · [官方代码](https://github.com/)
+- **链接**：[arXiv 全文](https://arxiv.org/abs/2511.20030) · [官方代码](https://github.com/HaoranZ99/DGF)
 - **主要问题**：多模态属性图中，不同模态的属性相关性可能较低，且各模态特征噪声较强，单纯依靠多视图特征相关性会损失有用信息。
 - **核心机制**：Dual Graph Filtering 同时在节点关系图和特征维度相似图上进行过滤；再使用三类交叉对比关系：跨模态、跨邻域、跨社区。邻域关系使用属性感知随机游走构造，社区关系使用聚类伪标签和社区中心。
 - **如何改变节点表示**：属性模态、节点邻域和社区关系分别提供不同粒度的训练约束，联合形成多模态节点表示。
