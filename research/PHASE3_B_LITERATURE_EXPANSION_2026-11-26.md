@@ -93,6 +93,9 @@ DropMix 结合局部和全局结构信息评估负样本难度：
 
 这是本轮值得阅读的负样本多样性候选。重点应放在局部结构与全局结构如何共同决定负样本难度，以及部分维度混合是否产生了超出普通 hard negative mining 的效果。
 
+
+**第三阶段第一篇代表论文深读补充（2026-11-26）：** 已完成原论文全文与官方代码交叉核查，详细结果见 [DropMix 完整机制与代码核查](PHASE3_B_DROPMIX_MECHANISM_REVIEW_2026-11-26.md)。需修正上文尚待代码确认的判断：官方代码实际采用 MVGRL/DGI 风格节点—图级 BCE 判别目标，而非标准节点—节点 InfoNCE；局部与 PPR 难度分别排序，未执行论文所述联合排序；选中负样本被部分维度混合后替换进入判别器，并非在原始负样本之外追加；论文验证准确率 early stopping 与代码训练 BCE loss early stopping 不一致。代码确实采用冻结 embedding 后的线性 LogReg 评价，但仅支持 Cora/CiteSeer/PubMed。
+
 ### B-NEW-03 — Heterogeneous Data Augmentation in Graph Contrastive Learning for Effective Negative Samples（DAENS）
 
 - 作者：Adnan Ali, Jinlong Li, Huanhuan Chen
