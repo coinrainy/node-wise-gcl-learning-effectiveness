@@ -58,7 +58,7 @@
 
 本轮整体方向发现报告已形成：[PHASE2_DIRECTION_DISCOVERY_2026-11-25.md](PHASE2_DIRECTION_DISCOVERY_2026-11-25.md)。
 
-本轮已完成属性—结构关系协同学习的主要路线比较，形成 [PHASE2_ATTRIBUTE_STRUCTURE_COLLABORATION_2026-11-25.md](PHASE2_ATTRIBUTE_STRUCTURE_COLLABORATION_2026-11-25.md)。下一步建议聚焦“跨视图一致性与互补性”：深入比较 ASP 2023/2025、FB-GCL 和 LAGraph 的完整目标、正负样本与表示融合方式；同时补足 GPS、ASFS 全文机制与任务协议，并以本轮代码审计结论为准处理 WLGCL。
+本轮已完成属性—结构关系协同学习的主要路线比较，形成 [PHASE2_ATTRIBUTE_STRUCTURE_COLLABORATION_2026-11-25.md](PHASE2_ATTRIBUTE_STRUCTURE_COLLABORATION_2026-11-25.md)。下一步建议聚焦“跨视图一致性与互补性”：深入比较 ASP 2023/2025、FB-GCL 和 LAGraph 的完整目标、正负样本与表示融合方式；关系级路线以 Node Similarity（KDD 2024）为直接先例，进一步比较 GPS、WLGCL、ASFS 如何把结构与属性证据转化为正负样本，并补足 GPS、ASFS 全文机制与任务协议。HEATS 作为类别数依赖的邻近参考，GCL-JAM 作为增强主导的联合图表达参考，不作为当前优先方法入口；WLGCL 以本轮代码审计结论为准。
 
 当前不设计方法、不运行实验、不确定最终选题。方向二、方向三独立专题继续暂停，但宽泛研究空间不关闭。只在用户确认研究方向有充分依据后进入更深入的具体阅读和方法形成。
 
