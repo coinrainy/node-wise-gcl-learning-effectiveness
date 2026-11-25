@@ -4,7 +4,7 @@
 
 ## 1. 开始工作
 
-- 开始前阅读 `research/RESEARCH_TOPIC.md` 和 `research/STATE.md`，再查阅本轮相关论文、日志和决策记录。
+- 开始新对话或恢复项目时，先阅读并遵循本文件，再阅读 `research/RESEARCH_TOPIC.md` 和 `research/STATE.md`，然后查阅本轮相关论文、整体研究报告、机制索引、日志和决策记录。
 - 以 `STATE.md` 为当前进度的唯一入口；不要仅凭零散聊天内容推断研究状态。
 - 不把历史阶段性方向或旧方法自动视为当前主线。
 
