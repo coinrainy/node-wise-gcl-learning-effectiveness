@@ -13,7 +13,7 @@
 
 A、B 均具备独立深入阅读的文献基础。A 路线第一篇 MGRD 已完成公开材料支持范围内的机制重建，但原论文全文/补充材料和官方代码仍待核。B 路线第一篇 DropMix 已完成原论文与官方代码交叉核查，发现论文节点—节点 InfoNCE 描述与代码实际 MVGRL/DGI 式节点—图级 BCE 目标存在差异，且难度排序、混合、early stopping 也有实现差异。B 下一篇以 AdNGCL v2（2026-10-13）为准，旧版 v1 记录已更新。当前不开展 A/B 交叉机制设计，也不确定最终方法方向。方向二、方向三原始专题分支仍按此前安排暂停，不代表其宽泛研究问题被关闭。
 
-当前首要入口为 [A/B 文献基础整合与代表论文筛选](PHASE3_A_B_LITERATURE_INTEGRATION_2026-11-26.md)，A 路线 MGRD 精读记录见 [MGRD 机制研究](PHASE3_A_MGRD_MECHANISM_REVIEW_2026-11-26.md)，并结合 A/B 扩展报告、[学习机制索引](LEARNING_MECHANISM_INDEX.md)和本文件恢复进度。
+当前首要入口为 [A/B 文献基础整合与代表论文筛选](PHASE3_A_B_LITERATURE_INTEGRATION_2026-11-26.md)；A 路线 MGRD 记录见 [MGRD 机制研究](PHASE3_A_MGRD_MECHANISM_REVIEW_2026-11-26.md)，B 路线 DropMix 记录见 [DropMix 完整机制与代码核查](PHASE3_B_DROPMIX_MECHANISM_REVIEW_2026-11-26.md)。同时结合 A/B 扩展报告、[学习机制索引](LEARNING_MECHANISM_INDEX.md)和本文件恢复进度。
 
 ## 已完成工作
 
