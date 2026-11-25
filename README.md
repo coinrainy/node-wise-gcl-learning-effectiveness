@@ -21,7 +21,11 @@
 │   ├── RESEARCH_TOPIC.md
 │   ├── STATE.md
 │   ├── LOG.md
-│   └── DECISIONS.md
+│   ├── DECISIONS.md
+│   ├── PHASE1_SYNTHESIS.md
+│   ├── PHASE2_DIRECTION_DISCOVERY.md
+│   ├── PHASE2_INTEGRATED_REVIEW.md
+│   └── LEARNING_MECHANISM_INDEX.md
 ├── literature/
 │   ├── README.md
 │   ├── INDEX.csv
