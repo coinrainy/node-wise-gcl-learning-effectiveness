@@ -50,6 +50,9 @@
 
 ### B1. 节点级或与节点关系较接近的候选
 
+| C1-192 | **Single-View Graph Contrastive Learning with Soft Neighborhood Awareness（SIGNA）**，Qingqiang Sun 等，AAAI，2025。 [论文](https://doi.org/10.1609/aaai.v39i19.34282) · [代码](https://github.com/sunisfighting/SIGNA) | 关注结构邻居与语义相似邻居不一致，以及跨视图增强的信息损失；利用邻居表示的随机扰动形成潜在正样本，并在训练过程中切换部分邻居的正/负角色。 | 节点级任务，值得后续优先纳入阅读；完整负样本池和冻结评价协议仍待核。 |
+| C1-193 | **Simplified Graph Contrastive Learning Model Without Augmentation**，Yue-Na Lin 等，IEEE TKDE，2025。 [论文](https://doi.org/10.1109/TKDE.2025.3590482) | 关注图增强可能破坏语义、双分支编码器带来额外计算成本；尝试以单一 GNN 编码器和投影头构成简化对比框架。 | 节点级 GCL 候选；正负样本完整定义和冻结线性协议待后续核查。 |
+
 | ID | 论文与发表信息 | 作者关注的问题及核心思想 | 任务相关性 |
 |---|---|---|---|
 | C1-186 | **Single-View Graph Contrastive Learning with Soft Neighborhood Awareness（SIGNA）**，Qingqiang Sun 等，AAAI，2025。 [论文](https://doi.org/10.1609/aaai.v39i19.34282) · [代码](https://github.com/sunisfighting/SIGNA) | 关注结构邻居与语义相似邻居不一致，以及跨视图增强带来的信息损失；使用邻居表示的随机扰动形成潜在正样本，并在训练过程中切换部分邻居的正/负角色。 | 节点级任务，值得优先纳入后续阅读；完整负样本池和冻结评价协议仍待核。 |
