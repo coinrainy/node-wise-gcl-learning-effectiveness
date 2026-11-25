@@ -118,6 +118,8 @@ DIHCL 认为 DIH 排名早期稳定、且 DIH 大体随训练下降，并据此�
 
 在 GCL 中，节点级 InfoNCE loss 会受到当前负样本集合、其他节点表示、增强视图和共享编码器变化影响。某节点 loss 变大，可能来自更难的负样本或增强波动，不一定代表它正在遗忘或学习停滞。若没有验证 DIH 的排名稳定性，不能沿用其“只更新选中节点”的效率结论。
 
+补充核查：NeurIPS 审稿意见曾指出 EMA 本身并非新技巧，并对 warm-up、子集缩减超参数及噪声敏感性提出质疑；论文在作者回复后被接收。这不否定 DIHCL 的实证贡献，但进一步说明未来若借鉴，创新不能只是对节点 loss 做 EMA。官方代码 README 也提供额外的 self-supervised contrastive regularization 选项，但这不改变 DIHCL 主体样本选择指标依赖任务损失/预测正确性的事实，不能将其视为已实现无标签的历史难度估计。
+
 **独立判断：** 有必要作为节点历史难度反馈的基础参考，但“对比损失 EMA + 困难节点采样”容易成为已有难样本/课程工作的简单延伸。单独作为研究主线的吸引力中等，必须证明历史轨迹比当前 loss/MI gap 提供了实质不同的信息。
 
 来源：[DIHCL 论文](https://proceedings.neurips.cc/paper_files/paper/2020/file/62000dee5a05a6a71de3a6127a68778a-Paper.pdf)，[官方代码](https://github.com/tianyizhou/DIHCL)。
