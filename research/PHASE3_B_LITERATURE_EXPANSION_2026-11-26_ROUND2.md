@@ -20,43 +20,55 @@
 
 ## 1. 新增候选
 
-### B-NEW-10 — Adaptive Negative Scheduling for Graph Contrastive Learning（AdNGCL）
+### B-NEW-10 — AdNGCL: Adaptive Negative Scheduling for Graph Contrastive Learning（v2 版本复核）
 
-- 作者：Adnan Ali、Jinlong Li、Syed Muhammad Israr、Ali Kashif Bashir
-- 年份与来源：2026，arXiv:2605.03076（预印本，尚未确认正式发表 venue）
-- 论文：[arXiv:2605.03076](https://arxiv.org/abs/2605.03076)
-- 代码：论文链接指向 mhadnanali/AdNGCL，本轮 GitHub 检索返回 404，未能完成代码核查。
-- 任务定位：一般属性图上的节点级 GCL，直接相关。
+- 当前依据：**arXiv:2605.03076v2（2026-10-13）**，[v2 PDF](https://arxiv.org/pdf/2605.03076v2)。
+- 作者：Adnan Ali、Jinlong Li、Syed Muhammad Israr、Guanghua Yang、Ali Kashif Bashir、Mohammed Ameen。
+- 当前发表状态：v2 首页标注“submitted to the IEEE for possible publication”；尚未确认正式发表 venue。
+- 版本说明：本报告最初记录的是 v1。v2 不只是增加数据集或作者，而是重构了负样本管理框架；以下内容**取代本报告原 B-NEW-10 的 v1 机制描述**。
+- 代码：此前报告指向的 `mhadnanali/AdNGCL` 当前仍无法访问（404）；v2 PDF 未发现可用官方代码链接。暂时无法完成代码核查。
 
-**作者研究的问题**
+**v2 的核心问题与机制**
 
-多数 GCL 方法使用固定或均匀的负样本采样规则，难以兼顾负样本难度、训练阶段变化、计算预算和不同图数据的稀疏程度。作者认为负样本的数量、难度及其引入时机都应随训练状态调整。
+v2 将负样本管理明确拆成两个不同数量：
 
-**核心学习思想**
+1. 每个 anchor 可用的候选负样本池容量 (K)；
+2. 当前实际参与 InfoNCE 优化的 active negative 数量 (B^{(t)})。
 
-提出 Hardness-Aware Negative Scheduling（HANS），将负样本选择视为一个受预算约束、由损失变化触发的调度过程：
+每个 anchor 维护固定容量 (K=256) 的候选池，其中 same-view 和 cross-view 候选各占一半。每个对比方向分别根据当前 anchor-candidate cosine similarity 将候选划分为 easy、intermediate、hard 三类，并随表示变化周期性重新排序。
 
-1. 对每个 anchor，根据当前跨视图表示相似度，将其他节点划分为 hard、intermediate、easy 三类；
-2. 为总负样本数量和每类负样本分别设置预算；
-3. 先进行逐步 warm-up，再根据各类负样本对应损失是否进入平台期，决定是否增加该类负样本配额；
-4. 根据各类损失占比调整配额更新步长，并通过优先轮换机制避免 hard negatives 长期得不到足够预算；
-5. 周期性刷新负样本，以维持多样性。
+HANS 为每类维护使用比例 (eta_c)，实际参与损失的数量为 (B_c^{(t)}=operatorname{round}(eta_c K_c))。其训练响应信号按 active 数量归一化，衡量该类负样本与正样本之间的相似度竞争；当最近窗口信号相对前一窗口下降不足阈值（(gamma=0.99)）时，增加该类别的 active exposure。
+
+调度按 hard → intermediate → easy 轮换。实验配置为 1000 epoch，前 20% 为 bootstrap，20%—80% 允许 HANS 调整，每 20 epoch 一次调度机会，三类各有 10 次机会。所有类别从 (eta_0=0.05) 开始，比例只增加、不减少。
+
+除 HANS 外，v2 还包括：
+- **Reliability-aware Candidate Refresh（RCR）**：候选在两个对比方向中的负相似度都达到或超过正样本相似度时，才标记为 positive-like；尝试在同一难度类别、同一视图角色内替换，并尽量保持双向难度。
+- **Within-category diversity refresh**：每隔若干调度间隔，在同一难度类别中交换部分 active candidate 身份，不改变该类别 active 数量。
+
+最终使用标准对称节点级 InfoNCE，只有当前 active negatives 进入分母。HANS 的响应信号停止梯度，仅用于调度，不是新增的表示学习损失。
 
 **样本角色与任务约束**
 
-- Anchor：第一视图中的节点表示。
-- Positive：同一节点在两个增强视图中的表示。
-- Negative：其他节点的跨视图表示；按与 anchor 的相似度分为 hard、intermediate、easy。
-- 传统节点级负样本：保留节点级负样本候选，但训练时按每个 anchor 的预算抽取子集；不是负样本免费化。
-- 真实标签/类别数：论文将其定位为无监督 GCL；HANS 的分层和调度依据表示相似度、损失变化及图稀疏性，没有发现真实标签或真实类别数作为预训练输入的证据。
-- 评价：9 个图数据集上的节点表示评价；论文描述冻结 embedding 后使用逻辑回归，采用 10%/10%/80% train/validation/test 划分并报告多次运行结果。测试集是否参与检查点选择仍需代码核查。
+- Anchor：一个视图中的节点表示。
+- Positive：同一节点在另一增强视图中的表示。
+- Negative：其他节点在同视图或跨视图中的表示；每个 anchor 使用有界候选池，再由 HANS 控制实际参与损失的子集。
+- 传统节点级负样本：保留标准节点级负样本和对称 InfoNCE；但不是每个 anchor 都使用全体 (N-1) 个节点，而是先维护固定容量 (K=256) 的候选池。
+- 真实标签/类别数：论文将表示学习定位为完全无监督；HANS、难度分层和 RCR 均不使用真实标签或类别数。
+- 评价：10 个图数据集；预训练后冻结 encoder，使用线性分类器，10%/10%/80% train/validation/test 划分。线性分类器每 20 epoch 用验证 Micro-F1 选择 checkpoint；常规 GCL 超参数也依据验证性能选择。验证标签用于下游模型/超参数选择，不用于预训练梯度、HANS 调度或 encoder 的验证集 early stopping；测试集只作最终评价。
 
-**与已有工作的关系及注意事项**
+**与 NegAmplify、ProGCL 的关系**
 
-AdNGCL 明确将 NegAmplify 作为主要对比对象。两者都采用 easy/intermediate/hard 三类负样本和预算控制；AdNGCL 的实质推进在于按类别损失平台期动态触发配额变化、调整步长并优先补充 hard negatives。因此它是负样本训练日程的一种进一步发展，不应被描述成完全不同于 NegAmplify 的负样本机制。
+- 与 NegAmplify 一样，AdNGCL 管理 easy/intermediate/hard 三类负样本的数量；v2 的实质区别是将候选池容量和 active exposure 分开，并使用类别专属的训练响应信号决定是否增加每类参与优化的数量。
+- 与 ProGCL 的负样本可靠性估计和渐进引入不同，AdNGCL 的核心是 active exposure 控制；RCR 是候选维护机制，不是 ProGCL 的 BMM 后验概率建模。
+- 因此不能简单称它“重复 NegAmplify”，也不能忽略它与既有难度分层和负样本课程机制的连续关系。
 
-论文关于数据稀疏度与负样本预算的描述存在不一致：引言建议稀疏图使用更高预算、稠密图使用较低预算；方法部分随后给出的文字又把“较小数据集”和“稀疏数据集”的预算关系混在一起。复现前需核对作者实验配置。当前代码仓库不可访问，论文中的性能结果尚不能通过代码复核。
+**作者实验与当前证据边界**
 
+v2 报告 10 个数据集，8 个数据集取得最高平均 Micro-F1，最多比第二名高 1.30 个百分点；并提供组件消融、敏感性、调度与可靠性诊断及计算分析。论文仍为提交 IEEE 的预印本；未找到可访问官方代码，故无法独立核实实现、训练脚本、数据划分和基线复现。
+
+**后续阅读价值**
+
+AdNGCL v2 值得深入研究。它直接保留节点级 InfoNCE，且研究对象从“选哪些负样本”进一步推进到“候选可用容量与实际训练曝光如何分离、如何随训练响应变化”。下一轮应重点核查 (D_c) 是否真正反映学习进展而不只是当前难度、单调增加的曝光是否合理、RCR 与多样性刷新是否必要，以及作者实验能否将 HANS 的贡献与其他机制区分开。当前不据此设计新方法或判断 B 路线饱和。
 ### B-NEW-11 — Graph Contrastive Learning with Multiple Information Fusion（C-AFGCL）
 
 - 作者：Xiaobao Wang、Jun Yang、Zhiqiang Wang、Dongxiao He、Jitao Zhao、Yuxiao Huang、Di Jin
