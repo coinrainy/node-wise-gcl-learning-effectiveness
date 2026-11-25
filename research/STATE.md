@@ -58,7 +58,7 @@
 
 本轮整体方向发现报告已形成：[PHASE2_DIRECTION_DISCOVERY_2026-11-25.md](PHASE2_DIRECTION_DISCOVERY_2026-11-25.md)。
 
-本轮已完成属性—结构关系协同学习的主要路线比较，形成 [PHASE2_ATTRIBUTE_STRUCTURE_COLLABORATION_2026-11-25.md](PHASE2_ATTRIBUTE_STRUCTURE_COLLABORATION_2026-11-25.md)。下一步建议聚焦“跨视图一致性与互补性”：深入比较 ASP 2023/2025、FB-GCL 和 LAGraph 的完整目标、正负样本与表示融合方式；关系级路线以 Node Similarity（KDD 2024）为直接先例，进一步比较 GPS、WLGCL、ASFS 如何把结构与属性证据转化为正负样本，并补足 GPS、ASFS 全文机制与任务协议。HEATS 作为类别数依赖的邻近参考，GCL-JAM 作为增强主导的联合图表达参考，不作为当前优先方法入口；WLGCL 以本轮代码审计结论为准。
+本轮已完成属性—结构协同学习中两种关系组织方式的深入比较，形成 [PHASE2_RELATION_ORGANIZATION_COMPARISON_2026-11-25.md](PHASE2_RELATION_ORGANIZATION_COMPARISON_2026-11-25.md)。当前已明确表示组织路线（ASP 2023/2025、FB-GCL、LAGraph）与关系证据路线（Node Similarity、GPS、WLGCL、ASFS）的区别及相互作用。下一步建议围绕“属性与结构关系不一致时，不同学习机制如何处理”继续比较，重点关注关系噪声与互补信息的区分、正负样本作用和关系证据进入学习的时机。GPS 和 ASFS 仍为摘要级证据，后续若取得全文优先补足类别数、负样本和冻结评价协议；未取得前不得猜测其机制。
 
 当前不设计方法、不运行实验、不确定最终选题。方向二、方向三独立专题继续暂停，但宽泛研究空间不关闭。只在用户确认研究方向有充分依据后进入更深入的具体阅读和方法形成。
 
@@ -117,3 +117,14 @@
 - 关系级研究脉络进一步明确：Node Similarity → GPS → WLGCL/ASFS，分别代表连续正负权重、多指标 counterpart 选择、WL结构模式筛选和属性阈值/结构可靠性/聚类自校正。该子方向成熟且持续发展，但简单更换相似度或阈值不足以形成贡献。
 - 论文索引仍151条，状态更新为 method_verified 35、code_checked 14、abstract_read 63、unread 39；没有新增论文条目。
 - 更新属性—结构研究报告、整体研究报告、机制索引、STATE、LOG和论文索引。无新方法设计、无实验、无正式方向决策；未修改 main 和两个原始专题分支。
+
+
+## 第二阶段第六轮 — 属性—结构协同的关系组织方式比较（2026-11-25）
+
+- 恢复并阅读 AGENTS.md、RESEARCH_TOPIC.md、STATE.md、PHASE2_INTEGRATED_REVIEW.md、LEARNING_MECHANISM_INDEX.md、PHASE1_SYNTHESIS.md、上一轮属性—结构研究报告及论文索引。
+- 深入比较表示组织路线：ASP 2023三项InfoNCE（属性保持、结构保持、跨模块局部结构对齐）；ASP 2025节点自适应属性—结构聚合与多尺度结构聚合，两项InfoNCE，取消原跨模块损失；FB-GCL注意力融合后使用邻接/非邻接结构关系与属性维度原型监督；LAGraph以文本语义图为第二视图，联合局部节点InfoNCE和全局Barlow-Twins式冗余降低。
+- 深入比较关系证据路线：Node Similarity用PPR与属性余弦融合，并分别调整anchor-aware正负权重；GPS摘要确认四类关系指标和三个对比目标，但全文不可访问；WLGCL继续以论文—代码差异审计为准；ASFS摘要确认属性自适应阈值、结构可靠性与深度聚类自校正，但全文页面403，类别数/负样本/标签/冻结评价均待核。
+- 重要纠正与边界：ASP 2025理论分析中的标签变量y不进入实际预训练；FB-GCL的结构损失不是标准GRACE InfoNCE，而是邻接正、非邻接负的节点关系目标，属性维度作为伪多标签原型；LAGraph只面向文本属性图，外部句子编码器是语义先验。
+- 独立判断：两条路线相互作用但不能混为一谈；最值得继续比较的是属性与结构不一致时，模型如何区分关系噪声和互补信息，以及关系证据在何时进入节点表示和对比目标。简单替换融合权重、相似度或正样本阈值均已有直接先例。
+- 新建 PHASE2_RELATION_ORGANIZATION_COMPARISON_2026-11-25.md；更新 PHASE2_INTEGRATED_REVIEW.md、LEARNING_MECHANISM_INDEX.md、STATE.md、LOG.md 和 INDEX.csv。无新增论文条目，索引仍151条；GPS与ASFS仍保持abstract_read，不虚构全文结论。
+- 无方法设计、无实验、无正式方向去留决策；只更新 phase2/integrated-review，保护 main、phase2/direction-2、phase2/direction-3。
