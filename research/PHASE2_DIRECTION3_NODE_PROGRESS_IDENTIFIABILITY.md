@@ -133,7 +133,7 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC9089441/
 - 如果 q_i、k_i 完全不变，而其他负样本逐渐远离 q_i，那么 \ell_i 仍然会下降。损失看起来改善了，但节点 i 自身表示没有变化。
 - 如果 q_i、k_i 的正样本关系有所改善，但某个负样本变得更难区分，\ell_i 仍可能上升。损失看起来恶化了，但节点自身的正样本关系可能在改善。
 
-因此，节点级 InfoNCE loss 的时间差分并不等于节点自身表示的改善量。
+因此，节点级 InfoNCE loss 的时间差分并不等于节点自身表示的改善量。如果训练过程中重新采样图视图、改变负样本集合或采样邻域，时间差分还会额外混入输入图、增强和候选集合变化的影响。
 
 ### 3.2 共享参数使不同 anchor 的更新相互影响
 
@@ -178,7 +178,7 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC9089441/
 Z=F_\theta(X,A),\qquad J=\frac{\partial Z}{\partial\theta}.
 \]
 
-在梯度流下：
+假设目标仅通过 Z 依赖参数，并暂时忽略权重衰减等直接参数正则项。在梯度流下：
 
 \[
 \frac{dZ}{dt}
@@ -186,13 +186,13 @@ Z=F_\theta(X,A),\qquad J=\frac{\partial Z}{\partial\theta}.
 -\eta JJ^\top\nabla_Z\mathcal L.
 \]
 
-令 \(\Theta=JJ^\top\)，其不同节点之间的非对角块描述参数更新如何在节点表示之间产生交叉影响。
+令 \(\Theta=JJ^\top\)，其不同节点之间的非对角块描述参数更新如何在节点表示之间产生交叉影响。非对角块可以非零，但不意味着任意节点对都必然具有显著影响；具体大小取决于共享参数、节点特征和对应 Jacobian。
 
 对 GCL 而言，\nabla_Z\mathcal L 本身就不是节点独立的：InfoNCE 的 anchor、positive、negative 关系已经让一个损失项对多个节点表示产生梯度。随后，这些梯度又通过 GNN 的共享参数和消息传播改变其他节点的表示。
 
 需要区分两个来源：
 
-1. **共享参数：** 即使两个节点没有直接边连接，共享编码器参数也使一个节点相关的损失更新能够改变另一个节点的输出。
+1. **共享参数：** 即使两个节点没有直接边连接，共享编码器参数也使一个节点相关的损失更新有可能改变另一个节点的输出；但具体影响大小取决于对应 Jacobian 的交叉块，不意味着任意节点对的影响都必然显著。
 2. **邻域依赖：** 多层 GNN 的节点表示依赖其多跳邻域；邻域重叠使不同节点表示的 Jacobian 进一步耦合。节点特征或结构变化也可能影响其他节点的表示。
 
 Yang et al., *How Graph Neural Networks Learn: Lessons from Training Dynamics*（ICML 2024），从函数空间研究 GNN 的训练动态，提出并分析 kernel-graph alignment，说明 GNN 的神经切线核会受到图消息传播结构的影响。该论文的主要推导和实验围绕监督训练；这里的 \(JJ^\top\) 链式关系用于说明一般可微 GNN 编码器在 GCL 目标下的跨节点参数耦合，是本轮的机制推导扩展，不应误称为该论文已经验证了 GCL 节点学习进展。
@@ -387,3 +387,4 @@ DoCL 的核心分数由目标残差和模型输出沿训练过程的变化共同
 5. Chen et al. *Characterizing the Influence of Graph Elements*. ICLR 2023. https://openreview.net/pdf?id=51GXyzOKOp
 6. Robinson et al. *Can Contrastive Learning Avoid Shortcut Solutions?* NeurIPS 2021. https://pmc.ncbi.nlm.nih.gov/articles/PMC9089441/
 7. Zhou et al. *Curriculum Learning by Optimizing Learning Dynamics*. AISTATS 2021. https://proceedings.mlr.press/v130/zhou21a.html
+8. Pruthi et al. *Estimating Training Data Influence by Tracing Gradient Descent*. NeurIPS 2020. https://proceedings.neurips.cc/paper/2020/file/e6385d39ec9394f2f3a354d9d2b88eec-Paper.pdf
