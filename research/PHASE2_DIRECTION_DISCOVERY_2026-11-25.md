@@ -242,3 +242,8 @@ ASP 主要通过属性图、原始结构图及多尺度传播组织不同视图�
 - GPS、RELGCL、HomoGCL、CSGCL 等已存在的论文不重复全文阅读，使用当前索引和既有研究记录。
 
 索引由 145 条增至 148 条：method_verified 32、code_checked 13、abstract_read 64、unread 39。没有新增实验或正式方向决策。
+
+
+## 后续代码审计更正：WLGCL（2026-11-25）
+
+本轮进一步检查 PyGCL 的 L2L 语义及 WLGCL 官方自定义损失，发现上一轮“官方代码确认扩展正样本”的描述不准确。PyGCL L2L 的基础正对是同一节点跨视图；WLGCL 训练脚本未设置 topN_pos，默认额外正样本分支关闭，extra_pos虽计算但没有并入正样本掩码。当前代码主要将 feature/structure 不一致候选作为合成负样本来源。因此，论文层面提出的扩展正样本机制与当前公开训练代码并不完全一致。后续以本轮报告 [PHASE2_ATTRIBUTE_STRUCTURE_COLLABORATION_2026-11-25.md](PHASE2_ATTRIBUTE_STRUCTURE_COLLABORATION_2026-11-25.md) 的代码审计为准。

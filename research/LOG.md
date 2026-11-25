@@ -401,3 +401,15 @@
 - 对 LCN（C1-038）完成官方模型/训练/损失/评价代码补核；对 WGCL（2024）完成全文核查；结构熵 GCL 仍只到摘要/方法概述级别。
 - 更新 PHASE2_INTEGRATED_REVIEW.md、LEARNING_MECHANISM_INDEX.md、STATE.md 和 literature/INDEX.csv；新增整体方向发现报告。索引145→148，状态统计 method_verified 32、code_checked 13、abstract_read 64、unread 39。
 - 无新实验、方法设计或正式方向决策；只更新 phase2/integrated-review，保护 main 与两个原始专题分支。
+
+
+## 2026-11-25 — 第二阶段：属性—结构关系协同学习深入研究
+
+- 恢复整合分支及指定研究文档，利用第一阶段和两个专题分支已有积累，不重复一般性综述。
+- 新增并阅读 MUL（IJCAI 2022）：动态学习属性图、特征权重/扰动、拓扑图与属性图的 inter-graph/intra-graph 对比，均保留节点负样本。
+- 深入核查 ASP 2023/2025 的论文方法和官方实现，梳理从三项保持/对齐目标到节点自适应属性—局部结构聚合和多尺度结构聚合的变化。
+- 新增并核查 FB-GCL（IEEE TMM 2025）全文和官方代码：节点注意力融合拓扑/属性表示；使用邻接正/非邻接负的节点级结构损失，以及属性维度多标签原型损失。记录其与标准InfoNCE的区别、属性伪多标签假设和公开评估代码的测试集tie-break问题。
+- 比较 LAGraph、GPS、RELGCL、WLGCL、ASFS；IDEAL作为一般跨视图依赖邻近参考。明确关系视图构建、节点关系选择、视图融合、相对结构目标不是同一机制。
+- 修正上一轮 WLGCL 代码审计结论：PyGCL L2L基础正对为同节点跨视图；topN_pos默认None，extra_pos未用于正样本；extra_neg用于合成负样本来源。论文提出的扩展正样本与当前官方代码实现不一致。
+- 更新新报告、整体整合报告、机制索引、STATE、LOG和论文索引。新增 C1-149 MUL、C1-150 FB-GCL、C1-151 IDEAL；C1-030 ASFS未重复登记。索引148→151，状态method_verified 33、code_checked 14、abstract_read 65、unread 39。
+- 无实验、无方法设计、无最终方向决策；未修改 main、phase2/direction-2、phase2/direction-3。
