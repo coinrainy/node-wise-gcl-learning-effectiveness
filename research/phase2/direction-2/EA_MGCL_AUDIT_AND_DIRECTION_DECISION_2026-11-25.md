@@ -76,11 +76,13 @@
 
 ### 2.2 DCMSL
 
-论文：[Dual influenced community strength-boosted multi-scale graph contrastive learning](https://doi.org/10.1016/j.knosys.2024.112218)；官方代码：[HanChen-HUST/DCMSL](https://github.com/HanChen-HUST/DCMSL)。
+论文：[Dual influenced community strength-boosted multi-scale graph contrastive learning](https://doi.org/10.1016/j.knosys.2024.112472)；官方代码：[HanChen-HUST/DCMSL](https://github.com/HanChen-HUST/DCMSL)。
 
 已核实官方实现：
 
 - 在原图上运行 Leiden，社区数由检测结果产生，不使用真实类别数。
+- 论文引言给出的推进依据是：作者认为 gCooL 关注社区但未区分不同社区的影响；CSGCL 虽引入社区强度，却假设同一社区内节点影响一致。DCMSL 因而把同时考虑拓扑与节点属性的 dual influenced community strength、以及 node cruciality 引入学习过程。
+- 作者的实验问题 RQ2 明确考察 NCNAM、NCED 和 MSGCL 各组件的影响；这比单纯增加一个社区损失更具体地对应其提出的节点重要性和多尺度学习设计。
 - 社区表示通过对同一社区内的节点表示做平均池化获得。
 - Community-level loss 对跨视图同一社区表示进行正向对比，其他社区表示参与负候选；同视图社区表示也进入分母。
 - Node-level loss 仍计算节点表示之间的相似度。代码分别计算同视图和跨视图节点相似度，并按社区成员关系加权：同社区权重为 1，不同社区权重为 δ。其他节点仍参与分母，没有移除传统节点级负候选。
