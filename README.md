@@ -6,7 +6,9 @@
 
 ## 研究主题
 
-研究主题描述、目标和任务边界见 [`research/RESEARCH_TOPIC.md`](research/RESEARCH_TOPIC.md)。
+研究主题描述、目标和任务边界见 [research/RESEARCH_TOPIC.md](research/RESEARCH_TOPIC.md)。
+
+当前研究状态以 [research/STATE.md](research/STATE.md) 为唯一入口。第二阶段整体整合见 [research/PHASE2_INTEGRATED_REVIEW.md](research/PHASE2_INTEGRATED_REVIEW.md)，机制级恢复索引见 [research/LEARNING_MECHANISM_INDEX.md](research/LEARNING_MECHANISM_INDEX.md)。
 
 ## 仓库结构
 

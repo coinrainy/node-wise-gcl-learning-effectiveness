@@ -66,3 +66,36 @@
 - [第二阶段方向发现](PHASE2_DIRECTION_DISCOVERY.md)
 - [第一阶段整体研究认识](PHASE1_SYNTHESIS.md)
 - 历史研究上下文：SPGCL、ReGCL、PiGCL、传播依赖校正及自适应传播方案的既往研究与排除记录。
+
+
+## D002 — 暂停方向二、方向三的独立专题研究，转入整体整合
+
+- 日期：2026-11-25
+- 决策层级：研究组织 / 专题推进状态
+- 状态：ACTIVE
+- 涉及事项：phase2/direction-2 与 phase2/direction-3 两个独立研究线程。
+
+### 依据
+
+- 用户明确要求暂停方向二和方向三的独立研究，回到候选一第二阶段主研究对话进行整体阶段性复盘。
+- 两个分支分别形成了节点关系学习与节点学习进程/历史信息的专题报告，但研究内容存在交叉，且分支状态文件未完整反映全部专题报告。
+- 本次整合发现：方向二和方向三是有用的观察视角，但并非互斥研究领域；多个方法同时改变关系、状态反馈、表示形成或节点参与方式。
+
+### 决策内容
+
+暂停两个独立专题分支的新增研究；在 phase2/integrated-review 中整合已有成果，并重新开展候选一整体方向发现。原始分支保留，不合并、不改写。
+
+### 决策适用范围
+
+此决策只暂停两个独立专题研究线程，不关闭节点关系学习、状态反馈、训练组织或其他相关宽泛研究空间。方向二和方向三的助手报告中曾建议结束某方向或某候选，均不自动构成用户正式关闭决定。方向一仍按 D001 保持 REJECTED。
+
+### 重新考虑的条件
+
+只有在整体方向发现中出现明确研究依据、需要进行针对性深挖，且用户确认后，才重新开启某一专题；不自动恢复原有方向二/方向三的旧边界。
+
+### 相关记录
+
+- [第二阶段整体研究整合](PHASE2_INTEGRATED_REVIEW.md)
+- [学习机制索引](LEARNING_MECHANISM_INDEX.md)
+- [方向二原始专题报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/direction-2/research/phase2/direction-2)
+- [方向三原始专题报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/direction-3/research)
