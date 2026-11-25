@@ -544,3 +544,43 @@
 ### 下一步
 
 分别比较“视图一致性与互补性”（ASP 2023/2025、FB-GCL、LAGraph、GCL-JAM）和“节点正负关系真实性”（Node Similarity、GPS、GCLPS、ASFS）两组问题。优先补足 GPS、ASFS 的全文/代码证据；不预设最终方法或创新位置。
+
+
+## 2026-11-25 — 第三阶段第二轮补充：A/B 机制与任务协议核查
+
+### 本轮目标
+
+在 A/B 文献扩展基础上，针对关键候选补足方法细节、官方代码或算法预览证据；重点核查真实标签/类别数依赖、传统节点级负样本保留情况和冻结线性评价协议。
+
+### 主要核查
+
+- GCL-GATH：核对出版社 Algorithm 1 和框架图；算法输入为图、特征、邻接、epoch、阈值与边选择系数，未见标签/类别数输入；拓扑—特征同配进入邻居正样本选择。代码仅 ZIP，未完成源码审计。
+- h-GCL：核对出版社 Algorithm 1 和框架图；结构扩散与特征 kNN 细化图，online/target encoder 和节点/局部/全局正样本；当前算法预览未明确列出传统节点级负样本，官方代码仍未发布。
+- MTGCL（2026）：阅读开放全文，核对 BFS 多尺度树视图、edge dropping/feature masking、全局 InfoNCE 和局部结构对比；确认全局全图其他节点为负样本，局部目标也定义负样本，预训练无标签、逻辑回归评价。发现树边公式与局部正负定义不一致，以及“adaptive augmentation”与固定概率实现不一致。
+- FD4GCL：全文核查属性相似与 PPR 双条件识别假负样本；其余节点保留为负样本；发现属性阈值公式与文字描述方向疑似不一致。
+- GRAPE：核对论文与官方代码，确认 K-hop 候选、自表达/Elastic Net 系数、positive 与 mask 两种策略；其余节点级负样本保留。代码中 true_Y 未进入训练路径。
+- CGDS：确认 positive/negative/fuzzy zone 和 curriculum 动态边界的作者主张；完整公式、无标签条件下图类型选择和冻结评价仍待核。
+- LocWGCL：通过 2026 后续论文恢复一阶表示相似、二阶表示相似 + RWR message similarity 的局部 false hard negative 降权机制；原论文/代码仍待核。
+- PMGCL：通过出版社摘要和 Algorithm 1 预览确认 warm-up 后使用 Beta Mixture Model 估计多正样本概率；未选节点负样本协议仍待核。
+- HNGCL/NegAmplify：复查官方代码训练和评价调用；二者保留节点级负样本，但公开脚本存在测试集参与 epoch 选择的风险；NegAmplify middle mask 区间存在实现疑问。
+
+### 当前独立判断
+
+- A/B 交叉已有多种先例，不能将“同时使用属性和结构”本身作为创新主张。
+- B 不应缩窄为假负样本检测：已有正样本不足、fuzzy zone、局部 false hard negatives、潜在关系概率、子空间关系和负样本多样性等不同路径。
+- 关系不确定性是多篇论文正在处理的实际问题，但已有硬阈值、模糊区、原型概率、BMM、子空间系数和局部降权等不同解决方式；后续应比较其更新方式、作用位置和任务适配，而不是把它当成新空白。
+- h-GCL 的负样本机制尚未确认；HNGCL/NegAmplify 的公开评价有测试集选择风险；MTGCL 的方法定义存在内部不一致。这些证据边界不能被忽略。
+
+### 仓库更新
+
+- 新建 \`research/PHASE3_A_B_VERIFICATION_2026-11-25.md\`。
+- 在 \`PHASE3_A_B_ROUTE_EXPANSION_2026-11-25.md\` 增加第9节。
+- 在 \`PHASE2_INTEGRATED_REVIEW.md\` 增加第20节。
+- 在 \`LEARNING_MECHANISM_INDEX.md\` 增加 O 节。
+- 新增 C1-163 MTGCL（2026），并更新 GCL-GATH、h-GCL、CGDS、LocWGCL、PMGCL 的证据备注。
+- 论文索引163条：method_verified 41、code_checked 20、abstract_read 72、unread 30。
+- 未新增实验、未设计方法、未正式关闭 A/B；未修改 main 和两个原始专题分支。
+
+### 下一步
+
+开展一轮 A/B 交叉机制的集中比较：属性/结构证据如何进入视图构造、表示组织和节点正负关系；不同方法如何处理关系不确定性及其动态变化；再基于任务适配、负样本保留和冻结线性评价证据，确定值得继续发展的具体问题。
