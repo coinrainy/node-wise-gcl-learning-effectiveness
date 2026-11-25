@@ -2,7 +2,7 @@
 
 - 所属工作分支：phase2/integrated-review
 - 目的：按“实际学习机制”而非仅按论文名称或旧研究方向恢复已有知识，减少重复阅读和机制误判。
-- 范围：当前已整合的第一阶段知识、phase2/direction-2 和 phase2/direction-3 专题研究。
+- 范围：第一阶段知识、phase2/direction-2 和 phase2/direction-3 专题研究，以及第三阶段 A/B 路线扩展整合（见 P 节）。
 - 性质：工作索引，不是穷尽性文献库、固定方向分类或创新空白清单。
 
 ## 使用说明
