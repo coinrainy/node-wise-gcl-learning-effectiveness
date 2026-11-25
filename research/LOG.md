@@ -650,3 +650,39 @@ A、B 分别开始第一批代表论文精读，每条路线每轮最多 3 篇�
 - 不新增正式 C1 索引条目，仍使用 A-NEW-01 临时编号。
 - 无方法设计、无实验、无 A/B 交叉研究、无宽泛方向去留决策。
 - A 路线下一篇按整合计划进入 GL-GCL，重点核查 node-node、node-subgraph、subgraph-subgraph 等目标的具体 anchor/positive/negative、节点编码器梯度作用和任务协议。
+
+
+## 2026-11-26 — 第三阶段 B 路线第一轮：DropMix 完整机制与官方代码核查
+
+### 本轮目标
+
+深入核查 DropMix 原论文和官方实现，恢复完整 GCL 框架、正负样本角色、难度筛选、部分维度混合、梯度路径、标签/类别数使用及冻结线性评价；不设计新方法、不判断 B 路线饱和、不开展 A/B 交叉研究。
+
+### 主要核查
+
+- 获取 DropMix 原论文全文及官方仓库 `Mayueq/DropMix-Code`，检查 `dropmix.py`、`model.py`、`train.py`、`dataset.py`、`utils.py` 和 `main.py`。
+- 确认论文方法部分描述节点—节点 InfoNCE，但实验基础为 MVGRL；官方代码实际采用两个独立 GCN 视图、全局 readout、双线性判别器和 BCEWithLogitsLoss，anchor 是图级摘要，正负对象是跨视图节点表示。
+- 论文将局部和全局难度合并，代码则分别排序两个视图；代码对每个打乱表示取与全部原始节点表示的最大相似度，不是逐 anchor 的联合难度计算。
+- 代码保留排序 15%—95% 的负样本，固定 `lambda=0.35`、每隔六维混合一维；选中负表示混合后替换进入判别器，没有另行追加原始未混合副本。
+- 论文描述验证准确率 early stopping/超参数选择；代码使用训练 BCE loss early stopping，验证索引未使用。代码读取标签并计算类别数，但只用于下游线性分类器；冻结 LogReg 评价存在，数据加载只支持 Cora、CiteSeer、PubMed。
+- 对照 ProGCL、NegAmplify、FD4GCL，明确它们在负样本可靠性、数量管理、属性—结构关系判断和表示混合上的机制差异。
+- 检查 AdNGCL 当前 v2，发现其相对 v1 已重构候选池、active exposure、HANS、RCR 和多样性刷新；更新第二轮 B 扩展报告中的 B-NEW-10 记录。
+
+### 当前判断
+
+- DropMix 的实际贡献集中在负样本筛选和表示构造；作者实验对部分维度混合及双视图筛选提供一定支持，但公开实现与论文方法描述存在关键差异，不能将其视为已经完整验证的标准节点—节点 InfoNCE 方案。
+- 该判断仅限定 DropMix 的公开实现，不代表负样本生成方向或 B 路线饱和。
+- AdNGCL v2 值得作为下一篇深入研究：它保留标准对称节点级 InfoNCE，主要改变候选负样本进入训练目标的数量与时机；当前没有可审计官方代码。
+
+### 仓库更新
+
+- 新建 `research/PHASE3_B_DROPMIX_MECHANISM_REVIEW_2026-11-26.md`。
+- 更新 B 路线第一轮扩展报告中的 B-NEW-02 深读状态；将第二轮扩展报告的 B-NEW-10 更新为 AdNGCL v2。
+- 更新 A/B 文献整合报告、`LEARNING_MECHANISM_INDEX.md` 和 `STATE.md`。
+- 将 DropMix 登记为 C1-197；正式索引 197 条：method_verified 41、code_checked 21、abstract_read 105、unread 30。原始 A/B 临时候选 47 篇中，DropMix 已转正式索引，剩余 46 篇。
+- 所有更新仅提交到 `phase2/integrated-review`；未修改 main 或其他分支。
+- 无方法设计、无实验、无正式方向去留决策。
+
+### 下一步
+
+B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 训练响应信号、active exposure 的单调更新、候选池与 active set 的区别、RCR 和多样性刷新如何共同作用、消融和计算成本；继续查找官方实现。不得将旧 v1 报告直接作为 v2 事实。
