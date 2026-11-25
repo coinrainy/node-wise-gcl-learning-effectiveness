@@ -293,4 +293,4 @@ TKC 研究的是同一实例在不同训练阶段的表示可能发生较大变�
 - 本轮文档单独保存于 research/PHASE2_DIRECTION3_HISTORICAL_FEEDBACK.md。
 - 不修改 main、STATE.md、LOG.md、DECISIONS.md 或 INDEX.csv。
 - 本轮没有运行实验，没有设计方法，也没有合并分支。
-- 本轮提交 SHA 将在提交完成后记录。
+- 提交 SHA 以本分支 GitHub 提交记录为准，并在本轮最终回复中报告。
