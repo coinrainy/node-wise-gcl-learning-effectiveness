@@ -50,15 +50,24 @@
 
 ### B1. 节点级或与节点关系较接近的候选
 
-| C1-192 | **Single-View Graph Contrastive Learning with Soft Neighborhood Awareness（SIGNA）**，Qingqiang Sun 等，AAAI，2025。 [论文](https://doi.org/10.1609/aaai.v39i19.34282) · [代码](https://github.com/sunisfighting/SIGNA) | 关注结构邻居与语义相似邻居不一致，以及跨视图增强的信息损失；利用邻居表示的随机扰动形成潜在正样本，并在训练过程中切换部分邻居的正/负角色。 | 节点级任务，值得后续优先纳入阅读；完整负样本池和冻结评价协议仍待核。 |
-| C1-193 | **Simplified Graph Contrastive Learning Model Without Augmentation**，Yue-Na Lin 等，IEEE TKDE，2025。 [论文](https://doi.org/10.1109/TKDE.2025.3590482) | 关注图增强可能破坏语义、双分支编码器带来额外计算成本；尝试以单一 GNN 编码器和投影头构成简化对比框架。 | 节点级 GCL 候选；正负样本完整定义和冻结线性协议待后续核查。 |
-
 | ID | 论文与发表信息 | 作者关注的问题及核心思想 | 任务相关性 |
 |---|---|---|---|
-| C1-186 | **Single-View Graph Contrastive Learning with Soft Neighborhood Awareness（SIGNA）**，Qingqiang Sun 等，AAAI，2025。 [论文](https://doi.org/10.1609/aaai.v39i19.34282) · [代码](https://github.com/sunisfighting/SIGNA) | 关注结构邻居与语义相似邻居不一致，以及跨视图增强带来的信息损失；使用邻居表示的随机扰动形成潜在正样本，并在训练过程中切换部分邻居的正/负角色。 | 节点级任务，值得优先纳入后续阅读；完整负样本池和冻结评价协议仍待核。 |
-| C1-187 | **Simplified Graph Contrastive Learning Model Without Augmentation**，Yue-Na Lin 等，IEEE TKDE，2025。 [论文](https://doi.org/10.1109/TKDE.2025.3590482) | 关注图增强可能破坏语义、双分支编码器带来计算成本；尝试以单一 GNN 编码器和投影头构成简化对比框架。 | 节点级 GCL 候选；正负样本的完整定义和冻结线性协议待后续核查。 |
+| C1-192 | **Single-View Graph Contrastive Learning with Soft Neighborhood Awareness（SIGNA）**，Qingqiang Sun 等，AAAI，2025。 [论文](https://doi.org/10.1609/aaai.v39i19.34282) · [代码](https://github.com/sunisfighting/SIGNA) | 关注结构邻居与语义相似邻居不一致，以及跨视图增强的信息损失；利用邻居表示的随机扰动形成潜在正样本，并在训练过程中切换部分邻居的正/负角色。 | 节点级任务，值得后续优先纳入阅读；完整负样本池和冻结评价协议仍待核。 |
+| C1-193 | **Simplified Graph Contrastive Learning Model Without Augmentation**，Yue-Na Lin 等，IEEE TKDE，2025。 [论文](https://doi.org/10.1109/TKDE.2025.3590482) | 关注图增强可能破坏语义、双分支编码器带来额外计算成本；尝试以单一 GNN 编码器和投影头构成简化对比框架。 | 节点级 GCL 候选；正负样本完整定义和冻结线性协议待后续核查。 |
 | C1-178 | **Multi-Scale Contrastive Learning with Cluster-Aware Hard Sample Mining for Attributed Graph Clustering（MSCH）**，Lijuan Zhou 等，Applied Soft Computing，2026。 [论文](https://doi.org/10.1016/j.asoc.2026.114758) | 面向属性图聚类，使用高置信聚类信息构造正负关系，并对困难样本进行多尺度加权。 | 属性图聚类邻近参考；伪标签/聚类目标及类别数依赖需核。 |
 | C1-179 | **Node Classification in Complex Networks Based on Multi-View Debiased Contrastive Learning（NDSCL）**，Zhe Li 等，Complex & Intelligent Systems，2024。 [论文](https://doi.org/10.1007/s40747-024-01441-z) | 关注负样本采样偏差和伪标签分布不均；通过半监督分类器生成伪标签，并据此去偏负样本选择。 | 半监督节点分类；训练使用标签和类别信息，不符合本项目无监督预训练约束，仅作关系去偏参考。 |
+| C1-180 | **Generating Counterfactual Hard Negative Samples for Graph Contrastive Learning（CGC）**，Haoran Yang 等，WWW，2023。 [论文](https://doi.org/10.1145/3543507.3583499) | 关注随机负样本可能是假负样本；通过反事实机制生成与正样本相似但语义不同的困难负样本。 | 主要是图级样本对比的邻近参考，不能直接当作节点级负样本方法。 |
+| C1-181 | **Generating Compressed Counterfactual Hard Negative Samples for Graph Contrastive Learning（CCGC）**，Haoran Yang 等，CAAI Transactions on Intelligence Technology，2026。 [论文](https://doi.org/10.1049/cit2.70102) | 在 CGC 的反事实困难负样本生成基础上，针对增强图存储成本增加知识蒸馏压缩模块。 | 图级 GCL 邻近参考；不是一般节点级负样本机制的直接先例。 |
+| C1-182 | **Adversarial Contrastive Graph Augmentation with Counterfactual Regularization（ACGA）**，Tao Long 等，AAAI，2025。 [论文](https://doi.org/10.1609/aaai.v39i18.34101) | 关注规则式方法难以生成有意义困难负样本；通过模型化对抗增强生成正图样本和困难负图样本。 | 图级图增强邻近参考，增强是核心贡献。 |
+| C1-183 | **Negative Sampling Strategy Based on Multi-Hop Neighbors for Graph Representation Learning（NSHN）**，Kaiyu Zhang 等，Expert Systems with Applications，2025。 [论文](https://doi.org/10.1016/j.eswa.2024.125688) · [代码](https://github.com/zhangkaiyu-zky/NSHN) | 面向推荐系统，使用多跳邻居构造候选负样本，并通过自适应去噪降低假负样本影响。 | 推荐系统专用；可参考多跳负样本组织，但不直接适配一般属性图节点分类。 |
+| C1-184 | **Unsupervised Node Clustering via Contrastive Hard Sampling**，Hang Cui、Tarek Abdelzaher，arXiv，2024。 [论文](https://arxiv.org/abs/2409.07718) | 关注节点聚类中困难正负关系的构造；利用类别不变特征和虚拟节点形成竞争性困难样本。 | 无监督节点聚类邻近参考，不是冻结线性分类任务。 |
+| C1-185 | **Semantics-Preserved Graph Siamese Representation Learning（SGSRL）**，Tianfeng Wang 等，Information Processing & Management，2023。 [论文](https://doi.org/10.1016/j.ipm.2023.103505) | 关注局部结构未参与正样本选择会产生假正样本；结合节点自身信息和局部子图结构选择正样本，并进行类别信息感知特征增强。 | 该方法是 negative-sample-free Siamese 学习，不保留传统节点级负样本；仅作正样本选择的邻近参考。 |
+| C1-186 | **Hierarchical Neighbor-Enhanced Graph Contrastive Learning for Recommendation**，Hongjie Wei 等，Knowledge-Based Systems，2025。 [论文](https://doi.org/10.1016/j.knosys.2025.113263) | 关注单层邻居建模不足；结合局部/全局结构邻居表示和层次化语义邻居构造推荐对比关系。 | 推荐系统专用；作为多层邻居关系组织的邻近参考。 |
+| C1-187 | **Adaptive Graph Contrastive Learning with Hard Negative Mining for Multimodal Hyperspectral and LiDAR Classification（AGCL）**，Linfeng Wu、Huiqing Wang，iScience，2026。 [论文](https://doi.org/10.1016/j.isci.2026.114914) · [代码](https://github.com/Zenro2000/AGCL/tree/main) | 结合 HSI 与 LiDAR 两种模态，进行跨模态对齐、动态图构造和困难负样本挖掘。 | 自监督预训练后进行监督微调，属于遥感多模态图邻近参考，不是冻结线性节点分类协议。 |
+| C1-188 | **Graph Contrastive Learning With High-Order Relations for Hyperspectral Image Clustering（GCLHR）**，Renxiang Guan 等，IEEE TGRS，2026。 [论文](https://doi.org/10.1109/TGRS.2026.3669248) | 关注高阶正样本不足和假负样本；通过亲和矩阵、多次随机游走发现远距离正样本，并过滤疑似假负样本。 | 高光谱图聚类任务；高阶正负关系机制可作为邻近参考。 |
+| C1-189 | **Spatial-Spectral Graph Contrastive Clustering With Hard Sample Mining for Hyperspectral Images（SSGCC）**，Renxiang Guan 等，IEEE TGRS，2024。 [论文](https://doi.org/10.1109/TGRS.2024.3464648) | 以空间和光谱双视图构造关系，使用空间—光谱相似度动态提高困难样本权重、降低容易样本权重。 | 高光谱聚类任务；属于 A/B 交叉的领域邻近参考。 |
+| C1-190 | **Contrastive Multiview Subspace Clustering of Hyperspectral Images Based on Graph Convolutional Networks**，Renxiang Guan 等，IEEE TGRS，2024。 [论文](https://doi.org/10.1109/TGRS.2024.3370633) | 结合多视图子空间关系与图卷积表示，利用对比学习处理不同视图的关系组织。 | 高光谱多视图聚类邻近参考。 |
+| C1-191 | **SeVa: Semantic Constraint-Enhanced Variational Graph Contrastive Learning for Hyperspectral Image Clustering**，A. Yang 等，IEEE TMM，2026。 [论文](https://doi.org/10.1109/TMM.2026.3705523) | 关注预定义增强可能引起语义漂移，以及变分分布匹配不一定直接提升聚类判别性；结合语义约束和变分图对比学习。 | 高光谱图聚类邻近参考。 |
 
 ### B2. 图级、聚类、推荐和其他领域的邻近候选
 
