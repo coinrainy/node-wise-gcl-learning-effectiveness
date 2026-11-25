@@ -538,7 +538,7 @@
 - 新建 \`research/PHASE3_PROBLEM_CENTRIC_RESEARCH_2026-11-25.md\`。
 - 更新 \`PHASE2_INTEGRATED_REVIEW.md\` 第18节和 \`LEARNING_MECHANISM_INDEX.md\` M节。
 - 更新 \`STATE.md\`，记录第三阶段第一轮完成情况和下一步比较重点。
-- 新增 C1-153 TACL（2026）摘要级邻近参考；其他已存在论文沿用原索引状态，不重复登记。
+- 新增 C1-153 TACL（2026）摘要级邻近参考；论文索引由152增至153，状态为 method_verified 37、code_checked 17、abstract_read 65、unread 34；其他已存在论文沿用原索引状态，不重复登记。
 - 无新增实验、无方法设计、无正式子方向决策；未修改 main 和两个原始专题分支。
 
 ### 下一步
