@@ -724,3 +724,11 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 - 核实连接强度、自表达 N/C、S 的第三视图和损失调用、梯度、真实节点负样本、冻结分类器及评估。发现实际 A*(1-pos*S) 不降低原有负样本权重；默认 ACM/IMDB 单正样本下为普通跨视图 InfoNCE。论文公式与代码、作者消融与实际实现分别记录。
 - 新增 C1-200（code_checked），更新 STATE、机制索引、A/B 整合与 B-NEW-04；索引 200 条，method_verified 43、code_checked 23、abstract_read 105、unread 29，11 列校验（忽略既有空行）。
 - B 下一步内部综合而非继续无边界扩展；已有正样本/不确定关系研究一起使用，按真实缺口定向补核；不设计方法、不交叉、不判饱和。
+
+
+## 2026-11-26 — 第三阶段 A 路线内部阶段性复盘与学习机制综合
+
+- 新建 [A 路线综合研究](PHASE3_A_SYNTHESIS_2026-11-26.md)。
+- A 路线已具备内部整体认识，恢复 MUL、ASP、FB-GCL、Str-GCL、LCN、ASPECT 等直接任务锚点并联系 MGRD/CDLG/HeCo++、LS/GL-GCL、TriCL/H²CL/SE-HSSL 等；理解表示来源、学习职责与最终读出不同，不以多分支或增加信息为默认目标。ASP-adaptive 公开 w 无 sigmoid、loss 参数错序使系数实际作用属性对、两项 tau1、最终 h0+h1+z1；Str-GCL alpha/beta 可训练，正标量在规则余弦自对比中相消但经投影矩匹配发挥作用，最终只读 GNN；LCN 深层读出、输入浅层/浅深两目标；ASPECT v2 Table3 说明节点融合及辅助 gate 目标的作者证据和 clean/robust 区别。MGRD 已有 C1-121，A-NEW-01 映射旧条目，更新 abstract_read，原文/代码仍未得。无新论文、无本项目实验，未设计方法、不跨 A/B。
+- 正式论文索引为 200 条：method_verified 43、code_checked 23、abstract_read 106、unread 28。 只更新已有条目，保留同期 HGMS 及 B 路线进度。
+- 下一轮建议进入 A 内部学习思想发现与比较，不继续机械精读；根据实际证据缺口定向补核，用户确认后才形成具体方法。

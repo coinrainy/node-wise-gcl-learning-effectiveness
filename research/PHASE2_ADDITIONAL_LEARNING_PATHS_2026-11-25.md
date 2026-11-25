@@ -272,3 +272,8 @@ GRASS 不只学习节点—节点关系，而是构造节点—属性二部关�
 - [URGC — Information Sciences 2026](https://www.sciencedirect.com/science/article/pii/S0020025526008145)
 - [ECL-GSR — AAAI 2025](https://ojs.aaai.org/index.php/AAAI/article/view/34388)
 - [ROSEN — WWW 2024](https://doi.org/10.1145/3589334.3645480)
+
+
+## 2026-11-26 Str-GCL 补充代码核查（A 综合复盘）
+
+固定官方 ff89406：MLPGCN_Model 中 alpha/beta 封装为可训练 Parameter；正标量 w 对正常非零向量 F.normalize 后的规则自对比相消，规则表示权重仍通过投影后矩匹配参与优化。test 使用 ori_z 而非拼接规则向量。README 已更正附录 Table6/7 超参错误。详见 [综合报告](PHASE3_A_SYNTHESIS_2026-11-26.md)；这些是代码/数学分析，未运行新实验。

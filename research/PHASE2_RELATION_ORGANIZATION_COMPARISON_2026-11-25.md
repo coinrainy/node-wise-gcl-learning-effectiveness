@@ -59,7 +59,7 @@
 **属性分支**
 - 仍然使用原始拓扑图和属性 kNN 图。
 - 将局部拓扑表示与属性图传播表示聚合，形成新的对比视图。
-- ASP-adaptive 为每个节点学习自己的融合权重；官方代码通过局部结构表示生成节点权重，并用 sigmoid 约束融合比例。
+- ASP-adaptive 为每个节点学习自己的融合权重；官方代码通过局部结构表示生成节点权重；2026-11-26 复核发现属性权重 w=self.linear(z0) 未经 sigmoid，不能保证为 [0,1]，结构尺度权重才使用 sigmoid。
 
 **结构分支**
 - 从局部结构表示扩展到多个传播尺度的结构表示。
@@ -326,3 +326,8 @@ GPS 和 ASFS 的全文机制仍作为待补证据，不应为了完成清单而�
 - [GPS — TNNLS 2025](https://doi.org/10.1109/TNNLS.2024.3388424)
 - [WLGCL — TMLR 2026](https://openreview.net/forum?id=uuk14WVKyj) · [Official code](https://github.com/172698691/WLGCL)
 - [ASFS — Array 2026](https://doi.org/10.1016/j.array.2026.100795)
+
+
+## 2026-11-26 补充代码更正（A 综合复盘）
+
+固定 ASP-adaptive commit a6db067fb972e5ea4b75c2ce241105db1a68e1e4：属性 w=Linear(z0) 无 sigmoid，结构 Prop sigmoid 权重未归一化；train 的 loss(h0,h1,z0,z1) 与函数形参顺序不一致，实际 self.l1 加权属性对，两项用 tau1；embed=(h0+h1+z1).detach()。公开代码不保证两个独立模块的输出坐标由跨模块损失直接对齐，未实测。这是代码路径事实与数学分析，不等于作者实验配置。见 [综合报告](PHASE3_A_SYNTHESIS_2026-11-26.md)。

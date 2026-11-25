@@ -25,7 +25,7 @@
 
 ## 2. 新增候选论文
 
-### A-NEW-01 — Boosting Graph Contrastive Learning via Manifold-Guided Representation Disentanglement（MGRD）
+### A-NEW-01 — Boosting Graph Contrastive Learning via Manifold-Guided Representation Disentanglement（MGRD，映射已有 C1-121，非新增论文）
 
 - **作者**：Zhiqiang Li, Jianqing Liang, Jie Wang, Junbiao Cui, Zhiqiang Wang, Jiye Liang
 - **年份 / venue**：2026，NeurIPS 2026
