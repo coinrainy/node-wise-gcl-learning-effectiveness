@@ -69,6 +69,9 @@ v2 报告 10 个数据集，8 个数据集取得最高平均 Micro-F1，最多�
 **后续阅读价值**
 
 AdNGCL v2 值得深入研究。它直接保留节点级 InfoNCE，且研究对象从“选哪些负样本”进一步推进到“候选可用容量与实际训练曝光如何分离、如何随训练响应变化”。下一轮应重点核查 (D_c) 是否真正反映学习进展而不只是当前难度、单调增加的曝光是否合理、RCR 与多样性刷新是否必要，以及作者实验能否将 HANS 的贡献与其他机制区分开。当前不据此设计新方法或判断 B 路线饱和。
+
+**正文深读更新（2026-11-26，C1-198）：** 见 [AdNGCL v2 完整机制研究](PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md)。HANS 的 D_c 跨全部节点/双方向平均，控制全图共享 E/I/H 利用率，并非逐节点调度；默认步长 .095 固定（非 v1 的动态步长）。RCR 同双向难度/角色替换，无合格替代时保留原候选；同组刷新保持 active 数量。Table III/IV 已读，No Gate 平均下降 .13 pp、No Swap .21 pp；门控效果与累计负样本数量未充分解耦。论文协议确认，代码未找到、S1 未取得。该条转入正式索引 C1-198，method_verified。
+
 ### B-NEW-11 — Graph Contrastive Learning with Multiple Information Fusion（C-AFGCL）
 
 - 作者：Xiaobao Wang、Jun Yang、Zhiqiang Wang、Dongxiao He、Jitao Zhao、Yuxiao Huang、Di Jin

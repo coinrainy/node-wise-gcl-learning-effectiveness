@@ -696,3 +696,13 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 - 更新既有 C1-109 而不重复新增论文；正式论文索引为 197 条：method_verified 42、code_checked 21、abstract_read 105、unread 29。 GL-GCL 保留 A-NEW-11 临时编号。新增 [GL-GCL 机制研究报告](PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md)，更新 A 第二轮扩展、A/B 整合报告、机制索引和 STATE。
 - A 下一步阅读 H²CL：官方 PMLR 页面和代码入口已确认；将超图工作作为邻近机制，考察成员异质性与表示形成，不重启已排除的普通图传播—对比协同研究。其后 A 路线内部阶段复盘。B 路线安排保持不变。
 - 本轮未设计方法、未做实验、未开展 A/B 交叉研究、未关闭研究方向，仅更新当前分支。
+
+
+## 2026-11-26 — 第三阶段 B 路线第二轮：AdNGCL v2 完整机制研究
+
+- 恢复整合分支及 DropMix、B 扩展、NegAmplify/ProGCL 记录；读取实际 v2 PDF 正文（2026-10-13，六名作者、13 页、十数据集），排除截图缓存中的旧 v1，核对 Sec. III–IV、Algorithm 1、Table I–IV、Fig. 2–3 正文资料。原官方代码链接 404，按全名/缩写复查未找到；S1 未取得，无实验复现。
+- 每 anchor 的候选池及相对难度分组独立，但 HANS 的 D_c 全图/双方向平均，E/I/H 利用率共享。固定 K=256，初始 .05、固定增量 .095、20%–80% 门控扩增，每 20 epoch 轮换。RCR 与同组刷新分别维护候选与 active 身份。标准 InfoNCE 仅 active 子集入分母，HANS 信号停止梯度。
+- 从公式分析计数归一化、正负竞争及样本身份变化，区分代理信号与节点表示质量。作者 No Gate 平均下降 .13 pp、No Swap .21 pp；缺同累计曝光量对照，不能把整体增益归因于 HANS。Table IV 支持实际曝光差异与保守 RCR 同类富集，非高召回假负识别证明。
+- 论文协议：预训练无真实标签/类别数，10 seeds、10/10/80、冻结线性分类；验证用于常规超参及分类器 checkpoint，真实标签事后诊断；实现未核查。
+- 新建 PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md，更新 STATE、机制索引、B-NEW-10 与 A/B 整合报告。INDEX.csv 新增 C1-198，198 条（method_verified 43、code_checked 21、abstract_read 105、unread 29），45 篇临时候选。修复既有 38 条末尾引号、3 条缺失 verification_status（按已有 reading_status/备注补同值）、C1-197 多余分号；校验 11 列及唯一 ID，保留旧内容和阅读状态。保留 A 路线同期 GL-GCL/LS-GCL 更新。
+- 下一篇建议 HGMS，官方代码入口已复核可访问；比较多视图自表达关系在正负样本中的作用（尤其与 GRAPE 的实质关系）。不做 A/B 交叉、方向饱和判断、方法设计或实验；不修改 main/其他分支。
