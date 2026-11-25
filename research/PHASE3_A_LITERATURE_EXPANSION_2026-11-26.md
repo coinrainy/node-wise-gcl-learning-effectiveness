@@ -55,9 +55,9 @@
 
 ### A-NEW-03 — Heterogeneous Graph Neural Networks using Self-supervised Reciprocally Contrastive Learning（HGCL）
 
-- **作者**：Cuiying Huo, Dongxiao He, Yawen Li, Di Jin, Jianwu Dang, Weixiong Zhang, Witold Pedrycz, Lingfei Wu
+- **作者**：Cuiying Huo, Dongxiao He, Yawen Li, Di Jin, Jianwu Dang, Witold Pedrycz, Lingfei Wu, Weixiong Zhang
 - **年份 / venue**：2025，ACM Transactions on Intelligent Systems and Technology（TIST）；论文预印本发表于 2022
-- **链接**：[arXiv 全文](https://arxiv.org/abs/2205.00256)
+- **链接**：[ACM DOI](https://doi.org/10.1145/3706115) · [arXiv 预印本](https://arxiv.org/abs/2205.00256)
 - **主要问题**：异构图中的节点属性和拓扑都可能有噪声，仅依靠拓扑传播或单一结构视图可能受到其中一方的噪声干扰。
 - **核心机制**：构造属性引导视图和拓扑引导视图。属性视图根据节点属性相似度重新构造同类型及异类型关系，并采用类型感知的聚合；拓扑视图利用元路径聚合局部和高阶结构。两个视图采用不同的融合机制。互反对比模块同时利用属性相似度和拓扑相关性选择正负样本。
 - **如何改变节点表示**：属性和拓扑不只是作为两种输入被简单拼接，而是分别形成表示，再共同参与对比样本关系的判定和两个视图的相互优化。
@@ -71,7 +71,7 @@
 
 - **作者**：Yating Ren, Yikun Ban, Huobin Tan
 - **年份 / venue**：2026，AAAI 2026
-- **链接**：[AAAI 2026 论文](https://ojs.aaai.org/index.php/AAAI/article/view/37306)
+- **链接**：[AAAI 2026 论文](https://ojs.aaai.org/index.php/AAAI/article/view/37306) · [官方代码](https://github.com/users-01/GCL-OT)
 - **主要问题**：文本属性图中，结构视图和文本视图并不总是存在可靠的一对一节点对应关系；在异配图中，直接把结构邻居当作正样本容易产生错误对齐。
 - **核心机制**：分别编码结构和文本表示，并通过最优传输获得节点间的软匹配关系。除同一节点的跨视图正样本外，还利用传输矩阵形成潜在同质关系的软正样本；同时保留按相似度筛选的节点级负样本。文本侧还使用提示增强和预训练语言模型。
 - **如何改变节点表示**：将跨视图对齐从严格的一对一节点对应扩展为软的多对多关系，并让潜在语义相近节点参与对比学习。
