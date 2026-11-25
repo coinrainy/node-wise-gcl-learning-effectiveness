@@ -706,3 +706,14 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 - 论文协议：预训练无真实标签/类别数，10 seeds、10/10/80、冻结线性分类；验证用于常规超参及分类器 checkpoint，真实标签事后诊断；实现未核查。
 - 新建 PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md，更新 STATE、机制索引、B-NEW-10 与 A/B 整合报告。INDEX.csv 新增 C1-198，198 条（method_verified 43、code_checked 21、abstract_read 105、unread 29），45 篇临时候选。修复既有 38 条末尾引号、3 条缺失 verification_status（按已有 reading_status/备注补同值）、C1-197 多余分号；校验 11 列及唯一 ID，保留旧内容和阅读状态。保留 A 路线同期 GL-GCL/LS-GCL 更新。
 - 下一篇建议 HGMS，官方代码入口已复核可访问；比较多视图自表达关系在正负样本中的作用（尤其与 GRAPE 的实质关系）。不做 A/B 交叉、方向饱和判断、方法设计或实验；不修改 main/其他分支。
+
+
+## 2026-11-26 — 第三阶段 A 路线第三轮：H²CL 机制与官方代码核查
+
+- 恢复整合分支及 MGRD、GL-GCL/LS-GCL、TriCL、SE-HSSL 等记录，并保留同期 AdNGCL v2 与 HGMS 安排。
+- 核实 PMLR 306:147476–147488、官方 HHCL 仓库 commit 809bc0b，静态读取训练、模型、层、增强、配置、数据加载和线性评价；PMLR PDF 返回内容类型错误，OpenReview 触发验证，其他下载入口失败，未取得正文/补充材料。未运行实验。
+- 对照 TriCL 官方实现，确认投影头/三级目标代码完全一致，核心改动在关联删除和节点—超边双向传播。HAVG 原始属性均值余弦反向 Min-Max，多轮 Bernoulli 达到删除阈值（可超删、极端不终止）；HAHE 初次均值聚合后同一隐藏余弦分数双向归一化，固定 beta=1，梯度可回传，原图推理仍加权。
+- 核实默认跨视图全部异节点负样本（无同视图负项），群体共同存活超边，成员正例原图关联、随机置换负例未过滤真实成员。预训练无真实标签/类别数，评价原图 encoder 输出 detach 后 LogReg。旧包名/路径及稠密化成本为复现限制；主论文表格/消融和理论证明待核，非已运行复现。
+- 新建 [H²CL 机制研究](PHASE3_A_H2CL_MECHANISM_REVIEW_2026-11-26.md)；A-NEW-25 转 C1-199（code_checked、metadata_verified），补充 TriCL 成员负例实现边界；更新 A 第三轮扩展、A/B 整合、机制索引、STATE。正式论文索引为 199 条：method_verified 43、code_checked 22、abstract_read 105、unread 29。 原始 47 个临时编号余 44 个未转。
+- 建议下一轮 A 内部阶段性复盘：整体利用已有一般属性图机制锚点与新代表研究，区分证据完整性、任务适配和学习思想。需要时定向补读独立表示/不同目标协调等机制，不自动继续超图/增强论文，也不判饱和。B 下一篇 HGMS 不变。
+- 本轮无新方法、无实验、无 A/B 交叉研究、无正式方向去留决策，仅更新当前分支。
