@@ -46,11 +46,11 @@
 - `literature/`：经过筛选的论文索引及单篇论文阅读记录。
 - `methods/`：已有充分研究依据的方法设计与版本说明。
 - `experiments/`：可追溯的实验设置、实际结果和分析。
-- `AGENTS.md`：GPT、Codex 和其他协作者遵循的研究与维护规则。
+- `AGENTS.md`：GPT、Codex 和其他协作者遵循的研究与维护规则，包括研究方向持续发展、已有论文判断和防止过早收敛的原则。
 
 ## 基本工作流程
 
-1. 开始工作前，先阅读 `research/STATE.md` 和本轮相关记录。
+1. 开始工作前，先阅读 `AGENTS.md`、`research/STATE.md` 和本轮相关记录；方向发现任务还应阅读 `research/PHASE2_INTEGRATED_REVIEW.md` 与 `research/LEARNING_MECHANISM_INDEX.md`。
 2. 新增论文前检查 `literature/INDEX.csv`；需要形成阅读记录时复制论文模板。
 3. 只有当一个想法已有足够依据、值得形成完整方案时，才建立方法文档。
 4. 实际开展实验时，复制实验模板记录配置、代码版本、随机种子和结果。
