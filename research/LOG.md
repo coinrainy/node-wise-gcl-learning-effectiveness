@@ -732,3 +732,9 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 - A 路线已具备内部整体认识，恢复 MUL、ASP、FB-GCL、Str-GCL、LCN、ASPECT 等直接任务锚点并联系 MGRD/CDLG/HeCo++、LS/GL-GCL、TriCL/H²CL/SE-HSSL 等；理解表示来源、学习职责与最终读出不同，不以多分支或增加信息为默认目标。ASP-adaptive 公开 w 无 sigmoid、loss 参数错序使系数实际作用属性对、两项 tau1、最终 h0+h1+z1；Str-GCL alpha/beta 可训练，正标量在规则余弦自对比中相消但经投影矩匹配发挥作用，最终只读 GNN；LCN 深层读出、输入浅层/浅深两目标；ASPECT v2 Table3 说明节点融合及辅助 gate 目标的作者证据和 clean/robust 区别。MGRD 已有 C1-121，A-NEW-01 映射旧条目，更新 abstract_read，原文/代码仍未得。无新论文、无本项目实验，未设计方法、不跨 A/B。
 - 正式论文索引为 200 条：method_verified 43、code_checked 23、abstract_read 106、unread 28。 只更新已有条目，保留同期 HGMS 及 B 路线进度。
 - 下一轮建议进入 A 内部学习思想发现与比较，不继续机械精读；根据实际证据缺口定向补核，用户确认后才形成具体方法。
+
+## 2026-11-26 — 第三阶段 B 路线内部阶段性复盘与学习机制综合
+
+- 新建 [B 路线综合研究](PHASE3_B_SYNTHESIS_2026-11-26.md)。恢复整个 B 关系学习范围，明确第一批精读偏负样本；NCLA（C1-008）与 SIGNA（C1-192）原文及官方源码静态核查，Node Similarity（C1-072）Eq.18–19/Table4 补核。NCLA 固定参考头与论文随机参考头不同，正数归一化 log m 不改变参数梯度；SIGNA 单视图、遮蔽仅改变正负掩码，Norm-JSD 分组平均，不是逐节点概率；Node Similarity DBLP N-only 优于双作用，纠正普遍协同解释。区分关系估计、关系角色、实际目标/梯度、参与组织与冻结表示收益。恢复已有 FD4GCL、GRAPE、HomoGCL、IFL、CaliGCL、GraphTP、CGDS/PMGCL 等证据，不提高未核论文证据级别。无本项目实验、无新论文、未设计方法、不跨 A/B。
+- 正式论文索引 200 条：method_verified 43、code_checked 25、abstract_read 104、unread 28；升级两个既有条目至 code_checked，Node Similarity 保持 method_verified。按 11 列、ID 唯一性校验；保留 A 同期综合及 MGRD 映射，47 个临时编号余 42 个未映射（不等于去重后论文数）。
+- B 已足以进入内部学习思想发现与比较；优先正关系组织和属性—结构不确定关系学习，表示反馈及竞争/参与组织仍开放。只按实际判断缺口补核，不判饱和、不立即设计方法。A、B 均已独立综合，是否汇合由用户决定。
