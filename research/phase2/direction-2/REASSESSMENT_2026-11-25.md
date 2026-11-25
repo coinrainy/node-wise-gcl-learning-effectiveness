@@ -4,7 +4,8 @@
 研究分支：`phase2/direction-2`  
 本轮基准 HEAD：`f2caa2d39c76d54bcadd6226ce3f158cf71d797a`  
 本报告首次提交 SHA：`25799ff339d5fdaf2d00e85f2309fba4c4d232ef`  
-main HEAD（恢复时）：`94b858de36efaeeb473d176aa981637a07f4f668`
+main HEAD（本轮最终核验时）：`ae6d5d463633f9938ef54d51899dbfc037a7d99d`  
+说明：本轮所有写操作均明确指定 `phase2/direction-2`；未对 main 执行写操作。起始 main SHA 未单独记录，因此不将旧状态文件中的 SHA 当作本轮起始 HEAD。
 
 > 本文是对上一轮“节点与群体关系学习”审查的重新判断。只新增本报告，不修改 main、STATE.md、LOG.md、DECISIONS.md、literature/INDEX.csv 或其他共享状态文件；不创建新分支，不运行新实验。
 
