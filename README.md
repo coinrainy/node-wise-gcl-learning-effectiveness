@@ -1,14 +1,41 @@
 # GCL Research Workspace
 
-本仓库用于持续开展和记录一项无监督节点级图对比学习（GCL）研究。
+本仓库用于持续开展一项面向真实同配属性图的无监督节点级图对比学习（GCL）研究。研究主题与任务硬约束以 [research/RESEARCH_TOPIC.md](research/RESEARCH_TOPIC.md) 为准；当前进度只以 [research/STATE.md](research/STATE.md) 为准。
 
-研究主题和基本任务边界已经确认。仓库提供从文献研究、方法设计到实现与实验记录的基本位置；历史资料只在对当前研究确有帮助时按需迁移，不批量导入旧项目。
+## 当前研究状态
 
-## 研究主题
+当前工作分支：`phase2/integrated-review`
 
-研究主题描述、目标和任务边界见 [research/RESEARCH_TOPIC.md](research/RESEARCH_TOPIC.md)。
+第一至第三阶段的知识建设和方向探索已完成到可支撑下一轮研究问题发现的程度；尚未选出核心方法思想，尚无正式方法方案或本项目实验。第三阶段的 A/B 路线保留为历史知识和观察视角，不是后续固定研究边界。当前下一步是回到原始节点间学习效果主题，建立有论文依据的研究问题图谱。
 
-当前研究状态以 [research/STATE.md](research/STATE.md) 为唯一入口。第二阶段整体整合见 [research/PHASE2_INTEGRATED_REVIEW.md](research/PHASE2_INTEGRATED_REVIEW.md)，机制级恢复索引见 [research/LEARNING_MECHANISM_INDEX.md](research/LEARNING_MECHANISM_INDEX.md)。
+## 新对话恢复入口
+
+开始新对话时按以下顺序恢复，避免把历史建议误当成当前任务：
+
+1. 阅读 [AGENTS.md](AGENTS.md)，遵循研究和仓库协作规则。
+2. 阅读 [研究主题与任务约束](research/RESEARCH_TOPIC.md)。
+3. 阅读 [当前状态](research/STATE.md) 和 [正式决策](research/DECISIONS.md)；如有冲突，以用户正式决策和最新可核实证据为准。
+4. 按当前任务选择性阅读 [第一阶段整体认识](research/PHASE1_SYNTHESIS.md)、[第二阶段整体整合](research/PHASE2_INTEGRATED_REVIEW.md)、[第三阶段整体复盘](research/PHASE3_OVERALL_REVIEW_2026-11-26.md)。
+5. 需要恢复具体机制时，先查 [学习机制索引](research/LEARNING_MECHANISM_INDEX.md)，再打开对应原始研究报告；不要因为索引提及某篇论文就认定其已全文或代码核查。
+6. 新增或核查论文前查阅 [正式论文索引](literature/INDEX.csv) 和 [历史编号映射](literature/ID_ALIASES.md)。历史研究过程见 [research/LOG.md](research/LOG.md)，通常只需查阅相关记录，不必每轮从头阅读。
+
+## 核心文件职责
+
+| 位置 | 职责 |
+|---|---|
+| [AGENTS.md](AGENTS.md) | GPT、Codex 和协作者遵循的研究规则 |
+| [research/RESEARCH_TOPIC.md](research/RESEARCH_TOPIC.md) | 原始研究主题、任务定义和硬约束 |
+| [research/STATE.md](research/STATE.md) | 唯一当前状态入口：已完成事项、有效认识、未解决问题和下一步 |
+| [research/DECISIONS.md](research/DECISIONS.md) | 用户确认的正式研究决策及适用范围 |
+| [research/LOG.md](research/LOG.md) | 按时间追加的研究历史、证据修正和过程记录 |
+| [research/PHASE1_SYNTHESIS.md](research/PHASE1_SYNTHESIS.md) | 第一阶段形成的 GCL 整体学习认识 |
+| [research/PHASE2_INTEGRATED_REVIEW.md](research/PHASE2_INTEGRATED_REVIEW.md) | 第二阶段方向发现及前序专题研究整合 |
+| [research/PHASE3_OVERALL_REVIEW_2026-11-26.md](research/PHASE3_OVERALL_REVIEW_2026-11-26.md) | 第三阶段 A/B 研究、候选压力测试及阶段复盘 |
+| [research/LEARNING_MECHANISM_INDEX.md](research/LEARNING_MECHANISM_INDEX.md) | 按实际学习机制恢复既有知识的工作索引，不是固定方向或创新空白清单 |
+| [literature/INDEX.csv](literature/INDEX.csv) | 唯一正式论文索引及阅读/核查状态 |
+| [literature/ID_ALIASES.md](literature/ID_ALIASES.md) | 去重后历史论文编号到正式编号的映射 |
+| [methods/](methods/README.md) | 仅保存已有充分依据、值得正式设计的方法 |
+| [experiments/](experiments/README.md) | 保存可追溯的实际实验设置与结果 |
 
 ## 仓库结构
 
@@ -16,51 +43,30 @@
 .
 ├── README.md
 ├── AGENTS.md
-├── .gitignore
 ├── research/
 │   ├── RESEARCH_TOPIC.md
 │   ├── STATE.md
-│   ├── LOG.md
 │   ├── DECISIONS.md
+│   ├── LOG.md
 │   ├── PHASE1_SYNTHESIS.md
-│   ├── PHASE2_DIRECTION_DISCOVERY.md
 │   ├── PHASE2_INTEGRATED_REVIEW.md
+│   ├── PHASE3_*_2026-11-*.md
 │   └── LEARNING_MECHANISM_INDEX.md
 ├── literature/
 │   ├── README.md
 │   ├── INDEX.csv
+│   ├── ID_ALIASES.md
 │   └── papers/
-│       ├── README.md
-│       └── PAPER_TEMPLATE.md
 ├── methods/
-│   ├── README.md
-│   └── METHOD_TEMPLATE.md
 └── experiments/
-    ├── README.md
-    └── EXPERIMENT_TEMPLATE.md
 ```
 
-## 各部分职责
+## 基本维护原则
 
-- `research/`：研究主题、唯一当前状态、过程日志和重要决策。
-- `literature/`：经过筛选的论文索引及单篇论文阅读记录。
-- `methods/`：已有充分研究依据的方法设计与版本说明。
-- `experiments/`：可追溯的实验设置、实际结果和分析。
-- `AGENTS.md`：GPT、Codex 和其他协作者遵循的研究与维护规则，包括研究方向持续发展、已有论文判断和防止过早收敛的原则。
-
-## 基本工作流程
-
-1. 开始工作前，先阅读 `AGENTS.md`、`research/STATE.md` 和本轮相关记录；方向发现任务还应阅读 `research/PHASE2_INTEGRATED_REVIEW.md` 与 `research/LEARNING_MECHANISM_INDEX.md`。
-2. 新增论文前检查 `literature/INDEX.csv`；需要形成阅读记录时复制论文模板。
-3. 只有当一个想法已有足够依据、值得形成完整方案时，才建立方法文档。
-4. 实际开展实验时，复制实验模板记录配置、代码版本、随机种子和结果。
-5. 每轮有实质进展时追加 `research/LOG.md`；重要方向决策写入 `research/DECISIONS.md`。
-6. `research/STATE.md` 始终作为当前进度的唯一权威入口。
-
-## 记录原则
-
-- 区分论文事实、作者报告的结果、本项目实验结果、分析判断和待验证假设。
-- 不把论文被提及或列入旧文献库等同于已经阅读或核实。
-- 不批量迁移与当前研究无关的历史资料。
-- 不创建重复的状态文件、论文索引或历史总档案。
-- 未运行的实验不得填写推测结果；失败和不利结果也应保留。
+- `STATE.md` 只描述当前状态；详细过程追加到 `LOG.md`，不在状态文件中重复堆积历史。
+- `DECISIONS.md` 只记录用户确认的正式决策；助手建议、临时候选和阶段性下一步不自动成为正式决策。
+- `LEARNING_MECHANISM_INDEX.md` 用于定位具体机制及证据，不是固定研究方向分类，也不能仅凭已有先例关闭宽泛方向。
+- `INDEX.csv` 中阅读状态、核实状态应如实记录；题录核实、摘要阅读、机制核查和代码静态检查不能互相替代。
+- 历史编号合并时使用 `literature/ID_ALIASES.md` 保留映射，不破坏旧报告引用。
+- 不批量迁移旧论文库，不为未读论文创建空笔记，不删除失败尝试和重要修正。
+- 只有方法思想有充分依据时才建立正式方法文档；只有真实运行后才记录实验结果。
