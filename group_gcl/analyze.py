@@ -184,7 +184,7 @@ def analyze(root, output):
                            differences_pp=json.dumps(differences)))
     write_csv(output / "paired_test_effects.csv", paired)
     for file in ("config.json", "selection.json", "frozen_manifest.json", "test_release.json",
-                 "development.json", "confirmation.json"):
+                 "development.json", "confirmation.json", "environment.json", "audit_pre_release.json"):
         shutil.copyfile(root / file, output / file)
     for file in ("prepared.json", "relation_statistics.json", "splits.json"):
         shutil.copyfile(root / "prepared" / file, output / file)

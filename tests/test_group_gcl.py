@@ -7,7 +7,7 @@ import torch.nn.functional as F
 from group_gcl.data import write_json, outer_holdout
 from group_gcl.relations import Relations, construct, validate, random_bags
 from group_gcl.loss import METHODS, plan, row_loss
-from group_gcl.evaluate import validation
+from group_gcl.evaluate import validation, final_test
 
 
 def fixture_relation():
@@ -152,3 +152,13 @@ def test_group_vs_single_is_conditional_group_cross_entropy():
     bag_scores = torch.stack([torch.logsumexp(logits[0, bag], dim=0) for bag in rel.bags[0]])
     conditional = -(bag_scores - torch.logsumexp(bag_scores, dim=0)).mean()
     torch.testing.assert_close(grouped - single, .25 * conditional)
+
+def test_final_evaluator_rejects_modified_frozen_artifacts_before_loading_labels(tmp_path):
+    run = tmp_path / "run"
+    run.mkdir()
+    for name in ("embeddings.npz", "probes.pkl", "validation.json"):
+        (run / name).write_bytes(b"changed")
+    frozen = dict(hashes={name: "incorrect" for name in
+                         ("embeddings.npz", "probes.pkl", "validation.json")})
+    with pytest.raises(ValueError, match="Frozen artifact changed"):
+        final_test(run, tmp_path / "no_test_labels_here", frozen)
