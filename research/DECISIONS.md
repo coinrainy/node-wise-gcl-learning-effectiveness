@@ -9,7 +9,7 @@
 
 - 日期：
 - 决策层级：具体实现 / 方法机制 / 具体研究问题 / 宽泛研究方向
-- 状态：ACTIVE / PAUSED / REJECTED / REVISIT
+- 状态：ACTIVE / PAUSED / REJECTED / REVISIT / COMPLETED / PARTIALLY SUPERSEDED
 - 涉及事项：
 
 ### 证据与依据
@@ -210,6 +210,12 @@
 - [A/B 文献基础整合](PHASE3_A_B_LITERATURE_INTEGRATION_2026-11-26.md)
 - [研究主题](RESEARCH_TOPIC.md)
 - [仓库协作规则](../AGENTS.md)
+
+## D006 — 实验分支决策入口
+
+- 原记录：[完成群体弱关系首轮实验，暂停该具体实现的扩展](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7edd8c59ef4b4a4aa8a1349ac2b35970eab33d0d/research/DECISIONS.md#d006--完成群体弱关系首轮实验暂停该具体实现的扩展)。
+- 状态：PAUSED，仅限弱袋v1的追加调参与Photo扩展；这是原实验授权下的条件性投入停止，不是关闭群体方向或新增选题决定。
+- 本节仅补足主研究分支的检索入口，不复制或改写实验分支其他决策。结果与边界见[独立复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)，数据与协议见[实验资产入口](../experiments/README.md)。
 
 ## D007 — 暂停固定维度分工候选
 

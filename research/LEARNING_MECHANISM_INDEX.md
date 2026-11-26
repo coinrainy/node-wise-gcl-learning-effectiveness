@@ -3,7 +3,7 @@
 > 当前使用：从 [RESEARCH_GUIDE](RESEARCH_GUIDE.md) 选择研究脉络、历史案例，再按需查本索引。以下各节保留历轮机制认识；ESTABLISHED/PARTIAL/OPEN 等不等于当前方向去留或全部任务适配核实。历史候选的优先级、排除建议及下一步以 [STATE](STATE.md) 和 [DECISIONS](DECISIONS.md) 为准。关于历史外部核查声明及本轮实际复核，见 [证据修正](PHASE5_RESEARCH_WORKFLOW_REVIEW_2026-11-26.md) 和论文索引最新备注；不可将历史表述直接当作本轮已核原文。
 - 所属工作分支：phase2/integrated-review
 - 目的：按“实际学习机制”而非仅按论文名称或旧研究方向恢复已有知识，减少重复阅读和机制误判。
-- 范围：当前分支整合的第一、第二、第三阶段研究知识，以及两个原始专题分支中已迁移的机制成果。按实际学习机制恢复，不以旧阶段或 A/B 作为固定研究边界。
+- 范围：当前分支保留的第一至第五阶段研究知识，以及两个原始专题分支中已迁移的机制成果。阶段名称仅为历史定位，按实际学习机制恢复，不以旧阶段或 A/B 作为固定研究边界。
 - 性质：工作索引，不是穷尽性文献库、固定方向分类或创新空白清单。
 
 ## 使用说明
@@ -35,6 +35,7 @@
 - **第四阶段综合与学习思想发现准备：** [节点学习条件、训练信号与参与机制综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)。
 - **第五阶段第一轮开放式思想探索：** [方法思想候选与先例比较](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)。
 - **最新实验—文献深化交叉整合：** [Suitable 后续实验机制、研究认识与候选重审](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)（AD节）。
+- **最新证据更正与实际实验资产：** [知识入口 §4](RESEARCH_GUIDE.md#4-证据使用)、[实验资产入口](../experiments/README.md)、[仓库整体审查](REPOSITORY_AUDIT_2026-11-26.md)；候选状态不等于成熟参考的证据状态。
 - **候选与压力测试历史：** [联合学习思想发现](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)、[候选压力测试](PHASE3_AB_CANDIDATE_STRESS_TEST_2026-11-26.md)、[关系证据—表示协调评估](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)。
 
 ## 使用边界
@@ -59,7 +60,7 @@
 | 中心—邻域聚合对齐 | N2N | 将邻域成员聚合为表示，与中心节点建立关系 | ESTABLISHED | 不等同多个邻居分别作为正样本；公开训练脚本的类别输出维度依赖需区分论文和代码 |
 | 多跳群体相对排序 | RELGCL | 比较不同 hop 群体的整体相似度，构造相对关系目标 | ESTABLISHED（机制先例） | 不保留标准节点级 InfoNCE 负样本池；作为思想参考而非完整任务匹配 |
 | 集合级关系矩阵/谱目标 | QARe | 通过集合关系矩阵及谱信息组织整体关系目标 | NEEDS_REVIEW | 特征值排序、目标符号和优化方向需要完成原文/代码核查 |
-| 全局/局部关系分布 | RGRL | 根据节点相对局部和全局参考对象的关系分布学习 | PARTIAL / NEEDS_REVIEW | 负样本池和冻结评价协议需核查 |
+| 全局/局部关系分布 | RGRL | EMA教师提供全局抽样及diffusion局部参考分布，以KL训练学生 | 指定实现已静态核查；完整任务适配仍需区分 | [最新机制记录](PHASE5_GRAPH_RELATION_TRANSFER_SOFT_CONTRAST_2026-11-26.md)、[本次补核](REPOSITORY_AUDIT_2026-11-26.md#5-本轮实际补核及其边界)：无另附身份one-hot InfoNCE，detach表示后验证选checkpoint，训练期间输出test；非传统InfoNCE负池的直接复现，未运行/新核全文 |
 | 节点 InfoNCE + 局部子图整体匹配 | FOSSIL | 联合节点级对比和局部子图 FGWD | PARTIAL / NEEDS_REVIEW | 需区分组合目标的实际作用和任务边界 |
 | 跨视图最优传输关系 | GALOPA | 通过 OT 计划组织整体对象关系对齐 | PARTIAL / NEEDS_REVIEW | 不等同传统节点正负样本对比 |
 | 二阶节点关系模式 | GCHCL | 将二阶关系模式作为学习对象 | PARTIAL | 传统节点负样本适配需核查 |

@@ -2,7 +2,7 @@
 
 本仓库用于持续开展面向真实同配属性图的无监督节点级图对比学习（GCL）研究，目标是发展具有独立贡献、改善冻结节点表示分类的完整方法。具体研究主题保持开放，原节点间学习效果差异是研究视角而非必选主线。研究定位、任务约束和评价以 [RESEARCH_TOPIC](research/RESEARCH_TOPIC.md) 为准。**当前研究状态只以 [STATE](research/STATE.md) 为准。** 不在本 README 重复易过时的阶段结论。
 
-当前工作分支：`phase2/integrated-review`。
+当前工作分支：[phase2/integrated-review](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/integrated-review)。`main` 保留旧研究状态，恢复任务时须明确使用当前工作分支。
 
 ## 新对话恢复入口
 
@@ -23,6 +23,8 @@
 | [literature/README.md](literature/README.md) | 文献记录规则与证据分级 |
 | [literature/ID_ALIASES.md](literature/ID_ALIASES.md) | 历史编号映射 |
 | [methods/](methods/README.md) | 有充分依据的正式方法方案 |
-| [experiments/](experiments/README.md) | 实际实验设置与结果，具体实验分支入口见 STATE |
+| [experiments/](experiments/README.md) | 已有实验资产、协议边界及固定快照入口；新实验记录模板 |
+
+最近一次完整整理见 [仓库审查与后续研究建议](research/REPOSITORY_AUDIT_2026-11-26.md)。已有资料保留，重点修正证据入口和研究工作衔接；不将该审查变成新的固定研究流程。
 
 历史研究报告与实验快照原样保留；方法、论文及实验记录中的旧建议不替代当前状态。证据纠正见 [研究方式与证据复盘](research/PHASE5_RESEARCH_WORKFLOW_REVIEW_2026-11-26.md)。未经用户确认，不启动新实验或改变研究任务。

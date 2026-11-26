@@ -2,6 +2,8 @@
 
 本文件帮助在具体方法研究中调用已有研究，不规定方向、候选数量或阅读流程。原五阶段安排已结束（D008），以下阶段名称仅用于定位历史资料，不是新的研究顺序。原节点间学习效果主题是开放视角。当前任务以 [STATE](STATE.md) 为准，用户正式决策以 [DECISIONS](DECISIONS.md) 为准。本文件不替代论文、代码和实验原始证据。
 
+最近的[整体审查](REPOSITORY_AUDIT_2026-11-26.md)重点分析知识如何转成具体研究工作。目录和论文记录基本可用；优先补好证据更正与学习机制的连续调用，不再重建文献池或另一套阶段流程。
+
 ## 1. 如何真正利用积累
 
 以当前具体研究工作为入口，优先调用真正有帮助的完整 GCL 方法、已有重要问题、作者实验和历史结果；也可从跨领域思想或可信实验出发。已有成熟方法既可以成为研究起点，也可以作为合理替代和对照。结合原有有效机制及不同自然发展方式，不要等方案确定才查相近研究。已有实验同时保留有效认识、失败边界和不确定性，不只是排除清单。以下是知识导航而非研究边界；按需补核证据，不机械重读或再次做全量综述。
@@ -13,7 +15,7 @@
 | 表示形成、内部层次、辅助信号、特征分工、不同结构/属性来源 | [A 综合](PHASE3_A_SYNTHESIS_2026-11-26.md)、[第二阶段整合](PHASE2_INTEGRATED_REVIEW.md)、[A/B 关系证据协调评估](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)；从 ASP/FB-GCL、LCN、Str-GCL、ASPECT、CDLG 等完整方法理解职责、最终读出及实现边界 |
 | 正负关系、困难度、真实候选参与及学习反馈 | [B 综合](PHASE3_B_SYNTHESIS_2026-11-26.md)、[第一阶段综合](PHASE1_SYNTHESIS.md)、[第四阶段节点参与比较](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)；NCLA、HomoGCL、Node Similarity、GRAPE、IFL、NML-GCL、CaliGCL 等作用不同，不预设增加正样本、困难负或新评分 |
 | 节点、群体、局部结构及训练组织 | [第二阶段整合](PHASE2_INTEGRATED_REVIEW.md)、[A 综合](PHASE3_A_SYNTHESIS_2026-11-26.md)、[第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)；N2N、LS-GCL、TriCL、RELGCL、E2Neg、HCHSM 等任务/负样本边界须分别核实 |
-| 已有实验究竟检验过什么 | [第四阶段实验整合](PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段实验整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[最新弱袋实验复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)；优先追溯相近实现、对照和数据协议，而非重新导入全部旧实验 |
+| 已有实验究竟检验过什么 | 先看[实验资产与协议入口](../experiments/README.md)，再按需查[第四阶段实验整合](PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段实验整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[弱袋实验复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)；区分局部机制对照与完整成熟方法比较，不并排排名不同协议的绝对分数 |
 
 具体机制查 [LEARNING_MECHANISM_INDEX](LEARNING_MECHANISM_INDEX.md)，以其中原报告入口继续定位；论文身份、版本和阅读状态查 [INDEX.csv](../literature/INDEX.csv) 与 [ID_ALIASES](../literature/ID_ALIASES.md)。机制索引的 ESTABLISHED/OPEN 等是历史研究判断，不是当前技术许可、真实覆盖程度或已证明创新空间。A/B 以及原五阶段只是历史知识组织，不要求交叉或依次研究；旧报告中的研究范围和阶段建议不限制新研究。已出现的成熟方法也可以直接作为新构思基础。
 
@@ -29,7 +31,7 @@
 
 ## 3. 构思历史和候选去留
 
-此处只记录具体候选的处置与依据；没有选定的新方法不成为下一轮默认主线。用户正式决策见 DECISIONS。
+此处是具体候选的历史档案，不是近期任务队列。“储备/未选定”只表示资料保留，不表示仍有足够理由推荐实现；“未训练”不能写成实验证伪。当前可推荐方法可以为空。重新投入某项旧构思，应说明新增的具体依据，不要求用户逐一永久排除。用户正式决策见 DECISIONS。
 
 | 候选 | 当前定位及原因 |
 |---|---|
@@ -44,10 +46,20 @@
 | [相关节点间的对比关系传递](PHASE5_GRAPH_RELATION_TRANSFER_SOFT_CONTRAST_2026-11-26.md) | 按用户要求仅保留普通未选定、未训练候选。SCE 软目标保留身份及真实节点负样本，原图邻居共享 teacher 关系分布；实际核查 SCE 原文与 RGRL 代码。若相关节点的关系高度冗余，可能仅为普通动态多正的变体；独立收益和完整先例待核，不默认推进。 |
 | [节点间可复用的判别能力](PHASE5_DEEP_OPEN_EXPLORATION_SUPPORT_QUERY_CONTRAST_2026-11-26.md) | 未选定、未训练；保留节点真实负对比，比较全成员原型、support/query 原型及由 support 联合求解的临时判别方向；S3-CL 公开 main.py 与论文机制不一致，不能照搬；伪组判别边界、独立收益及直接先例待核。另有正负解耦条件分析及关系对象学习构思，未关闭宽泛方向。 |
 | [成熟方法目标发展：SIGNA、RELGCL](PHASE5_MATURE_GCL_OBJECTIVE_DEVELOPMENT_2026-11-26.md) | 用户反馈不具吸引力，暂不优先推进；未选定、未训练，不否定宽泛研究方向。SIGNA：随机角色概率不等于实际损失系数，局部双向关系与全局负关系可独立归一化；须留意邻接判别任务边界和既有软目标先例。RELGCL：集合数目与相对平均关系强度可分开，原 sum/mean/等量采样须比较；不把简单归一化当独立贡献。另有 NCLA 联合多头成熟替代，不默认推进或合并。 |
-| [共享特征学习、参照节点参与表示形成](PHASE5_OPEN_CORE_IDEAS_SHARED_FEATURES_COMPARATIVE_ENCODING_2026-11-26.md) | 两项未选定的学习思想，不确定具体方法。NCL 的视觉线性评价与 GCFormer 的有监督图分类机制提供不同依据；对照 CDLG、GRASS、FB-GCL、普通投影和参考相似度线性重参数化。真实节点负样本保留，不默认词典、稀疏性、双分支或负传播。待用户选择后发展。 |
+| [共享特征学习、参照节点参与表示形成](PHASE5_OPEN_CORE_IDEAS_SHARED_FEATURES_COMPARATIVE_ENCODING_2026-11-26.md) | 两项未选定、未训练；用户明确仅凭抽象描述无法判断。已有具体化仍未形成足够理由推荐实现，不要求用户先选标题才补机制。NCL视觉线性评价、GCFormer有监督图分类及成熟替代保留为知识；当前任务的实质贡献尚不充分，不额外要求“图特有”模块。 |
 
 过去的完整阶段与候选状态历史仍可在 [旧 STATE 快照](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f6baa4ce3fa0a45e218b38875c16eae022d33b2/research/STATE.md) 及 [LOG](LOG.md) 追溯；旧报告中的“下一步”不覆盖当前 STATE。
 
 ## 4. 证据使用
 
 [本轮复盘与证据修正](PHASE5_RESEARCH_WORKFLOW_REVIEW_2026-11-26.md#3-证据可靠性修正对历史核查声明的覆盖说明) 对此前若干第五阶段外部核查声明作出更正，并保存本轮实际核实的来源、版本、位置和失败情况。INDEX 的最新备注及该复核优先于历史无依据的核查措辞。历史机制报告可以提供启发及查找入口；决定核心机制、任务适配或直接先例时，使用能追溯的原文/代码证据，必要时定向复核。未核实不等于不相关或没有先例。当前不要求重审200篇论文。
+
+以下成熟参考的知识与对应候选是否继续分开使用；无需为此把全部邻近来源新增为GCL canonical条目。
+
+| 需要的成熟参考 | 最新记录与证据边界 |
+|---|---|
+| 软对比、全局/局部关系分布：SCE、RGRL | [关系传递报告 §2](PHASE5_GRAPH_RELATION_TRANSFER_SOFT_CONTRAST_2026-11-26.md)；SCE原文为视觉任务，RGRL指定代码已静态核对，全文及作者实验未新核；[本次补核](REPOSITORY_AUDIT_2026-11-26.md#5-本轮实际补核及其边界) |
+| 原型、判别任务与对比目标：S3-CL、DCL、NaQ、R2-D2 | [判别任务报告](PHASE5_DEEP_OPEN_EXPLORATION_SUPPORT_QUERY_CONTRAST_2026-11-26.md)；S3-CL公开main与论文关键机制不一致，不能直接作为忠实复现；跨域任务假设分别保留。C1-080已回写该代码警告 |
+| 共享特征、比较编码：NCL、GCFormer | [共享特征与参照编码报告](PHASE5_OPEN_CORE_IDEAS_SHARED_FEATURES_COMPARATIVE_ENCODING_2026-11-26.md)；分别是视觉冻结评价、有监督图分类依据，不能外推为本项目增益。具体候选未成熟不撤销可追溯的成熟方法知识 |
+
+本次为已受更正覆盖的11份历史报告加了证据附注，并调整C1-062/069/107/125的主要入口；原报告继续保留。S3-CL、RGRL的本轮核查只针对明确列出的代码文件，未运行复现，详见[审查报告](REPOSITORY_AUDIT_2026-11-26.md)。
