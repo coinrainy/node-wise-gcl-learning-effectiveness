@@ -529,7 +529,7 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 
 ## X. 第四阶段第一轮审核修正（2026-11-26）
 
-- 问题图谱已从初版七个并列问题群修订为四个主要问题群（结构/群体条件、关系与参与曝光、表示路径/辅助目标、反馈/训练历史）及两个跨问题维度（anchor/key/shared encoder 耦合；训练代理到冻结分类的证据链）。详细理由见 [独立审核报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。
+- 问题图谱已从初版七个并列问题群修订为五个主要问题群（结构/群体条件、关系构成、角色/参与曝光、表示路径/辅助目标、反馈/训练历史）及两个跨问题维度（anchor/key/shared encoder 耦合；训练代理到冻结分类的证据链）。详细理由见 [独立审核报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。
 - **POT：** 作为节点级 InfoNCE 训练信号异质性证据，而非结构条件方法。原文 node compactness 是跨增强的最坏情形 margin 下界代理；仓库第一阶段存在四节点路径推导反例，未独立复算，后续如依赖其理论保证需先复核。
 - **GRADE：** 直接报告度数组别的下游表现差异；无监督节点级 GCL、保留节点级负样本并用固定 embedding 的 logistic regression。其节点分组结果不等于单节点训练轨迹。
 - **RGCCL：** 最终发表版本为 TMLR 2025，标题为 *Understanding Class Bias Amplification in Graph Representation Learning*；原始 arXiv 题名不同。原图节点—supernode 正对、supernode 间负对，不满足传统原始节点级负样本要求。
