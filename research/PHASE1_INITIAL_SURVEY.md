@@ -326,3 +326,10 @@ E2Neg的代表节点参与和传播分工、HCHSM的困难节点多尺度任务�
 ## 12. 第一阶段整体知识成果
 
 本阶段最终综合认识单独存于 [PHASE1_SYNTHESIS.md](PHASE1_SYNTHESIS.md)，作为第二阶段入口。本文件保留每轮研究及具体证据历史，不重复拼接最终综合报告。2026-11-25：独立判断第一阶段已完成知识目标，第二阶段正式启动待用户确认。详见综合文件末节及 STATE.md。
+
+
+## 后续元数据修正（2026-11-26）
+
+- **RGCCL / C1-142：** 本报告早期记录“正式发表状态未确认”是当时的历史状态。后续核实其最终版本已发表于 *Transactions on Machine Learning Research*（TMLR, 2025-12），最终标题为 *Understanding Class Bias Amplification in Graph Representation Learning*；早期 arXiv 版本标题为 *Understanding Community Bias Amplification in Graph Representation Learning*。正式题录与链接已更新至 literature/INDEX.csv。
+- 任务边界维持原核查结论：RGCCL 的正对为原始节点与对应 supernode，负对只在 supernode 之间采样，不满足保留传统原始节点级负样本的当前任务约束。发表状态更新不改变其任务适配判断。
+- 当前问题图谱中的使用方式见 [第四阶段审核修订版问题图谱](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md) 和 [独立审核报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。
