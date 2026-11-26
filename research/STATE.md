@@ -21,12 +21,12 @@
 
 ## 2. 当前阶段
 
-**第一至第三阶段的知识建设与方向探索已完成；第四阶段第一轮已建立节点间学习效果研究问题图谱。项目尚未选出核心学习思想，没有正式方法方案，也没有本项目实验。**
+**第一至第三阶段的知识建设与方向探索已完成；第四阶段第一轮已建立并经独立审核修订节点间学习效果研究问题图谱。项目尚未选出核心学习思想，没有正式方法方案，也没有本项目实验。**
 
 - 第一阶段：广泛建立候选一相关 GCL 文献基础，并形成完整学习过程的整体认识。已完成，见 [PHASE1_SYNTHESIS.md](PHASE1_SYNTHESIS.md)。
 - 第二阶段：从已有 GCL 研究中发现和比较不同学习路径，整合方向二、方向三专题积累。已完成，见 [PHASE2_INTEGRATED_REVIEW.md](PHASE2_INTEGRATED_REVIEW.md) 和 [PHASE2_DIRECTION_DISCOVERY_2026-11-25.md](PHASE2_DIRECTION_DISCOVERY_2026-11-25.md)。
 - 第三阶段：将属性—结构协同学习作为首个优先方向，完成 A/B 文献扩展、机制和任务协议核查、代表论文研究、内部综合、论文持续改进案例、联合候选压力测试及整体复盘。阶段性完成，见 [PHASE3_OVERALL_REVIEW_2026-11-26.md](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
-- 第四阶段第一轮：回到原始节点间学习效果主题，建立基于已有论文的研究问题图谱，区分直接差异证据、节点特定机制证据和仅报告总体收益的邻近证据。已完成，见 [PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md)。
+- 第四阶段第一轮：回到原始节点间学习效果主题，建立基于已有论文的研究问题图谱，并完成独立审核和修订。已完成，见 [修订版问题图谱](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md) 与 [独立审核报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。
 
 A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正负关系如何组织）是已经积累的知识视角，不是后续研究的固定边界，也不是必须拼接的两个模块。属性—结构协同方向仍开放，但不再作为默认唯一主线。
 
@@ -66,43 +66,45 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 6. 当前尚未解决的问题
 
-- 已形成第一版节点间学习效果研究问题图谱，但其中各问题的机制联系和证据强度仍需在后续问题级比较中进一步检验。
+- 已形成并审核修订节点间学习效果研究问题图谱；主要问题群、跨问题分析维度和证据口径已重新区分，但各问题的具体机制联系仍需在后续比较中检验。
 - 尚未选出一个研究依据充分、核心机制明确、值得进入完整方法设计的学习思想。
 - 现有不少论文只报告总体冻结分类收益，尚不能据此解释不同节点分别受到何种学习作用、哪些节点受益及原因。
 - 若后续某项具体判断依赖未核实的论文机制、标签/类别数协议、节点级负样本池或冻结评价，再针对性补读原文/代码；证据缺口不等于创新空白。
 
 ## 7. 文献索引与历史资料状态
 
-- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 42、`code_checked` 25、`abstract_read` 104、`unread` 28。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。
+- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 42、`code_checked` 25、`abstract_read` 104、`unread` 28。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；早期 arXiv 标题保留在 remarks。
 - C1-163 与 C1-136 是同一篇 MTGCL 论文，已合并为 canonical ID C1-136；历史报告中的 C1-163 保留为 alias，映射见 [literature/ID_ALIASES.md](../literature/ID_ALIASES.md)。
 - A/B 原始扩展共 47 个临时编号：DropMix、AdNGCL、H²CL、HGMS 转为 C1-197 至 C1-200；MGRD 映射已有 C1-121；其余 42 个临时编号尚未映射。该数量不等于去重后的独立论文数，也不代表应全部转入正式索引。
 - A/B 文献拓展、单篇机制核查、内部综合、论文持续改进案例、联合思想发现、候选压力测试及第三阶段复盘均保留在 research/ 中。先查 [学习机制索引](LEARNING_MECHANISM_INDEX.md) 和相应综合报告，再按需打开原始证据报告；不要重复完整阅读。
 - `research/LOG.md` 保存历史过程，不是当前状态或下一步的权威来源。无需每轮从头阅读全部日志。
 
-## 8. 下一步：对研究问题图谱中的具体问题开展深入比较
+## 8. 下一步：对修订图谱中的问题群开展深入比较
 
-本轮已完成第一版问题图谱，见 [PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md)。下一轮建议进入**问题级深入比较**，仍不设计完整方法、不运行实验、不开展大规模无边界文献搜索。
+本轮已完成问题图谱独立审核和修订，见 [修订版问题图谱](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md) 与 [审核报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。下一轮仍不设计完整方法、不运行实验、不开展大规模无边界文献搜索。
 
-当前值得进一步比较的三个问题（均为研究问题，不是已确认的方法候选）：
+当前建议比较的三个问题入口（不是已确认的方法候选）：
 
-1. **节点作为 anchor 与作为 key 的双重角色，如何共同形成实际学习作用？** 比较标准 InfoNCE、Node Similarity、FD4GCL、GRAPE、AdNGCL 等，关注 anchor 自身目标与作为其他 anchor 关系对象的累积作用。
-2. **节点特定表示条件和辅助信号，是否真正改变节点最终获得的表示收益？** 比较 Str-GCL、ASPECT、ASP-adaptive、LCN 等，区分节点级路由、辅助目标、层次表示和最终读出，并检查作者是否提供节点级/分组受益证据。
-3. **当前状态反馈与训练历史，是否能改变后续节点学习并改善冻结表示？** 比较 HomoGCL、IFL-GCL、CaliGCL、PiGCL、ASPECT、CurGL 等当前状态反馈；历史轨迹保持开放，但不自动恢复 TKC、历史梯度重组或 History Bank 等已暂停具体路线。
+1. **节点特定训练信号与参与/曝光如何形成？** 比较 POT 的 node-wise loss/compactness、HCHSM 的 MI-hard selection、E2Neg 的代表 anchor、AdNGCL/NegAmplify 的负样本 key 预算，以及 ImGCL 的类别组采样。区分训练代理、anchor 采样、key 曝光、辅助任务和群体重采样，并严格处理任务不匹配。
+2. **节点特定表示路径和辅助目标如何改变最终读出？** 比较 Str-GCL、ASPECT、LCN、ASP-adaptive、FB-GCL 等，分析辅助信号如何进入主编码器和最终读出，以及作者是否提供节点组受益证据。
+3. **当前状态、关系变化与训练历史各自提供什么增量信息？** 比较 HomoGCL、IFL-GCL、CaliGCL、PiGCL、AdNGCL v2 等，区分当前快照、pairwise temporal relation、组级 loss schedule 和同一节点历史轨迹。
+
+结构/属性条件（GRADE、RGCCL、CSGCL 等）作为上述问题的条件与证据来源；anchor/key 双重角色作为关系和参与问题的分析视角；节点级受益证据作为所有问题的评价要求。
 
 推进要求：
 
 - 每个问题先恢复已有论文的发展脉络和至少两种实质不同的解决方式。
-- 区分直接节点差异证据、节点特定机制证据和仅有总体收益的邻近证据。
-- 只在影响判断的具体证据缺口处补读原文/代码。
+- 区分节点级训练信号、节点组下游差异、模型定义的困难度和节点条件化机制。
+- 将任务适配与证据类型分开判断；只在影响判断的具体证据缺口处补读原文/代码。
 - 不要求三个问题全部保留，不要求 A/B 交叉，也不预设节点差异必须消除。
-- 最终判断哪些问题值得进入下一轮学习思想比较；研究方向由用户决定。
+- 优先比较第 1 个问题，但这不代表确定最终研究方向；研究方向由用户决定。
 
 ## 9. 新对话恢复顺序
 
 1. `AGENTS.md`
 2. 本文件 `research/STATE.md`
 3. `research/RESEARCH_TOPIC.md` 与 `research/DECISIONS.md`
-4. `research/PHASE1_SYNTHESIS.md`、`research/PHASE3_OVERALL_REVIEW_2026-11-26.md` 和 `research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md`
+4. `research/PHASE1_SYNTHESIS.md`、`research/PHASE3_OVERALL_REVIEW_2026-11-26.md`、`research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md` 和 `research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md`
 5. `research/LEARNING_MECHANISM_INDEX.md`、`research/PHASE2_INTEGRATED_REVIEW.md`
 6. 仅按当前任务查阅对应的 A/B 综合报告、具体论文机制报告和论文索引。
 
