@@ -8,6 +8,9 @@ export PYTHONUNBUFFERED=1
 python_bin="${GROUP_GCL_PYTHON:-/root/autodl-tmp/envs/pyg/bin/python}"
 config="${1:-configs/group_weak_relations/cora.json}"
 root="${2:-runs/group_weak_relations/cora}"
+mkdir -p "$root"
+trap 'echo $? > "$root/pipeline.exit"' EXIT
+"$python_bin" -m group_gcl.environment --output "$root/environment.json"
 "$python_bin" -m group_gcl.study develop --config "$config" --root "$root"
 "$python_bin" -m group_gcl.study select --config "$config" --root "$root"
 "$python_bin" -m group_gcl.study confirm --config "$config" --root "$root"
