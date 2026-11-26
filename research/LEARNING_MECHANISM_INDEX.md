@@ -590,7 +590,7 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 
 | 工作 | Anchor | Negative key | Message source | 关键边界 |
 |---|---|---|---|---|
-| E2Neg（C1-021） | 仅谱中心节点 | 仅中心节点互为 key | 重构子图中被分配给中心的邻居；部分节点不进入训练图 | 同时缩小 anchor 与 key 集合；非中心邻居只通过输入特征影响中心表示。官方 augment 原地修改并返回同一 tensor，训练脚本两视图 alias 疑点 |
+| E2Neg（C1-021） | 仅谱中心节点 | 仅中心节点互为 key | 重构子图中被分配给中心的邻居；部分节点不进入训练图 | 同时缩小 anchor 与 key 集合；非中心邻居只通过输入特征影响中心表示。官方 augment 原地修改并返回同一 tensor，训练脚本两视图 alias；svds 默认 LM 后反转，与论文低频谱选择存在方向性疑点 |
 | AdNGCL v2（C1-198） | 全部节点 | 每 anchor 固定候选池中的 active subset | 全图增强视图 | 候选身份/难度是 per-anchor，HANS 利用率日程全图共享，不是逐节点预算；未激活 key 仍可能作为其他 anchor 的 key、自己的 anchor/positive 和 message source |
 | NegAmplify（C1-106） | 全部节点 | 每 anchor 按 E/M/H 选择子集 | 全图增强视图 | 难度排序 per-anchor，CSS 的 κ 比例和 loss-trend 决策全局共享；公开代码的 intra-view loss、middle mask、比例步长、函数签名及 test selection 有风险 |
 
