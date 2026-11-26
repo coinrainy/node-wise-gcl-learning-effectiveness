@@ -21,7 +21,7 @@
 
 ## 2. 当前阶段
 
-**第一至第四阶段的知识建设与综合已完成；第五阶段已完成第一轮开放式思想探索、最新 Suitable 实验—文献深化交叉整合及本轮具体学习思想发展。此前联合匹配、多来源共同对比及阶段式互补候选暂不发展；此前独立关系发现候选暂不作为默认主线；本轮继续深化已获用户兴趣的群体组织思想，比较多种完整学习方式，提出节点级强关系与群体级弱关系联合对比候选，并已由 Codex 完成首轮 Cora 实验。结构群体弱袋未获得独立分类增量，具体 v1 实现按预定条件暂停，群体关系研究方向仍开放。**
+**第一至第四阶段的知识建设与综合已完成；第五阶段已完成第一轮开放式思想探索、最新 Suitable 实验—文献深化交叉整合及本轮具体学习思想发展。此前联合匹配、多来源共同对比及阶段式互补候选暂不发展；此前独立关系发现候选暂不作为默认主线；本轮继续深化已获用户兴趣的群体组织思想，比较多种完整学习方式，提出节点级强关系与群体级弱关系联合对比候选，并已由 Codex 完成首轮 Cora 实验。结构群体弱袋未获得独立分类增量，具体 v1 实现按预定条件暂停；本轮重新比较群体学习职责，提出基于对比关系组织共同训练群体的探索原型，尚未由用户选定或进行实验。群体方向及其他学习路径仍开放。**
 
 - 第一阶段：广泛建立候选一相关 GCL 文献基础，并形成完整学习过程的整体认识。已完成，见 [PHASE1_SYNTHESIS.md](PHASE1_SYNTHESIS.md)。
 - 第二阶段：从已有 GCL 研究中发现和比较不同学习路径，整合方向二、方向三专题积累。已完成，见 [PHASE2_INTEGRATED_REVIEW.md](PHASE2_INTEGRATED_REVIEW.md) 和 [PHASE2_DIRECTION_DISCOVERY_2026-11-25.md](PHASE2_DIRECTION_DISCOVERY_2026-11-25.md)。
@@ -50,6 +50,8 @@
 - 第五阶段群体关系机制深化：见 [节点级强关系与群体级弱关系联合对比](PHASE5_GROUP_LEVEL_WEAK_RELATION_LEARNING_2026-11-26.md)。比较此前分组负竞争、群体内条件判别、原型多粒度及不同证据粒度学习。实际复核 GRAIL 摘要（完整公式/代码仍未得）、相关 GCL 摘要及 MIL-NCE 原文公式、Fig2 截图和消融表。提出属性与结构在节点层一致时学习节点正对、仅群体层一致时以该群体中的弱候选集合为一个正事件；共享一个真实节点竞争分母，保留身份与强正单独学习，不新增编码器或群体中心。集合质量、错误高相似强化、结构分组的独立贡献待核。建议用户认可后做小规模探索实验，不是正式选题；尚未运行训练。
 
 - 第五阶段首轮 Codex 实验及独立复核：见 [群体弱关系实验复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)。实验分支 codex/group-weak-relations-cora @ 7edd8c59ef4b4a4aa8a1349ac2b35970eab33d0d，106 次预训练（51 开发+55 确认，5独立确认种子）；固定外层2168测试节点、开发标签540，测试前冻结全部配置并决定不扩展 Photo。独立静态核查损失/关系构造/训练/评价代码及复算逐种子表，结果与原报告一致，单袋配对一次浮点平局纠正为1胜1平3负。strong-identity +0.3266 pp，weak_struct-strong -0.0581 pp（1/5胜），对逐节点弱正及第一随机分袋均0/5胜。无结构分袋独立收益证据，具体实现暂停；未验证群体筛选的独立价值，其他群体学习机制保持开放。未重跑实验，未合并实验代码。
+
+- 第五阶段实验后再探索：见 [由正负对比关系组织训练群体](PHASE5_RELATION_ORGANIZED_TRAINING_GROUPS_2026-11-26.md)。恢复近期候选及固定 Codex 实验证据，暂停弱袋变体；比较分群负竞争、条件判别、子图/原型学习与共同训练组织。实际核查 BatchSampler（KDD 2023）与 B3（NeurIPS 2025）原文机制、PDF截图及实验表，HOBIT（ICML 2026）摘要，并结合 MAGI/E2Neg 等已有 GCL。提出由可信正关系形成小块，再依据候选困难负关系组织共享训练范围的原型，保持全图编码、全部 anchor、完整正集与真实负节点，普通多正目标，不增加群体正损失。B3 已有困难负图组批先例；须超过直接 B3-style 适配及 per-anchor 选负、全图 strong 才有独立价值。未启动实验，未确定论文方法。
 
 A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正负关系如何组织）是已经积累的知识视角，不是后续研究的固定边界，也不是必须拼接的两个模块。属性—结构协同方向仍开放，但不再作为默认唯一主线。
 
@@ -107,18 +109,18 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 8. 当前阶段状态与下一步
 
-**群体级弱关系联合对比 v1 的首轮实验已完成；具体实现暂停，尚未确定最终论文方法。** [独立复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)；[Codex 原报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7edd8c59ef4b4a4aa8a1349ac2b35970eab33d0d/experiments/group_weak_relations_20261126/REPORT.md)；实验分支 codex/group-weak-relations-cora @ 7edd8c59ef4b4a4aa8a1349ac2b35970eab33d0d。固定 PPR/属性互近邻、Louvain 组、可靠单点正及等质量弱袋正目标，统一真实节点竞争。106 次训练，5独立确认编码器；Cora 测试：identity82.9428、strong83.2694、weak_nodes83.2887、weak_single83.2675、weak_struct83.2113、random83.2814、random_alt83.2408。结构法相对同权重 strong -0.0581 pp，逐节点及第一随机袋0/5胜；成熟机制主要解释相对 identity 的收益。按预注册验证门槛在测试开放前已停止 Photo 扩展。不续接 v1 的权重/阈值/分辨率变体。
+**弱关系集合 v1 已完成 Cora 实验且暂停；本轮优先探索“由对比关系组织共同训练群体”，未选定具体论文方法。** [本轮报告](PHASE5_RELATION_ORGANIZED_TRAINING_GROUPS_2026-11-26.md)；[上轮实验独立复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)。原实验固定快照 codex/group-weak-relations-cora @ 7edd8c59ef4b4a4aa8a1349ac2b35970eab33d0d，106 次训练，5独立确认编码器；weak_struct83.2113 vs strong83.2694、weak_nodes83.2887、weak_random83.2814。结构袋无独立增量、组间正质量分配可能不合理，固定 union 随机对照未隔离群体筛选。不延续弱袋权重/门控/聚类变体，不把该结果扩大为群体关系方向失效。
 
-机制认识：弱袋覆盖54.62%，多袋 anchor 23.04%；结构分袋相较单袋增加组间正质量分配约束；结构袋无同类成员23.75%，同 union 两随机切袋16.64%/17.17%（标签事后诊断，不可反馈训练；非唯一因果证据）。固定 union 随机对照隔离了分袋组织，不隔离群体筛选候选的作用。强正+mask 是成熟对照，不是新贡献。当前结果不能否定其他群体关系学习，包括早先的分群负竞争、全局+群体内条件对比，亦不证明其中任何一个有效。GRAIL 具体公式/代码仍未得，本轮不做新的文献核查。
+新探索来自 BatchSampler、B3、MAGI 等实际学习组织依据：群体不必须是原图语义社区，也可以由适合共同对比的正负关系形成。推荐研究原型：保留成熟 strong 或等价多正+mask，常规全图 GNN、同模型 warmup 表示构建候选困难负关系图（非语义标签），将互为可信正关系的节点组成小块，再用困难负边组织多个块的训练 batch；每轮全部节点作为 anchor，完整正集含 batch 外正 key、负候选主要来自共同 batch 且按逐节点已有关系屏蔽；普通多正目标、原图冻结 H 线性分类。若全图负池不改变，仅重新排列损失行没有学习差别；核心须检验共同候选组织是否优于独立选负及直接 B3-style 适配。正块、困难候选排名与具体划分为可选初始实现，不是确认创新。B3 原论文采用已有配对正样本/教师（部分任务 golden label），BatchSampler 图实验为 graph-level，HOBIT 只核摘要；GRAIL 仍无完整 loss/代码。不得把相关作者效果外推为节点分类证据。
 
-**建议下一轮做一次短的阶段性复盘与群体学习方式重新比较，而非继续救弱袋实现。** 从用户认可的群体组织节点对比思想出发，不默认群体一定负责弱正关系、负向均衡、候选筛选或社区原型；充分利用已有 GCL 完整机制及实际实验结果，比较其他有依据的学习职责，必要时重新开放整体方向。待用户选定有吸引力且实质不同的机制再考虑有限实验。已开放的 Cora test 不再是新设计的独立最终测试；后续应另定开发及未使用的最终评价边界。当前未启动新实验。D001–D005、长期任务约束保持。
+**建议用户感兴趣后做有限方法比较，不直接确定论文方案。** 比较全图 strong、同规模随机组、每 anchor 独立困难选负、B3-style 仅困难边组批、含可信正块的联合训练组；控制全图编码、正集、mask、初始化/增强、负预算和优化步数。先判断有无实质收益，若无不继续增添模块；用户不认可则重新开放总体研究。Cora 已开放 test，不作为新方案独立盲测，预先划定新的最终评价边界。尚无新实验、全面新颖性核查或正式 methods 方案；D001–D005、长期约束不变。
 
 ## 9. 新对话恢复顺序
 
 1. `AGENTS.md`
 2. 本文件 `research/STATE.md`
 3. `research/RESEARCH_TOPIC.md` 与 `research/DECISIONS.md`
-4. [最新群体弱关系实验独立复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)、[此前节点与群体粒度关系对比](PHASE5_GROUP_LEVEL_WEAK_RELATION_LEARNING_2026-11-26.md)、[此前群体内关系判别](PHASE5_GROUP_RELATION_REFINEMENT_2026-11-26.md)、[此前群体组织 GCL 整体框架](PHASE5_GROUP_CONDITIONED_GCL_FRAMEWORK_2026-11-26.md)、[此前发散学习思想比较](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)、[此前独立关系发现指导 GCL](PHASE5_INDEPENDENT_RELATION_DISCOVERY_GCL_2026-11-26.md)、[此前阶段式互补图对比研究](PHASE5_STAGEWISE_COMPLEMENTARY_GCL_2026-11-26.md)、[此前核心学习思想发展](PHASE5_CORE_LEARNING_METHOD_DEVELOPMENT_2026-11-26.md)、[最新实验—文献深化交叉整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段第一轮方法思想探索](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)；按需恢复 [第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)、问题图谱/审核、前两轮比较、实验—文献交叉整合及 [第一阶段整体认识](PHASE1_SYNTHESIS.md)、[第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
+4. [最新对比关系组织训练群体](PHASE5_RELATION_ORGANIZED_TRAINING_GROUPS_2026-11-26.md)、[此前群体弱关系实验独立复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)、[此前节点与群体粒度关系对比](PHASE5_GROUP_LEVEL_WEAK_RELATION_LEARNING_2026-11-26.md)、[此前群体内关系判别](PHASE5_GROUP_RELATION_REFINEMENT_2026-11-26.md)、[此前群体组织 GCL 整体框架](PHASE5_GROUP_CONDITIONED_GCL_FRAMEWORK_2026-11-26.md)、[此前发散学习思想比较](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)、[此前独立关系发现指导 GCL](PHASE5_INDEPENDENT_RELATION_DISCOVERY_GCL_2026-11-26.md)、[此前阶段式互补图对比研究](PHASE5_STAGEWISE_COMPLEMENTARY_GCL_2026-11-26.md)、[此前核心学习思想发展](PHASE5_CORE_LEARNING_METHOD_DEVELOPMENT_2026-11-26.md)、[最新实验—文献深化交叉整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段第一轮方法思想探索](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)；按需恢复 [第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)、问题图谱/审核、前两轮比较、实验—文献交叉整合及 [第一阶段整体认识](PHASE1_SYNTHESIS.md)、[第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
 5. `research/LEARNING_MECHANISM_INDEX.md`、`research/PHASE2_INTEGRATED_REVIEW.md`
 6. 仅按当前任务查阅对应的 A/B 综合报告、具体论文机制报告和论文索引。
 
