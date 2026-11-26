@@ -537,3 +537,27 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 - **ImGCL：** 类别不平衡下的 pseudo-label/centrality 采样是重要邻近机制；K 明确等于下游类别数，不能作为未知类别数任务的直接方法。
 - **归类修正：** CGDS fuzzy zone 属于关系不确定性；AdNGCL/NegAmplify 属于负样本 key 曝光/预算；PiGCL pairwise temporal relation 与 AdNGCL 组级 loss schedule 不等于同一节点完整历史轨迹。
 - 上述修正用于恢复准确证据边界，不关闭宽泛研究方向，也不形成用户正式选题。
+
+## Y. Suitable 实验与 A/B 文献交叉整合（2026-11-26）
+
+见 [第四阶段实验—文献交叉整合报告](PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)。
+
+| Suitable 实验机制 | 最接近的已有研究 | 本轮判断 |
+|---|---|---|
+| Contextual positive：节点 anchor 对齐到图上下文变换后的同节点表示 | N2N 的 node-to-neighbourhood alignment；Kernel DU 的先验核 centroid estimator | 节点—上下文对齐已有直接概念先例；Suitable 的全图属性核目标是不同实现，尚不能仅凭算子差异认定独立贡献 |
+| 正负关系角色 2×2 | Node Similarity 的 P-only/N-only/P+N；GRAPE、FD4GCL 等关系角色操作 | 正负作用位置独立评估已有直接先例；Suitable 增加的是上下文目标表示下的实验证据 |
+| Pairwise attraction | MGRD 局部流形重构、N2N 邻域对齐及其他关系正则化 | 机制相邻但损失不同；Suitable 当前直接吸引项存在梯度冲突和种子依赖，不能据此关闭局部关系约束宽泛方向 |
+| Anchor allocation | Node Similarity 的 anchor 权重、ASPECT 的节点条件化表示门控 | 自依赖对角权重是静态关系代理，不是节点学习进展；Cora 未超过均匀权重 |
+| Kernel DU H-space objective | Kernel DU（ICML 2023）；Architecture Matters 的 NO Pos；AUAR 的 centroid alignment/uniformity | 核估计器数学家族已有先例；GCL 中 positive-free uniformity 也已有直接先例；Suitable 只替换 H 目标，Z-space GRACE InfoNCE 仍保留 |
+| Context teacher / 辅助表示 | Str-GCL、LCN、MGRD 等 | 直接拟合上下文教师失败不等于所有辅助表示机制无效，需区分训练路径与最终 readout |
+| Masked-attribute pair utility | POT/HCHSM 等节点级代理及梯度诊断 | 该分数只代表掩蔽属性重构目标的一阶吸引效用；标签后验纯度较低，不能解释为语义或分类 utility |
+
+### 本轮新增核查状态
+
+- **N2N（C1-096）：** 原文和官方代码静态核查。N2N 的节点—邻域正目标是 contextual positive 的直接概念先例；公开代码使用 num_classes 输出层并将该输出纳入预训练目标，按未知类别数约束不能直接照搬。
+- **AUAR（C1-068）：** 原文机制核查。它使用 node-to-cluster centroid alignment、跨通道 all-node inter-alignment 和 centroid uniformity；cluster 数 C 的类别数依赖尚未完全确认。
+- **Architecture Matters（C1-111）：** 官方代码静态核查。NO Pos 移除显式正样本项但保留 all-node uniformity/negative interactions，作者将其与 GCN 隐式邻居对齐联系起来。
+- **Kernel DU（跨领域）：** Suitable 的 context projection 与其线性核条件均值 centroid estimator 数值等价；该算子不是独立新构造。Suitable 的 H-space objective substitution 只有单种子且跨数据集结果相反。
+- **Masked-attribute pair utility：** 冻结模型诊断，零 encoder update。梯度效用选择的 pair purity 低于属性/表示余弦控制；它测量特定重构目标下的一阶方向，不是节点真实学习进展。
+
+**恢复时的注意事项：** 不要将“节点—上下文对齐”“positive-free uniformity”“关系正负角色分离”这些宽泛思想标记为 Suitable 首创；也不要因为存在直接先例就关闭更广泛的研究问题。具体差异与实验贡献以交叉整合报告中的机制对照和证据边界为准。
