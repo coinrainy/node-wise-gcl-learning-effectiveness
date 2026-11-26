@@ -68,44 +68,53 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 - 已形成并审核修订节点间学习效果研究问题图谱；主要问题群、跨问题分析维度和证据口径已重新区分，但各问题的具体机制联系仍需在后续比较中检验。
 - 尚未选出一个研究依据充分、核心机制明确、值得进入完整方法设计的学习思想。
+- Suitable 的 masked-attribute pair utility 诊断显示：特定辅助重构目标的一阶梯度效用不等于语义关系或冻结分类收益；该结果是冻结模型的事后诊断，不是节点学习进展测量。
 - 现有不少论文只报告总体冻结分类收益，尚不能据此解释不同节点分别受到何种学习作用、哪些节点受益及原因。
 - 若后续某项具体判断依赖未核实的论文机制、标签/类别数协议、节点级负样本池或冻结评价，再针对性补读原文/代码；证据缺口不等于创新空白。
 
 ## 7. 文献索引与历史资料状态
 
-- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 42、`code_checked` 25、`abstract_read` 104、`unread` 28。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；早期 arXiv 标题保留在 remarks。
+- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 42、`code_checked` 27、`abstract_read` 104、`unread` 26。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；早期 arXiv 标题保留在 remarks。
 - C1-163 与 C1-136 是同一篇 MTGCL 论文，已合并为 canonical ID C1-136；历史报告中的 C1-163 保留为 alias，映射见 [literature/ID_ALIASES.md](../literature/ID_ALIASES.md)。
 - A/B 原始扩展共 47 个临时编号：DropMix、AdNGCL、H²CL、HGMS 转为 C1-197 至 C1-200；MGRD 映射已有 C1-121；其余 42 个临时编号尚未映射。该数量不等于去重后的独立论文数，也不代表应全部转入正式索引。
 - A/B 文献拓展、单篇机制核查、内部综合、论文持续改进案例、联合思想发现、候选压力测试及第三阶段复盘均保留在 research/ 中。先查 [学习机制索引](LEARNING_MECHANISM_INDEX.md) 和相应综合报告，再按需打开原始证据报告；不要重复完整阅读。
 - `research/LOG.md` 保存历史过程，不是当前状态或下一步的权威来源。无需每轮从头阅读全部日志。
 
-## 8. 下一步：对修订图谱中的问题群开展深入比较
+## 8. 当前阶段状态与下一步
 
-本轮已完成问题图谱独立审核和修订，见 [修订版问题图谱](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md) 与 [审核报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。下一轮仍不设计完整方法、不运行实验、不开展大规模无边界文献搜索。
+第四阶段第一轮的问题图谱审核，以及第二轮 Suitable 实验与 A/B 文献交叉整合均已完成。最新交叉整合报告为 [PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md](PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)。
 
-当前建议比较的三个问题入口（不是已确认的方法候选）：
+本轮没有选出新的方法，也没有将 Contextual Positive、Kernel DU 或其他 Suitable 机制确定为论文主线。A/B 仍是文献知识视角，不要求组合；Suitable 的实验结果是探索性证据，不取代当前节点间学习效果主题。
 
-1. **节点特定训练信号与参与/曝光如何形成？** 比较 POT 的 node-wise loss/compactness、HCHSM 的 MI-hard selection、E2Neg 的代表 anchor、AdNGCL/NegAmplify 的负样本 key 预算，以及 ImGCL 的类别组采样。区分训练代理、anchor 采样、key 曝光、辅助任务和群体重采样，并严格处理任务不匹配。
-2. **节点特定表示路径和辅助目标如何改变最终读出？** 比较 Str-GCL、ASPECT、LCN、ASP-adaptive、FB-GCL 等，分析辅助信号如何进入主编码器和最终读出，以及作者是否提供节点组受益证据。
-3. **当前状态、关系变化与训练历史各自提供什么增量信息？** 比较 HomoGCL、IFL-GCL、CaliGCL、PiGCL、AdNGCL v2 等，区分当前快照、pairwise temporal relation、组级 loss schedule 和同一节点历史轨迹。
+后续由用户决定是否聚焦以下问题之一，不能自动开始方法设计或恢复 Cora 变体搜索：
 
-结构/属性条件（GRADE、RGCCL、CSGCL 等）作为上述问题的条件与证据来源；anchor/key 双重角色作为关系和参与问题的分析视角；节点级受益证据作为所有问题的评价要求。
+1. 节点—上下文/邻域表示如何参与正样本目标，以及现有直接先例和具体差异；
+2. 节点作为 anchor、positive key、negative key、关系端点和消息来源的总参与影响；
+3. 节点级训练代理（loss、梯度、重构 utility、关系相似度）与冻结分类收益之间的证据关系；
+4. 当前状态、EMA 关系更新与同一节点历史训练轨迹之间的区别。
 
-推进要求：
-
-- 每个问题先恢复已有论文的发展脉络和至少两种实质不同的解决方式。
-- 区分节点级训练信号、节点组下游差异、模型定义的困难度和节点条件化机制。
-- 将任务适配与证据类型分开判断；只在影响判断的具体证据缺口处补读原文/代码。
-- 不要求三个问题全部保留，不要求 A/B 交叉，也不预设节点差异必须消除。
-- 优先比较第 1 个问题，但这不代表确定最终研究方向；研究方向由用户决定。
+选择问题后，先比较其已有 GCL 研究和 Suitable 实验依据；不因存在相似先例就关闭宽泛方向，也不因实现形式不同就自动认定创新。
 
 ## 9. 新对话恢复顺序
 
 1. `AGENTS.md`
 2. 本文件 `research/STATE.md`
 3. `research/RESEARCH_TOPIC.md` 与 `research/DECISIONS.md`
-4. `research/PHASE1_SYNTHESIS.md`、`research/PHASE3_OVERALL_REVIEW_2026-11-26.md`、`research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md` 和 `research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md`
+4. `research/PHASE1_SYNTHESIS.md`、`research/PHASE3_OVERALL_REVIEW_2026-11-26.md`、`research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md`、`research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md` 和 `research/PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md`
 5. `research/LEARNING_MECHANISM_INDEX.md`、`research/PHASE2_INTEGRATED_REVIEW.md`
 6. 仅按当前任务查阅对应的 A/B 综合报告、具体论文机制报告和论文索引。
 
 不要把历史报告里的阶段性下一步当成当前任务；当前下一步只以本文件第 8 节为准。
+
+
+## 10. 第四阶段第二轮：实验与文献交叉整合（2026-11-26）
+
+- 已恢复当前研究分支 phase2/integrated-review，并读取 A/B 综合、GCL 论文持续改进案例、关系证据评估和第四阶段问题图谱。
+- 已恢复 Suitable 的 codex/cora-relations-training 最新提交 f2619e349ed1d00b4f915194392b3f4c884a7914。纳入此前的关系构造、contextual positive、pairwise attraction、anchor allocation、上下文教师、Kernel DU，以及最新 masked-attribute pair utility 冻结诊断。
+- 新建 [实验—文献交叉整合报告](PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)，区分直接先例、部分覆盖、邻近参考和任务适配边界。
+- 关键结论：N2N 是节点—邻域正目标的直接概念先例；Suitable context operator 与 Kernel DU 的线性核条件均值估计器属于同一机制家族；Architecture Matters 已有保留节点级负样本的 NO Pos GCL 先例；Node Similarity 已有正负关系角色分离先例。Suitable 的具体实验仍有价值，但不能据此宣称上述宽泛思想为首次提出。
+- 最新 masked-attribute pair utility 是冻结 GCN 的一阶梯度诊断，不训练编码器、不测分类准确率；它选出的节点对同类纯度低于属性/表示余弦控制，说明辅助目标梯度效用不能自动等同语义关系或节点学习效果。
+- 更新 literature/INDEX.csv：C1-068 升级为 method_verified；C1-096 与 C1-111 升级为 code_checked，并记录 N2N 官方代码的类别数依赖边界。
+- 更新 LEARNING_MECHANISM_INDEX.md，增加 Suitable 实验与 A/B 文献交叉索引。
+- Suitable 结果仍为 test-guided exploratory evidence；本轮未修改 Suitable、未运行新实验、未设计方法、未修改 main 或正式研究决策。
+- 当前没有选定论文方法或关闭宽泛研究方向。后续问题入口由用户决定，详见第 8 节。
