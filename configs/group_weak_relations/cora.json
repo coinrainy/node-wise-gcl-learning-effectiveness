@@ -1,11 +1,11 @@
 {
   "dataset": "Cora",
-  "data_root": "/root/autodl-tmp/datasets/grace-pyg",
+  "data_root": "/root/autodl-tmp/datasets/grace-pyg/Cora",
   "amazon_root": "/root/autodl-tmp/datasets/amazon",
   "hidden": 128,
   "projection_hidden": 128,
   "learning_rate": 0.0005,
-  "weight_decay": 0.00001,
+  "weight_decay": 1e-05,
   "epochs": 200,
   "tau": 0.4,
   "edge_drop": [
