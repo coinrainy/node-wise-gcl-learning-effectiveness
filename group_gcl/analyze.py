@@ -73,6 +73,7 @@ def geometry(run, relation, labels, tau):
             scores = [float(x[i] @ x[j]) for i, row in enumerate(rows) for j in row]
             result[f"{name}_{kind}_mean_cosine"] = float(np.mean(scores)) if scores else None
     maxima, entropy, wrong_responsibility, top1_wrong, per_bag_prob = [], [], [], [], []
+    normalized_entropy, uniform_maxima, uniform_wrong = [], [], []
     for i, row in enumerate(relation.bags):
         if not row:
             continue
@@ -85,7 +86,11 @@ def geometry(run, relation, labels, tau):
             logits = z[members] @ z[i] / tau
             weights = np.exp(logits - np.logaddexp.reduce(logits))
             maxima.append(float(weights.max()))
-            entropy.append(float(-(weights * np.log(weights.clip(1e-30))).sum()))
+            bag_entropy = float(-(weights * np.log(weights.clip(1e-30))).sum())
+            entropy.append(bag_entropy)
+            normalized_entropy.append(bag_entropy / np.log(len(members)))
+            uniform_maxima.append(1.0 / len(members))
+            uniform_wrong.append(float(np.mean(labels[members] != labels[i])))
             wrong_responsibility.append(float(weights[labels[members] != labels[i]].sum()))
             top1_wrong.append(bool(labels[members[np.argmax(weights)]] != labels[i]))
             per_bag_prob.append(float(np.exp(np.logaddexp.reduce(logits) - log_denom)))
@@ -93,7 +98,10 @@ def geometry(run, relation, labels, tau):
                         ("canonical_bag_entropy", entropy),
                         ("canonical_bag_wrong_responsibility", wrong_responsibility),
                         ("canonical_bag_top1_wrong_fraction", top1_wrong),
-                        ("canonical_bag_probability", per_bag_prob)):
+                        ("canonical_bag_probability", per_bag_prob),
+                        ("canonical_bag_normalized_entropy", normalized_entropy),
+                        ("canonical_bag_uniform_max_responsibility", uniform_maxima),
+                        ("canonical_bag_uniform_wrong_fraction", uniform_wrong)):
         result[key] = float(np.mean(values)) if values else None
     return result
 
@@ -194,6 +202,20 @@ def analyze(root, output):
                            positive_seeds=int((np.array(differences) > 0).sum()),
                            differences_pp=json.dumps(differences)))
     write_csv(output / "paired_test_effects.csv", paired)
+    baseline_effects = []
+    for a_label, b_label in (("mask", "identity"), ("strong", "identity"),
+                             ("strong", "mask"), ("weak_nodes", "strong"),
+                             ("weak_single", "strong")):
+        differences = []
+        for seed in config["confirmation_encoder_seeds"]:
+            a = next(r for r in confirmed_rows if r["seed"] == seed and r["label"] == a_label)
+            b = next(r for r in confirmed_rows if r["seed"] == seed and r["label"] == b_label)
+            differences.append(a["test_accuracy"] - b["test_accuracy"])
+        baseline_effects.append(dict(contrast=f"{a_label} - {b_label}",
+            **uncertainty(differences), positive_seeds=int((np.array(differences) > 0).sum()),
+            differences_pp=json.dumps(differences)))
+    write_csv(output / "baseline_test_effects.csv", baseline_effects)
+
     for file in ("config.json", "selection.json", "frozen_manifest.json", "test_release.json",
                  "development.json", "confirmation.json", "environment.json", "audit_pre_release.json"):
         shutil.copyfile(root / file, output / file)
