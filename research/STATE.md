@@ -150,3 +150,15 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 - 更新 LEARNING_MECHANISM_INDEX.md，新增 AA 节和快速导航。
 - 更新 STATE.md，记录本轮完成与下一步建议。
 - 未修改 AGENTS.md、RESEARCH_TOPIC.md、DECISIONS.md；未修改 main 或两个原始专题分支；没有设计方法、运行实验或作出正式方向决策。
+
+
+## 12. 第四阶段第三轮：节点参与方式比较（2026-11-26）
+
+详见 [E2Neg、AdNGCL v2、NegAmplify 节点参与机制比较报告](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
+
+- **E2Neg（C1-021）：** 谱中心节点同时作为 anchor 和 negative key；重构子图中的部分非中心邻居只作消息来源，未进入任何中心子图的节点不参与预训练。默认 cluster=50 是谱簇数超参数，不是标签类别数。论文保留真实节点负样本，但只在中心集合内形成负样本池。公开代码有两项影响中心/视图身份的实现疑点：`augment` 原地修改并返回同一 tensor，导致两个视图 alias；`svds` 未显式选择最小奇异值/低频谱分量，默认 LM 后反转，可能与论文的低频谱选择方向相反。均为静态检查，未运行。
+- **AdNGCL v2（C1-198）：** 所有节点均为 anchor；每 anchor 固定候选池和 active negative subset。候选身份/难度分组是 per-anchor，HANS 利用率日程是全图共享，不是逐节点自适应。未 active 的 key 仍可能作为其他 anchor 的 key、自己的 anchor/positive 和全图 message source。无官方代码，保持 method_verified。
+- **NegAmplify（C1-106）：** 所有节点均为 anchor；每 anchor 按相似度分为 E/M/H 池，CSS 用全局 loss trend 调整共享采样比例。公开代码与论文存在 intra-view loss 缺失、middle mask 区间错误、采样比例增量不匹配、InfoNCE 调用签名不匹配和 test-guided epoch 选择风险；仅静态核查，未运行。
+- 角色判断：E2Neg 同时改变 anchor 和 key；AdNGCL/NegAmplify 保留全部 anchor，主要改变 key 曝光；三者均无额外辅助节点任务。Message-source 参与不等于该节点自己的输出 embedding 直接进入损失。
+- 索引：C1-021 与 C1-106 的 notes_path 更新为本轮比较报告，C1-021 verification_status 更新为 code_checked；C1-198 仍为 method_verified。正式论文记录数及阅读状态计数不变。
+- 下一步：先综合本轮节点参与机制与 POT/HCHSM/GRADE 训练信号/学习条件比较，区分输入条件、anchor loss、key exposure、message-source 作用、表示变化和冻结分类证据。综合后再决定继续参与机制还是转向其他研究入口；不自动设计方法。
