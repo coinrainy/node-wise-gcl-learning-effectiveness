@@ -190,7 +190,7 @@ Str-GCL 的贡献不是替换 GRACE 的正负样本，也不是发明新的 GNN 
 
 证据边界：规则对误分类节点的解释是作者基于其数据集的诊断，不代表这些规则在所有同配图上都成立；消融支持模块在该设置下有贡献，但不证明每条规则都能普遍识别节点学习困难。
 
-来源：[Str-GCL 论文及出版信息](https://arxiv.org/abs/2507.07141)；[官方实现](https://github.com/yangqiao-he/Str-GCL)。
+来源：[Str-GCL 论文及出版信息](https://arxiv.org/abs/2507.07141)；[官方实现](https://github.com/yqhuang722/Str-GCL)。
 
 ---
 
