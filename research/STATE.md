@@ -21,7 +21,7 @@
 
 ## 2. 当前阶段
 
-**第一至第四阶段的知识建设与综合已完成；第五阶段已完成第一轮开放式思想探索、最新 Suitable 实验—文献深化交叉整合及本轮具体学习思想发展。此前联合匹配、多来源共同对比及阶段式互补候选暂不发展；本轮从已有 GCL 动态关系学习发展出独立关系发现指导 GCL 的候选，尚未由用户选定核心方法或运行新实验。**
+**第一至第四阶段的知识建设与综合已完成；第五阶段已完成第一轮开放式思想探索、最新 Suitable 实验—文献深化交叉整合及本轮具体学习思想发展。此前联合匹配、多来源共同对比及阶段式互补候选暂不发展；此前独立关系发现候选暂不作为默认主线；本轮完成发散式学习思想比较，提出按结构群体组织节点对比任务的待核候选，尚未选定核心方法或运行新实验。**
 
 - 第一阶段：广泛建立候选一相关 GCL 文献基础，并形成完整学习过程的整体认识。已完成，见 [PHASE1_SYNTHESIS.md](PHASE1_SYNTHESIS.md)。
 - 第二阶段：从已有 GCL 研究中发现和比较不同学习路径，整合方向二、方向三专题积累。已完成，见 [PHASE2_INTEGRATED_REVIEW.md](PHASE2_INTEGRATED_REVIEW.md) 和 [PHASE2_DIRECTION_DISCOVERY_2026-11-25.md](PHASE2_DIRECTION_DISCOVERY_2026-11-25.md)。
@@ -40,6 +40,8 @@
 - 第五阶段开放探索续轮：见 [阶段式互补图对比研究报告](PHASE5_STAGEWISE_COMPLEMENTARY_GCL_2026-11-26.md)。实际核查 ECCV 2024 MCL 原文方法与图表、NeurIPS 2021/ICML 2023 特征抑制及 BIER/DnC 等摘要，结合此前已核 ProGCL、Node Similarity 等图对比机制。提出先训练一个关系感知节点 GCL，冻结第一分支后在两分支拼接的同一节点级目标中训练第二分支；保留真实节点负库及原表示，不依赖聚类/预测/新增相似度。阶段式互补价值待等容量、等计算、独立/联合双分支及 MCL 式对照验证；未形成正式方法、未训练。
 
 - 第五阶段已有 GCL 方法发展轮：见 [独立关系发现指导 GCL](PHASE5_INDEPENDENT_RELATION_DISCOVERY_GCL_2026-11-26.md)。本轮定向核查 IFL-GCL 原文算法/分类结果及关系质量轨迹、N2N 原文方法、GRAPE 公式和 CaliGCL 正文。提出独立节点—邻域对比参考分支，仅向主 GCL 提供额外正样本关系，不拟合其表示、不共享参数、不参与最终读出；保留真实节点负样本和冻结分类。其价值须对照主模型自挖掘、固定图属性先验及独立同任务参考；未完成全面新颖性核查、未训练。
+
+- 第五阶段发散探索续轮：见 [学习思想比较与按结构群体组织节点对比](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)。简短复盘额外编码器路径依赖；比较多正关系组织、群体竞争任务与不同层次学习职责。复核 E2Neg、LCN 及 S3-CL 方法，补充 GRAIL 出版摘要（全文/代码未获）。候选保留原 GCL 编码和真实节点负样本，按结构区域拆分实际负样本竞争任务，分别做普通 InfoNCE 再平均；不是群体中心替换或固定权重平衡。实质贡献须核清 GRAIL 独立分母机制，并比较同候选共同分母、按组平衡采样及随机分组。没有新实验，未确认新颖性。
 
 A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正负关系如何组织）是已经积累的知识视角，不是后续研究的固定边界，也不是必须拼接的两个模块。属性—结构协同方向仍开放，但不再作为默认唯一主线。
 
@@ -89,7 +91,7 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 7. 文献索引与历史资料状态
 
-- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 39、`code_checked` 30、`abstract_read` 104、`unread` 26。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；C1-052（GRASS）已完成 IJCAI 2025 原文与作者代码静态核查，未运行，详见第五阶段探索报告。
+- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 40、`code_checked` 30、`abstract_read` 104、`unread` 25。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；C1-052（GRASS）已完成 IJCAI 2025 原文与作者代码静态核查，未运行，详见第五阶段探索报告。C1-080（S3-CL）本轮完成正式原文可读方法/公式/消融核查，PDF 截图受限，未查代码；C1-062（GRAIL）补作者及正式摘要，正文/代码未得，保持 abstract_read。
 - C1-163 与 C1-136 是同一篇 MTGCL 论文，已合并为 canonical ID C1-136；历史报告中的 C1-163 保留为 alias，映射见 [literature/ID_ALIASES.md](../literature/ID_ALIASES.md)。
 - A/B 原始扩展共 47 个临时编号：DropMix、AdNGCL、H²CL、HGMS 转为 C1-197 至 C1-200；MGRD 映射已有 C1-121；其余 42 个临时编号尚未映射。该数量不等于去重后的独立论文数，也不代表应全部转入正式索引。
 - A/B 文献拓展、单篇机制核查、内部综合、论文持续改进案例、联合思想发现、候选压力测试及第三阶段复盘均保留在 research/ 中。先查 [学习机制索引](LEARNING_MECHANISM_INDEX.md) 和相应综合报告，再按需打开原始证据报告；不要重复完整阅读。
@@ -97,16 +99,18 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 8. 当前阶段状态与下一步
 
-**当前最新候选：独立关系发现指导 GCL（未选定）。** 见 [本轮报告](PHASE5_INDEPENDENT_RELATION_DISCOVERY_GCL_2026-11-26.md)。从 IFL-GCL 的动态正样本学习及作者观察的正关系同类率先升后降出发，结合 N2N 节点—邻域对比任务：主 GNN 保留身份对比与真实节点负库；独立参考 MLP 使用固定结构邻域构成节点—邻域正对，保留真实节点负样本；用参考的节点表示周期性发现主 GCL 额外正对。主模型不能将挖掘正对的梯度反馈给参考分支；最终仅冻结主 GNN 表示做线性分类，不拼接、不拟合教师表示。采用成熟多正目标，核心是学习任务分工及单向关系指导，不是额外编码器或相似度本身。尚不能证明参考关系更可靠或错误互相独立。CaliGCL 等已有学习关系先例，尚未完成全部直接先例核查；N2N 官方 unsupervised 脚本的类别数风险按前期审计处理，不直接搬用。
+**本轮完成发散式比较，并保留按结构群体组织节点对比的具体探索候选（未选定）。** 见 [本轮报告](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)。近期多次用额外编码器实现任务分工，尚无证据证明必要性；不再默认使用多编码器，也不设单编码器硬约束。比较多正关系组织、群体竞争、层次学习职责三种发展方式，不关闭宽泛方向。
 
-如用户认可，先定向核实直接先例，再给 Codex 简洁交接；对照同损失同规模的自挖掘、固定原属性/邻域先验、独立同任务参考、冻结与动态参考；以多预训练种子冻结分类为主要依据，报告额外训练计算。没有收益则暂停具体候选，不无止境调阈值；冻结参考足够则不坚持动态更新。阶段式互补按本轮用户要求暂不继续；联合匹配、多来源平滑最小相似度亦暂不发展；历史节点—属性、邻域集合及其他宽泛方向仍开放。第一至第四阶段与实验—文献交叉整合保持知识基础。未运行新训练、未建正式 methods 方案，D001–D005 不变；最终方向由用户决定。
+当前探索候选：同一节点的传统跨视图身份正对（可沿用成熟正关系保护），在不同无监督结构区域的真实负节点集合上分别完成普通 InfoNCE，再平均有效任务；不把社区当真实类别，不聚合群体中心，不新增编码器。E2Neg 代表性负样本、GRAIL 簇间平衡负样本、S3-CL 实例/原型学习等提供研究基础，但不直接支持本候选分类收益。尤其 GRAIL 已有 balanced contrastive loss，本轮仅核正式摘要，全文/代码未得，不能确认独立分母是否直接覆盖。S3-CL 已核原文可读机制和 Table3，未查代码/复现。此前 Suitable 负库近似和固定群体中心的控制不等于本候选实验。
+
+用户若感兴趣，先定向取得并核实 GRAIL 等关键直接先例，再决定是否形成 Codex 方案；比较同候选/同正负规则的共享分母、等量分组采样共享分母、独立分组对比及随机分组，控制真实节点负样本规模、训练预算和温度/尺度，按预定验证协议选择且不使用测试结果。没有稳定收益或结构分组贡献不成立，则暂停具体方案，不无限变体。群体平衡不是目标，组划分错误与假负样本可能放大；不能把数学差异视为分类价值。若用户不认可，继续开放探索，不默认沿本候选收敛。历史阶段式互补、联合匹配、多来源共同对比、独立参考关系发现保持记录，不自动推进。D001–D005、研究目标及硬约束不变，尚无正式 methods 方案或新训练。
 
 ## 9. 新对话恢复顺序
 
 1. `AGENTS.md`
 2. 本文件 `research/STATE.md`
 3. `research/RESEARCH_TOPIC.md` 与 `research/DECISIONS.md`
-4. [最新独立关系发现指导 GCL](PHASE5_INDEPENDENT_RELATION_DISCOVERY_GCL_2026-11-26.md)、[此前阶段式互补图对比研究](PHASE5_STAGEWISE_COMPLEMENTARY_GCL_2026-11-26.md)、[此前核心学习思想发展](PHASE5_CORE_LEARNING_METHOD_DEVELOPMENT_2026-11-26.md)、[最新实验—文献深化交叉整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段第一轮方法思想探索](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)；按需恢复 [第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)、问题图谱/审核、前两轮比较、实验—文献交叉整合及 [第一阶段整体认识](PHASE1_SYNTHESIS.md)、[第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
+4. [最新发散学习思想比较](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)、[此前独立关系发现指导 GCL](PHASE5_INDEPENDENT_RELATION_DISCOVERY_GCL_2026-11-26.md)、[此前阶段式互补图对比研究](PHASE5_STAGEWISE_COMPLEMENTARY_GCL_2026-11-26.md)、[此前核心学习思想发展](PHASE5_CORE_LEARNING_METHOD_DEVELOPMENT_2026-11-26.md)、[最新实验—文献深化交叉整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段第一轮方法思想探索](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)；按需恢复 [第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)、问题图谱/审核、前两轮比较、实验—文献交叉整合及 [第一阶段整体认识](PHASE1_SYNTHESIS.md)、[第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
 5. `research/LEARNING_MECHANISM_INDEX.md`、`research/PHASE2_INTEGRATED_REVIEW.md`
 6. 仅按当前任务查阅对应的 A/B 综合报告、具体论文机制报告和论文索引。
 
