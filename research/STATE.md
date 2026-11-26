@@ -10,12 +10,12 @@
 
 ## 2. 当前研究状态
 
-**第一至第四阶段知识建设和综合已完成；第五阶段为开放式方法发展。当前没有选定论文方法，也没有待执行的新实验。** 已完成 [方法构思复盘与仓库指导改进](PHASE5_RESEARCH_WORKFLOW_REVIEW_2026-11-26.md)，现已恢复开放方法探索。最新探索：[节点间可复用的判别能力](PHASE5_DEEP_OPEN_EXPLORATION_SUPPORT_QUERY_CONTRAST_2026-11-26.md)：比较正负优化、关系对象、表示职责、关系组织及 support/query 判别任务等方式；重点讨论保留真实节点对比、由部分节点形成临时判别方向并在其他节点上学习的原型。S3-CL 公开 main.py 与论文的非参数分组/跨视图机制不一致，不能直接作为合规复现。候选未选定、未训练，伪组判别的任务边界、与普通原型的独立收益及近邻先例仍待判断；不自动推进。上一轮[相关节点间的对比关系传递](PHASE5_GRAPH_RELATION_TRANSFER_SOFT_CONTRAST_2026-11-26.md)按用户要求仅作为普通候选保留。
+**第一至第四阶段知识建设和综合已完成；第五阶段为开放式方法发展。当前没有选定论文方法，也没有待执行的新实验。** 已完成 [方法构思复盘与仓库指导改进](PHASE5_RESEARCH_WORKFLOW_REVIEW_2026-11-26.md)，现已恢复开放方法探索。最新探索：[从成熟 GCL 方法发展学习目标](PHASE5_MATURE_GCL_OBJECTIVE_DEVELOPMENT_2026-11-26.md)：从 SIGNA 正负角色概率与实际损失系数的区别发展局部软关系学习；从 RELGCL 的相对关系与集合规模作用发展真实节点集合比较；比较 NCLA 多头独立/整体学习及 IFL 动态关系等替代。SIGNA 单视图与邻接判别的任务边界、独立贡献，RELGCL 归一化的分类收益及近邻先例均待判断。两项为未选定、未训练的开放候选，不默认合并或推进；此前 support/query 判别与关系传递仍是普通候选。
 
 - 用户明确质疑并暂停[固定维度分工](PHASE5_TASK_SCOPED_REPRESENTATION_GCL_2026-11-26.md)（D007）：额外身份任务缺必要性，固定前缀缺优于成熟投影头的依据，不继续变体或实验。用户此前对双端判别不感兴趣；其他历史候选去留及原因集中在 [RESEARCH_GUIDE §3](RESEARCH_GUIDE.md#3-构思历史和候选去留)。
 - [群体弱袋 v1 实验](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md) 已完成：106次训练、5独立确认编码器，Cora weak_struct83.2113 vs strong83.2694；按预定条件停止具体实现（实验分支 D006），没有待运行的 Photo 扩展。不否定群体筛选、群体关系或其他节点学习方式。
 - 研究知识已包含成熟 GCL 完整机制、论文持续改进案例、不同任务/表示/正负关系与节点参与的学习作用，以及历史实验的边界。A/B 只是知识视角。以后不以最新候选、正样本、负样本、表示分工、群体、双编码器或任何实现为默认创新位置。
-- 论文索引200个 canonical 记录，阅读进度与证据等级分开。见 [INDEX](../literature/INDEX.csv)、[记录规范](../literature/README.md) 及 [证据修正](PHASE5_RESEARCH_WORKFLOW_REVIEW_2026-11-26.md)。历史复盘核查过8项既有条目。本轮定向核查 S3-CL 论文与公开代码、NaQ、R2-D2、DCL 等，证据范围见最新探索报告；未审计全部200篇。
+- 论文索引200个 canonical 记录，阅读进度与证据等级分开。见 [INDEX](../literature/INDEX.csv)、[记录规范](../literature/README.md) 及 [证据修正](PHASE5_RESEARCH_WORKFLOW_REVIEW_2026-11-26.md)。历史复盘核查过8项既有条目。本轮核 SIGNA、RELGCL、NCLA 论文及 IFL-GCL 预印本，静态核 SIGNA、NCLA 作者代码；证据范围见最新探索报告；未审计全部200篇。
 
 ## 3. 生效的正式决策
 
