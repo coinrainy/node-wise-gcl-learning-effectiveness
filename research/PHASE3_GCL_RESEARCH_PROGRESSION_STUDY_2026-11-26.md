@@ -70,7 +70,7 @@ HeCo（KDD 2021）面向异构图，构造 network schema 和 meta-path 两种�
 
 值得借鉴的是“保留有效机制，补充其未覆盖的学习职责”，而不是照搬异构图的三个表示空间。
 
-来源：[HeCo 原始工作](https://dl.acm.org/doi/10.1145/3442381.3449917)；[扩展论文及 HeCo++ 方法](https://arxiv.org/abs/2304.12228)。
+来源：[HeCo 原始工作](https://dl.acm.org/doi/10.1145/3447548.3467415)；[扩展论文及 HeCo++ 方法](https://arxiv.org/abs/2304.12228)。
 
 ---
 
