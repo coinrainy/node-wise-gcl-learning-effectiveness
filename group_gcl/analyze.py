@@ -11,7 +11,7 @@ import numpy as np
 from scipy.stats import t
 from sklearn.preprocessing import normalize
 from .data import write_json, sha256
-from .relations import Relations
+from .relations import Relations, random_bags
 
 
 def write_csv(path, rows):
@@ -46,7 +46,12 @@ def _relation_quality(relation, labels):
             fraction = float(np.mean(labels[members] == labels[i]))
             bags.append(dict(anchor=i, size=len(members), same_class_fraction=fraction,
                              all_false=fraction == 0, all_true=fraction == 1,
-                             mixed=0 < fraction < 1, anchor_bag_count=len(row)))
+                             mixed=0 < fraction < 1, anchor_bag_count=len(row),
+                             anchor_has_strong=bool(relation.strong[i]),
+                             same_as_anchor_community=bool(np.all(
+                                 relation.communities[members] == relation.communities[i])),
+                             structure_members=len(set(members) & set(relation.structure[i])),
+                             feature_members=len(set(members) & set(relation.feature[i]))))
     return dict(strong=pair_score(relation.strong),
                 structure=pair_score(relation.structure), feature=pair_score(relation.feature),
                 weak=pair_score([[j for bag in row for j in bag] for row in relation.bags]),
@@ -114,6 +119,12 @@ def analyze(root, output):
     assert (labels >= 0).all()
     relation = Relations.load(root / "prepared" / "relations.json")
     quality, bags = _relation_quality(relation, labels)
+    for seed in config["partition_seeds"]:
+        randomized = Relations(relation.structure, relation.feature, relation.strong,
+                               random_bags(relation.bags, seed), relation.communities)
+        random_quality, random_rows = _relation_quality(randomized, labels)
+        quality[f"fixed_union_random_partition_{seed}"] = random_quality
+        write_csv(output / f"posthoc_random_bags_{seed}.csv", random_rows)
     write_json(output / "posthoc_relation_quality.json", quality)
     write_csv(output / "posthoc_bags.csv", bags)
     for row, stage in all_rows:
@@ -239,6 +250,7 @@ def analyze(root, output):
         pass
     write_json(output / "export_manifest.json",
         dict(root=str(root.resolve()), python=sys.version, platform=platform.platform(),
+             analysis_source_sha256=sha256(__file__),
              frozen_manifest_sha256=sha256(root / "frozen_manifest.json"),
              files={str(p.relative_to(output)): dict(bytes=p.stat().st_size, sha256=sha256(p))
                     for p in sorted(output.rglob("*")) if p.is_file() and p.name != "export_manifest.json"}))
