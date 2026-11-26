@@ -31,6 +31,7 @@
 - **第四阶段第一轮独立审核：** [问题图谱审核与修订报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。
 - **节点训练信号与学习条件比较：** [POT、HCHSM、GRADE 比较报告](PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md)。
 - **节点参与方式比较：** [E2Neg、AdNGCL v2、NegAmplify 比较报告](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
+- **第四阶段综合与学习思想发现准备：** [节点学习条件、训练信号与参与机制综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)。
 - **候选与压力测试历史：** [联合学习思想发现](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)、[候选压力测试](PHASE3_AB_CANDIDATE_STRESS_TEST_2026-11-26.md)、[关系证据—表示协调评估](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)。
 
 ## 使用边界
@@ -592,7 +593,7 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 |---|---|---|---|---|
 | E2Neg（C1-021） | 仅谱中心节点 | 仅中心节点互为 key | 重构子图中被分配给中心的邻居；部分节点不进入训练图 | 同时缩小 anchor 与 key 集合；非中心邻居只通过输入特征影响中心表示。官方 augment 原地修改并返回同一 tensor，训练脚本两视图 alias；svds 默认 LM 后反转，与论文低频谱选择存在方向性疑点 |
 | AdNGCL v2（C1-198） | 全部节点 | 每 anchor 固定候选池中的 active subset | 全图增强视图 | 候选身份/难度是 per-anchor，HANS 利用率日程全图共享，不是逐节点预算；未激活 key 仍可能作为其他 anchor 的 key、自己的 anchor/positive 和 message source |
-| NegAmplify（C1-106） | 全部节点 | 每 anchor 按 E/M/H 选择子集 | 全图增强视图 | 难度排序 per-anchor，CSS 的 κ 比例和 loss-trend 决策全局共享；公开代码的 intra-view loss、middle mask、比例步长、函数签名及 test selection 有风险 |
+| NegAmplify（C1-106） | 全部节点 | 每 anchor 按 E/M/H 选择子集 | 全图增强视图 | 难度排序 per-anchor，CSS 的 κ 比例和 loss-trend 决策全局共享；公开代码仅 cross-view、middle mask、比例步长、正项分母 mask 及 test selection 有风险；第四轮撤回调用签名错误判断 |
 
 ### 本轮形成的机制区分
 
@@ -605,3 +606,14 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 - E2Neg 的中心选择、重构拓扑和增强同时改变；不能将整体收益归因于单独减少 anchor/key 数量。
 - 代码静态检查不等于运行或复现；E2Neg 的增强 alias、NegAmplify 的公式/代码不一致需要在引用实现时保留。
 
+
+
+## AB. 第四阶段第四轮跨轮次综合（2026-11-26）
+
+见 [完整综合报告](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)。以下是分析知识，不是新增方法或选题。
+
+- Anchor 行权重影响该行全部关系对象；同一 key 曝光次数不意味着相同的分母概率或向量梯度。共享参数变化影响未直接承担目标的节点。一般多正样本框架中非 anchor 节点亦可成为其他 anchor 的正样本。
+- 关系依据与关系作用分别理解：Node Similarity 的连续独立权重、FD4GCL 的角色修正、GRAPE 的屏蔽/增正、NCLA/HomoGCL 的多正及显著性属于不同学习行为；数量与相似度不能替代目标分析。
+- 不同任务/表示职责（Str-GCL、LCN、ASPECT）、关系反馈（HomoGCL、IFL、CaliGCL）、群体与参与组织都具有价值，非统一节点难度或曝光量的变体。
+- NegAmplify 纠错：公开代码 compute 包含 self，通过类名调用的 0 显式传入 self，六实参与六形参匹配。排序含正项、P+neg_mask=M，若对角未被 M 选中则分母遗漏正项。源码静态判断，不等于复现。C1-106 与比较报告已同步。
+- 阶段性判断：已有积累足以支撑核心学习思想发现。优先考虑关系/目标组织及训练期表示学习，不限制其他有依据的路径，不要求显式节点效果量化，也不把已有先例或缺少节点级诊断当作关闭方向/新增方向的依据。
