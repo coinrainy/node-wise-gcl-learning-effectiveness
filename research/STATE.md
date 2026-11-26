@@ -21,7 +21,7 @@
 
 ## 2. 当前阶段
 
-**第一至第三阶段的知识建设与方向探索已完成；第四阶段的问题图谱、审核、历史实验—文献整合、训练信号与参与机制比较及跨轮次综合均已完成到可以进入核心学习思想发现的程度。项目尚未选出核心思想、正式方法或本项目新实验。**
+**第一至第四阶段的知识建设与综合已完成；第五阶段第一轮开放式方法思想探索已提出两个待用户判断的候选，但尚未选定核心思想、形成正式方法或运行本项目新实验。**
 
 - 第一阶段：广泛建立候选一相关 GCL 文献基础，并形成完整学习过程的整体认识。已完成，见 [PHASE1_SYNTHESIS.md](PHASE1_SYNTHESIS.md)。
 - 第二阶段：从已有 GCL 研究中发现和比较不同学习路径，整合方向二、方向三专题积累。已完成，见 [PHASE2_INTEGRATED_REVIEW.md](PHASE2_INTEGRATED_REVIEW.md) 和 [PHASE2_DIRECTION_DISCOVERY_2026-11-25.md](PHASE2_DIRECTION_DISCOVERY_2026-11-25.md)。
@@ -31,6 +31,7 @@
 - 第四阶段第三轮：已完成 E2Neg、AdNGCL v2、NegAmplify 的节点参与机制比较和作者代码静态核查。E2Neg 同时缩小 anchor 与 key 集合，部分非中心节点只作消息来源；AdNGCL/NegAmplify 保留全部 anchor，主要改变 per-anchor negative key 曝光，且其预算调度是全图共享。E2Neg/NegAmplify 公开代码存在影响实现解释的风险；AdNGCL 未取得官方代码。详见 [节点参与机制比较报告](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
 
 - 第四阶段第四轮：完成 [节点学习条件、训练信号与参与机制综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)。将近六篇与前期关系、表示、群体和反馈研究联系起来；明确角色及实际梯度不等于参与计数，证据缺口不自动构成方法问题。建议转向开放式学习思想发现，不再机械安排下一批精读。定向复核修正 NegAmplify 调用签名误判并记录正项分母 mask 风险。
+- 第五阶段第一轮：完成 [开放式方法思想探索](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)。提出两个待用户判断的候选：节点—属性组合对比（优先深入）和邻域集合对比（低优先级、需证明超出 N2N/LS-GCL 的实质作用）；筛除了已有直接先例覆盖的相对排序、正样本筛选、负关系平滑、key 预算和层间对比等表面候选。没有创建正式方法方案或运行实验。
 
 A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正负关系如何组织）是已经积累的知识视角，不是后续研究的固定边界，也不是必须拼接的两个模块。属性—结构协同方向仍开放，但不再作为默认唯一主线。
 
@@ -78,7 +79,7 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 7. 文献索引与历史资料状态
 
-- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 39、`code_checked` 30、`abstract_read` 104、`unread` 26。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；早期 arXiv 标题保留在 remarks。
+- 当前正式论文索引：**200 条 canonical records**。阅读状态：`method_verified` 39、`code_checked` 31、`abstract_read` 104、`unread` 26。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；C1-201（GRASS）已完成 IJCAI 2025 原文与作者代码静态核查，未运行，详见第五阶段探索报告。
 - C1-163 与 C1-136 是同一篇 MTGCL 论文，已合并为 canonical ID C1-136；历史报告中的 C1-163 保留为 alias，映射见 [literature/ID_ALIASES.md](../literature/ID_ALIASES.md)。
 - A/B 原始扩展共 47 个临时编号：DropMix、AdNGCL、H²CL、HGMS 转为 C1-197 至 C1-200；MGRD 映射已有 C1-121；其余 42 个临时编号尚未映射。该数量不等于去重后的独立论文数，也不代表应全部转入正式索引。
 - A/B 文献拓展、单篇机制核查、内部综合、论文持续改进案例、联合思想发现、候选压力测试及第三阶段复盘均保留在 research/ 中。先查 [学习机制索引](LEARNING_MECHANISM_INDEX.md) 和相应综合报告，再按需打开原始证据报告；不要重复完整阅读。
@@ -86,27 +87,26 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 8. 当前阶段状态与下一步
 
-**第四阶段知识综合与阶段性检查点已完成。** 最新综合见 [第四阶段第四轮报告](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)，近两轮原始证据见 [训练信号比较](PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md)、[参与机制比较](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
+**第五阶段第一轮开放式方法思想探索已完成，但尚未形成用户选定的研究方向或正式方法。** 详见 [第五阶段第一轮报告](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)。
 
-目前最重要的判断不是寻找一个统一节点困难度或参与分数，而是改善完整 GCL 的学习行为。POT/GRADE/HCHSM 改变训练目标、结构条件、额外任务；E2Neg 改变 anchor/key 和计算图，AdNGCL/NegAmplify 主要改变负向候选实际参与。正负关系组织、辅助学习、层次表示和状态反馈同样具有研究基础。Suitable 的探索性证据不支持继续围绕原静态自依赖权重、直接教师回归、masked-attribute utility 或已暂停历史路线反复构造变体；具体负面结果不关闭宽泛方向。
+当前提出两个思想候选：
 
-证据更正：NegAmplify 的类方法显式传入 self=0，调用参数匹配，撤回第三轮 TypeError 判断；真正的公开代码风险是 P+neg_mask=M，排序含对角且未保证正项进入分母。其他已核 cross-view only、middle 切片、比例增量、test selection 边界保留。E2Neg 仍有双视图 alias 与谱方向疑点，AdNGCL 仍无可确认的官方代码。没有复现这些工作。
+1. **节点—属性组合对比（优先深入）：** 保留标准节点级 InfoNCE，同时让节点与其属性对象形成跨类型关系目标。GRASS（C1-201）是直接先例，但其论文负项是节点与属性混合对象分布，并非标准 node-only InfoNCE；候选的实质推进必须是让节点身份判别与属性组成判别形成有意义的联合目标，不能只是简单相加两个损失。
+2. **邻域集合对比（低优先级）：** 将节点邻域作为内部成员可交互的集合对象，学习中心节点与集合表示的关系。N2N、LS-GCL、HCHSM 已有紧邻先例；如果只是替换 pooling 为 attention，不足以形成独立贡献。
 
-**下一轮建议：开放式核心学习思想发现。**
+本轮筛除了相对相似度排序（RELGCL）、正样本筛选（GPS/WLGCL/ASFS）、负关系平滑（NeRS）、key 预算（AdNGCL/NegAmplify）和层间对比（LCN）作为新候选，因为其宽泛学习机制已有直接先例。它们不因此关闭更广泛的研究空间。
 
-- 以原始 GCL 研究目标为准，利用已有文献与必要的跨领域成熟学习思想，提出少量（建议2–3个）实质不同、自然适配任务的思想候选。说明研究依据、核心学习行为、完整框架中保留与改变的部分、分类潜力及最近先例。
-- 关系和学习目标组织、训练期辅助信号/表示形成可优先考虑；节点参与、状态反馈、群体/多粒度关系等保持开放，不设固定候选类别、模块或必须组合的路线。
-- 不要求所有候选显式测量或消除节点差异，不因已有先例自动排除，不把证据缺口直接包装为创新。只核查影响具体候选判断的文献缺口。
-- 不继续机械精读更多论文、不再次做宽泛图谱或例行复盘。用户选择有价值的思想后再进入完整方法形成与 Codex 实验。
+**下一步建议：** 优先深入候选一，重点核查 GRASS、ASP、Str-GCL、GRACE 的实际目标与相互作用，判断节点—属性对象是否能够自然进入保留节点级负样本的完整 GCL 框架。如果只能得到简单损失相加、属性对象监督重复输入特征，或无法合理处理连续稠密属性，则放弃该候选，转向候选二或重新开放其他思想。用户也可以选择候选二或要求重新探索。
 
-以上是助手阶段性投入建议，不是正式方向决策。当前尚未提出新方法、运行新实验或恢复 Cora 变体搜索。研究方向由用户决定。
+本轮未形成完整方法、未创建 methods 正式方案、未运行实验。候选和优先级均为助手建议，不是用户正式决策；研究方向仍由用户决定。
+
 
 ## 9. 新对话恢复顺序
 
 1. `AGENTS.md`
 2. 本文件 `research/STATE.md`
 3. `research/RESEARCH_TOPIC.md` 与 `research/DECISIONS.md`
-4. [第四阶段第四轮综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)；按需恢复问题图谱/审核、前两轮比较、实验—文献交叉整合及 [第一阶段整体认识](PHASE1_SYNTHESIS.md)、[第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
+4. [第五阶段第一轮方法思想探索](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)；按需恢复 [第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)、问题图谱/审核、前两轮比较、实验—文献交叉整合及 [第一阶段整体认识](PHASE1_SYNTHESIS.md)、[第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
 5. `research/LEARNING_MECHANISM_INDEX.md`、`research/PHASE2_INTEGRATED_REVIEW.md`
 6. 仅按当前任务查阅对应的 A/B 综合报告、具体论文机制报告和论文索引。
 
