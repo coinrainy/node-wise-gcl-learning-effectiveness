@@ -1290,7 +1290,7 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 ### 仓库更新
 
 - 新建 `research/PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md`。
-- 复核并更新既有正式论文索引 C1-052（GRASS），未新增重复记录，canonical records 从199增至200；阅读状态 code_checked 从30增至31，其他状态计数不变。代码静态检查不等于复现。
+- 复核并更新既有正式论文索引 C1-052（GRASS），未新增 canonical record；正式索引仍为199条，reading_status 计数不变（code_checked 30），verification_status 的 code_checked 从14增至15、method_verified 从35减至34。代码静态检查不等于复现。
 - 更新 `research/LEARNING_MECHANISM_INDEX.md`：增加第五阶段报告导航、两个候选入口和 GRASS 证据修正。
 - 更新 `research/PHASE2_INTEGRATED_REVIEW.md`：追加 GRASS node-node negative boundary 更正，不静默覆盖历史判断。
 - 更新 `research/STATE.md`：当前阶段转为第五阶段候选思想等待用户判断；下一步优先深入候选一，但不是正式选题。
