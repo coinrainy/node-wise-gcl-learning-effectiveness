@@ -30,6 +30,7 @@
 - **节点间学习效果研究问题图谱：** [第四阶段第一轮问题图谱](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md)。
 - **第四阶段第一轮独立审核：** [问题图谱审核与修订报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。
 - **节点训练信号与学习条件比较：** [POT、HCHSM、GRADE 比较报告](PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md)。
+- **节点参与方式比较：** [E2Neg、AdNGCL v2、NegAmplify 比较报告](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
 - **候选与压力测试历史：** [联合学习思想发现](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)、[候选压力测试](PHASE3_AB_CANDIDATE_STRESS_TEST_2026-11-26.md)、[关系证据—表示协调评估](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)。
 
 ## 使用边界
@@ -581,3 +582,26 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 - GRADE 的 degree 是结构条件，group mean/bias 是节点组下游指标；两者都不等于节点级训练轨迹。理论中的 latent communities 不意味着训练时读取真实标签。
 - 任务适配和证据类型分开判断：POT/GRADE 较直接匹配当前负样本约束；HCHSM 只作为任务邻近的额外任务分配机制参考。
 - 代码状态为静态检查，未运行/复现；不要将 code_checked 描述为 reproduction。
+
+
+## AA. 第四阶段：节点参与方式与训练作用比较（2026-11-26）
+
+完整机制、官方代码静态核查和任务适配见 [E2Neg、AdNGCL v2、NegAmplify 比较报告](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
+
+| 工作 | Anchor | Negative key | Message source | 关键边界 |
+|---|---|---|---|---|
+| E2Neg（C1-021） | 仅谱中心节点 | 仅中心节点互为 key | 重构子图中被分配给中心的邻居；部分节点不进入训练图 | 同时缩小 anchor 与 key 集合；非中心邻居只通过输入特征影响中心表示。官方 augment 原地修改并返回同一 tensor，训练脚本两视图 alias 疑点 |
+| AdNGCL v2（C1-198） | 全部节点 | 每 anchor 固定候选池中的 active subset | 全图增强视图 | 候选身份/难度是 per-anchor，HANS 利用率日程全图共享，不是逐节点预算；未激活 key 仍可能作为其他 anchor 的 key、自己的 anchor/positive 和 message source |
+| NegAmplify（C1-106） | 全部节点 | 每 anchor 按 E/M/H 选择子集 | 全图增强视图 | 难度排序 per-anchor，CSS 的 κ 比例和 loss-trend 决策全局共享；公开代码的 intra-view loss、middle mask、比例步长、函数签名及 test selection 有风险 |
+
+### 本轮形成的机制区分
+
+- **Anchor 曝光**决定哪些节点产生自己的对比损失行。
+- **Key 曝光**决定哪些节点表示进入其他 anchor 的分母；它是节点对关系层面的参与，不是全局节点开关。
+- **Message-source 曝光**决定哪些节点输入特征参与其他节点表示计算；它不等于该节点自己的输出 embedding 直接接受对比损失。
+- E2Neg 同时改变 anchor 和 key 集合；AdNGCL/NegAmplify 保留全部 anchor，主要改变 key 的身份/数量。
+- AdNGCL 的 HANS 和 NegAmplify 的 CSS 都使用全局训练响应/损失趋势控制采样比例；不能称为逐节点训练进展调度。
+- 三篇均未系统报告节点跨 anchor 的累计 negative-key exposure，并将其与该节点自身 anchor loss、表示变化及冻结分类收益联系起来。该证据缺口是待理解事项，不自动构成创新空白。
+- E2Neg 的中心选择、重构拓扑和增强同时改变；不能将整体收益归因于单独减少 anchor/key 数量。
+- 代码静态检查不等于运行或复现；E2Neg 的增强 alias、NegAmplify 的公式/代码不一致需要在引用实现时保留。
+
