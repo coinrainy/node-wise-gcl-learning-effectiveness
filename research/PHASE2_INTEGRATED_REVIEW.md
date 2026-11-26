@@ -701,4 +701,4 @@ A/B 交叉已有多种先例，不能将“同时使用属性和结构”本身�
 - 因此准确定位是：**存在节点—节点负对作为混合负对象分布的子集，但不保留原样的传统节点级 InfoNCE 目标。**
 - 作者官方代码静态核查还发现，随机负边采样没有过滤已存在的二部图正边；默认损失为 BCE，而论文 Eq. (8) 写为 DV/MI 形式。代码未运行，不将其等同论文公式或复现。
 
-本轮将 GRASS 登记为 C1-201，完整证据与第五阶段候选讨论见 [PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)。本更正只修订机制与任务边界，不代表已选择 GRASS 作为方法方向。
+本轮将 GRASS 登记为 C1-052，完整证据与第五阶段候选讨论见 [PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)。本更正只修订机制与任务边界，不代表已选择 GRASS 作为方法方向。
