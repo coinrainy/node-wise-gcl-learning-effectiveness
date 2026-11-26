@@ -98,7 +98,7 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 2. 本文件 `research/STATE.md`
 3. `research/RESEARCH_TOPIC.md` 与 `research/DECISIONS.md`
 4. `research/PHASE1_SYNTHESIS.md` 和 `research/PHASE3_OVERALL_REVIEW_2026-11-26.md`
-5. `research/LEARNING_MECHANISM_INDEX.md`、`research/PHASE2_INTEGRATED_REVIEW.md)
+5. `research/LEARNING_MECHANISM_INDEX.md`、`research/PHASE2_INTEGRATED_REVIEW.md`
 6. 仅按当前任务查阅对应的 A/B 综合报告、具体论文机制报告和论文索引。
 
 不要把历史报告里的阶段性下一步当成当前任务；当前下一步只以本文件第 8 节为准。
