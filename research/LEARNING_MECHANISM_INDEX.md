@@ -33,6 +33,7 @@
 - **节点参与方式比较：** [E2Neg、AdNGCL v2、NegAmplify 比较报告](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
 - **第四阶段综合与学习思想发现准备：** [节点学习条件、训练信号与参与机制综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)。
 - **第五阶段第一轮开放式思想探索：** [方法思想候选与先例比较](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)。
+- **最新实验—文献深化交叉整合：** [Suitable 后续实验机制、研究认识与候选重审](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)（AD节）。
 - **候选与压力测试历史：** [联合学习思想发现](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)、[候选压力测试](PHASE3_AB_CANDIDATE_STRESS_TEST_2026-11-26.md)、[关系证据—表示协调评估](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)。
 
 ## 使用边界
@@ -629,3 +630,16 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 - **候选二：邻域集合对比。** N2N、LS-GCL、HCHSM 已有邻域/子图目标；潜在推进只能是显式学习集合成员之间的交互，并让集合成为对比对象。若只是替换 pooling 为 attention，不足以构成独立贡献。
 - 关系相对排序（RELGCL）、正样本筛选（GPS/WLGCL/ASFS）、负关系平滑（NeRS）、key 预算（AdNGCL/NegAmplify）、层间对比（LCN）不作为新候选，因为直接先例已覆盖其宽泛机制。
 - 两个候选均为助手探索建议，不是正式方法或用户决策；候选一优先深入，候选二保留低优先级。没有创建 methods 正式方案或运行实验。
+
+
+## AD. 第五阶段：实验—文献深化交叉整合（2026-11-26）
+
+见 [完整报告](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)，实验快照 2241a0276ee83248dc4fa20096b6a0552b8e34fe。相较 Y 节不是重复综述：新增28提交的机制及边界。
+
+- **负样本库近似 vs 关系作用改变：** noise-DPP/HT 是全局共享 H/Z 负库、完整正项、近似原全库分母；不是 AdNGCL/NegAmplify 的 per-anchor 难度组织。冻结负向力误差下降没有稳定分类增量；HT 不保证 log/gradient 无偏。
+- **目标提供者 vs anchor：** provider 加权 ridge 改变生成 H 正目标的节点贡献而非 query loss；PRESS 对 held-out 代理有排序价值，但不保证分类效用。权重冻结不代表目标表示冻结。
+- **群体关系：** 共识交集提高事后同类对比例同时缩小覆盖；固定群体中心替换 H 不支持稳定收益。node bank 是重复中心，等价 group logits 加 log(size) 加常数，而非 raw node negative bank。N2N、AUAR、CSGCL、LS-GCL 等承担不同群体学习职责，不能据此关闭群体研究。
+- **随机结构目标：** 森林 mean/sample 同一有限库、不同非线性目标作用与训练轨迹；两者均未超原 H/Z。与 ASP 的表示形成/目标位置等联系有意义，不同算子的数学差异不自动构成分类贡献。
+- **优化与读出：** PCGrad 只改共享编码器梯度，不改前向目标；未稳定提升。条件矩为冻结推理读出、不是 GCN 学习。Str-GCL/LCN 等提供有实际职责的辅助学习先例。
+- **历史属性对象实验：** observed-attribute joint 中 node-node off-diagonal 参与混合 DV 负项，未保留标准同节点 InfoNCE；不能认作第五阶段候选的直接实验。两个历史候选保持开放，AC 节优先级不再作为当前任务入口，参见 STATE。
+- 研究下一步是开放式核心思想发展，而非再增加代理/变体；现有结论限于所查配置及 test-guided 探索，非普遍科学否定或正式选题。
