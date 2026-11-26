@@ -6,14 +6,14 @@
 
 ## 当前阶段
 
-仓库建设、第一阶段知识整合及第二阶段整体候选比较已完成。第三阶段当前聚焦属性—结构关系协同学习，A、B 两条路线已完成多轮定向文献扩展、机制/任务协议核查、代表论文研究及各自内部综合；随后完成了 GCL 论文持续改进案例研究和 A/B 联合研究思想发现；本轮已对两个候选完成针对性压力测试，并进一步评估“关系证据是否应影响不同表示之间的对齐与协调”。当前判断是：该问题有间接研究依据，但缺少关系一致性直接决定表示协调方式的实验证据，且关系证据、表示对应和目标作用仍容易混淆，因此暂时搁置为主候选，不设计 gate 或对齐机制。原候选二“整组关系作为学习对象”的宽泛表述已放弃，但节点关系组织领域仍开放。候选三继续作为储备。尚未确定方法或方向。
+仓库建设、第一阶段知识整合及第二阶段整体候选比较已完成。第三阶段首个优先研究方向（属性—结构关系协同学习）的知识建设、A/B 路线梳理、代表论文机制研究、内部综合及候选压力测试已基本完成；整体复盘见 [PHASE3_OVERALL_REVIEW_2026-11-26.md](PHASE3_OVERALL_REVIEW_2026-11-26.md)。本阶段未选出足以进入方法设计的核心学习思想，也未确定最终方向。A、B 保留为已有研究知识和观察视角，不作为后续固定边界。近期的“关系证据条件化表示对齐/协调”候选暂时搁置；“整组关系作为学习对象”的宽泛表述已放弃，但节点关系组织领域仍开放。下一轮应回到原始 RESEARCH_TOPIC，重新发现与不同节点学习效果相关的有依据的学习机制，而不是继续围绕最近候选收窄。
 
 - A：属性与结构关系如何共同参与节点表示学习。
 - B：属性与结构关系如何影响节点正负样本及对比关系。
 
 A、B 均具备独立深入阅读的文献基础。A 路线第一篇 MGRD 已完成公开材料支持范围内的机制重建，但原论文全文/补充材料和官方代码仍待核。 A 第二篇 GL-GCL 已核对公开预览中的 KNN/PPR、三类表示和四类对比对象；正式全文/SSRN PDF 访问受限，官方代码未找到，正负样本、精确损失、读出及冻结协议仍待核。补读同作者 LS-GCL v1 的原文机制与消融，保留其公式符号疑点。A 第三篇 H²CL 已完成官方代码静态核查及 TriCL 实现对照（原文全文/补充材料未取得，未运行），保留三级对比与跨视图节点负样本，主要改变关联增强和双向加权聚合；代码确认无标签/类别数预训练及冻结 LR，实验/理论待原文核。A 路线内部阶段性复盘已完成；Str-GCL、ASP-adaptive 等作为本轮论文持续改进案例的分析锚点。B 路线第一篇 DropMix 已完成原论文与官方代码交叉核查，发现论文节点—节点 InfoNCE 描述与代码实际 MVGRL/DGI 式节点—图级 BCE 目标存在差异，且难度排序、混合、early stopping 也有实现差异。B 路线第二篇 AdNGCL v2 已完成正文机制与实验核查（官方代码/S1 未取得），确认 HANS 为全图难度组共享调度而非逐节点预算，标准节点级 InfoNCE 只用 active 负样本子集；第三篇 HGMS 已完成预印本全文与官方源码静态核查（最终会议版全文未取得，未运行），S 自表达关系实际构造第三视图，公开对比负项并未对原有负样本降权；默认 ACM/IMDB FNF 路径退化为普通跨视图 InfoNCE。B 路线内部综合已完成：恢复正样本、软关系、假负、关系反馈和负样本参与组织等更广脉络；补核 NCLA/SIGNA 原文与源码，重新核对 Node Similarity 公式及消融。区分关系依据、角色、实际学习作用与表示收益；Node Similarity、FD4GCL、GRAPE、NegAmplify、AdNGCL 等作为本轮案例研究锚点。本轮已完成 A/B 候选压力测试及关系证据—表示协调问题的进一步评估。当前候选暂时搁置，不作为主线继续设计。下一步建议进行第三阶段整体复盘，重新检查 A/B 各自仍有价值的学习问题和不同解决路径，再决定是否继续联合研究或转向 A/B 内部问题。方向二、方向三原始专题分支仍按此前安排暂停，不代表其宽泛研究问题被关闭。
 
-当前首要入口为 [A/B 文献基础整合与代表论文筛选](PHASE3_A_B_LITERATURE_INTEGRATION_2026-11-26.md)；A 路线记录见 [MGRD 机制研究](PHASE3_A_MGRD_MECHANISM_REVIEW_2026-11-26.md) 、[GL-GCL 机制研究](PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md) 和 [H²CL 机制与代码核查](PHASE3_A_H2CL_MECHANISM_REVIEW_2026-11-26.md)，B 路线记录见 [DropMix 完整机制与代码核查](PHASE3_B_DROPMIX_MECHANISM_REVIEW_2026-11-26.md)、[AdNGCL v2 完整机制研究](PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md)、[HGMS 完整机制与源码核查](PHASE3_B_HGMS_MECHANISM_REVIEW_2026-11-26.md)。内部综合入口：[A 路线综合](PHASE3_A_SYNTHESIS_2026-11-26.md)、[B 路线综合](PHASE3_B_SYNTHESIS_2026-11-26.md)；论文持续改进案例入口：[GCL 论文持续改进方式研究](PHASE3_GCL_RESEARCH_PROGRESSION_STUDY_2026-11-26.md)；本轮联合思想入口：[A/B 联合学习思想发现与比较](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)；压力测试报告：[A/B 候选针对性压力测试](PHASE3_AB_CANDIDATE_STRESS_TEST_2026-11-26.md)；关系证据与表示协调评估：[PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)。同时结合 A/B 扩展报告、[学习机制索引](LEARNING_MECHANISM_INDEX.md)和本文件恢复进度。
+当前首要入口为 [第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)；A/B 知识入口为 [A/B 文献基础整合与代表论文筛选](PHASE3_A_B_LITERATURE_INTEGRATION_2026-11-26.md)；A 路线记录见 [MGRD 机制研究](PHASE3_A_MGRD_MECHANISM_REVIEW_2026-11-26.md) 、[GL-GCL 机制研究](PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md) 和 [H²CL 机制与代码核查](PHASE3_A_H2CL_MECHANISM_REVIEW_2026-11-26.md)，B 路线记录见 [DropMix 完整机制与代码核查](PHASE3_B_DROPMIX_MECHANISM_REVIEW_2026-11-26.md)、[AdNGCL v2 完整机制研究](PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md)、[HGMS 完整机制与源码核查](PHASE3_B_HGMS_MECHANISM_REVIEW_2026-11-26.md)。内部综合入口：[A 路线综合](PHASE3_A_SYNTHESIS_2026-11-26.md)、[B 路线综合](PHASE3_B_SYNTHESIS_2026-11-26.md)；论文持续改进案例入口：[GCL 论文持续改进方式研究](PHASE3_GCL_RESEARCH_PROGRESSION_STUDY_2026-11-26.md)；本轮联合思想入口：[A/B 联合学习思想发现与比较](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)；压力测试报告：[A/B 候选针对性压力测试](PHASE3_AB_CANDIDATE_STRESS_TEST_2026-11-26.md)；关系证据与表示协调评估：[PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)。同时结合 A/B 扩展报告、[学习机制索引](LEARNING_MECHANISM_INDEX.md)和本文件恢复进度。
 
 A 路线综合入口：[A 路线阶段性复盘与学习机制综合研究](PHASE3_A_SYNTHESIS_2026-11-26.md)。
 
@@ -45,6 +45,7 @@ A 路线综合入口：[A 路线阶段性复盘与学习机制综合研究](PHAS
 - [x] 完成 GCL 论文在已有研究基础上的持续改进方式案例研究（2026-11-26）；比较 HeCo/HeCo++、ASP、GRACE/Str-GCL、Node Similarity/FD4GCL/GRAPE、NegAmplify/AdNGCL 等不同推进方式
 - [x] 完成 A/B 联合研究思想发现与比较（2026-11-26）；形成两个待压力测试的候选和一个储备线索，未设计方法、未确定方向
 - [x] 完成 A/B 联合候选针对性压力测试（2026-11-26）；候选一重新理解为关系证据条件化表示对齐/协调问题，候选二放弃宽泛表述，未设计方法或关闭宽泛方向
+- [x] 完成第三阶段整体研究复盘（2026-11-26）；确认 A/B 知识建设与路线探索基本完成，但核心方法思想尚未选出；下一轮回到原始节点间学习效果主题重新发现研究问题
 - [ ] 后续综合比较并形成方法（当前不开展）
 
 ## 当前有效判断
@@ -77,18 +78,19 @@ A 路线综合入口：[A 路线阶段性复盘与学习机制综合研究](PHAS
 
 ## 下一步
 
-本轮关系证据与表示协调评估见 [PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)。
+本轮整体复盘见 [PHASE3_OVERALL_REVIEW_2026-11-26.md](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
 
-**当前判断：暂时搁置“关系证据条件化跨来源表示对齐/协调”作为主候选。** 已有研究分别证明视图关系、属性—结构关系和表示协调方式会影响 GCL，但尚无足够直接证据证明属性—结构关系一致性能够决定何种表示协调方式更有利。不要继续围绕该假设设计 gate、分支或损失，也不把它写成永久拒绝决策。
+**第三阶段状态：** 属性—结构协同学习的知识基础、A/B 路线理解和候选探索基本完成；没有选出足以进入方法设计的核心思想。A、B 是已积累的知识视角，不是后续固定研究边界。D004 所规定的首个优先研究方向已完成阶段性探索，不代表属性—结构协同方向被关闭。
 
-建议下一轮进行一次第三阶段整体复盘：
+**下一轮建议：回到原始研究主题，重新发现与节点间学习效果差异相关的学习机制。** 不再围绕“关系一致性决定表示对齐”继续收窄，也不强制进行 A/B 交叉设计。
 
-- 重新恢复 A、B 内部综合及各自代表论文机制，比较两条路线中哪些学习问题已有扎实研究基础、哪些仍有不同合理解决方式。
-- 检查近期讨论是否过度集中在关系一致性和表示对齐，重新开放 A、B 内部其他有依据的学习思想。
-- 将已有论文的直接证据、邻近参考和待验证假设分开；不因某个候选暂时搁置而关闭宽泛研究方向。
-- 复盘后再决定继续 A/B 联合研究、深入 A 或 B 内部问题，或重新寻找其他学习思想。
+优先比较以下有论文依据的研究路径：
+- **不同表示来源、层次和辅助信号如何改变不同节点的表示学习：** ASP 2025、FB-GCL、Str-GCL、LCN、ASPECT v2、MGRD。重点区分辅助目标、节点条件、表示形成和最终读出的实际作用。
+- **节点在正向吸引、负向竞争和不确定关系中的作用如何影响学习效果：** NCLA、HomoGCL、Node Similarity、FD4GCL、GRAPE、CGDS、SIGNA、IFL-GCL、AdNGCL v2。重点不是再发明集合级术语或换相似度，而是分析节点作为 anchor、关系对象和候选参与者时的训练作用。
+- **不同结构范围和群体关系如何改变单个节点的学习角色：** N2N、TriCL、LS-GCL、GL-GCL、H²CL、RELGCL 等。注意区分一般图直接证据与超图/异构图邻近参考。
+- 表示判别能力和有效维度作为次级观察保留，不重启已结束的方向性几何正则化路线。
 
-本阶段不进行大规模文献搜索，不设计完整方法，不运行实验，不确定最终方向。最终研究选择由用户决定。
+下一轮先进行问题级比较，不设计完整方法、不运行实验、不进行大规模文献搜索。需要回到原始目标检查：不同节点的哪些条件或角色发生变化、训练信号如何变化、共享参数如何影响最终表示，以及作者证据是否支持冻结分类收益。路径一和路径二可以分别推进，不要求组合；最终研究方向由用户决定。
 
 
 
