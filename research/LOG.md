@@ -1378,3 +1378,11 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 - 新增 [研究报告](PHASE5_RELATION_ORGANIZED_TRAINING_GROUPS_2026-11-26.md)：本轮实际核查 BatchSampler KDD2023 原文及 PDF 6/7页截图（0-index），B3 NeurIPS2025 原文及3/7页截图（0-index）与 Table2/4；HOBIT ICML2026 摘要、MAGI HTML §4.2/6.2、E2Neg/B2-Sampling/GRAIL 等正式摘要及相关预览。B3 的困难负关系图组批是直接跨域先例，源任务有配对正 target/教师及部分 golden label；BatchSampler 图实验为图级，不能作为当前节点分类直接证据。GRAIL 全文损失仍未得；不作穷尽新颖性结论。
 - 候选：以成熟多正+mask 为基础，由可信正关系形成小块，依据同模型 warmup 表示中的候选困难负关系组织训练 batch；原图全量编码、所有节点 anchor、完整正集（含 batch 外正 key）、真实节点负候选及普通多正目标，最终冻结 H。不增加群体正目标或新编码器。分组本身不会改变固定行候选下的全图平均损失，真正研究共同候选组织，必须对照独立困难选负与直接 B3-style 适配；正块约束不自动构成贡献。
 - 建议用户认可后有限比较（全图 strong、随机组、独立困难选负、仅困难边组批、正负联合组织），若无实质收益不无限变体；不认可可重新开放整体研究。新方案不得用已开放 Cora test 作独立盲测。无新训练、正式 methods 方案或用户选题。更新 STATE/LOG/报告，未修改 AGENTS、RESEARCH_TOPIC、DECISIONS、200条正式论文索引、main、实验分支及其他分支。
+
+
+## 2026-11-26 — 第五阶段：共同节点学习机制深化与重新评估
+
+- 恢复最新研究规则、主题、状态、正式决策、训练群体构思、弱袋实验独立复核、早期联合匹配及历史实验认识。区分共同选负、共享判别参照、关系级共同目标及优化次序；固定每行候选/权重/一次共同更新时，重新分组不改变全图平均目标。
+- 新增 [共同关系训练与方法重新评估](PHASE5_JOINT_NODE_RELATION_TRAINING_REASSESSMENT_2026-11-26.md)。本轮实际核 B3、BatchSampler 原文、PDF截图及实验表，MAGI/E2Neg 正文及 E2Neg Table4；补查 Lifted Structured Feature Embedding (CVPR2016) Eq3–7、Fig3/5/6（公式及实验截图成功，另一页截图超时），HomoGCL、ProGCL 等正式摘要；HOBIT PDF内容类型不支持，仍为摘要证据；GRAIL 全文/源码未取得。跨域来源不新增 canonical 记录。
+- 发展可信正关系双端判别备选：身份正对保留，额外可信正对使用两端各自真实候选负关系的共同竞争，单一共享 GNN/表示空间；同候选独立双端损失改为 logmeanexp。代数分解表明新增作用是困难端强调，而非新的语义监督，可能放大错误关系。源 Lifted 为有监督度量学习，不能外推为冻结节点分类证据。
+- 独立建议暂不启动新训练或将上述方案定为论文方法；重新开放第五阶段整体方法探索，优先成熟 GCL 完整框架及真实作者消融中的实质推进，不必保留群体机制。双端备选若用户明确选择可做有限验证，已开放 Cora test 不作为新方法独立盲测。更新 STATE、报告及 LOG；未修改 AGENTS、RESEARCH_TOPIC、DECISIONS、正式论文索引、main、实验分支或其他分支，未建正式 methods 方案。
