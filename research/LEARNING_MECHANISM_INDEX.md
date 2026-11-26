@@ -32,6 +32,7 @@
 - **节点训练信号与学习条件比较：** [POT、HCHSM、GRADE 比较报告](PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md)。
 - **节点参与方式比较：** [E2Neg、AdNGCL v2、NegAmplify 比较报告](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
 - **第四阶段综合与学习思想发现准备：** [节点学习条件、训练信号与参与机制综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)。
+- **第五阶段第一轮开放式思想探索：** [方法思想候选与先例比较](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)。
 - **候选与压力测试历史：** [联合学习思想发现](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)、[候选压力测试](PHASE3_AB_CANDIDATE_STRESS_TEST_2026-11-26.md)、[关系证据—表示协调评估](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)。
 
 ## 使用边界
@@ -280,7 +281,7 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 | Str-GCL（WWW 2025） | NTSC邻居度数和 + LGTC局部/全局属性相似度差，形成节点权重；独立规则表示；规则自对比；节点/规则表示均值和协方差分布对齐 | 基础InfoNCE和规则自对比均保留节点级负样本；无标签/类别数预训练；冻结embedding后10%逻辑回归。公开代码PCA输入与论文不一致 | 直接任务匹配；新兴辅助表示路线，值得继续比较 |
 | GCLPS（Applied Soft Computing 2026） | 原图一阶邻居正样本集合 ∩ 增强视图k-hop子图特征kernel相似集合；其余节点对为负样本 | 传统节点级负样本保留；无代码，冻结评价协议未核 | 关系选择直接先例；与WLGCL等交集筛选邻近 |
 | D&C（TKDE 2025） | 跨视图节点相似矩阵同时回归属性相似矩阵和GraRep/PPR结构相似矩阵 | 不含显式节点级负样本池；edge/feature dropout；冻结逻辑回归10%标签 | 连续关系监督参考；不直接适配硬约束 |
-| GRASS（IJCAI 2025） | 节点—属性二部关系；属性PPMI图；节点—属性存在/缺失关系自对比 | 负样本在节点—属性边层面，不是传统节点—节点负样本；下游10%标签线性评价 | 改变学习单位的邻近参考；不直接适配 |
+| GRASS（IJCAI 2025，C1-201） | 节点—属性二部关系；属性PPMI图；节点—属性包含关系为正对 | 论文负项从合并对象集合 V∪U 的边缘分布采样，包含原始节点—节点非边作为负对，但不等同标准 node-only InfoNCE 分母；预训练无标签/类别数，冻结线性评价 | 跨类型对比对象的直接先例；可启发保留节点级 InfoNCE 的扩展，需核查论文/代码差异 |
 | UGT（TKDE 2024） | augmentation-free Graph Transformer；nearest-neighbor正样本；互信息正相似度、余弦负相似度；熵最大化；多尺度对比 | 摘要确认无监督并保留负样本；代码、类别数依赖和冻结评价协议待核 | 无增强正负对比候选 |
 | URGC（Information Sciences 2026） | augmentation-free；无正样本对齐；uniformity-preserving negative-only self-contrast | 仅负样本；12数据集，5节点级；节点级实验使用未训练GNN encoder；训练参数和冻结评价待核 | 目标层面候选，证据未完整 |
 | ECL-GSR（AAAI 2025） | 能量模型对比、双属性图、边修正 | 算法包含真实标签Y和分类交叉熵，非无监督预训练 | 结构修正邻近参考，任务不匹配 |
@@ -301,7 +302,7 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 - **关系筛选**（Node Similarity/GCLPS/WLGCL/ASFS）：改变节点与哪些对象形成正负关系。
 - **辅助规则表示**（Str-GCL）：不必改变基础正负样本集合，而是增加一个由节点属性/拓扑规则构造的辅助表示，并通过额外目标影响主表示。
 - **连续关系蒸馏**（D&C）：不构造显式正负样本，而是回归节点关系矩阵；任务上不保留节点负样本。
-- **学习单位改变**（GRASS）：将节点—属性关系作为对比对象；不保留节点—节点负样本。
+- **学习单位改变**（GRASS）：将节点—属性包含关系作为正对；论文负项在合并节点/属性对象集合上采样，其中包含原始节点—节点负对，但没有单独保留标准 node-only InfoNCE 目标。
 - **无增强目标**（UGT/URGC）：改变正负样本来源或正样本对齐的必要性，属于另一条GCL核心目标研究线。
 
 这些机制不应被归入同一个“属性—结构融合模块”。
@@ -617,3 +618,14 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 - 不同任务/表示职责（Str-GCL、LCN、ASPECT）、关系反馈（HomoGCL、IFL、CaliGCL）、群体与参与组织都具有价值，非统一节点难度或曝光量的变体。
 - NegAmplify 纠错：公开代码 compute 包含 self，通过类名调用的 0 显式传入 self，六实参与六形参匹配。排序含正项、P+neg_mask=M，若对角未被 M 选中则分母遗漏正项。源码静态判断，不等于复现。C1-106 与比较报告已同步。
 - 阶段性判断：已有积累足以支撑核心学习思想发现。优先考虑关系/目标组织及训练期表示学习，不限制其他有依据的路径，不要求显式节点效果量化，也不把已有先例或缺少节点级诊断当作关闭方向/新增方向的依据。
+
+
+## AC. 第五阶段第一轮开放式方法思想探索（2026-11-26）
+
+完整候选说明和证据边界见 [第五阶段第一轮报告](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)。
+
+- **候选一：节点—属性组合对比。** GRASS 已提供 node-attribute inclusion contrast 直接先例；ASP 是属性视图与结构视图之间的 node-node contrast，二者目标不同。当前可探索的实质推进是保留标准节点级 InfoNCE，同时让节点与自身属性对象形成跨类型关系目标；不能只是简单相加 GRACE 与 GRASS 损失。
+- **GRASS 证据更正：** 论文负项从二部图合并对象集合 V∪U 采样，包含原始节点—节点非边作为负对；旧表述“没有节点—节点负样本”过于绝对。它仍不是标准 node-only InfoNCE 目标。官方代码静态检查发现随机负边未过滤已有二部正边，且默认 BCE 与论文 Eq.8 DV/MI 形式不完全一致；未运行。
+- **候选二：邻域集合对比。** N2N、LS-GCL、HCHSM 已有邻域/子图目标；潜在推进只能是显式学习集合成员之间的交互，并让集合成为对比对象。若只是替换 pooling 为 attention，不足以构成独立贡献。
+- 关系相对排序（RELGCL）、正样本筛选（GPS/WLGCL/ASFS）、负关系平滑（NeRS）、key 预算（AdNGCL/NegAmplify）、层间对比（LCN）不作为新候选，因为直接先例已覆盖其宽泛机制。
+- 两个候选均为助手探索建议，不是正式方法或用户决策；候选一优先深入，候选二保留低优先级。没有创建 methods 正式方案或运行实验。
