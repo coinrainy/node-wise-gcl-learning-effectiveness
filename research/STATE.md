@@ -21,7 +21,7 @@
 
 ## 2. 当前阶段
 
-**第一至第四阶段的知识建设与综合已完成；第五阶段已完成第一轮开放式思想探索、最新 Suitable 实验—文献深化交叉整合及本轮具体学习思想发展。此前联合匹配、多来源共同对比及阶段式互补候选暂不发展；此前独立关系发现候选暂不作为默认主线；本轮继续深化已获用户兴趣的群体组织思想，比较多种完整学习方式，提出节点级强关系与群体级弱关系联合对比候选，并已由 Codex 完成首轮 Cora 实验。结构群体弱袋未获得独立分类增量，具体 v1 实现按预定条件暂停；随后比较关系组织训练群体与共同学习目标，提出可信正关系双端判别备选；经机制压力测试，建议重新开放整体方法探索，不以群体为必须机制。新候选尚未选定或进行实验。**
+**第一至第四阶段的知识建设与综合已完成；第五阶段已完成第一轮开放式思想探索、最新 Suitable 实验—文献深化交叉整合及本轮具体学习思想发展。此前联合匹配、多来源共同对比及阶段式互补候选暂不发展；此前独立关系发现候选暂不作为默认主线；本轮继续深化已获用户兴趣的群体组织思想，比较多种完整学习方式，提出节点级强关系与群体级弱关系联合对比候选，并已由 Codex 完成首轮 Cora 实验。结构群体弱袋未获得独立分类增量，具体 v1 实现按预定条件暂停；随后比较关系组织训练群体与共同学习目标；用户明确对双端判别不感兴趣，并要求恢复跨阶段知识、重新开放方法构思。最新轮次比较关系、表示形成、训练组织及群体学习，未选出足以推荐实施的完整新方法；不以群体或任何候选为默认主线。**
 
 - 第一阶段：广泛建立候选一相关 GCL 文献基础，并形成完整学习过程的整体认识。已完成，见 [PHASE1_SYNTHESIS.md](PHASE1_SYNTHESIS.md)。
 - 第二阶段：从已有 GCL 研究中发现和比较不同学习路径，整合方向二、方向三专题积累。已完成，见 [PHASE2_INTEGRATED_REVIEW.md](PHASE2_INTEGRATED_REVIEW.md) 和 [PHASE2_DIRECTION_DISCOVERY_2026-11-25.md](PHASE2_DIRECTION_DISCOVERY_2026-11-25.md)。
@@ -54,6 +54,8 @@
 - 第五阶段实验后再探索：见 [由正负对比关系组织训练群体](PHASE5_RELATION_ORGANIZED_TRAINING_GROUPS_2026-11-26.md)。恢复近期候选及固定 Codex 实验证据，暂停弱袋变体；比较分群负竞争、条件判别、子图/原型学习与共同训练组织。实际核查 BatchSampler（KDD 2023）与 B3（NeurIPS 2025）原文机制、PDF截图及实验表，HOBIT（ICML 2026）摘要，并结合 MAGI/E2Neg 等已有 GCL。提出由可信正关系形成小块，再依据候选困难负关系组织共享训练范围的原型，保持全图编码、全部 anchor、完整正集与真实负节点，普通多正目标，不增加群体正损失。B3 已有困难负图组批先例；须超过直接 B3-style 适配及 per-anchor 选负、全图 strong 才有独立价值。未启动实验，未确定论文方法。
 
 - 第五阶段共同节点学习机制深化：见 [共同关系训练与方法重新评估](PHASE5_JOINT_NODE_RELATION_TRAINING_REASSESSMENT_2026-11-26.md)。本轮实际核 B3、BatchSampler 原文及截图/实验表、MAGI/E2Neg 方法与 E2Neg Table4、Lifted Structured Feature Embedding CVPR2016 原文 Eq3–7/Fig3/5/6；HOBIT 全文获取失败，仅摘要。区分共同选负、共享参照及关系级联合目标；固定候选和一步更新下分组等价普通平均。发展可信正关系双端判别备选，保留身份/真实负库，将额外正对两端竞争共同优化；其新增作用可解释为两端损失的 logmeanexp 强调困难端，不自动产生分类收益。建议暂不直接投入新训练，重新开放整体方法探索；群体与该备选均不正式关闭。
+
+- 第五阶段跨阶段开放构思：见 [完整研究积累与开放方法探索](PHASE5_WHOLE_ACCUMULATION_METHOD_EXPLORATION_2026-11-26.md)。恢复第一至第五阶段综合、机制索引及历史实验，重新纳入节点表示形成/学习任务的研究基础。定向核 FDAGCL、FSGCL 早期预印本、IRGCL 部分正文、NML-GCL；恢复 Suitable 关系条件化因素实验（固定提交 593a58d05ba9d833185c8fcca8a8a34b7ea21ace），FactorK 81.4207 低于 RandomK83.6531，单种子历史内部开发；换关系节点仅改变0.2249%候选组，最终与容易负选择重合98.3717%。比较成熟关系学习、表示职责、动态任务与群体/跨对象；不把门控、层间附加 loss 或结构分支本身作为新方法，不重新引入 D001 预对齐。未找到足以推荐实施的新方法，建议从已有完整方法的实质训练职责和作者证据出发继续开放，未启动实验。
 
 A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正负关系如何组织）是已经积累的知识视角，不是后续研究的固定边界，也不是必须拼接的两个模块。属性—结构协同方向仍开放，但不再作为默认唯一主线。
 
@@ -103,7 +105,7 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 7. 文献索引与历史资料状态
 
-- 当前正式论文索引：**200 条 canonical records**。阅读状态：`method_verified` 41、`code_checked` 30、`abstract_read` 104、`unread` 25。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；C1-052（GRASS）已完成 IJCAI 2025 原文与作者代码静态核查，未运行，详见第五阶段探索报告。C1-080（S3-CL）本轮完成正式原文可读方法/公式/消融核查，PDF 截图受限，未查代码；C1-062（GRAIL）补作者及正式摘要，正文/代码未得，保持 abstract_read。新增 C1-201（MAGI），原文方法与聚类评价已核，未审计代码；不是冻结线性分类直接证据。
+- 当前正式论文索引：**200 条 canonical records**。阅读状态：`method_verified` 41、`code_checked` 30、`abstract_read` 105、`unread` 24。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；C1-052（GRASS）已完成 IJCAI 2025 原文与作者代码静态核查，未运行，详见第五阶段探索报告。C1-080（S3-CL）本轮完成正式原文可读方法/公式/消融核查，PDF 截图受限，未查代码；C1-062（GRAIL）补作者及正式摘要，正文/代码未得，保持 abstract_read。新增 C1-201（MAGI），原文方法与聚类评价已核，未审计代码；不是冻结线性分类直接证据。
 - C1-163 与 C1-136 是同一篇 MTGCL 论文，已合并为 canonical ID C1-136；历史报告中的 C1-163 保留为 alias，映射见 [literature/ID_ALIASES.md](../literature/ID_ALIASES.md)。
 - A/B 原始扩展共 47 个临时编号：DropMix、AdNGCL、H²CL、HGMS 转为 C1-197 至 C1-200；MGRD 映射已有 C1-121；其余 42 个临时编号尚未映射。该数量不等于去重后的独立论文数，也不代表应全部转入正式索引。
 - A/B 文献拓展、单篇机制核查、内部综合、论文持续改进案例、联合思想发现、候选压力测试及第三阶段复盘均保留在 research/ 中。先查 [学习机制索引](LEARNING_MECHANISM_INDEX.md) 和相应综合报告，再按需打开原始证据报告；不要重复完整阅读。
@@ -111,18 +113,18 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 8. 当前阶段状态与下一步
 
-**弱关系集合 v1 首轮实验已完成且暂停；共同训练机制深化已完成，本轮建议重新开放第五阶段整体方法探索，不再默认群体为必需。** [最新研究报告](PHASE5_JOINT_NODE_RELATION_TRAINING_REASSESSMENT_2026-11-26.md)、[此前训练群体构思](PHASE5_RELATION_ORGANIZED_TRAINING_GROUPS_2026-11-26.md)、[弱袋实验独立复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)。原实验固定快照 codex/group-weak-relations-cora @ 7edd8c59ef4b4a4aa8a1349ac2b35970eab33d0d，106次训练、5独立确认编码器，weak_struct83.2113 vs strong83.2694，未获结构分袋增量，按预定门槛暂停具体 v1，不救弱袋，不扩大为整个方向失效。
+**当前：第五阶段重新开放方法探索；用户对双端判别不感兴趣，本轮未选定足以实施的新方法。** [最新跨阶段开放方法探索](PHASE5_WHOLE_ACCUMULATION_METHOD_EXPLORATION_2026-11-26.md)。原群体弱关系 v1 已完成 106 次训练、5 独立确认编码器，weak_struct83.2113 vs strong83.2694，未获分袋独立增量；按预定条件停止该实现而不关闭宽泛群体方向。共同训练与双端联合任务的历史认识见 [上一轮评估](PHASE5_JOINT_NODE_RELATION_TRAINING_REASSESSMENT_2026-11-26.md)，不再把其备选作为默认下一步。
 
-本轮实际核 B3、BatchSampler 原文机制、截图及实验表，MAGI/E2Neg 方法、E2Neg 消融，及 Lifted Structured Feature Embedding CVPR2016 原文 Eq3–7/Fig3/5/6。HOBIT PDF 内容类型不支持，仅摘要；Lifted 一个截图超时，公式/实验截图成功；GRAIL 仍无完整公式/代码。固定图、每行候选及一次共同更新时，分组后平均等价原始全图损失；普通 GCL 已有 key/共享编码器耦合。上一轮 B3-style 训练群体保留可选技术，不优先确定方法（实际作用是共同选负）。本轮备选：可信正关系作为一次双端判别任务，保留身份和成熟正负关系，原图全量 GNN、真实节点负池、两端各自候选，额外正对的独立损失平均改成联合 logmeanexp，冻结 H 分类。该目标在代数上等于独立平均+logcosh 的损失差项，强调较难端，可能同时放大假负与错误正关系；源 Lifted 为有监督图像度量，不是本任务直接效果证据。不是早期身份交换匹配，不重新增加梯度历史或群体原型。具体备选有成熟机制依据且可低成本验证，但没有充分分类优势理由优先于更宽泛探索；不默认启动实验。
+本轮恢复一至五阶段综合、机制索引、200条正式题录和相关原始证据；重点追溯旧 Suitable 关系条件因素实验（593a58d05ba9d833185c8fcca8a8a34b7ea21ace）、H/Z 正负作用位置和最新群体弱关系实验。因素学习单编码器种子下 FactorK81.4207 vs RandomK83.6531，换关系仅改变0.2249%组选择，最终与容易负选择重合98.3717%，说明形式上的条件化不保证实际作用；历史结果不作为盲测。补读 FDAGCL（节点标量而非逐特征权重）、FSGCL 早期预印本（无传统负样本，正式版机制未核）、IRGCL 部分投稿方法（协议/录用待核）、NML-GCL 原文，更新已有索引证据边界。比较成熟关系使用方式、对比表示形成/任务职责、学习过程任务选择、群体/跨对象学习。优先重新利用 LCN/Str-GCL/ASP 等第三阶段实际表示学习知识，并与 Node Similarity/NCLA 等完整关系方法并列考虑，不以表示学习为唯一方向。简单串行属性学习与普通 GNN 对比的假设尚缺实质贡献，且传播前对齐会涉及 D001；暂不推进，不增加独立教师/门控/分支或换名重试。
 
-**建议下一轮短阶段复盘后直接重新开放方法发展，重点利用已积累 GCL 完整框架与实际作者消融，比较少量有清晰研究依据的学习思想；不再限定群体/组批，也不默认新编码器或新损失。** 若用户仍认可双端判别，可单独做一次有限验证：成熟 strong、同关系独立双端及联合双端，并区分普通难度加权；不重复等价梯度实现。Cora 已开放 test 不是新方法的独立盲测，须另定最终评价边界。用户最终选择研究方向，未创建正式 methods、未运行新实验、未完成穷尽新颖性核查。D001–D005、长期约束保持。
+**下一步建议：继续开放式发展，但以具体成熟 GCL 完整方法的真实机制和作者消融为起点，不再进行大规模综述或每轮强行构造候选。** 比较实际学习职责、表示形成和关系作用；用已有实验排除重复实现而不关闭宽泛方向。发现有充分分类价值依据、实质改进自然的思想时，再形成可讨论完整方法。无需先固定 LCN/GRACE、属性、群体或特定技术路线。用户决定最终方向；暂不交 Codex，不启动新实验。D001–D005 和任务约束保持；已有 Cora test 开放，不作新方法独立盲测。
 
 ## 9. 新对话恢复顺序
 
 1. `AGENTS.md`
 2. 本文件 `research/STATE.md`
 3. `research/RESEARCH_TOPIC.md` 与 `research/DECISIONS.md`
-4. [最新共同节点关系学习重新评估](PHASE5_JOINT_NODE_RELATION_TRAINING_REASSESSMENT_2026-11-26.md)、[此前对比关系组织训练群体](PHASE5_RELATION_ORGANIZED_TRAINING_GROUPS_2026-11-26.md)、[此前群体弱关系实验独立复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)、[此前节点与群体粒度关系对比](PHASE5_GROUP_LEVEL_WEAK_RELATION_LEARNING_2026-11-26.md)、[此前群体内关系判别](PHASE5_GROUP_RELATION_REFINEMENT_2026-11-26.md)、[此前群体组织 GCL 整体框架](PHASE5_GROUP_CONDITIONED_GCL_FRAMEWORK_2026-11-26.md)、[此前发散学习思想比较](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)、[此前独立关系发现指导 GCL](PHASE5_INDEPENDENT_RELATION_DISCOVERY_GCL_2026-11-26.md)、[此前阶段式互补图对比研究](PHASE5_STAGEWISE_COMPLEMENTARY_GCL_2026-11-26.md)、[此前核心学习思想发展](PHASE5_CORE_LEARNING_METHOD_DEVELOPMENT_2026-11-26.md)、[最新实验—文献深化交叉整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段第一轮方法思想探索](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)；按需恢复 [第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)、问题图谱/审核、前两轮比较、实验—文献交叉整合及 [第一阶段整体认识](PHASE1_SYNTHESIS.md)、[第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
+4. [最新完整研究积累与开放方法探索](PHASE5_WHOLE_ACCUMULATION_METHOD_EXPLORATION_2026-11-26.md)、[此前共同节点关系学习重新评估](PHASE5_JOINT_NODE_RELATION_TRAINING_REASSESSMENT_2026-11-26.md)、[此前对比关系组织训练群体](PHASE5_RELATION_ORGANIZED_TRAINING_GROUPS_2026-11-26.md)、[此前群体弱关系实验独立复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)、[此前节点与群体粒度关系对比](PHASE5_GROUP_LEVEL_WEAK_RELATION_LEARNING_2026-11-26.md)、[此前群体内关系判别](PHASE5_GROUP_RELATION_REFINEMENT_2026-11-26.md)、[此前群体组织 GCL 整体框架](PHASE5_GROUP_CONDITIONED_GCL_FRAMEWORK_2026-11-26.md)、[此前发散学习思想比较](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)、[此前独立关系发现指导 GCL](PHASE5_INDEPENDENT_RELATION_DISCOVERY_GCL_2026-11-26.md)、[此前阶段式互补图对比研究](PHASE5_STAGEWISE_COMPLEMENTARY_GCL_2026-11-26.md)、[此前核心学习思想发展](PHASE5_CORE_LEARNING_METHOD_DEVELOPMENT_2026-11-26.md)、[最新实验—文献深化交叉整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段第一轮方法思想探索](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)；按需恢复 [第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)、问题图谱/审核、前两轮比较、实验—文献交叉整合及 [第一阶段整体认识](PHASE1_SYNTHESIS.md)、[第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
 5. `research/LEARNING_MECHANISM_INDEX.md`、`research/PHASE2_INTEGRATED_REVIEW.md`
 6. 仅按当前任务查阅对应的 A/B 综合报告、具体论文机制报告和论文索引。
 
