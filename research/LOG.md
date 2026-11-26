@@ -1247,3 +1247,55 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 - **明确更正上一轮 NegAmplify 代码判断**（替代历史 §第三轮 的调用错误描述）：固定 commit 6647e2adc7a6a62bcc858c11d418ce9ae3b970ff 的 NegAmplify.py L100、116–117，compute(self,anchor,sample,pos_mask,neg_mask,tau) 通过类名调用，0 作为 self，函数体不使用 self，六参数匹配，撤回 TypeError 判断。实际分母风险：L89–93 P=I、neg_mask=M-P；L102 乘 P+neg_mask=M。排序包含对角，未保证正项进入 M，因而可能遗漏正项分母。静态分析、未运行，不反推论文实验必然使用此实现。保留其他已有实现/评估边界。同步比较报告、C1-106、机制索引、STATE。
 - 结论：节点参与次数、节点损失及分类收益不同；已有文献和机制认识足以进入思想发现。评价证据与方法主张相称，不要求所有方法先验证每个节点的因果收益。停止例行扩展与复盘，开放少量有依据的核心学习思想候选，关系/学习目标组织、辅助表示/层次学习值得优先考虑，其他研究入口保持开放。
 - 更新 STATE 当前权威状态与恢复入口；去除其重复第四阶段历史过程小节，详细历史由 LOG、专题报告和 Git 历史保留。未新增论文、未设计完整方法、未运行实验，未修改正式主题、协作规则、用户决策及其他分支。
+
+
+## 2026-11-26 — 第五阶段第一轮：开放式无监督节点级 GCL 方法思想探索
+
+### 本轮目标与研究范围
+
+- 正式从知识建设转向核心学习思想发现；不再进行方向分类、宽泛文献综述或大规模候选池扩展。
+- 恢复 AGENTS、RESEARCH_TOPIC、STATE、DECISIONS、第四阶段综合及学习机制索引；结合第一至第四阶段的表示、关系、群体、辅助目标、节点训练信号和参与机制研究，寻找能改变完整 GCL 学习行为的具体思想。
+- 不设计完整方法、不运行实验、不创建 methods 正式方案，不修改用户正式决策。
+
+### 提出的候选思想
+
+1. **节点—属性组合对比（优先深入）。**
+   - 核心：标准节点级 InfoNCE 继续承担节点身份判别和传统负样本竞争；节点表示同时与其包含的属性对象形成正关系，与未包含属性对象形成属性侧负竞争。
+   - 关键先例：GRASS（IJCAI 2025，C1-201）直接使用 node-attribute inclusion contrast；ASP 则将属性图和结构图作为节点视图做 node-node contrast，两者学习对象不同。
+   - 潜在推进：不是简单叠加 GRACE 与 GRASS，而是研究节点对象和属性对象如何在共享节点表示中形成联合对比目标。若只是损失相加、属性侧监督重复原始输入，或不能自然处理稠密连续属性，则贡献不足。
+2. **邻域集合对比（低优先级探索）。**
+   - 核心：将节点邻域作为内部成员可交互的集合对象，学习中心节点与集合表示之间的对比关系；保留标准 node-node InfoNCE。
+   - 跨领域来源：Set Transformer（ICML 2019）对无序集合进行 permutation-invariant 编码并建模成员交互。
+   - 直接 GCL 先例：N2N 的 node-to-neighborhood alignment、LS-GCL 的局部子图编码与多层对比、HCHSM 的 node-to-subgraph MI、TriCL 的群体/成员关系。必须证明成员交互提供了超出已有聚合和子图编码的实质学习作用；若只是换 pooling 为 attention，不足以形成贡献。
+3. 未提出第三个候选，避免凑数。
+
+### 定向核查与重要证据更正：GRASS
+
+- 原文：[IJCAI 2025](https://ijcai.org/proceedings/2025/393)，作者代码：[YukunCai/GRASS](https://github.com/YukunCai/GRASS)。静态检查 Model.py、train.py、utils.py、loss.py、mask.py、eval.py，未运行。
+- **更正仓库旧表述：** GRASS 论文 Eq.8 的负项从合并二部图对象集合 V∪U 的边缘分布采样，覆盖所有对象对中的非连接对。原始节点之间在二部图中无边，因此原始 node-node non-edge pairs 也包含在负对象分布中。不能说 GRASS 完全没有 node-node negative pairs。
+- 但 GRASS 的正对是 node-attribute inclusion pairs，负项来自 node/attribute 混合对象集合；它并不是标准 GRACE 式 node-only InfoNCE denominator，也没有保留独立同节点跨视图正对。因此准确判断是“包含节点—节点负对作为混合负对象分布的子集，但不保留原样的传统 node-only InfoNCE 目标”。
+- 代码静态检查：get_edge_index 构造二部图；PPMI 构造属性共现；random_negative_sampler 在 n+f 总对象中随机采样但不检查随机边是否已经存在于二部图，可能把真实正边采为负边；默认损失为 BCE，论文 Eq.8 写为 DV/MI 形式。未运行，不能把代码等同论文公式或复现。
+- GRASS 的下游设置为 10% train / 10% validation / 80% test 的 Logistic classifier；标签用于下游评价，不用于预训练目标。论文在六个同配数据集上报告整体结果，并非所有数据集都优于 GRACE（例如 PubMed GRASS 85.18、GRACE 86.30）。
+- 将 GRASS 新增为 C1-201，阅读与核实状态标记为 code_checked（静态检查、未运行），notes_path 指向本轮报告。
+- 修订 LEARNING_MECHANISM_INDEX 中 GRASS 的负样本表述，并在 PHASE2_INTEGRATED_REVIEW 追加更正说明，保留旧表述的历史背景。
+
+### 候选筛选与不推进的表面路线
+
+- RELGCL 已直接研究多 hop 群体相对相似度，不再提出简单相对排序目标。
+- GPS/WLGCL/ASFS 及 Node Similarity 等已覆盖多指标正样本筛选，不再提出只替换相似度或阈值的候选。
+- NeRS（Pattern Recognition 2026）已有 negative relational smoothing 和多跳视图，不将其简单改写成同配图负关系平滑新方向。
+- AdNGCL/NegAmplify 已覆盖 key 预算与难度池调度；LCN 已覆盖层间对比。
+- 以上筛除的是表面重复机制，不关闭宽泛研究问题。
+
+### 仓库更新
+
+- 新建 `research/PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md`。
+- 新增正式论文索引 C1-201（GRASS），canonical records 从199增至200；阅读状态 code_checked 从30增至31，其他状态计数不变。代码静态检查不等于复现。
+- 更新 `research/LEARNING_MECHANISM_INDEX.md`：增加第五阶段报告导航、两个候选入口和 GRASS 证据修正。
+- 更新 `research/PHASE2_INTEGRATED_REVIEW.md`：追加 GRASS node-node negative boundary 更正，不静默覆盖历史判断。
+- 更新 `research/STATE.md`：当前阶段转为第五阶段候选思想等待用户判断；下一步优先深入候选一，但不是正式选题。
+- 未修改 AGENTS.md、RESEARCH_TOPIC.md、DECISIONS.md；未创建 methods 正式方案；未运行实验；未修改 main 或其他专题分支。
+
+### 下一步建议
+
+优先深入候选一，比较 GRASS、ASP、Str-GCL、GRACE 的学习对象、正负目标和节点表示路径，判断节点—属性对象能否自然地进入保留标准节点级 InfoNCE 的完整目标。如果只能简单叠加损失或属性对象与原始输入重复，则放弃；用户也可选择候选二或要求重新开放探索。
