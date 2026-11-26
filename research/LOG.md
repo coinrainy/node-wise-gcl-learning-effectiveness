@@ -1123,3 +1123,55 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 - 更新 research/LEARNING_MECHANISM_INDEX.md，新增 Suitable 实验—A/B 文献交叉索引。
 - 更新 research/STATE.md：阅读状态计数、当前阶段状态、问题入口和恢复顺序。
 - 未修改 RESEARCH_TOPIC.md、DECISIONS.md、AGENTS.md、main 或 Suitable 实验仓库；没有正式研究方向决策。
+
+
+## 2026-11-26 — 第四阶段：POT、HCHSM 与 GRADE 节点训练信号和学习条件比较
+
+### 本轮目标
+
+比较 POT、HCHSM、GRADE 三篇论文，理解不同节点的训练信号和学习条件如何形成、已有方法分别改变 GCL 的哪个环节，以及它们对当前无监督节点级 GCL 任务的适配程度。重点核查原论文和作者公开代码；不设计方法、不运行实验、不确定最终方向。
+
+### 原文与官方代码核查
+
+- **POT：** NeurIPS 2023 原文及作者代码 `VoidHaruhi/POT-GCL`。静态检查 `ProGCL/pGRACE/model.py`、`train.py`、`utils.py`、`eval.py` 及 GRACE 对应实现；未运行。
+- **HCHSM：** IEEE TNNLS 2024 原文及作者代码 `WxTu/HCHSM`。静态检查 `main.py`、`train.py`、`HCHSM.py`、`discriminator.py`、`readout.py`、`utils.py`、`dataset.py`；未运行。
+- **GRADE：** NeurIPS 2022 原文及作者代码 `BUPT-GAMMA/Uncovering-the-Structural-Fairness-in-Graph-Contrastive-Learning`。静态检查 `code/main.py`、`model.py`、`aug.py`、`utils.py`；未运行。
+
+### 主要机制认识
+
+1. **POT：训练信号异质性与目标正则。**
+   - 作者在 WikiCS 上对 GRACE、GCA、ProGCL 采样 500 对增强视图，统计节点级平均 InfoNCE loss，观察到较大节点间方差。该结果直接支持 node-wise loss heterogeneity，但没有证明高 loss 节点的冻结分类一定更差，也没有确定异质性的因果来源。
+   - Node Compactness 是允许拓扑增强集合上的最坏情形正样本相似度减平均负样本相似度 margin，不是 InfoNCE loss、最大负样本 margin 或类内紧致度。
+   - POT 保留原 InfoNCE 和传统其他节点负样本，对所有节点的 compactness 下界加 BCE 正则；不是显式 hard-node sampling 或手工逐节点 loss reweighting。BCE 导数使低 logit 节点自然产生较大梯度幅度。
+   - 预训练无标签/类别数，固定 embedding 后 logistic regression；任务适配较高。
+2. **POT 理论与实现疑点。**
+   - Appendix A.2 Eq.19 的第一层 activation relaxation 系数依赖中间邻居 j1，Eq.20 却替换为目标节点 i 的系数；一般情况下该替换不成立，Theorem 2 的打印推导存在索引依赖丢失。
+   - 本轮独立确认代数问题，但没有重新复现第一阶段记录的四节点路径 0.207107/0.418105 数值反例，因为原记录没有完整保留输入/权重参数。
+   - 官方代码的逐节点 `W_tilde_1` 特征变换再进行两次邻接传播，与论文 Theorem 2 固定目标 i 的系数表达式不显然一致；mini-batch 代码还将邻接按 node_list 同时裁剪行列，批外邻居被排除。没有额外证明说明代码修复了理论问题。
+   - 论文限制主要为拓扑增强；作者明确 feature augmentation 的完整推导仍在进行。官方代码 POT 支持两层 GCN，当前实现不应描述为对任意编码器/增强都已验证。
+3. **HCHSM：MI 困难代理与额外任务分配。**
+   - 两视图为原图/属性与 PPR+Laplacian 平滑视图，两个参数独立 GCN 编码器；负视图由 row-wise feature shuffle 构造。
+   - 所有节点参与 node-to-graph MI；以 (s_{neg}-s_{pos}) 排序选 hard nodes；第一轮选约 rN，第二轮基于 node-to-subgraph 分数选约 r²N，hard nodes 额外参与 subgraph/node MI。全节点 Graph 目标始终保留。
+   - (s_{neg}-s_{pos}) 是作者定义的 hardness proxy，不严格等价于 BCE loss；不能等同真实分类困难或 POT compactness。
+   - 负样本是 corrupted feature node pairs，不是传统 InfoNCE 中其他真实节点的 all-node negative pool；因此不符合当前传统节点级负样本硬约束。预训练目标不使用标签/类别数；embedding detach 后训练 LogReg。
+   - 代码 small_ratio 从 1 线性下降并限制最小 0.1；论文描述的日程接近线性下降到末期，存在实现细节差异。论文称 validation-loss plateau，代码按 training loss 保存 checkpoint；Amazon split 论文为 7/7/86，代码按标签分层 10/10/80。这些属于评估/实现边界，不表示标签进入预训练目标。
+4. **GRADE：度数条件化的结构输入。**
+   - 作者先观察 GCL 相比 GCN 的 degree-group 下游表现差异较小，再从 positive alignment 与 augmentation 对 community concentration/scatter 的作用提出解释。
+   - Tail 节点用当前 embedding 相似度抽取相似节点，插值邻域分布并从 head-degree 分布采样新邻居数量；head 节点按相似度采样原有邻居，保留 (d(1-p_{edr})) 个。
+   - 保留标准双视图 InfoNCE、所有节点 anchor 和其他真实节点负样本；预训练无标签/类别数，冻结 embedding 后 logistic regression，任务适配较高。
+   - 作者按 degree group 的平均准确率计算 group mean/bias；这是节点组下游差异，不是节点级训练 loss 或单节点轨迹。
+   - **代码与论文差异：** 论文 head purification 概率只在原邻居 (N(v)) 上定义；公开代码 `degree_mask_edge` 使用全图 `sim[idx]`，未用邻接掩码限制候选，可能采样非原邻居。代码还取 degree<50 的前1000个节点作为测试集，而论文描述随机抽样；`mode=part` 每类取前50个训练节点，与论文每类20个的半监督设置不同。公开代码和论文结果的对应版本需谨慎。
+5. **跨论文比较：** 三篇论文不应统一称为困难节点检测。POT 改变训练目标；HCHSM 改变额外任务参与分配；GRADE 改变节点结构输入视图。POT/GRADE 保留传统节点级负样本，HCHSM 不保留标准 all-other-node InfoNCE 负样本池。
+6. **证据边界：** POT 没有直接建立 compactness 与逐节点分类收益的联系；HCHSM 没有报告 selected hard nodes 单独的冻结分类收益；GRADE 报告 degree-group 下游差异但没有节点级训练轨迹。三篇论文的作者总体性能实验不能替代上述缺失证据。
+
+### 仓库更新
+
+- 新建 `research/PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md`。
+- 更新 `literature/INDEX.csv`：C1-001、C1-002、C1-090 添加作者代码链接、共享比较报告路径，阅读/核实状态更新为 `code_checked`。状态仅表示静态源码检查，不表示运行或复现。
+- 更新 `research/STATE.md`，记录本轮完成、索引计数及下一步建议。
+- 更新 `research/LEARNING_MECHANISM_INDEX.md`，增加三篇论文的机制对照和任务适配边界。
+- 未修改 `AGENTS.md`、`RESEARCH_TOPIC.md`、`DECISIONS.md`、main 或两个原始专题分支；没有新方法、没有本项目实验、没有正式方向决策。
+
+### 下一步建议
+
+可比较节点参与机制：E2Neg（anchor 曝光）、AdNGCL v2（负样本 key 预算）、NegAmplify（负样本 key 难度/数量/多样性）。必须区分 anchor、key 和辅助任务参与，检查非 anchor 节点是否仍作为 key/message source 参与，以及传统节点级负样本是否保留。这是建议而非用户正式选题。
