@@ -28,6 +28,7 @@
 - **属性—结构与 A/B 研究：** 本索引 I–W 节；路线综合见 [A 路线综合](PHASE3_A_SYNTHESIS_2026-11-26.md)、[B 路线综合](PHASE3_B_SYNTHESIS_2026-11-26.md) 和 [A/B 文献基础整合](PHASE3_A_B_LITERATURE_INTEGRATION_2026-11-26.md)。
 - **论文如何持续改进：** [GCL 论文持续改进案例研究](PHASE3_GCL_RESEARCH_PROGRESSION_STUDY_2026-11-26.md)。
 - **节点间学习效果研究问题图谱：** [第四阶段第一轮问题图谱](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md)。
+- **第四阶段第一轮独立审核：** [问题图谱审核与修订报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。
 - **候选与压力测试历史：** [联合学习思想发现](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)、[候选压力测试](PHASE3_AB_CANDIDATE_STRESS_TEST_2026-11-26.md)、[关系证据—表示协调评估](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)。
 
 ## 使用边界
@@ -524,3 +525,15 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 | ProGCL / NegAmplify / AdNGCL | 可靠性、困难度、参与量及刷新不同；ProGCL BMM 非逐 anchor 独立拟合；AdNGCL v2 为共享组调度，非 v1 动态步长/逐节点预算。 |
 
 下一轮 B 内部学习思想发现与比较，优先正关系组织与属性—结构不确定关系作用，保留反馈及参与组织。不是新方法设计或最终分类，不因文献数量判断饱和，不做 A/B 交叉。
+
+
+## X. 第四阶段第一轮审核修正（2026-11-26）
+
+- 问题图谱已从初版七个并列问题群修订为四个主要问题群（结构/群体条件、关系与参与曝光、表示路径/辅助目标、反馈/训练历史）及两个跨问题维度（anchor/key/shared encoder 耦合；训练代理到冻结分类的证据链）。详细理由见 [独立审核报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。
+- **POT：** 作为节点级 InfoNCE 训练信号异质性证据，而非结构条件方法。原文 node compactness 是跨增强的最坏情形 margin 下界代理；仓库第一阶段存在四节点路径推导反例，未独立复算，后续如依赖其理论保证需先复核。
+- **GRADE：** 直接报告度数组别的下游表现差异；无监督节点级 GCL、保留节点级负样本并用固定 embedding 的 logistic regression。其节点分组结果不等于单节点训练轨迹。
+- **RGCCL：** 最终发表版本为 TMLR 2025，标题为 *Understanding Class Bias Amplification in Graph Representation Learning*；原始 arXiv 题名不同。原图节点—supernode 正对、supernode 间负对，不满足传统原始节点级负样本要求。
+- **HCHSM：** MI agreement gap 是作者定义的 hard-node proxy，额外层次目标不等于标准完整节点级 InfoNCE；总体下游提升不证明被选节点单独获益。
+- **ImGCL：** 类别不平衡下的 pseudo-label/centrality 采样是重要邻近机制；K 明确等于下游类别数，不能作为未知类别数任务的直接方法。
+- **归类修正：** CGDS fuzzy zone 属于关系不确定性；AdNGCL/NegAmplify 属于负样本 key 曝光/预算；PiGCL pairwise temporal relation 与 AdNGCL 组级 loss schedule 不等于同一节点完整历史轨迹。
+- 上述修正用于恢复准确证据边界，不关闭宽泛研究方向，也不形成用户正式选题。
