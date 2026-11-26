@@ -1235,3 +1235,15 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 ### 下一步建议
 
 先将本轮节点参与机制与上一轮 POT/HCHSM/GRADE 训练信号/学习条件研究做跨轮次综合，区分节点输入条件、anchor loss、positive/negative key exposure、message-source作用、表示变化和冻结分类证据。综合后再判断继续研究参与机制、转向表示路径/辅助信号或状态反馈；不因累计 key exposure 尚未被报告就直接宣布创新空白。
+
+
+## 2026-11-26 — 第四阶段第四轮：节点学习条件、训练信号与参与机制综合
+
+### 本轮实质工作
+
+- 恢复整合分支起始 HEAD 59c88e04a07c9ac2c8306c02a7b2f55592b7b717；阅读研究规则、主题、状态、决策、问题图谱/审核、两轮比较及相关第一至第三阶段综合和 Suitable 交叉整合记录。
+- 新增 [跨轮次综合报告](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)。不是再次分类：从 InfoNCE 竞争、anchor 行与 key 列、消息来源、训练目标及最终读出解释不同机制之间的联系。比较 GRADE/POT/HCHSM/E2Neg/NegAmplify/AdNGCL 与正关系、辅助表示、群体、当前状态反馈等已有研究的实际推进。
+- 历史 Suitable 证据：Cora self-dependence joint 85.4696 vs uniform relation 85.4659，实际上近乎持平，不说严格低于；直接关系梯度冲突、教师回归和 masked-attribute utility 的局限不推广到整个方向，仍为探索性 test-guided evidence。
+- **明确更正上一轮 NegAmplify 代码判断**（替代历史 §第三轮 的调用错误描述）：固定 commit 6647e2adc7a6a62bcc858c11d418ce9ae3b970ff 的 NegAmplify.py L100、116–117，compute(self,anchor,sample,pos_mask,neg_mask,tau) 通过类名调用，0 作为 self，函数体不使用 self，六参数匹配，撤回 TypeError 判断。实际分母风险：L89–93 P=I、neg_mask=M-P；L102 乘 P+neg_mask=M。排序包含对角，未保证正项进入 M，因而可能遗漏正项分母。静态分析、未运行，不反推论文实验必然使用此实现。保留其他已有实现/评估边界。同步比较报告、C1-106、机制索引、STATE。
+- 结论：节点参与次数、节点损失及分类收益不同；已有文献和机制认识足以进入思想发现。评价证据与方法主张相称，不要求所有方法先验证每个节点的因果收益。停止例行扩展与复盘，开放少量有依据的核心学习思想候选，关系/学习目标组织、辅助表示/层次学习值得优先考虑，其他研究入口保持开放。
+- 更新 STATE 当前权威状态与恢复入口；去除其重复第四阶段历史过程小节，详细历史由 LOG、专题报告和 Git 历史保留。未新增论文、未设计完整方法、未运行实验，未修改正式主题、协作规则、用户决策及其他分支。
