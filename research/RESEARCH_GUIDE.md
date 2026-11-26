@@ -1,10 +1,10 @@
 # 研究知识与历史经验入口
 
-本文件帮助在构思时调用已有研究，不规定方向、候选数量或阅读流程。当前任务和候选状态以 [STATE](STATE.md) 为准，用户正式决策以 [DECISIONS](DECISIONS.md) 为准。本文件不替代论文、代码和实验原始证据。
+本文件帮助在具体方法研究中调用已有研究，不规定方向、候选数量或阅读流程。原五阶段安排已结束（D008），以下阶段名称仅用于定位历史资料，不是新的研究顺序。原节点间学习效果主题是开放视角。当前任务以 [STATE](STATE.md) 为准，用户正式决策以 [DECISIONS](DECISIONS.md) 为准。本文件不替代论文、代码和实验原始证据。
 
 ## 1. 如何真正利用积累
 
-开放式构思应从跨阶段的完整 GCL 方法与有效学习方式出发，不能只恢复最后几轮候选。按当前想法有选择地追溯：成熟方法原有设计和作者实验、其他自然解决方式、历史上作用相近的尝试。不要等方案已经选定才查相似机制。以下是导航而非研究边界；已有知识可以交叉使用，也可以直接使用成熟算法。遇到新证据可拓展，不重复全文阅读已能追溯的机制。
+以当前具体研究工作为入口，优先调用真正有帮助的完整 GCL 方法、已有重要问题、作者实验和历史结果；也可从跨领域思想或可信实验出发。已有成熟方法既可以成为研究起点，也可以作为合理替代和对照。结合原有有效机制及不同自然发展方式，不要等方案确定才查相近研究。已有实验同时保留有效认识、失败边界和不确定性，不只是排除清单。以下是知识导航而非研究边界；按需补核证据，不机械重读或再次做全量综述。
 
 | 需要恢复的知识 | 优先入口及进一步追溯 |
 |---|---|
@@ -15,7 +15,7 @@
 | 节点、群体、局部结构及训练组织 | [第二阶段整合](PHASE2_INTEGRATED_REVIEW.md)、[A 综合](PHASE3_A_SYNTHESIS_2026-11-26.md)、[第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)；N2N、LS-GCL、TriCL、RELGCL、E2Neg、HCHSM 等任务/负样本边界须分别核实 |
 | 已有实验究竟检验过什么 | [第四阶段实验整合](PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段实验整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[最新弱袋实验复核](PHASE5_GROUP_WEAK_RELATION_EXPERIMENT_REVIEW_2026-11-26.md)；优先追溯相近实现、对照和数据协议，而非重新导入全部旧实验 |
 
-具体机制查 [LEARNING_MECHANISM_INDEX](LEARNING_MECHANISM_INDEX.md)，以其中原报告入口继续定位；论文身份、版本和阅读状态查 [INDEX.csv](../literature/INDEX.csv) 与 [ID_ALIASES](../literature/ID_ALIASES.md)。机制索引的 ESTABLISHED/OPEN 等是历史研究判断，不是当前技术许可、真实覆盖程度或已证明创新空间。A/B 以及第一至第四阶段只是知识组织，不要求交叉或依次研究。已出现的成熟方法也可以直接作为新构思基础。
+具体机制查 [LEARNING_MECHANISM_INDEX](LEARNING_MECHANISM_INDEX.md)，以其中原报告入口继续定位；论文身份、版本和阅读状态查 [INDEX.csv](../literature/INDEX.csv) 与 [ID_ALIASES](../literature/ID_ALIASES.md)。机制索引的 ESTABLISHED/OPEN 等是历史研究判断，不是当前技术许可、真实覆盖程度或已证明创新空间。A/B 以及原五阶段只是历史知识组织，不要求交叉或依次研究；旧报告中的研究范围和阶段建议不限制新研究。已出现的成熟方法也可以直接作为新构思基础。
 
 ## 2. 按实际学习行为调用历史案例
 
