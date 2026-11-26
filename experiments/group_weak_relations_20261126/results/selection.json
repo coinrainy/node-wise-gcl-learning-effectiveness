@@ -1,0 +1,228 @@
+{
+  "created": "2026-11-26T12:00:46.847117+00:00",
+  "basis": "Development validation only; no test output exists.",
+  "common_weak_weight": 0.1,
+  "group_validation_scores": {
+    "0.1": 82.27160493827161,
+    "0.25": 82.20987654320989
+  },
+  "strong_validation_scores": {
+    "0.2": 82.35802469135803,
+    "0.1": 82.4074074074074,
+    "0.4": 81.98765432098766
+  },
+  "best_strong_weight": 0.1,
+  "alternative_weight_choices": {
+    "weak_nodes": {
+      "scores": {
+        "0.1": 82.03703703703705,
+        "0.25": 82.03703703703704
+      },
+      "selected": 0.1
+    },
+    "weak_nodes_group": {
+      "scores": {
+        "0.1": 82.04938271604938,
+        "0.25": 82.0246913580247
+      },
+      "selected": 0.1
+    },
+    "weak_single": {
+      "scores": {
+        "0.1": 82.17283950617282,
+        "0.25": 81.95061728395062
+      },
+      "selected": 0.1
+    },
+    "weak_struct": {
+      "scores": {
+        "0.1": 82.27160493827161,
+        "0.25": 82.20987654320989
+      },
+      "selected": 0.1
+    },
+    "weak_random": {
+      "scores": {
+        "0.1": 82.12345679012344,
+        "0.25": 82.12345679012346
+      },
+      "selected": 0.25
+    },
+    "weak_random_alt": {
+      "scores": {
+        "0.1": 82.12345679012346,
+        "0.25": 82.01234567901234
+      },
+      "selected": 0.1
+    }
+  },
+  "confirmation_variants": [
+    {
+      "method": "identity",
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "label": "identity"
+    },
+    {
+      "method": "mask",
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "label": "mask"
+    },
+    {
+      "method": "strong",
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "label": "strong"
+    },
+    {
+      "method": "weak_nodes",
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "label": "weak_nodes"
+    },
+    {
+      "method": "weak_nodes_group",
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "label": "weak_nodes_group"
+    },
+    {
+      "method": "weak_single",
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "label": "weak_single"
+    },
+    {
+      "method": "weak_struct",
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "label": "weak_struct"
+    },
+    {
+      "method": "weak_random",
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "label": "weak_random"
+    },
+    {
+      "method": "weak_random_alt",
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "label": "weak_random_alt"
+    },
+    {
+      "method": "strong",
+      "strong_weight": 0.1,
+      "weak_weight": 0.0,
+      "label": "strong_tuned"
+    },
+    {
+      "method": "weak_random",
+      "strong_weight": 0.2,
+      "weak_weight": 0.25,
+      "label": "weak_random_tuned"
+    }
+  ],
+  "confirmation_seeds": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "source_hashes": {
+    "group_gcl/data.py": "3ca91a8e54c8198be32115ef3c8dde693cb90a14775ecde5913f80847977dc69",
+    "group_gcl/relations.py": "48ca927237585685a143c07b37c933f795ac0be222de70e7feef520e5d641e5e",
+    "group_gcl/loss.py": "8d44c1824002eb9d5130622f120a8d925a2428ba3352bba6c48c434dc347fecc",
+    "group_gcl/train.py": "ec3a5820b8f8abdf65debedf1c0499ad8d9edef1e6e6f470c279019b0f037f30",
+    "third_party/grace/model.py": "8d3eec71be52e22f503078593a7f7a3fdbbc36acd8e1f57a5041eea69812aabf"
+  },
+  "config": {
+    "dataset": "Cora",
+    "data_root": "/root/autodl-tmp/datasets/grace-pyg/Cora",
+    "amazon_root": "/root/autodl-tmp/datasets/amazon",
+    "hidden": 128,
+    "projection_hidden": 128,
+    "learning_rate": 0.0005,
+    "weight_decay": 1e-05,
+    "epochs": 200,
+    "tau": 0.4,
+    "edge_drop": [
+      0.2,
+      0.4
+    ],
+    "feature_drop": [
+      0.3,
+      0.4
+    ],
+    "relation_k": 20,
+    "ppr_alpha": 0.15,
+    "louvain_resolution": 1,
+    "community_seed": 1729,
+    "partition_seeds": [
+      2718,
+      31415
+    ],
+    "strong_weight": 0.2,
+    "strong_control_weights": [
+      0.1,
+      0.4
+    ],
+    "weak_weights": [
+      0.1,
+      0.25
+    ],
+    "development_encoder_seeds": [
+      0,
+      1,
+      2
+    ],
+    "confirmation_encoder_seeds": [
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "outer_split_seed": 20261126,
+    "probe_split_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "checkpoint": "last_fixed_epoch",
+    "c_exponents": [
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "photo_gate_pp": 0.2,
+    "device": "cuda:0",
+    "threads": 4
+  }
+}

@@ -1,6 +1,8 @@
 # 节点强关系与群体弱关系联合对比：首轮实现
 
-状态：IMPLEMENTED，效果待本轮实验；核心依据是 [第五阶段原报告](../research/PHASE5_GROUP_LEVEL_WEAK_RELATION_LEARNING_2026-11-26.md)，不是已经确认的论文贡献。
+状态：PAUSED（首轮具体实现），已完成 106 次 Cora 训练及独立最终测试；核心依据是 [第五阶段原报告](../research/PHASE5_GROUP_LEVEL_WEAK_RELATION_LEARNING_2026-11-26.md)，不是已经确认的论文贡献。
+
+**实际结果：** 结构集合方法没有稳定超过可靠多正＋屏蔽、单袋及随机切袋，按测试前验证门槛未扩展 Photo。暂停该实现的后续调参，不关闭群体关系方向。详见 [完整实验与机制分析](../experiments/group_weak_relations_20261126/REPORT.md)。
 
 ## 学习过程
 

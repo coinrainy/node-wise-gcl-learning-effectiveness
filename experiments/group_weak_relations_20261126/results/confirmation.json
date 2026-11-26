@@ -1,0 +1,500 @@
+{
+  "created": "2026-11-26T12:05:50.443182+00:00",
+  "runs": [
+    {
+      "path": "confirmation/identity_r0.2_b0_s3",
+      "method": "identity",
+      "seed": 3,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 81.03703703703702,
+      "label": "identity"
+    },
+    {
+      "path": "confirmation/mask_r0.2_b0_s3",
+      "method": "mask",
+      "seed": 3,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 80.74074074074075,
+      "label": "mask"
+    },
+    {
+      "path": "confirmation/strong_r0.2_b0_s3",
+      "method": "strong",
+      "seed": 3,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 81.5925925925926,
+      "label": "strong"
+    },
+    {
+      "path": "confirmation/weak_nodes_r0.2_b0.1_s3",
+      "method": "weak_nodes",
+      "seed": 3,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.40740740740742,
+      "label": "weak_nodes"
+    },
+    {
+      "path": "confirmation/weak_nodes_group_r0.2_b0.1_s3",
+      "method": "weak_nodes_group",
+      "seed": 3,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.37037037037037,
+      "label": "weak_nodes_group"
+    },
+    {
+      "path": "confirmation/weak_single_r0.2_b0.1_s3",
+      "method": "weak_single",
+      "seed": 3,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.44444444444443,
+      "label": "weak_single"
+    },
+    {
+      "path": "confirmation/weak_struct_r0.2_b0.1_s3",
+      "method": "weak_struct",
+      "seed": 3,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.29629629629629,
+      "label": "weak_struct"
+    },
+    {
+      "path": "confirmation/weak_random_r0.2_b0.1_s3",
+      "method": "weak_random",
+      "seed": 3,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.48148148148148,
+      "label": "weak_random"
+    },
+    {
+      "path": "confirmation/weak_random_alt_r0.2_b0.1_s3",
+      "method": "weak_random_alt",
+      "seed": 3,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.33333333333334,
+      "label": "weak_random_alt"
+    },
+    {
+      "path": "confirmation/strong_r0.1_b0_s3",
+      "method": "strong",
+      "seed": 3,
+      "strong_weight": 0.1,
+      "weak_weight": 0.0,
+      "validation_accuracy": 81.5185185185185,
+      "label": "strong_tuned"
+    },
+    {
+      "path": "confirmation/weak_random_r0.2_b0.25_s3",
+      "method": "weak_random",
+      "seed": 3,
+      "strong_weight": 0.2,
+      "weak_weight": 0.25,
+      "validation_accuracy": 81.77777777777777,
+      "label": "weak_random_tuned"
+    },
+    {
+      "path": "confirmation/identity_r0.2_b0_s4",
+      "method": "identity",
+      "seed": 4,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 81.66666666666667,
+      "label": "identity"
+    },
+    {
+      "path": "confirmation/mask_r0.2_b0_s4",
+      "method": "mask",
+      "seed": 4,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 81.62962962962963,
+      "label": "mask"
+    },
+    {
+      "path": "confirmation/strong_r0.2_b0_s4",
+      "method": "strong",
+      "seed": 4,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 81.55555555555554,
+      "label": "strong"
+    },
+    {
+      "path": "confirmation/weak_nodes_r0.2_b0.1_s4",
+      "method": "weak_nodes",
+      "seed": 4,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 81.85185185185185,
+      "label": "weak_nodes"
+    },
+    {
+      "path": "confirmation/weak_nodes_group_r0.2_b0.1_s4",
+      "method": "weak_nodes_group",
+      "seed": 4,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 81.92592592592592,
+      "label": "weak_nodes_group"
+    },
+    {
+      "path": "confirmation/weak_single_r0.2_b0.1_s4",
+      "method": "weak_single",
+      "seed": 4,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 81.77777777777777,
+      "label": "weak_single"
+    },
+    {
+      "path": "confirmation/weak_struct_r0.2_b0.1_s4",
+      "method": "weak_struct",
+      "seed": 4,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 81.5925925925926,
+      "label": "weak_struct"
+    },
+    {
+      "path": "confirmation/weak_random_r0.2_b0.1_s4",
+      "method": "weak_random",
+      "seed": 4,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 81.96296296296296,
+      "label": "weak_random"
+    },
+    {
+      "path": "confirmation/weak_random_alt_r0.2_b0.1_s4",
+      "method": "weak_random_alt",
+      "seed": 4,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 81.74074074074073,
+      "label": "weak_random_alt"
+    },
+    {
+      "path": "confirmation/strong_r0.1_b0_s4",
+      "method": "strong",
+      "seed": 4,
+      "strong_weight": 0.1,
+      "weak_weight": 0.0,
+      "validation_accuracy": 81.92592592592591,
+      "label": "strong_tuned"
+    },
+    {
+      "path": "confirmation/weak_random_r0.2_b0.25_s4",
+      "method": "weak_random",
+      "seed": 4,
+      "strong_weight": 0.2,
+      "weak_weight": 0.25,
+      "validation_accuracy": 80.7037037037037,
+      "label": "weak_random_tuned"
+    },
+    {
+      "path": "confirmation/identity_r0.2_b0_s5",
+      "method": "identity",
+      "seed": 5,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 81.14814814814814,
+      "label": "identity"
+    },
+    {
+      "path": "confirmation/mask_r0.2_b0_s5",
+      "method": "mask",
+      "seed": 5,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 81.59259259259258,
+      "label": "mask"
+    },
+    {
+      "path": "confirmation/strong_r0.2_b0_s5",
+      "method": "strong",
+      "seed": 5,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 82.18518518518519,
+      "label": "strong"
+    },
+    {
+      "path": "confirmation/weak_nodes_r0.2_b0.1_s5",
+      "method": "weak_nodes",
+      "seed": 5,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.4074074074074,
+      "label": "weak_nodes"
+    },
+    {
+      "path": "confirmation/weak_nodes_group_r0.2_b0.1_s5",
+      "method": "weak_nodes_group",
+      "seed": 5,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.0,
+      "label": "weak_nodes_group"
+    },
+    {
+      "path": "confirmation/weak_single_r0.2_b0.1_s5",
+      "method": "weak_single",
+      "seed": 5,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.0,
+      "label": "weak_single"
+    },
+    {
+      "path": "confirmation/weak_struct_r0.2_b0.1_s5",
+      "method": "weak_struct",
+      "seed": 5,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.07407407407408,
+      "label": "weak_struct"
+    },
+    {
+      "path": "confirmation/weak_random_r0.2_b0.1_s5",
+      "method": "weak_random",
+      "seed": 5,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.29629629629629,
+      "label": "weak_random"
+    },
+    {
+      "path": "confirmation/weak_random_alt_r0.2_b0.1_s5",
+      "method": "weak_random_alt",
+      "seed": 5,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.25925925925927,
+      "label": "weak_random_alt"
+    },
+    {
+      "path": "confirmation/strong_r0.1_b0_s5",
+      "method": "strong",
+      "seed": 5,
+      "strong_weight": 0.1,
+      "weak_weight": 0.0,
+      "validation_accuracy": 81.88888888888889,
+      "label": "strong_tuned"
+    },
+    {
+      "path": "confirmation/weak_random_r0.2_b0.25_s5",
+      "method": "weak_random",
+      "seed": 5,
+      "strong_weight": 0.2,
+      "weak_weight": 0.25,
+      "validation_accuracy": 82.29629629629629,
+      "label": "weak_random_tuned"
+    },
+    {
+      "path": "confirmation/identity_r0.2_b0_s6",
+      "method": "identity",
+      "seed": 6,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 82.29629629629629,
+      "label": "identity"
+    },
+    {
+      "path": "confirmation/mask_r0.2_b0_s6",
+      "method": "mask",
+      "seed": 6,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 82.5925925925926,
+      "label": "mask"
+    },
+    {
+      "path": "confirmation/strong_r0.2_b0_s6",
+      "method": "strong",
+      "seed": 6,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 83.11111111111111,
+      "label": "strong"
+    },
+    {
+      "path": "confirmation/weak_nodes_r0.2_b0.1_s6",
+      "method": "weak_nodes",
+      "seed": 6,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 83.18518518518518,
+      "label": "weak_nodes"
+    },
+    {
+      "path": "confirmation/weak_nodes_group_r0.2_b0.1_s6",
+      "method": "weak_nodes_group",
+      "seed": 6,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 83.18518518518519,
+      "label": "weak_nodes_group"
+    },
+    {
+      "path": "confirmation/weak_single_r0.2_b0.1_s6",
+      "method": "weak_single",
+      "seed": 6,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 83.11111111111111,
+      "label": "weak_single"
+    },
+    {
+      "path": "confirmation/weak_struct_r0.2_b0.1_s6",
+      "method": "weak_struct",
+      "seed": 6,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.81481481481481,
+      "label": "weak_struct"
+    },
+    {
+      "path": "confirmation/weak_random_r0.2_b0.1_s6",
+      "method": "weak_random",
+      "seed": 6,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 83.03703703703704,
+      "label": "weak_random"
+    },
+    {
+      "path": "confirmation/weak_random_alt_r0.2_b0.1_s6",
+      "method": "weak_random_alt",
+      "seed": 6,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 83.25925925925927,
+      "label": "weak_random_alt"
+    },
+    {
+      "path": "confirmation/strong_r0.1_b0_s6",
+      "method": "strong",
+      "seed": 6,
+      "strong_weight": 0.1,
+      "weak_weight": 0.0,
+      "validation_accuracy": 82.74074074074073,
+      "label": "strong_tuned"
+    },
+    {
+      "path": "confirmation/weak_random_r0.2_b0.25_s6",
+      "method": "weak_random",
+      "seed": 6,
+      "strong_weight": 0.2,
+      "weak_weight": 0.25,
+      "validation_accuracy": 82.51851851851852,
+      "label": "weak_random_tuned"
+    },
+    {
+      "path": "confirmation/identity_r0.2_b0_s7",
+      "method": "identity",
+      "seed": 7,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 82.22222222222223,
+      "label": "identity"
+    },
+    {
+      "path": "confirmation/mask_r0.2_b0_s7",
+      "method": "mask",
+      "seed": 7,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 82.48148148148148,
+      "label": "mask"
+    },
+    {
+      "path": "confirmation/strong_r0.2_b0_s7",
+      "method": "strong",
+      "seed": 7,
+      "strong_weight": 0.2,
+      "weak_weight": 0.0,
+      "validation_accuracy": 83.0,
+      "label": "strong"
+    },
+    {
+      "path": "confirmation/weak_nodes_r0.2_b0.1_s7",
+      "method": "weak_nodes",
+      "seed": 7,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 83.37037037037037,
+      "label": "weak_nodes"
+    },
+    {
+      "path": "confirmation/weak_nodes_group_r0.2_b0.1_s7",
+      "method": "weak_nodes_group",
+      "seed": 7,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 83.4074074074074,
+      "label": "weak_nodes_group"
+    },
+    {
+      "path": "confirmation/weak_single_r0.2_b0.1_s7",
+      "method": "weak_single",
+      "seed": 7,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.88888888888889,
+      "label": "weak_single"
+    },
+    {
+      "path": "confirmation/weak_struct_r0.2_b0.1_s7",
+      "method": "weak_struct",
+      "seed": 7,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.7037037037037,
+      "label": "weak_struct"
+    },
+    {
+      "path": "confirmation/weak_random_r0.2_b0.1_s7",
+      "method": "weak_random",
+      "seed": 7,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.92592592592592,
+      "label": "weak_random"
+    },
+    {
+      "path": "confirmation/weak_random_alt_r0.2_b0.1_s7",
+      "method": "weak_random_alt",
+      "seed": 7,
+      "strong_weight": 0.2,
+      "weak_weight": 0.1,
+      "validation_accuracy": 82.96296296296296,
+      "label": "weak_random_alt"
+    },
+    {
+      "path": "confirmation/strong_r0.1_b0_s7",
+      "method": "strong",
+      "seed": 7,
+      "strong_weight": 0.1,
+      "weak_weight": 0.0,
+      "validation_accuracy": 82.55555555555554,
+      "label": "strong_tuned"
+    },
+    {
+      "path": "confirmation/weak_random_r0.2_b0.25_s7",
+      "method": "weak_random",
+      "seed": 7,
+      "strong_weight": 0.2,
+      "weak_weight": 0.25,
+      "validation_accuracy": 82.03703703703704,
+      "label": "weak_random_tuned"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "nodes": 2708,
+  "groups": 108,
+  "community_sizes": {
+    "mean": 25.074074074074073,
+    "min": 2,
+    "max": 373,
+    "median": 2.0
+  },
+  "feature_candidates": {
+    "mean": 10.584194977843428,
+    "min": 0,
+    "max": 20,
+    "median": 10.0
+  },
+  "strong_candidates": {
+    "mean": 1.6957163958641064,
+    "min": 0,
+    "max": 12,
+    "median": 1.0
+  },
+  "strong_coverage": 0.6864844903988183,
+  "weak_coverage": 0.5461595273264401,
+  "multi_bag_coverage": 0.23042836041358936,
+  "bags_per_anchor": {
+    "mean": 0.8519202363367799,
+    "min": 0,
+    "max": 6,
+    "median": 1.0
+  },
+  "bag_sizes": {
+    "mean": 6.9908972691807545,
+    "min": 2,
+    "max": 34,
+    "median": 4.0
+  },
+  "weak_union": {
+    "mean": 5.955686853766617,
+    "min": 0,
+    "max": 35,
+    "median": 2.0
+  },
+  "actual_node_negatives": {
+    "mean": 2679.4017725258495,
+    "min": 2667,
+    "max": 2706,
+    "median": 2679.0
+  },
+  "multi_bag_given_weak": 0.42190669371196754,
+  "weak_union_total": 16128,
+  "ppr_row_sum_max_error": 2.384185791015625e-06,
+  "relation_sha256": "f35de7b63eb80e502880377dd1a48469d9e04b1d6be8cac7383b409d916ad900",
+  "global_random_group_diagnostic": {
+    "nodes": 2708,
+    "groups": 108,
+    "community_sizes": {
+      "mean": 25.074074074074073,
+      "min": 2,
+      "max": 373,
+      "median": 2.0
+    },
+    "feature_candidates": {
+      "mean": 10.584194977843428,
+      "min": 0,
+      "max": 20,
+      "median": 10.0
+    },
+    "strong_candidates": {
+      "mean": 1.6957163958641064,
+      "min": 0,
+      "max": 12,
+      "median": 1.0
+    },
+    "strong_coverage": 0.6864844903988183,
+    "weak_coverage": 0.8951255539143279,
+    "multi_bag_coverage": 0.7485228951255539,
+    "bags_per_anchor": {
+      "mean": 2.9771048744460855,
+      "min": 0,
+      "max": 10,
+      "median": 3.0
+    },
+    "bag_sizes": {
+      "mean": 3.066856859340114,
+      "min": 2,
+      "max": 13,
+      "median": 3.0
+    },
+    "weak_union": {
+      "mean": 9.130354505169867,
+      "min": 0,
+      "max": 31,
+      "median": 9.0
+    },
+    "actual_node_negatives": {
+      "mean": 2679.4017725258495,
+      "min": 2667,
+      "max": 2706,
+      "median": 2679.0
+    },
+    "multi_bag_given_weak": 0.8362211221122112,
+    "weak_union_total": 24725
+  }
+}

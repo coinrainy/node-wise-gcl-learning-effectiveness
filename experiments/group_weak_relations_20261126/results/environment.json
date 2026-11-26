@@ -1,0 +1,22 @@
+{
+  "python": "3.10.22 (main, Oct  1 2026, 20:14:04) [GCC 14.3.0]",
+  "executable": "/root/autodl-tmp/envs/pyg/bin/python",
+  "platform": "Linux-5.15.0-122-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "torch": "2.2.2+cu121",
+    "torch-geometric": "2.7.0",
+    "numpy": "1.26.4",
+    "scipy": "1.11.4",
+    "scikit-learn": "1.7.2",
+    "networkx": "3.4.2",
+    "pytest": "9.2.0",
+    "matplotlib": "3.10.9",
+    "torch-scatter": null,
+    "torch-sparse": null
+  },
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "source_commit": "7c5447acdab81e249d7b77a549ea0d599a58a92d",
+  "cublas_workspace_config": ":4096:8",
+  "determinism": "Paired initial states and complete augmentation sequences verified by hashes; PyG CUDA scatter reductions are not claimed bitwise deterministic."
+}

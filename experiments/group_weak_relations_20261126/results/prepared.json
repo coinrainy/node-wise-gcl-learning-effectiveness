@@ -1,0 +1,16 @@
+{
+  "dataset": "Cora",
+  "nodes": 2708,
+  "features": 1433,
+  "directed_edges": 10556,
+  "train": 270,
+  "validation": 270,
+  "test": 2168,
+  "hashes": {
+    "graph.npz": "18685aa09eb49230346251c4ffed0b19a626c1ba2d36a48429b4bf600ce27e7d",
+    "splits.json": "1d750183cf9c0b273b94db98f60c5ee38fdd208d1f7d33f6721679628f9e578b",
+    "development_labels.npz": "5ec4bdb2cfae1ebef672cca4e927c25d2b3dcf2e254625640a76462fe21b0c4a",
+    "sealed_test_labels.npz": "e306fbe0cfcaa4c94f95ef07faffa81a099f0dbeb00151a72f1f5825d62a3456"
+  },
+  "boundary": "Training and relation construction read graph.npz only."
+}

@@ -4,9 +4,14 @@
 
 ## 当前研究状态
 
-当前工作分支：`phase2/integrated-review`
+当前工作分支：`codex/group-weak-relations-cora`。已从 `phase2/integrated-review@5e7772a` 恢复并完成节点级强关系与群体级弱关系联合对比的首轮实现和 Cora 实验。
 
-第一至第三阶段的知识建设和方向探索已完成到可支撑下一轮研究问题发现的程度；尚未选出核心方法思想，尚无正式方法方案或本项目实验。第三阶段的 A/B 路线保留为历史知识和观察视角，不是后续固定研究边界。当前下一步是回到原始节点间学习效果主题，建立有论文依据的研究问题图谱。
+完成 106 次预训练、3 个开发与 5 个独立确认编码器种子、冻结 H 线性分类和本轮独立封存测试。结构集合未超过可靠多正＋屏蔽、单袋及匹配随机切袋；根据测试前验证结果，本轮不扩展 Photo，不继续调参。结论仅针对该具体实现，不关闭整个群体关系方向。
+
+- [当前状态与下一步](research/STATE.md)
+- [完整实现与方法](methods/GROUP_WEAK_RELATIONS.md)
+- [完整实验、机制分析和复现入口](experiments/group_weak_relations_20261126/REPORT.md)
+- [实验前协议](experiments/group_weak_relations_20261126/PROTOCOL.md) 与 [全部指标和冻结清单](experiments/group_weak_relations_20261126/results/)
 
 ## 新对话恢复入口
 
@@ -57,6 +62,11 @@
 │   ├── INDEX.csv
 │   ├── ID_ALIASES.md
 │   └── papers/
+├── group_gcl/                 # 本轮无标签训练、验证、封存、测试和分析
+├── configs/group_weak_relations/
+├── third_party/grace/         # 固定作者版本及许可证
+├── scripts/
+├── tests/
 ├── methods/
 └── experiments/
 ```

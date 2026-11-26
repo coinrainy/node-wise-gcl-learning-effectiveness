@@ -236,43 +236,14 @@ def analyze(root, output):
         texts.append(f'| {row["contrast"]} | {row["mean"]:.4f} | [{row["ci95_low"]:.4f}, {row["ci95_high"]:.4f}] | {row["positive_seeds"]}/5 |')
     (output / "RESULT_TABLES.md").write_text("\n".join(texts) + "\n", encoding="utf-8")
     try:
-        import matplotlib
-        matplotlib.use("Agg")
-        import matplotlib.pyplot as plt
-        rows = [r for r in test_summary if r["stage"] == "confirmation"]
-        names = [r["label"] for r in rows]
-        fig, axes = plt.subplots(1, 2, figsize=(15, 6), layout="constrained")
-        y = np.arange(len(rows))
-        axes[0].barh(y, [r["mean"] for r in rows],
-                     color=["#167c80" if r["label"] == "weak_struct" else "#8394ab" for r in rows])
-        axes[0].errorbar([r["mean"] for r in rows], y,
-                         xerr=[r["encoder_sd"] for r in rows], fmt="none", color="#172b4d", capsize=3)
-        axes[0].set_yticks(y, names)
-        axes[0].invert_yaxis()
-        axes[0].set_xlim(min(r["mean"]-r["encoder_sd"] for r in rows)-1, 100)
-        axes[0].set_xlabel("Frozen-H test Accuracy (%) / encoder SD")
-        axes[0].set_title("Five independent confirmation encoders")
-        effects = [r for r in paired if not r["contrast"].endswith(("identity", "mask"))]
-        e_y = np.arange(len(effects))
-        means = np.array([r["mean"] for r in effects])
-        error = np.array([r["ci95_high"]-r["mean"] for r in effects])
-        axes[1].errorbar(means, e_y, xerr=error, fmt="o", color="#167c80", capsize=4)
-        axes[1].set_yticks(e_y, [r["contrast"].replace("weak_struct - ", "") for r in effects])
-        axes[1].invert_yaxis()
-        axes[1].axvline(0, color="#a45e58", linewidth=1)
-        axes[1].set_xlabel("Structure minus control (pp), paired 95% t interval")
-        axes[1].set_title("Uncertainty across five encoders")
-        for ax in axes:
-            ax.spines[["top", "right"]].set_visible(False)
-            ax.grid(axis="x", alpha=.2)
-            ax.set_axisbelow(True)
-        fig.savefig(output / "confirmation.png", dpi=180)
-        plt.close(fig)
+        from .plot import render_confirmation
+        render_confirmation(output)
     except ImportError:
         pass
     write_json(output / "export_manifest.json",
         dict(root=str(root.resolve()), python=sys.version, platform=platform.platform(),
              analysis_source_sha256=sha256(__file__),
+             plot_source_sha256=sha256(Path(__file__).parent / "plot.py"),
              frozen_manifest_sha256=sha256(root / "frozen_manifest.json"),
              files={str(p.relative_to(output)): dict(bytes=p.stat().st_size, sha256=sha256(p))
                     for p in sorted(output.rglob("*")) if p.is_file() and p.name != "export_manifest.json"}))

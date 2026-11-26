@@ -1,0 +1,72 @@
+{
+  "strong": {
+    "pairs": 4592,
+    "same_class_fraction": 0.8954703832752613
+  },
+  "structure": {
+    "pairs": 50666,
+    "same_class_fraction": 0.7324438479453677
+  },
+  "feature": {
+    "pairs": 28662,
+    "same_class_fraction": 0.5693950177935944
+  },
+  "weak": {
+    "pairs": 16128,
+    "same_class_fraction": 0.6568700396825397
+  },
+  "bag_count": 2307,
+  "bag_any_true_fraction": 0.7624620719549198,
+  "bag_all_false_fraction": 0.2375379280450802,
+  "bag_all_true_fraction": 0.3112267013437365,
+  "bag_mixed_fraction": 0.45123537061118335,
+  "disclosure": "Post-release only; never used to choose groups, weights, models or extension.",
+  "fixed_union_random_partition_2718": {
+    "strong": {
+      "pairs": 4592,
+      "same_class_fraction": 0.8954703832752613
+    },
+    "structure": {
+      "pairs": 50666,
+      "same_class_fraction": 0.7324438479453677
+    },
+    "feature": {
+      "pairs": 28662,
+      "same_class_fraction": 0.5693950177935944
+    },
+    "weak": {
+      "pairs": 16128,
+      "same_class_fraction": 0.6568700396825397
+    },
+    "bag_count": 2307,
+    "bag_any_true_fraction": 0.8335500650195059,
+    "bag_all_false_fraction": 0.16644993498049415,
+    "bag_all_true_fraction": 0.2813177286519289,
+    "bag_mixed_fraction": 0.552232336367577,
+    "disclosure": "Post-release only; never used to choose groups, weights, models or extension."
+  },
+  "fixed_union_random_partition_31415": {
+    "strong": {
+      "pairs": 4592,
+      "same_class_fraction": 0.8954703832752613
+    },
+    "structure": {
+      "pairs": 50666,
+      "same_class_fraction": 0.7324438479453677
+    },
+    "feature": {
+      "pairs": 28662,
+      "same_class_fraction": 0.5693950177935944
+    },
+    "weak": {
+      "pairs": 16128,
+      "same_class_fraction": 0.6568700396825397
+    },
+    "bag_count": 2307,
+    "bag_any_true_fraction": 0.8283485045513654,
+    "bag_all_false_fraction": 0.1716514954486346,
+    "bag_all_true_fraction": 0.2804508019072388,
+    "bag_mixed_fraction": 0.5478977026441265,
+    "disclosure": "Post-release only; never used to choose groups, weights, models or extension."
+  }
+}
