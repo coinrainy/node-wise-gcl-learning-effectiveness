@@ -1,12 +1,12 @@
 # GCL Research Workspace
 
-本仓库用于持续开展面向真实同配属性图的无监督节点级图对比学习（GCL）研究。研究主题、任务约束和评价以 [RESEARCH_TOPIC](research/RESEARCH_TOPIC.md) 为准。**当前研究状态只以 [STATE](research/STATE.md) 为准。** 不在本 README 重复易过时的阶段结论。
+本仓库用于持续开展面向真实同配属性图的无监督节点级图对比学习（GCL）研究，目标是发展具有独立贡献、改善冻结节点表示分类的完整方法。具体研究主题保持开放，原节点间学习效果差异是研究视角而非必选主线。研究定位、任务约束和评价以 [RESEARCH_TOPIC](research/RESEARCH_TOPIC.md) 为准。**当前研究状态只以 [STATE](research/STATE.md) 为准。** 不在本 README 重复易过时的阶段结论。
 
 当前工作分支：`phase2/integrated-review`。
 
 ## 新对话恢复入口
 
-阅读 [AGENTS](AGENTS.md)、[RESEARCH_TOPIC](research/RESEARCH_TOPIC.md)、[STATE](research/STATE.md) 和 [DECISIONS](research/DECISIONS.md)，再通过 [研究知识与历史经验入口](research/RESEARCH_GUIDE.md) 选择与当前任务真正有关的跨阶段研究、原文证据和历史实验。开放方法探索不局限于近期报告，也不重复阅读整个仓库。
+阅读 [AGENTS](AGENTS.md)、[RESEARCH_TOPIC](research/RESEARCH_TOPIC.md)、[STATE](research/STATE.md) 和 [DECISIONS](research/DECISIONS.md)，再通过 [研究知识与历史经验入口](research/RESEARCH_GUIDE.md) 选择与当前任务真正有关的跨阶段研究、原文证据和历史实验。围绕具体研究工作按需利用已有完整方法、重要问题、成熟思想和历史实验，不局限于近期报告或重新遍历历史阶段。
 
 ## 文件职责
 
