@@ -21,13 +21,14 @@
 
 ## 2. 当前阶段
 
-**第一至第三阶段的知识建设与方向探索已完成；第四阶段已完成问题图谱建立与审核、Suitable 实验—文献交叉整合，以及 POT/HCHSM/GRADE 节点训练信号比较。项目尚未选出核心学习思想，没有正式方法方案，也没有本项目实验。**
+**第一至第三阶段的知识建设与方向探索已完成；第四阶段已完成问题图谱建立与审核、Suitable 实验—文献交叉整合、POT/HCHSM/GRADE 节点训练信号比较，以及 E2Neg/AdNGCL/NegAmplify 节点参与机制比较。项目尚未选出核心学习思想，没有正式方法方案，也没有本项目实验。**
 
 - 第一阶段：广泛建立候选一相关 GCL 文献基础，并形成完整学习过程的整体认识。已完成，见 [PHASE1_SYNTHESIS.md](PHASE1_SYNTHESIS.md)。
 - 第二阶段：从已有 GCL 研究中发现和比较不同学习路径，整合方向二、方向三专题积累。已完成，见 [PHASE2_INTEGRATED_REVIEW.md](PHASE2_INTEGRATED_REVIEW.md) 和 [PHASE2_DIRECTION_DISCOVERY_2026-11-25.md](PHASE2_DIRECTION_DISCOVERY_2026-11-25.md)。
 - 第三阶段：将属性—结构协同学习作为首个优先方向，完成 A/B 文献扩展、机制和任务协议核查、代表论文研究、内部综合、论文持续改进案例、联合候选压力测试及整体复盘。阶段性完成，见 [PHASE3_OVERALL_REVIEW_2026-11-26.md](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
 - 第四阶段第一轮：回到原始节点间学习效果主题，建立基于已有论文的研究问题图谱，并完成独立审核和修订。已完成，见 [修订版问题图谱](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md) 与 [独立审核报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。
 - 第四阶段问题级比较：已完成 Suitable 实验—文献交叉整合，以及 POT、HCHSM、GRADE 的原论文与作者代码静态核查。三篇论文的节点差异依据和机制作用位置不同；HCHSM 不保留传统 all-other-node InfoNCE 负样本池，POT 理论推导与代码均有待进一步核查的边界。详见 [实验—文献交叉整合](PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md) 和 [POT/HCHSM/GRADE 比较报告](PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md)。
+- 第四阶段第三轮：已完成 E2Neg、AdNGCL v2、NegAmplify 的节点参与机制比较和作者代码静态核查。E2Neg 同时缩小 anchor 与 key 集合，部分非中心节点只作消息来源；AdNGCL/NegAmplify 保留全部 anchor，主要改变 per-anchor negative key 曝光，且其预算调度是全图共享。E2Neg/NegAmplify 公开代码存在影响实现解释的风险；AdNGCL 未取得官方代码。详见 [节点参与机制比较报告](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
 
 A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正负关系如何组织）是已经积累的知识视角，不是后续研究的固定边界，也不是必须拼接的两个模块。属性—结构协同方向仍开放，但不再作为默认唯一主线。
 
@@ -75,7 +76,7 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 7. 文献索引与历史资料状态
 
-- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 39、`code_checked` 30、`abstract_read` 104、`unread` 26。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）已完成原文及作者代码静态核查，未运行复现；C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；早期 arXiv 标题保留在 remarks。
+- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 39、`code_checked` 30、`abstract_read` 104、`unread` 26。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；早期 arXiv 标题保留在 remarks。
 - C1-163 与 C1-136 是同一篇 MTGCL 论文，已合并为 canonical ID C1-136；历史报告中的 C1-163 保留为 alias，映射见 [literature/ID_ALIASES.md](../literature/ID_ALIASES.md)。
 - A/B 原始扩展共 47 个临时编号：DropMix、AdNGCL、H²CL、HGMS 转为 C1-197 至 C1-200；MGRD 映射已有 C1-121；其余 42 个临时编号尚未映射。该数量不等于去重后的独立论文数，也不代表应全部转入正式索引。
 - A/B 文献拓展、单篇机制核查、内部综合、论文持续改进案例、联合思想发现、候选压力测试及第三阶段复盘均保留在 research/ 中。先查 [学习机制索引](LEARNING_MECHANISM_INDEX.md) 和相应综合报告，再按需打开原始证据报告；不要重复完整阅读。
@@ -83,26 +84,27 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 8. 当前阶段状态与下一步
 
-第四阶段第一轮的问题图谱审核、Suitable 实验—文献交叉整合，以及 POT/HCHSM/GRADE 节点训练信号比较均已完成。最新报告见 [实验—文献交叉整合](PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md) 和 [POT/HCHSM/GRADE 比较](PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md)。
+第四阶段已完成问题图谱建立/审核、Suitable 实验—文献交叉整合、POT/HCHSM/GRADE 节点训练信号比较，以及 E2Neg/AdNGCL v2/NegAmplify 节点参与机制比较。最新报告见 [POT/HCHSM/GRADE 比较](PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md) 和 [E2Neg/AdNGCL/NegAmplify 节点参与比较](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
 
-本轮没有选出新方法。当前认识是：POT 直接研究节点级 InfoNCE 训练信号异质性并增加 compactness 正则；HCHSM 使用 MI 判别代理为 hard nodes 分配额外层次目标，但不保留传统 all-other-node InfoNCE 负样本池；GRADE 通过度数条件化拓扑增强改变节点结构输入，保留标准 InfoNCE。三者不能统一为困难节点检测。
+本轮最重要的认识是：E2Neg 同时缩小 anchor 和 negative-key 集合；AdNGCL v2 与 NegAmplify 保留所有节点作为 anchor，主要改变每个 anchor 的 active negative keys。AdNGCL 的 HANS 预算和 NegAmplify 的 CSS 比例都是全图共享调度，不是逐节点训练进展调度。未进入某个 anchor 的 negative set，不代表节点在整个训练中退出：它仍可能作为自己的 anchor/positive、其他 anchor 的 key 或 message source。E2Neg 中部分非中心节点只作重构子图的消息来源，也有节点完全不进入训练子图。
 
-**下一轮建议比较节点参与机制**，但这只是助手建议，不是用户正式选题：
+当前没有选出新方法。E2Neg 保留真实节点负样本但只在中心集合中计算损失，且官方代码的原地增强使两视图存在 alias 问题；AdNGCL 保留全部 anchor 和真实节点负样本 active 子集，但没有官方代码；NegAmplify 论文保留全节点 anchor 与真实节点负样本子集，但公开代码的损失项、难度池切片、采样比例步长、函数调用和 test selection 均存在风险。三者的作者总体分类结果不能证明某些节点因特定参与方式而独立受益。
 
-1. E2Neg：哪些节点承担 anchor；
-2. AdNGCL v2：每个 anchor 的负样本 key 预算；
-3. NegAmplify：不同难度负样本 key 的数量与多样性。
+**下一步建议先做跨轮次机制综合，而不是立即设计新方法：**
 
-比较时区分 anchor 曝光、key 曝光和辅助目标参与；检查非 anchor 节点是否仍作为 key/message source 参与，以及传统节点级负样本是否完整保留。若这组比较不能产生有价值认识，应重新评估其他问题入口。
+1. 将 POT/HCHSM/GRADE 的训练信号与学习条件比较，与 E2Neg/AdNGCL/NegAmplify 的 anchor/key/message-source 参与比较放在一起。
+2. 区分节点输入条件、节点是否产生自身 anchor loss、作为其他 anchor key 的累计曝光、消息来源作用，以及最终冻结表示结果。
+3. 判断现有论文是否已经提供足够不同的解决方式，哪些结论是作者实验直接支持、哪些仍是机制分析、哪些只是证据缺口。
+4. 综合后再决定继续研究参与方式、转向表示路径/辅助信号或状态反馈，或重新开放其他学习思想。
 
-当前不自动进入方法设计、不运行实验、不恢复 Cora 变体搜索。研究方向仍由用户决定。
+这只是当前建议，不是用户正式方向决策。暂不设计方法、不运行实验、不恢复 Cora 变体搜索。研究方向仍由用户决定。
 
 ## 9. 新对话恢复顺序
 
 1. `AGENTS.md`
 2. 本文件 `research/STATE.md`
 3. `research/RESEARCH_TOPIC.md` 与 `research/DECISIONS.md`
-4. `research/PHASE1_SYNTHESIS.md`、`research/PHASE3_OVERALL_REVIEW_2026-11-26.md`、`research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md`、`research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md` 和 `research/PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md`
+4. `research/PHASE1_SYNTHESIS.md`、`research/PHASE3_OVERALL_REVIEW_2026-11-26.md`、`research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md`、`research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md`、`research/PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md`、`research/PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md` 和 `research/PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md`
 5. `research/LEARNING_MECHANISM_INDEX.md`、`research/PHASE2_INTEGRATED_REVIEW.md`
 6. 仅按当前任务查阅对应的 A/B 综合报告、具体论文机制报告和论文索引。
 
@@ -134,3 +136,17 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 - 更新 literature/INDEX.csv：C1-001、C1-002、C1-090 补入作者代码链接和本轮共享报告路径，阅读/核实状态从 method_verified 升级为 code_checked；remarks 记录静态核查边界，未运行复现。
 - 更新 LEARNING_MECHANISM_INDEX.md，增加三篇论文机制对照和任务边界。
 - 未修改 AGENTS.md、RESEARCH_TOPIC.md、DECISIONS.md；未修改 main 和原始专题分支；无新方法、无实验、无正式方向决策。
+
+
+## 12. 第四阶段第三轮：E2Neg、AdNGCL v2 与 NegAmplify 节点参与方式比较（2026-11-26）
+
+- 已恢复第四阶段问题图谱/审核、POT/HCHSM/GRADE 比较、AdNGCL v2 深读和第一阶段 E2Neg/NegAmplify 代码记录；避免重复既有检查，重点重建 anchor/key/message-source 的完整数据流。
+- 新建 [E2Neg、AdNGCL v2、NegAmplify 节点参与机制比较报告](PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md)。
+- **E2Neg：** 谱中心节点同时作为 anchor 与 negative key；重构子图中被分配给中心的非中心邻居只作为消息来源；未进入任何中心子图的节点不参与预训练计算。训练后在原图为所有节点提取 embedding。默认 cluster=50 是谱簇超参数，不是标签类别数。官方代码 `augment` 原地修改并返回同一 tensor，`train.py` 随后分别编码 `sub_x` 与 `sub_aug_x`，静态数据流显示两个视图 alias，和论文中心交换增强不一致；未运行。论文/代码下游划分分别为10/90与10/10/80。
+- **AdNGCL v2：** 所有节点均为 anchor 并有 positive pair；每 anchor 固定候选池及 active subset。候选身份/难度分组是 per-anchor，HANS 类别利用率和预算调度是全图共享；不是逐节点训练进展调度。未 active 的负样本 key 仍可作为其他 anchor 的 key、自己的 anchor/positive 和全图 message source。无官方代码，仍为 method_verified。
+- **NegAmplify：** 所有节点均为 anchor；每 anchor 根据正对相似度将候选 key 分为 easy/middle/hard，CSS 用全局 loss trend 调整共享采样比例。公开代码与论文有重要差异：论文包含 intra/inter-view negatives，代码仅构造 cross-view masks；middle mask 切片不等于25%–75%区间；代码比例每次合计增加4个百分点而论文 kappa 每次增加1个百分点；InfoNCE.compute 定义5参数但调用6参数；脚本跨 epoch 用 test Micro-F1 选择并报告最高值。静态检查，未运行。
+- 三篇的真实参与差异：E2Neg 同时改变 anchor 和 key；AdNGCL/NegAmplify 保留全部 anchor，主要改变 key 曝光；三者均没有辅助节点目标。E2Neg 通过重构子图限制 message source，另外两篇保留全图 message passing。
+- 更新 literature/INDEX.csv：C1-021（E2Neg）与 C1-106（NegAmplify）更新共享比较报告路径和详细代码核查备注；C1-021 的 verification_status 更新为 code_checked。C1-198（AdNGCL v2）保留 method_verified，备注增加其全局共享调度和参与角色边界；未将未找到官方代码标为 code_checked。
+- 更新 LEARNING_MECHANISM_INDEX.md，新增 AA 节和快速导航。
+- 更新 STATE.md，记录本轮完成与下一步建议。
+- 未修改 AGENTS.md、RESEARCH_TOPIC.md、DECISIONS.md；未修改 main 或两个原始专题分支；没有设计方法、运行实验或作出正式方向决策。
