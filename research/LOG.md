@@ -1175,3 +1175,63 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 ### 下一步建议
 
 可比较节点参与机制：E2Neg（anchor 曝光）、AdNGCL v2（负样本 key 预算）、NegAmplify（负样本 key 难度/数量/多样性）。必须区分 anchor、key 和辅助任务参与，检查非 anchor 节点是否仍作为 key/message source 参与，以及传统节点级负样本是否保留。这是建议而非用户正式选题。
+
+
+## 2026-11-26 — 第四阶段第三轮：E2Neg、AdNGCL v2 与 NegAmplify 节点参与方式比较
+
+### 本轮目标
+
+比较 E2Neg、AdNGCL v2、NegAmplify 在完整 GCL 训练中的 anchor、positive/negative key、message source 参与方式；核实原论文和作者公开实现，区分 anchor sampling、key sampling、key exposure、消息传播来源和辅助任务。无方法设计、无实验运行、无正式方向决策。
+
+### 资料恢复与原始证据
+
+- 恢复当前整合分支 STATE、第四阶段问题图谱与审核、POT/HCHSM/GRADE 比较、第一阶段 E2Neg/NegAmplify 研究记录、AdNGCL v2 深读报告及论文索引。
+- E2Neg：AAAI 2025 原文和作者官方仓库 `hedongxiao-tju/E2Neg`，静态检查 `train.py`、`networks.py`、`utils.py`、`eval.py`；第一阶段已有检查，本轮重建完整角色数据流，未运行。
+- AdNGCL v2：arXiv 2605.03076v2 正文和上一轮完整机制报告；官方代码仍未找到，不做代码核查。
+- NegAmplify：Applied Soft Computing 2025 原文/arXiv 2406.15044 和作者仓库 `mhadnanali/NegAmplify`，静态检查 `NegAmplify.py`、README；未运行。
+
+### 主要机制认识
+
+1. **E2Neg 同时缩小 anchor 和 negative-key 集合。**
+   - 谱聚类中心节点构成直接对比集合。模型损失先索引 `z[centers]`，因此中心节点既是 anchor，也互为 same-view/cross-view negative key，并有自己的跨视图 positive。
+   - 重构图为中心与分配邻居组成的有向星形子图；边为 neighbor→center。单层 GCN 只将邻居输入特征聚合到中心输出。非中心邻居不直接作为 anchor/key，自己的输出行不进入损失；其输入特征通过共享 GCN 参数影响中心表示和参数梯度。
+   - 不是所有非中心节点都作消息来源：没有进入任何中心子图的节点不参与该轮预训练计算。训练后代码在原始完整图运行 encoder，为全部节点生成 embedding。
+   - `cluster=50` 是谱簇数超参数，谱聚类不读取真实标签/类别数。负样本仍是真实节点表示，但只在中心集合中形成负样本池。
+   - **实现疑点进一步确认：** `augment(x,centers)` 原地修改 x 并返回同一对象；`train.py` 在调用后才分别编码 `sub_x` 和 `sub_aug_x`。按当前代码数据流，两者是同一份被修改张量，双视图 alias，和论文中心交换增强不一致。此前只记录为“可能相同”，本轮根据完整调用顺序明确这一点；未运行代码，不能断言论文实验一定使用当前公开版本。
+   - 论文下游协议描述10% train/90% test，公开代码 `get_split(train_ratio=.1,test_ratio=.8)` 对应10/10/80；这一差异已在第一阶段记录。
+2. **AdNGCL v2 保留所有 anchor，主要调整 active negative keys。**
+   - 所有节点在两个方向都产生 anchor loss 和跨视图 positive pair；全图增强视图均经 GNN 编码。
+   - 每个 anchor 有固定容量 K=256 候选池和 active subset；候选身份与难度分组依 anchor 的相似度而异。
+   - HANS 的 E/I/H 利用率为全图共享变量，响应 D_c 跨所有节点和两个方向平均。它不是每节点自己的 loss 驱动的预算；per-anchor 变化的是候选身份/难度组，不是独立预算日程。
+   - 未进入 anchor i active negative set 的节点，仍可能是其他 anchor 的 key、自己的 anchor/positive 和全图 message source。
+   - 真实节点负样本保留但仅 active subset 进入分母；无标签/类别数预训练，论文采用冻结 embedding 后 LR；无官方代码，未复现。
+3. **NegAmplify 保留所有 anchor，按 per-anchor 相似度排序组织 key 子集。**
+   - 每个节点的跨视图表示构成 positive pair；论文将两个视图中除正对外的节点表示作为候选 negatives，包含 intra-view 和 inter-view。
+   - 每个 anchor 按与 positive 的余弦相似度排序，分为 easy（最低25%）、middle（中间50%）、hard（最高25%）；CSS 从各池按同一 kappa 比例采样，loss trend 决定是否全局增加 kappa。
+   - 官方代码 `getMasks(h1,h2)` 逐 anchor row 排序，所有行均参与 loss；hardness identities per-anchor，但比例和 decision agent 是全局共享，不是逐节点调度。全图增强视图编码，所有节点仍是 message source。
+   - 公开代码与论文的重要差异：论文 Eq.14 有 intra/inter-view negatives，当前代码仅有 cross-view mask；middle mask 使用 `num_middle:num_middle+num_middle`，不等于论文25%–75%中间池；代码 fractions 初始 .025/.025/.05，更新时分别 +.01/.01/.02，总采样率每次+4个百分点，而论文 kappa 每次+1个百分点；`InfoNCE.compute` 定义5个参数但调用6个位置参数，按当前签名存在运行错误；脚本每50 epoch使用 test Micro-F1 并报告跨epoch最高值，存在 test-guided model selection 风险。均为静态源码判断，未运行。
+   - 论文预训练不使用标签，冻结 embedding 后 Logistic Regression，10/10/80；公开代码测试选择问题不能反推论文表格一定由当前脚本原样生成。
+4. **跨论文角色区别。**
+   - E2Neg：全局节点子集化，anchor/key 同时缩小；消息来源也被重构图限制。
+   - AdNGCL：全部 anchor 保留，per-anchor 候选/active negative key 变化，全图共享预算调度。
+   - NegAmplify：全部 anchor 保留，per-anchor 难度池身份变化，全局 loss-trend 调整采样比例。
+   - 三者都没有额外辅助节点任务。
+5. **新的参与分析视角。** 可将节点 j 在 epoch t 作为 negative key 被多少 anchor 选中的次数记为 (E_j^{(t)}=sum_i 1[jin A_i^{(t)}])。这是本轮用于描述累计 key exposure 的分析记号，不是论文提出的指标。它不同于节点自己的 anchor loss、positive exposure 或 message-source exposure。三篇均未系统报告该累计 key exposure 与节点表示/冻结分类收益之间的关系；这是待理解证据缺口，不是已确认创新空白。
+
+### 任务适配判断
+
+- E2Neg：无标签谱聚类，cluster 是谱簇超参数而非真实类别数；保留真实节点负样本但仅中心节点互为负对；原图冻结 embedding 后 LR。论文/代码下游 split 不同；公开增强 alias 风险需保留。
+- AdNGCL v2：无真实标签/类别数预训练，真实节点负样本 active subset，冻结 LR；论文层面适配较高，但无官方代码。
+- NegAmplify：论文无标签预训练，真实节点负样本子集，冻结 LR；公开代码实现和 test selection 风险较大，不能称为已复现。
+
+### 仓库更新
+
+- 新建 `research/PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md`。
+- 更新 `literature/INDEX.csv`：C1-021（E2Neg）与 C1-106（NegAmplify）更新共享报告路径和参与机制/代码风险备注；C1-021 的 verification_status 更新为 `code_checked`。C1-198（AdNGCL v2）保留 `method_verified`，没有因未找到代码而升级。
+- 更新 `research/LEARNING_MECHANISM_INDEX.md`，新增 AA 节和导航。
+- 更新 `research/STATE.md`，记录本轮完成和跨轮次综合建议。
+- 未修改 `AGENTS.md`、`RESEARCH_TOPIC.md`、`DECISIONS.md`、main 或两个原始专题分支；无方法设计、无实验、无正式方向决策。
+
+### 下一步建议
+
+先将本轮节点参与机制与上一轮 POT/HCHSM/GRADE 训练信号/学习条件研究做跨轮次综合，区分节点输入条件、anchor loss、positive/negative key exposure、message-source作用、表示变化和冻结分类证据。综合后再判断继续研究参与机制、转向表示路径/辅助信号或状态反馈；不因累计 key exposure 尚未被报告就直接宣布创新空白。
