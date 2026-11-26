@@ -1261,7 +1261,7 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 
 1. **节点—属性组合对比（优先深入）。**
    - 核心：标准节点级 InfoNCE 继续承担节点身份判别和传统负样本竞争；节点表示同时与其包含的属性对象形成正关系，与未包含属性对象形成属性侧负竞争。
-   - 关键先例：GRASS（IJCAI 2025，C1-201）直接使用 node-attribute inclusion contrast；ASP 则将属性图和结构图作为节点视图做 node-node contrast，两者学习对象不同。
+   - 关键先例：GRASS（IJCAI 2025，C1-052）直接使用 node-attribute inclusion contrast；ASP 则将属性图和结构图作为节点视图做 node-node contrast，两者学习对象不同。
    - 潜在推进：不是简单叠加 GRACE 与 GRASS，而是研究节点对象和属性对象如何在共享节点表示中形成联合对比目标。若只是损失相加、属性侧监督重复原始输入，或不能自然处理稠密连续属性，则贡献不足。
 2. **邻域集合对比（低优先级探索）。**
    - 核心：将节点邻域作为内部成员可交互的集合对象，学习中心节点与集合表示之间的对比关系；保留标准 node-node InfoNCE。
@@ -1276,7 +1276,7 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 - 但 GRASS 的正对是 node-attribute inclusion pairs，负项来自 node/attribute 混合对象集合；它并不是标准 GRACE 式 node-only InfoNCE denominator，也没有保留独立同节点跨视图正对。因此准确判断是“包含节点—节点负对作为混合负对象分布的子集，但不保留原样的传统 node-only InfoNCE 目标”。
 - 代码静态检查：get_edge_index 构造二部图；PPMI 构造属性共现；random_negative_sampler 在 n+f 总对象中随机采样但不检查随机边是否已经存在于二部图，可能把真实正边采为负边；默认损失为 BCE，论文 Eq.8 写为 DV/MI 形式。未运行，不能把代码等同论文公式或复现。
 - GRASS 的下游设置为 10% train / 10% validation / 80% test 的 Logistic classifier；标签用于下游评价，不用于预训练目标。论文在六个同配数据集上报告整体结果，并非所有数据集都优于 GRACE（例如 PubMed GRASS 85.18、GRACE 86.30）。
-- 将 GRASS 新增为 C1-201，阅读与核实状态标记为 code_checked（静态检查、未运行），notes_path 指向本轮报告。
+- 将 GRASS 新增为 C1-052，阅读与核实状态标记为 code_checked（静态检查、未运行），notes_path 指向本轮报告。
 - 修订 LEARNING_MECHANISM_INDEX 中 GRASS 的负样本表述，并在 PHASE2_INTEGRATED_REVIEW 追加更正说明，保留旧表述的历史背景。
 
 ### 候选筛选与不推进的表面路线
@@ -1290,7 +1290,7 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 ### 仓库更新
 
 - 新建 `research/PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md`。
-- 新增正式论文索引 C1-201（GRASS），canonical records 从199增至200；阅读状态 code_checked 从30增至31，其他状态计数不变。代码静态检查不等于复现。
+- 复核并更新既有正式论文索引 C1-052（GRASS），未新增重复记录，canonical records 从199增至200；阅读状态 code_checked 从30增至31，其他状态计数不变。代码静态检查不等于复现。
 - 更新 `research/LEARNING_MECHANISM_INDEX.md`：增加第五阶段报告导航、两个候选入口和 GRASS 证据修正。
 - 更新 `research/PHASE2_INTEGRATED_REVIEW.md`：追加 GRASS node-node negative boundary 更正，不静默覆盖历史判断。
 - 更新 `research/STATE.md`：当前阶段转为第五阶段候选思想等待用户判断；下一步优先深入候选一，但不是正式选题。
