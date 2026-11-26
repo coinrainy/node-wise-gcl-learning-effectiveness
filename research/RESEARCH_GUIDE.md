@@ -4,7 +4,9 @@
 
 最近的[整体审查](REPOSITORY_AUDIT_2026-11-26.md)重点分析知识如何转成具体研究工作。目录和论文记录基本可用；优先补好证据更正与学习机制的连续调用，不再重建文献池或另一套阶段流程。
 
-当前优先读[第六轮两仓库整合与候选](W001_CROSS_REPOSITORY_METHOD_IDEAS_2026-11-27.md)：更新Suitable到47050415，完整参照、20种子复核和读出控制已补入；最终保留“不同来源关系分别训练共享H”与“联合R节点任务＋Q集合任务、最终保留H/Q”两个候选。第一条为优先研究假设，第二条明确以STAR等成熟完整范式为基础；均未实验或正式选题。旧缺少完整方法参照的判断已更新，阅读范围与证据等级见报告。
+当前新增方法见[第七轮邻域组成与共享成分](W001_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md)：完整一跳有根集合经共享参照形成最终表示；GCN后有限码字硬组合直接接受节点对比。两者已完成实质修订，仍未选定/未训练。总体研究建议继续保留第六轮来源分工与项目证据的衔接，硬组合只在两个新增候选内部更值得深入；不同集合组织继续自然比较，不自动合并或全部列入实验队列。
+
+同时保留[第六轮两仓库整合与候选](W001_CROSS_REPOSITORY_METHOD_IDEAS_2026-11-27.md)：更新Suitable到47050415，完整参照、20种子复核和读出控制已补入；最终保留“不同来源关系分别训练共享H”与“联合R节点任务＋Q集合任务、最终保留H/Q”两个候选。第一条为优先研究假设，第二条明确以STAR等成熟完整范式为基础；均未实验或正式选题。旧缺少完整方法参照的判断已更新，阅读范围与证据等级见报告。
 
 上一轮 W001 的具体优化见 [第五轮具体优化](W001_MULTI_GRANULARITY_DESIGN_REVISION_2026-11-27.md)：将原 A/C 的联合编码组织合并为节点中心多范围编码；原 B 改为完整图编码后的完整/采样成员区域辅助学习。已删除不必要的半图切边等设计负担，撤回旧 B 优先排序；保留两类成熟发展型候选，不因先例或尚未验证收益自动降级。[第四轮比较](W001_MULTI_GRANULARITY_OPTIONS_COMPARISON_2026-11-27.md)保留 DCMSL/StructComp/MHGCL-HA 指定证据和旧稿，入口已注明修订；当前选择与下一步仍以 STATE 为准，均非已确认方向。
 
@@ -39,6 +41,9 @@
 
 | 候选 | 当前定位及原因 |
 |---|---|
+| [W001第六轮：两仓库整合与来源/集合学习](W001_CROSS_REPOSITORY_METHOD_IDEAS_2026-11-27.md) | 203条文献与Suitable47050415的新实验入口保留；来源分工优先问题有更近的项目证据，两个新完整方案本身尚未验证。联合R/Q训练已保留集合，不应被后来候选误写为丢弃Q。 |
+| [W001第七轮：有根邻域组成、有限共享成分组合](W001_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md) | 两个已具体化并修订的完整候选，未选定、未训练。前者共享参照组织成员信息，后者限制最终表示为硬码字组合；均保留真实节点负项。在两个新增候选间优先深入共享成分的建议不是总体替代或精度排名；不自动将两个新稿设为长期路线。 |
+| [W001第五轮：多范围融合、区域辅助对比](W001_MULTI_GRANULARITY_DESIGN_REVISION_2026-11-27.md) | 用户指出思想发展不足，不默认继续。已修订的工程组织和成熟参照仍保留，未由实验证伪。第三/四轮旧优先级不生效。 |
 | [关系证据条件化表示协调](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md) | D005 暂搁具体方案：来源关系一致不自动要求表示强对齐或解耦 |
 | [节点—属性、邻域集合](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md) | 储备思想，未选定；旧实验及独立贡献边界见[第五阶段整合 §4](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md) |
 | [联合匹配、共同相似度](PHASE5_CORE_LEARNING_METHOD_DEVELOPMENT_2026-11-26.md) | 用户不满意，具体实现暂不推进；数学差异的分类依据不足、单分支退化风险，未训练 |
@@ -50,7 +55,7 @@
 | [相关节点间的对比关系传递](PHASE5_GRAPH_RELATION_TRANSFER_SOFT_CONTRAST_2026-11-26.md) | 按用户要求仅保留普通未选定、未训练候选。SCE 软目标保留身份及真实节点负样本，原图邻居共享 teacher 关系分布；实际核查 SCE 原文与 RGRL 代码。若相关节点的关系高度冗余，可能仅为普通动态多正的变体；独立收益和完整先例待核，不默认推进。 |
 | [节点间可复用的判别能力](PHASE5_DEEP_OPEN_EXPLORATION_SUPPORT_QUERY_CONTRAST_2026-11-26.md) | 未选定、未训练；保留节点真实负对比，比较全成员原型、support/query 原型及由 support 联合求解的临时判别方向；S3-CL 公开 main.py 与论文机制不一致，不能照搬；伪组判别边界、独立收益及直接先例待核。另有正负解耦条件分析及关系对象学习构思，未关闭宽泛方向。 |
 | [成熟方法目标发展：SIGNA、RELGCL](PHASE5_MATURE_GCL_OBJECTIVE_DEVELOPMENT_2026-11-26.md) | 用户反馈不具吸引力，暂不优先推进；未选定、未训练，不否定宽泛研究方向。SIGNA：随机角色概率不等于实际损失系数，局部双向关系与全局负关系可独立归一化；须留意邻接判别任务边界和既有软目标先例。RELGCL：集合数目与相对平均关系强度可分开，原 sum/mean/等量采样须比较；不把简单归一化当独立贡献。另有 NCLA 联合多头成熟替代，不默认推进或合并。 |
-| [共享特征学习、参照节点参与表示形成](PHASE5_OPEN_CORE_IDEAS_SHARED_FEATURES_COMPARATIVE_ENCODING_2026-11-26.md) | 两项未选定、未训练；用户明确仅凭抽象描述无法判断。已有具体化仍未形成足够理由推荐实现，不要求用户先选标题才补机制。NCL视觉线性评价、GCFormer有监督图分类及成熟替代保留为知识；当前任务的实质贡献尚不充分，不额外要求“图特有”模块。 |
+| [共享特征学习、参照节点参与表示形成](PHASE5_OPEN_CORE_IDEAS_SHARED_FEATURES_COMPARATIVE_ENCODING_2026-11-26.md) | 原稿未选定、未训练，用户指出抽象描述不足。[第七轮](W001_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md)将可复用成分具体发展为硬组合节点对比候选，不是首次提出共享思想，也未证明语义复用。NCL、GCFormer及成熟替代仍保留为知识；参照节点比较编码未被自动合并或关闭。 |
 
 过去的完整阶段与候选状态历史仍可在 [旧 STATE 快照](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f6baa4ce3fa0a45e218b38875c16eae022d33b2/research/STATE.md) 及 [LOG](LOG.md) 追溯；旧报告中的“下一步”不覆盖当前 STATE。
 
@@ -62,6 +67,9 @@
 
 | 需要的成熟参考 | 最新记录与证据边界 |
 |---|---|
+| 集合组成及完整节点训练：FOSSIL、STAR、OTKE、ConSM | [第七轮§2–3、§8](W001_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md)。FOSSIL、STAR原文方法及最终读出已核；OTKE为成熟跨领域机制；ConSM仅核出版社索引正文，完整方法用真实标签，不作无标签GCL先例。 |
+| 共享成分与量化：SPQ、GQT、SimCIT、DualVC、RGVQ | [第七轮§4、§8](W001_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md)。图端RVQ求和已有GQT先例；纯对比量化已有SPQ/SimCIT；DualVC仅核官方索引正文，最终连续H及发表状态边界明确。不能将邻近任务结果当本项目冻结分类收益。 |
+| 完整学习组织与关键更正：GraphECL、DKGCCL | [第七轮§2、§8](W001_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md)。GraphECL是跨模型中心—邻居对比，不能按“预测分布”措辞直接排除；DKGCCL Eq6为两个不同映射，原文冻结线性评价已核，分区选参使用类别数。更正已回写C1-035/C1-145。 |
 | 软对比、全局/局部关系分布：SCE、RGRL | [关系传递报告 §2](PHASE5_GRAPH_RELATION_TRANSFER_SOFT_CONTRAST_2026-11-26.md)；SCE原文为视觉任务，RGRL指定代码已静态核对，全文及作者实验未新核；[本次补核](REPOSITORY_AUDIT_2026-11-26.md#5-本轮实际补核及其边界) |
 | 原型、判别任务与对比目标：S3-CL、DCL、NaQ、R2-D2 | [判别任务报告](PHASE5_DEEP_OPEN_EXPLORATION_SUPPORT_QUERY_CONTRAST_2026-11-26.md)；S3-CL公开main与论文关键机制不一致，不能直接作为忠实复现；跨域任务假设分别保留。C1-080已回写该代码警告 |
 | 共享特征、比较编码：NCL、GCFormer | [共享特征与参照编码报告](PHASE5_OPEN_CORE_IDEAS_SHARED_FEATURES_COMPARATIVE_ENCODING_2026-11-26.md)；分别是视觉冻结评价、有监督图分类依据，不能外推为本项目增益。具体候选未成熟不撤销可追溯的成熟方法知识 |
