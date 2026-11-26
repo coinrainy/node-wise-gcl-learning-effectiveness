@@ -13,7 +13,7 @@
 
 A、B 均具备独立深入阅读的文献基础。A 路线第一篇 MGRD 已完成公开材料支持范围内的机制重建，但原论文全文/补充材料和官方代码仍待核。 A 第二篇 GL-GCL 已核对公开预览中的 KNN/PPR、三类表示和四类对比对象；正式全文/SSRN PDF 访问受限，官方代码未找到，正负样本、精确损失、读出及冻结协议仍待核。补读同作者 LS-GCL v1 的原文机制与消融，保留其公式符号疑点。A 第三篇 H²CL 已完成官方代码静态核查及 TriCL 实现对照（原文全文/补充材料未取得，未运行），保留三级对比与跨视图节点负样本，主要改变关联增强和双向加权聚合；代码确认无标签/类别数预训练及冻结 LR，实验/理论待原文核。A 路线内部阶段性复盘已完成；Str-GCL、ASP-adaptive 等作为本轮论文持续改进案例的分析锚点。B 路线第一篇 DropMix 已完成原论文与官方代码交叉核查，发现论文节点—节点 InfoNCE 描述与代码实际 MVGRL/DGI 式节点—图级 BCE 目标存在差异，且难度排序、混合、early stopping 也有实现差异。B 路线第二篇 AdNGCL v2 已完成正文机制与实验核查（官方代码/S1 未取得），确认 HANS 为全图难度组共享调度而非逐节点预算，标准节点级 InfoNCE 只用 active 负样本子集；第三篇 HGMS 已完成预印本全文与官方源码静态核查（最终会议版全文未取得，未运行），S 自表达关系实际构造第三视图，公开对比负项并未对原有负样本降权；默认 ACM/IMDB FNF 路径退化为普通跨视图 InfoNCE。B 路线内部综合已完成：恢复正样本、软关系、假负、关系反馈和负样本参与组织等更广脉络；补核 NCLA/SIGNA 原文与源码，重新核对 Node Similarity 公式及消融。区分关系依据、角色、实际学习作用与表示收益；Node Similarity、FD4GCL、GRAPE、NegAmplify、AdNGCL 等作为本轮案例研究锚点。本轮 A/B 候选压力测试已完成。原候选一已重新理解为关系证据条件化表示对齐/协调的问题；原候选二宽泛表述已放弃，候选三暂作储备。下一步先判断候选一是否有足够依据形成具体研究问题，不立即设计完整方法；若缺乏证据，则回到 A/B 文献脉络重新发现其他学习思想。方向二、方向三原始专题分支仍按此前安排暂停，不代表其宽泛研究问题被关闭。
 
-当前首要入口为 [A/B 文献基础整合与代表论文筛选](PHASE3_A_B_LITERATURE_INTEGRATION_2026-11-26.md)；A 路线记录见 [MGRD 机制研究](PHASE3_A_MGRD_MECHANISM_REVIEW_2026-11-26.md) 、[GL-GCL 机制研究](PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md) 和 [H²CL 机制与代码核查](PHASE3_A_H2CL_MECHANISM_REVIEW_2026-11-26.md)，B 路线记录见 [DropMix 完整机制与代码核查](PHASE3_B_DROPMIX_MECHANISM_REVIEW_2026-11-26.md)、[AdNGCL v2 完整机制研究](PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md)、[HGMS 完整机制与源码核查](PHASE3_B_HGMS_MECHANISM_REVIEW_2026-11-26.md)。内部综合入口：[A 路线综合](PHASE3_A_SYNTHESIS_2026-11-26.md)、[B 路线综合](PHASE3_B_SYNTHESIS_2026-11-26.md)；论文持续改进案例入口：[GCL 论文持续改进方式研究](PHASE3_GCL_RESEARCH_PROGRESSION_STUDY_2026-11-26.md)；本轮联合思想入口：[A/B 联合学习思想发现与比较](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)。同时结合 A/B 扩展报告、[学习机制索引](LEARNING_MECHANISM_INDEX.md)和本文件恢复进度。
+当前首要入口为 [A/B 文献基础整合与代表论文筛选](PHASE3_A_B_LITERATURE_INTEGRATION_2026-11-26.md)；A 路线记录见 [MGRD 机制研究](PHASE3_A_MGRD_MECHANISM_REVIEW_2026-11-26.md) 、[GL-GCL 机制研究](PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md) 和 [H²CL 机制与代码核查](PHASE3_A_H2CL_MECHANISM_REVIEW_2026-11-26.md)，B 路线记录见 [DropMix 完整机制与代码核查](PHASE3_B_DROPMIX_MECHANISM_REVIEW_2026-11-26.md)、[AdNGCL v2 完整机制研究](PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md)、[HGMS 完整机制与源码核查](PHASE3_B_HGMS_MECHANISM_REVIEW_2026-11-26.md)。内部综合入口：[A 路线综合](PHASE3_A_SYNTHESIS_2026-11-26.md)、[B 路线综合](PHASE3_B_SYNTHESIS_2026-11-26.md)；论文持续改进案例入口：[GCL 论文持续改进方式研究](PHASE3_GCL_RESEARCH_PROGRESSION_STUDY_2026-11-26.md)；本轮联合思想入口：[A/B 联合学习思想发现与比较](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)；压力测试报告：[A/B 候选针对性压力测试](PHASE3_AB_CANDIDATE_STRESS_TEST_2026-11-26.md)。同时结合 A/B 扩展报告、[学习机制索引](LEARNING_MECHANISM_INDEX.md)和本文件恢复进度。
 
 A 路线综合入口：[A 路线阶段性复盘与学习机制综合研究](PHASE3_A_SYNTHESIS_2026-11-26.md)。
 
@@ -44,6 +44,7 @@ A 路线综合入口：[A 路线阶段性复盘与学习机制综合研究](PHAS
 - [x] 完成 B 路线内部阶段性复盘与机制综合研究（2026-11-26）；补核 NCLA/SIGNA、Node Similarity，开放学习思想路径，未确定方法
 - [x] 完成 GCL 论文在已有研究基础上的持续改进方式案例研究（2026-11-26）；比较 HeCo/HeCo++、ASP、GRACE/Str-GCL、Node Similarity/FD4GCL/GRAPE、NegAmplify/AdNGCL 等不同推进方式
 - [x] 完成 A/B 联合研究思想发现与比较（2026-11-26）；形成两个待压力测试的候选和一个储备线索，未设计方法、未确定方向
+- [x] 完成 A/B 联合候选针对性压力测试（2026-11-26）；候选一重新理解为关系证据条件化表示对齐/协调问题，候选二放弃宽泛表述，未设计方法或关闭宽泛方向
 - [ ] 后续综合比较并形成方法（当前不开展）
 
 ## 当前有效判断
