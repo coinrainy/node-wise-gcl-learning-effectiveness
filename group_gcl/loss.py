@@ -104,4 +104,3 @@ def row_loss(logits, event, method, strong_weight, weak_weight):
         numerator = numerator + mass_b * weak_term
     # Event masses sum to one, so the denominator appears exactly once.
     return log_denom - numerator
-

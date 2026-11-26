@@ -92,4 +92,3 @@ def final_test(run, prepared, frozen_record):
                   predictions_sha256=sha256(run / "test_predictions.npz"))
     write_json(destination, result)
     return result
-

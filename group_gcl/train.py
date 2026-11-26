@@ -186,4 +186,3 @@ if __name__ == "__main__":
     args = parser.parse_args()
     train(json.loads(Path(args.config).read_text()), args.prepared, args.output, args.method,
           args.seed, args.strong_weight, args.weak_weight, args.epochs)
-

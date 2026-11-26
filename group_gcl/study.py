@@ -220,4 +220,3 @@ if __name__ == "__main__":
     value = actions[args.stage](config, root)
     if args.stage not in ("develop", "confirm", "release"):
         print(json.dumps(value, indent=2))
-

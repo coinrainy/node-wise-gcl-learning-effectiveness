@@ -67,4 +67,3 @@ if __name__ == "__main__":
     parser.add_argument("--output", required=True)
     args = parser.parse_args()
     print(json.dumps(prepare(json.loads(Path(args.config).read_text()), args.output), indent=2))
-

@@ -251,4 +251,3 @@ if __name__ == "__main__":
     parser.add_argument("--output", required=True)
     args = parser.parse_args()
     analyze(args.root, args.output)
-

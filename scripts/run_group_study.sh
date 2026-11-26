@@ -14,4 +14,3 @@ root="${2:-runs/group_weak_relations/cora}"
 "$python_bin" -m group_gcl.study freeze --config "$config" --root "$root"
 # Final test is deliberately a separate command after this frozen plan is reviewed.
 echo "Frozen. Inspect $root/frozen_manifest.json before one-way test release."
-

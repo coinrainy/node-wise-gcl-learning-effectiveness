@@ -133,4 +133,3 @@ def test_validation_does_not_require_or_read_test_labels(tmp_path):
     result = validation(run, prepared, dict(c_exponents=[-1, 0]))
     assert 0 <= result["mean_accuracy"] <= 100
     assert len(result["c_grid_results"]) == 2
-
