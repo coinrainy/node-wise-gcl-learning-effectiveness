@@ -1090,3 +1090,36 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 - 更新 STATE.md，标记本轮审核完成并调整下一步入口。
 - 更新 LEARNING_MECHANISM_INDEX.md 的审核/修订导航。
 - 未修改 AGENTS.md、RESEARCH_TOPIC.md、DECISIONS.md；未修改 main 或两个原始专题分支；无新方法、无实验、无正式方向决策。
+
+## 2026-11-26 — 第四阶段第二轮：Suitable 实验与 A/B 文献交叉整合
+
+### 研究目标
+
+将 Suitable 的 codex/cora-relations-training 实验与当前研究仓库 A/B 路线的 GCL 文献成果交叉整合。重点判断实验机制已有何种直接先例、实验支持了哪些认识，以及它们对“节点间学习效果”主题提供什么证据。未进行大规模文献搜索、未设计新方法、未运行新训练实验。
+
+### 恢复的版本与资料
+
+- 研究仓库：phase2/integrated-review，起始 head f6f558f36a9de1d4279a73fd05f4c155005d4289。
+- 实验仓库：Suitable / codex/cora-relations-training，head f2619e349ed1d00b4f915194392b3f4c884a7914。
+- 阅读 A/B 综合报告、GCL 论文持续改进案例、关系证据与表示协调评估、第四阶段问题图谱。
+- 核对 Suitable 的关系正负角色、Contextual Positive、pairwise attraction、anchor allocation、context teacher、Kernel DU 和 masked-attribute pair utility 核心代码与结果。
+- 定向核查 N2N、AUAR、Architecture Matters、Kernel DU 原文及可获得的官方代码。
+
+### 主要研究认识
+
+1. Contextual positive 的宽泛思想已有 N2N 的 node-to-neighbourhood alignment 直接先例。Suitable 的不同点是使用全图图扩散属性线性核估计每个节点的上下文目标，并保留 GRACE 双视图、投影目标和原始节点负样本；这属于具体机制差异，不自动构成独立贡献。
+2. Suitable 的 context projection 与 Kernel DU 的线性核条件均值 centroid estimator 数学等价。Kernel DU 的 H-space uniformity 替换实验只在 Cora/CiteSeer 各一个种子上完成，结果相反；它是目标替换诊断，不是已验证方法。
+3. Architecture Matters 已有 GRACE NO Pos 变体：移除显式 positive 项、保留 all-node uniformity/negative interactions，并将效果与 GCN 隐式邻居对齐联系。AUAR 也使用节点—cluster centroid 对齐与 uniformity。因而不能宣称 GCL 中 positive-free uniformity 或 centroid uniformity 是新思想。
+4. Node Similarity 已有 P-only/N-only/P+N 关系角色消融。Suitable 的 2×2 contextual role 实验提供了不同上下文目标下的增量证据，但正负作用位置独立分析本身已有先例。
+5. Suitable pairwise attraction 与 MGRD 的局部流形约束属于相邻机制，但实现并不相同。当前直接吸引项有梯度冲突和种子差异，不能推广为所有局部关系约束无效。
+6. Anchor allocation 的自依赖权重是静态关系算子对角，不是节点训练进展。Cora 中它未超过均匀关系权重；anchor-only scaling 也不等于节点作为 key、关系端点和消息来源的总参与。
+7. 最新 masked-attribute pair utility 只测量掩蔽属性重构梯度方向下的节点对一阶吸引效用。它选出的 pair 同类纯度明显低于属性/embedding cosine 控制；该诊断说明任务特定梯度代理不等于语义关系或分类 utility。没有编码器训练或分类器拟合，标签仅用于事后纯度诊断。
+8. Suitable 后期实验普遍 test-guided，结果只作为探索性机制证据，不作独立盲测或论文最终性能主张。
+
+### 仓库更新
+
+- 新建 research/PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md。
+- 更新 literature/INDEX.csv：C1-068（AUAR）method_verified；C1-096（N2N）code_checked，并记录官方代码类别数依赖；C1-111（Architecture Matters）code_checked。
+- 更新 research/LEARNING_MECHANISM_INDEX.md，新增 Suitable 实验—A/B 文献交叉索引。
+- 更新 research/STATE.md：阅读状态计数、当前阶段状态、问题入口和恢复顺序。
+- 未修改 RESEARCH_TOPIC.md、DECISIONS.md、AGENTS.md、main 或 Suitable 实验仓库；没有正式研究方向决策。
