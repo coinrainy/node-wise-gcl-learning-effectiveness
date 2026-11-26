@@ -4,7 +4,7 @@ import numpy as np
 import pytest
 import torch
 import torch.nn.functional as F
-from group_gcl.data import write_json
+from group_gcl.data import write_json, outer_holdout
 from group_gcl.relations import Relations, construct, validate, random_bags
 from group_gcl.loss import METHODS, plan, row_loss
 from group_gcl.evaluate import validation
@@ -133,3 +133,13 @@ def test_validation_does_not_require_or_read_test_labels(tmp_path):
     result = validation(run, prepared, dict(c_exponents=[-1, 0]))
     assert 0 <= result["mean_accuracy"] <= 100
     assert len(result["c_grid_results"]) == 2
+
+def test_outer_holdout_has_exact_equal_development_halves():
+    labels = np.arange(2708) % 7
+    dev, test = outer_holdout(labels, 20261126)
+    assert len(dev) == 540 and len(test) == 2168
+    assert not set(dev) & set(test)
+    assert sorted(np.concatenate([dev, test]).tolist()) == list(range(2708))
+    again = outer_holdout(labels, 20261126)
+    np.testing.assert_array_equal(dev, again[0])
+    np.testing.assert_array_equal(test, again[1])

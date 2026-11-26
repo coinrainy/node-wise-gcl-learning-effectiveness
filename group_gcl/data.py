@@ -16,6 +16,15 @@ def write_json(path, obj):
     Path(path).write_text(json.dumps(obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
+def outer_holdout(labels, seed):
+    ids = np.arange(len(labels))
+    # Exact integer counts keep train and validation equal: Cora 270/270/2168.
+    development_count = 2 * (len(labels) // 10)
+    dev, test = train_test_split(ids, train_size=development_count, stratify=labels,
+                                random_state=seed)
+    return np.sort(dev), np.sort(test)
+
+
 def prepare(config, output):
     from torch_geometric.datasets import Planetoid, Amazon
     from torch_geometric.transforms import NormalizeFeatures
@@ -35,10 +44,7 @@ def prepare(config, output):
     np.savez_compressed(output / "graph.npz", x=graph.x.numpy(), edge_index=graph.edge_index.numpy())
     labels = graph.y.numpy()
     ids = np.arange(len(labels))
-    # sklearn rounds fractional test_size upward: Cora dev=540, test=2168.
-    dev, test = train_test_split(ids, test_size=0.8, stratify=labels,
-                                random_state=config["outer_split_seed"])
-    dev, test = np.sort(dev), np.sort(test)
+    dev, test = outer_holdout(labels, config["outer_split_seed"])
     np.savez_compressed(output / "development_labels.npz", ids=dev, y=labels[dev])
     np.savez_compressed(output / "sealed_test_labels.npz", ids=test, y=labels[test])
     split_records = []
