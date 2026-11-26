@@ -29,6 +29,7 @@
 - **论文如何持续改进：** [GCL 论文持续改进案例研究](PHASE3_GCL_RESEARCH_PROGRESSION_STUDY_2026-11-26.md)。
 - **节点间学习效果研究问题图谱：** [第四阶段第一轮问题图谱](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md)。
 - **第四阶段第一轮独立审核：** [问题图谱审核与修订报告](PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md)。
+- **节点训练信号与学习条件比较：** [POT、HCHSM、GRADE 比较报告](PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md)。
 - **候选与压力测试历史：** [联合学习思想发现](PHASE3_AB_JOINT_LEARNING_IDEAS_2026-11-26.md)、[候选压力测试](PHASE3_AB_CANDIDATE_STRESS_TEST_2026-11-26.md)、[关系证据—表示协调评估](PHASE3_RELATION_EVIDENCE_REPRESENTATION_COORDINATION_ASSESSMENT_2026-11-26.md)。
 
 ## 使用边界
@@ -561,3 +562,22 @@ GPS和ASFS保持摘要级状态，不得将未知的类别数、负样本或冻�
 - **Masked-attribute pair utility：** 冻结模型诊断，零 encoder update。梯度效用选择的 pair purity 低于属性/表示余弦控制；它测量特定重构目标下的一阶方向，不是节点真实学习进展。
 
 **恢复时的注意事项：** 不要将“节点—上下文对齐”“positive-free uniformity”“关系正负角色分离”这些宽泛思想标记为 Suitable 首创；也不要因为存在直接先例就关闭更广泛的研究问题。具体差异与实验贡献以交叉整合报告中的机制对照和证据边界为准。
+
+
+## Z. 第四阶段：POT、HCHSM 与 GRADE 节点训练信号/学习条件比较（2026-11-26）
+
+完整原文和作者代码静态核查见 [比较报告](PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md)。三篇论文研究的节点差异和改变 GCL 的位置不同，不能统一归为困难节点检测。
+
+| 论文 | 节点差异依据 | 改变位置 | 当前任务边界 |
+|---|---|---|---|
+| POT（C1-001） | 节点级 InfoNCE loss 异质性；跨增强最坏情形正—平均负相似度 margin（Node Compactness） | 保留 InfoNCE，在所有节点上增加 compactness BCE 正则 | 保留传统其他节点负样本、无标签/类别数预训练、冻结 LR；NeurIPS 2023 原文和作者代码已静态核查。Appendix A.2 Eq19→20 有中间邻居 j1 的激活松弛系数被替换为目标 i 系数的索引依赖疑点；代码传播形式与定理表达式不显然一致，mini-batch 裁剪批外邻居 |
+| HCHSM（C1-002） | 节点—全图/子图 MI 的 (s_{neg}-s_{pos}) 作者定义 proxy | 全节点 Graph MI + 被选 hard nodes 额外 Subgraph/Node MI | 负例为 row-wise feature-shuffled corrupted nodes，不是传统 all-other-node InfoNCE pool；预训练无标签，冻结 LR。代码按 training loss 选 checkpoint，论文描述 validation loss；Amazon split 与论文也有差异 |
+| GRADE（C1-090） | Degree 结构条件与 degree-group 下游准确率差异 | Tail 邻域插值扩展、Head 邻域相似度净化 | 保留标准双视图 InfoNCE 和其他真实节点负样本；无标签/类别数预训练、冻结 LR。公开代码 head purification 未用邻接掩码限制原邻居，可能采样全图节点；测试节点选择也与论文随机抽样描述不一致 |
+
+### 机制解释边界
+
+- POT 的 node compactness 不是 InfoNCE loss、类内紧致度或节点分类准确率；它是跨允许拓扑增强的最坏情形平均正—负相似度 margin 代理。BCE 对所有节点施加，非显式 hard-node sampling。
+- HCHSM 的 MI gap 不是严格等价的 BCE loss，也不是真实分类困难。所有节点始终参与 Graph 目标，hard subset 只获得额外粒度目标；其“node-to-node”仍基于同节点正/腐化负表示，不是其他真实节点作为负样本池。
+- GRADE 的 degree 是结构条件，group mean/bias 是节点组下游指标；两者都不等于节点级训练轨迹。理论中的 latent communities 不意味着训练时读取真实标签。
+- 任务适配和证据类型分开判断：POT/GRADE 较直接匹配当前负样本约束；HCHSM 只作为任务邻近的额外任务分配机制参考。
+- 代码状态为静态检查，未运行/复现；不要将 code_checked 描述为 reproduction。
