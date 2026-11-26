@@ -275,3 +275,10 @@ MGRD 已完成摘要、三份审稿意见、作者回复及 Area Chair meta-revi
 
 - A：[内部综合](PHASE3_A_SYNTHESIS_2026-11-26.md)，保留已有 A 阶段判断和证据缺口。
 - B：[内部综合](PHASE3_B_SYNTHESIS_2026-11-26.md)，纠正最近三篇精读偏负样本与软关系覆盖判断。升级两个既有论文条目，非新增论文。内部综合已形成足够研究基础，后续分别发现、比较学习思想，用户决定是否及何时汇合，不直接进入方法设计。
+
+
+## 12. 补充：GCL 论文在已有研究基础上的持续改进（2026-11-26）
+
+见 [GCL 论文持续改进方式研究](PHASE3_GCL_RESEARCH_PROGRESSION_STUDY_2026-11-26.md)。该报告将 A、B 代表论文放入更广的论文发展脉络中，比较 HeCo/HeCo++、ASP 2023/2025、GRACE/Str-GCL、Node Similarity/FD4GCL/GRAPE、NegAmplify/AdNGCL v2 等案例，重点理解研究动机、保留机制、实际训练变化及实验依据。
+
+特别澄清：ASP 2023 与 ASP 2025 虽然同团队、同主题且简称相同，但目前没有足够证据将其称为直接版本继承；Str-GCL 是以 GRACE 为基础的独立框架扩展；Node Similarity、FD4GCL、GRAPE 是相近问题的不同解决方式，不应排成直接继承链。后续 A/B 联合研究应关注关系证据进入 GCL 的位置和实际学习职责，而不是简单拼接两条路线已有模块。
