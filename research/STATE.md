@@ -79,7 +79,7 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 7. 文献索引与历史资料状态
 
-- 当前正式论文索引：**200 条 canonical records**。阅读状态：`method_verified` 39、`code_checked` 31、`abstract_read` 104、`unread` 26。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；C1-201（GRASS）已完成 IJCAI 2025 原文与作者代码静态核查，未运行，详见第五阶段探索报告。
+- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 39、`code_checked` 30、`abstract_read` 104、`unread` 26。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；C1-052（GRASS）已完成 IJCAI 2025 原文与作者代码静态核查，未运行，详见第五阶段探索报告。
 - C1-163 与 C1-136 是同一篇 MTGCL 论文，已合并为 canonical ID C1-136；历史报告中的 C1-163 保留为 alias，映射见 [literature/ID_ALIASES.md](../literature/ID_ALIASES.md)。
 - A/B 原始扩展共 47 个临时编号：DropMix、AdNGCL、H²CL、HGMS 转为 C1-197 至 C1-200；MGRD 映射已有 C1-121；其余 42 个临时编号尚未映射。该数量不等于去重后的独立论文数，也不代表应全部转入正式索引。
 - A/B 文献拓展、单篇机制核查、内部综合、论文持续改进案例、联合思想发现、候选压力测试及第三阶段复盘均保留在 research/ 中。先查 [学习机制索引](LEARNING_MECHANISM_INDEX.md) 和相应综合报告，再按需打开原始证据报告；不要重复完整阅读。
@@ -91,7 +91,7 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 当前提出两个思想候选：
 
-1. **节点—属性组合对比（优先深入）：** 保留标准节点级 InfoNCE，同时让节点与其属性对象形成跨类型关系目标。GRASS（C1-201）是直接先例，但其论文负项是节点与属性混合对象分布，并非标准 node-only InfoNCE；候选的实质推进必须是让节点身份判别与属性组成判别形成有意义的联合目标，不能只是简单相加两个损失。
+1. **节点—属性组合对比（优先深入）：** 保留标准节点级 InfoNCE，同时让节点与其属性对象形成跨类型关系目标。GRASS（C1-052）是直接先例，但其论文负项是节点与属性混合对象分布，并非标准 node-only InfoNCE；候选的实质推进必须是让节点身份判别与属性组成判别形成有意义的联合目标，不能只是简单相加两个损失。
 2. **邻域集合对比（低优先级）：** 将节点邻域作为内部成员可交互的集合对象，学习中心节点与集合表示的关系。N2N、LS-GCL、HCHSM 已有紧邻先例；如果只是替换 pooling 为 attention，不足以形成独立贡献。
 
 本轮筛除了相对相似度排序（RELGCL）、正样本筛选（GPS/WLGCL/ASFS）、负关系平滑（NeRS）、key 预算（AdNGCL/NegAmplify）和层间对比（LCN）作为新候选，因为其宽泛学习机制已有直接先例。它们不因此关闭更广泛的研究空间。
