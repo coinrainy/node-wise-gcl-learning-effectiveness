@@ -1,7 +1,7 @@
 # 第四阶段第三轮：E2Neg、AdNGCL v2 与 NegAmplify 的节点参与方式比较
 
 日期：2026-11-26  
-分支：\`phase2/integrated-review\`  
+分支：`phase2/integrated-review`  
 研究范围：原论文与作者公开实现静态核查；不运行代码、不复现实验、不设计新方法。
 
 ## 0. 结论先行
@@ -27,7 +27,7 @@
 
 - 论文：[Does GCL Need a Large Number of Negative Samples?](https://ojs.aaai.org/index.php/AAAI/article/view/33925)，AAAI 2025。
 - 官方代码：[hedongxiao-tju/E2Neg](https://github.com/hedongxiao-tju/E2Neg)。
-- 静态检查：\`train.py\`、\`networks.py\`、\`utils.py\`、\`eval.py\`。第一阶段已经检查过主要文件，本轮重点重新追踪 anchor/key/message-source 的数据流和损失入口；未运行代码。
+- 静态检查：`train.py`、`networks.py`、`utils.py`、`eval.py`。第一阶段已经检查过主要文件，本轮重点重新追踪 anchor/key/message-source 的数据流和损失入口；未运行代码。
 
 ### AdNGCL v2
 
@@ -39,7 +39,7 @@
 
 - 论文：[From Overfitting to Robustness: Quantity, Quality, and Variety Oriented Negative Sample Selection in Graph Contrastive Learning](https://doi.org/10.1016/j.asoc.2024.112672)，Applied Soft Computing 2025；[arXiv 版本](https://arxiv.org/abs/2406.15044)。
 - 官方代码：[mhadnanali/NegAmplify](https://github.com/mhadnanali/NegAmplify)。
-- 静态检查：\`NegAmplify.py\`、\`README.md\`；未运行代码。
+- 静态检查：`NegAmplify.py`、`README.md`；未运行代码。
 
 本报告区分论文方法定义、公开代码当前实现、作者报告的实验结果和本轮机制分析。代码检查只表示静态阅读，不代表复现。
 
@@ -51,7 +51,7 @@
 
 ### 2.2 Positive key：谁作为其他节点的正样本？
 
-在常见双视图节点级 GCL 中，节点 \(i\) 的另一视图表示是它自己的 positive key。只有当节点 \(i\) 也作为 anchor 时，才会以自己的正对直接形成对应损失行。被选作负样本的节点集合与 positive pair 的节点集合不是同一个概念。
+在这里比较的同节点跨视图正对框架中，节点 i 的另一视图表示是它对应的 positive key；只有当节点 i 作为 anchor 时，才有对应的自身损失行。一般多正样本 GCL 中，未作为 anchor 的节点仍可成为其他 anchor 的正样本。被选作负样本的节点集合与 positive pair 的节点集合不是同一个概念。
 
 ### 2.3 Negative key：谁进入其他 anchor 的分母？
 
@@ -80,23 +80,23 @@ E2Neg 的动机是：GNN 感受野内拓扑耦合的节点表示可能高度相�
 其训练流程：
 1. 对原图归一化 Laplacian 做谱分解，取低频谱特征；
 2. 对节点谱特征做 K-means，得到 \(k\) 个谱簇；
-3. 在每个簇内按谱特征向量的范数选择代表中心（代码 \`cal_centrality\` 对簇内谱向量计算 L2 norm，再取最大者），并非直接按节点度数或真实标签选中心；
+3. 在每个簇内按谱特征向量的范数选择代表中心（代码 `cal_centrality` 对簇内谱向量计算 L2 norm，再取最大者），并非直接按节点度数或真实标签选中心；
 4. 为每个中心节点构建局部重构子图，把选中的邻居以有向边连到中心；同一邻居至多分配给一个中心，避免多个中心重复聚合相同邻居；
 5. 在重构图及其中心交换增强视图上编码；
 6. 只取中心节点表示计算双向 InfoNCE。
 
-论文说明每个中心生成一个重构子图，邻居不直接作为训练中心；对比损失只使用中心节点表示。官方实现进一步明确这一点：\`Model.loss(z1,z2,centers)\` 首先执行 \`z1[centers]\` 和 \`z2[centers]\`，再计算对称 \`semi_loss\`。
+论文说明每个中心生成一个重构子图，邻居不直接作为训练中心；对比损失只使用中心节点表示。官方实现进一步明确这一点：`Model.loss(z1,z2,centers)` 首先执行 `z1[centers]` 和 `z2[centers]`，再计算对称 `semi_loss`。
 
 因此，中心节点同时承担：
 - 自己的 anchor；
 - 其他中心 anchor 的 same-view/cross-view negative key；
 - 自己跨视图的 positive key。
 
-E2Neg 不是“所有节点仍是 anchor、只从中心节点中抽负样本”。它把 anchor 集合和负样本 key 集合同时限制为同一组中心节点。论文的中心节点通常少于 50 个；公开代码默认 \`cluster=50\`。
+E2Neg 不是“所有节点仍是 anchor、只从中心节点中抽负样本”。它把 anchor 集合和负样本 key 集合同时限制为同一组中心节点。论文的中心节点通常少于 50 个；公开代码默认 `cluster=50`。
 
 ### 3.2 非中心节点究竟如何参与？
 
-官方代码的重构图只保留 \`neighbor -> center\` 有向边，并添加 self-loop。训练时：
+官方代码的重构图只保留 `neighbor -> center` 有向边，并添加 self-loop。训练时：
 - 被选中的中心节点输出行进入损失；
 - 被选为邻居的非中心节点，其输入特征被聚合进中心节点表示；
 - 非中心节点自己的输出行不进入损失；
@@ -108,25 +108,25 @@ E2Neg 不是“所有节点仍是 anchor、只从中心节点中抽负样本”�
 
 ### 3.3 官方代码与论文增强视图存在关键实现疑点
 
-论文定义的增强是随机交换重构图中的中心节点特征。公开代码的 \`augment(x, centers)\` 直接执行 \`x[centers] = shuffled_feat\` 并返回同一个 \`x\`，没有先复制输入张量。
+论文定义的增强是随机交换重构图中的中心节点特征。公开代码的 `augment(x, centers)` 直接执行 `x[centers] = shuffled_feat` 并返回同一个 `x`，没有先复制输入张量。
 
-而 \`train.py\` 的顺序是：
-\`\`\`python
+而 `train.py` 的顺序是：
+```python
 sub_aug_x = augment(sub_x, new_centers)
 z1 = model(sub_x, new_edge_index)
 z2 = model(sub_aug_x, new_edge_index)
-\`\`\`
+```
 
-由于增强函数原地修改 \`sub_x\` 并返回同一个对象，按当前公开源码执行时，\`sub_x\` 和 \`sub_aug_x\` 是同一份已经被打乱的张量；随后计算的两个视图会相同（同一模型、同一图、无随机层差异）。这与论文所需的原始/中心交换双视图不一致。此判断来自静态数据流检查，本轮没有运行代码；不能据此断言作者论文实验一定使用了这份有问题的代码版本。
+由于增强函数原地修改 `sub_x` 并返回同一个对象，按当前公开源码执行时，`sub_x` 和 `sub_aug_x` 是同一份已经被打乱的张量；随后计算的两个视图会相同（同一模型、同一图、无随机层差异）。这与论文所需的原始/中心交换双视图不一致。此判断来自静态数据流检查，本轮没有运行代码；不能据此断言作者论文实验一定使用了这份有问题的代码版本。
 
-此外，\`spec_clustering\` 使用 \`scipy.sparse.linalg.svds(norm_laplacian, k=k)\`，没有显式指定 \`which='SM'\` 来选择最小奇异值/低频谱分量；随后又将返回的奇异值和左奇异向量反转，并取前 k 列。SciPy 的默认 \`which='LM'\` 是 largest magnitude，故当前源码实际选择的谱分量与论文“最小特征值对应低频向量”的描述存在方向性疑点。它会影响聚类中心身份，进一步影响 anchor/key 集合。该判断是按公开源码和 SciPy 默认参数作出的静态分析，未运行或复现。
+此外，`spec_clustering` 使用 `scipy.sparse.linalg.svds(norm_laplacian, k=k)`，没有显式指定 `which='SM'` 来选择最小奇异值/低频谱分量；随后又将返回的奇异值和左奇异向量反转，并取前 k 列。SciPy 的默认 `which='LM'` 是 largest magnitude，故当前源码实际选择的谱分量与论文“最小特征值对应低频向量”的描述存在方向性疑点。它会影响聚类中心身份，进一步影响 anchor/key 集合。该判断是按公开源码和 SciPy 默认参数作出的静态分析，未运行或复现。
 
 ### 3.4 任务适配和实验边界
 
-- 谱聚类使用图结构和谱特征，不读取真实标签；默认 \`cluster=50\) 是中心/谱簇数量超参数，不是直接输入真实类别数。其选择是否在全部数据集上完全独立于标签调参，仍应与下游超参数选择区分。
+- 谱聚类使用图结构和谱特征，不读取真实标签；默认 `cluster=50\) 是中心/谱簇数量超参数，不是直接输入真实类别数。其选择是否在全部数据集上完全独立于标签调参，仍应与下游超参数选择区分。
 - 负样本仍是其他真实节点的表示，保留节点级负样本，但只在中心集合中形成负样本池；并非全图其他节点均进入每个 anchor 的负样本集合。
 - 下游使用 encoder 在完整原图提取 embedding，再训练 Logistic Regression；编码器在评价阶段不更新。
-- 论文描述下游 10% train / 90% test；公开代码 \`get_split(train_ratio=0.1, test_ratio=0.8)\` 实际对应 10% train、10% validation、80% test。该协议差异已在第一阶段记录。
+- 论文描述下游 10% train / 90% test；公开代码 `get_split(train_ratio=0.1, test_ratio=0.8)` 实际对应 10% train、10% validation、80% test。该协议差异已在第一阶段记录。
 - 论文的随机中心、完整中心采样、去增强和完整方法消融同时涉及中心选择、重构拓扑和增强；不能把整体收益单独归因于减少 anchor 数量或减少负样本数量。作者没有直接报告非中心消息来源节点的独立冻结分类收益。
 
 **独立判断：** E2Neg 是三篇中唯一明确改变“哪些节点直接产生 anchor loss”的方法。它同时改变 anchor 和 negative key 集合，并让部分非中心节点只作为消息来源。它不是单纯的负样本 key 预算方法。其任务形式仍保留真实节点负样本，但公开代码的原地增强问题严重影响对实际双视图训练的信任，后续不应把官方代码静态检查描述成复现。
@@ -207,7 +207,7 @@ CSS 对三个池使用相同的 \(\kappa\) 比例采样，初始 \(\kappa=10\%\)
 
 ### 5.3 负样本曝光是 per-anchor 身份、global ratio
 
-官方代码的 \`getMasks(h1,h2)\` 构造 \(N\times N\) 相似度矩阵，逐行排序并生成 easy/middle/hard masks。每一行对应一个 anchor，因此：
+官方代码的 `getMasks(h1,h2)` 构造 \(N\times N\) 相似度矩阵，逐行排序并生成 easy/middle/hard masks。每一行对应一个 anchor，因此：
 - 所有节点行都进入对比损失，anchor 集合未缩小；
 - 每个 anchor 根据自己的相似度排序得到不同负样本 key 身份；
 - easy/middle/hard 的采样比例由全局变量统一控制；
@@ -218,13 +218,13 @@ CSS 对三个池使用相同的 \(\kappa\) 比例采样，初始 \(\kappa=10\%\)
 
 ### 5.4 论文与公开代码存在多处重要差异
 
-本轮静态检查 \`mhadnanali/NegAmplify/NegAmplify.py\`，发现以下问题：
+本轮静态检查 `mhadnanali/NegAmplify/NegAmplify.py`，发现以下问题：
 
-1. **论文损失包含 intra-view 与 inter-view negatives；当前代码只实现 cross-view mask。** 论文 Eq.14 明确同时求和 \(k^{-}\) 与 \(m^{-}\)；代码 \`getMasks(h1,h2)\` 只计算 \(h_1 h_2^\top\) 的跨视图相似度。虽然脚本实例化了 \`DualBranchContrast(..., intraview_negs=True)\`，但训练函数实际没有使用该对象。
-2. **middle pool 切片不符合论文定义。** 论文 middle pool 是排序后 25%–75% 的中间 50%；代码却使用 \`sorted_indices[:, num_middle:num_middle+num_middle]\`，即从 \`num_middle\` 位置开始取长度为 \`num_middle\` 的切片，并非 25%–75% 区间。随着比例变化，可能产生错误分区或覆盖/遗漏。
+1. **论文损失包含 intra-view 与 inter-view negatives；当前代码只实现 cross-view mask。** 论文 Eq.14 明确同时求和 \(k^{-}\) 与 \(m^{-}\)；代码 `getMasks(h1,h2)` 只计算 \(h_1 h_2^\top\) 的跨视图相似度。虽然脚本实例化了 `DualBranchContrast(..., intraview_negs=True)`，但训练函数实际没有使用该对象。
+2. **middle pool 切片不符合论文定义。** 论文 middle pool 是排序后 25%–75% 的中间 50%；代码却使用 `sorted_indices[:, num_middle:num_middle+num_middle]`，即从 `num_middle` 位置开始取长度为 `num_middle` 的切片，并非 25%–75% 区间。随着比例变化，可能产生错误分区或覆盖/遗漏。
 3. **采样比例增长步长不匹配论文的 \(\kappa\) 定义。** 代码初始 easy/hard/middle fractions 为 0.025/0.025/0.05，合计 10%；触发时分别增加 0.01/0.01/0.02，合计每次增加 4 个百分点。若按论文“每个池统一将 \(\kappa\) 增加 1 个百分点”，对应总采样比例应增加约 1 个百分点，而不是 4 个百分点。
-4. **InfoNCE 调用参数数量不匹配。** 当前文件定义 \`InfoNCE.compute(anchor, sample, pos_mask, neg_mask, tau)\`，但训练调用传入六个位置参数 \`InfoNCE.compute(0, h1, h2, pos_mask, neg_mask, tau)\`。按公开源码的函数签名，该调用会触发参数数量错误；本轮未运行代码，结论为静态调用签名检查。
-5. **代码使用测试集结果跨 epoch 选择并报告最高值。** \`test()\` 每 50 epoch 调用冻结 embedding 的 Logistic Regression，并将 test Micro-F1 记录；最后报告跨 epoch 的最高 test F1。这使测试集参与 encoder epoch 结果选择，不能视为严格未触碰测试集的最终评价。论文文字说明 10/10/80 linear evaluation 和无标签预训练，但没有在方法描述中清楚说明这种跨 epoch test-guided 选择；无法确认论文表格是否由当前脚本原样产生。
+4. **正样本分母掩码不保证保留正项（第四轮定向复核修正）。** `generate_negative_sample_masks` 对包含对角线的相似度矩阵排序。令 M=easy_mask+hard_mask+middle_mask，P=I；`getMasks` 返回 neg_mask=M-P，`compute` 使用 pos_mask+neg_mask=M 作为指数项掩码（[固定版本源码 L60–117](https://github.com/mhadnanali/NegAmplify/blob/6647e2adc7a6a62bcc858c11d418ce9ae3b970ff/NegAmplify.py#L60-L117)）。若对角正项未被 M 选中，分母就不包含该正项，但损失仍用对角相似度作分子。故当前代码不保证标准 InfoNCE 分母。原第三轮的调用签名错误判断撤回：`def compute(self, anchor, sample, pos_mask, neg_mask, tau)` 通过类名调用时首个 0 显式传给 self，参数数目匹配，且函数体不使用 self；不能据此认定 TypeError。未运行。
+5. **代码使用测试集结果跨 epoch 选择并报告最高值。** `test()` 每 50 epoch 调用冻结 embedding 的 Logistic Regression，并将 test Micro-F1 记录；最后报告跨 epoch 的最高 test F1。这使测试集参与 encoder epoch 结果选择，不能视为严格未触碰测试集的最终评价。论文文字说明 10/10/80 linear evaluation 和无标签预训练，但没有在方法描述中清楚说明这种跨 epoch test-guided 选择；无法确认论文表格是否由当前脚本原样产生。
 
 这些问题意味着：NegAmplify 的论文思想可以作为负样本 key 分层和数量调度先例，但当前公开脚本不能直接作为论文公式的忠实可运行实现。不能把静态检查描述成复现，也不能把代码中的实现问题未经核实就反推为论文作者实验一定使用了相同错误实现。
 
@@ -232,10 +232,10 @@ CSS 对三个池使用相同的 \(\kappa\) 比例采样，初始 \(\kappa=10\%\)
 
 - 论文明确声称预训练阶段不使用标签，使用两个增强视图的 GCN 表示、相似度排序和 CSS。
 - 论文使用 10% train / 10% validation / 80% test 的 transductive linear evaluation，Logistic Regression 带 \(L_2\) 正则；预训练保留真实节点负样本子集。
-- 代码中标签通过 \`LREvaluator\` 用于下游分类，但还在每 50 epoch 的测试过程中参与最高 test F1 选择；这是模型选择泄漏，不等于标签进入预训练损失。
+- 代码中标签通过 `LREvaluator` 用于下游分类，但还在每 50 epoch 的测试过程中参与最高 test F1 选择；这是模型选择泄漏，不等于标签进入预训练损失。
 - 作者报告九个数据集的整体 Micro-F1，并做负样本比例/难度池分析；没有报告每个节点作为 key 的累计曝光次数，也没有证明不同曝光节点各自的冻结分类收益。
 
-**独立判断：** NegAmplify 是全节点 anchor 保留、逐 anchor 相似度分层、全局比例增长的负样本 key 选择机制。它与 AdNGCL 同属负样本参与量/身份管理，但实现和反馈方式不同。公开代码的损失项、pool 边界、比例步长和调用签名问题需要显式保留。
+**独立判断：** NegAmplify 是全节点 anchor 保留、逐 anchor 相似度分层、全局比例增长的负样本 key 选择机制。它与 AdNGCL 同属负样本参与量/身份管理，但实现和反馈方式不同。公开代码的损失项、pool 边界、比例步长和正项分母掩码问题需要显式保留。
 
 ## 6. 三篇论文的实质对照
 
@@ -301,10 +301,10 @@ AdNGCL/NegAmplify 则是全图编码：即使节点 \(j\) 没有进入 anchor \(
 | 任务要求 | E2Neg | AdNGCL v2 | NegAmplify |
 |---|---|---|---|
 | 无真实标签预训练 | 是；谱聚类/中心选择使用图结构谱特征 | 是；难度和调度由表示相似度/训练损失形成 | 论文是；相似度与 loss trend 不用标签 |
-| 未知真实类别数 | 方法不直接输入类别数；\`cluster=50\` 是谱簇数超参数 | 是；不依赖真实类别数 | 是；不依赖真实类别数 |
+| 未知真实类别数 | 方法不直接输入类别数；`cluster=50` 是谱簇数超参数 | 是；不依赖真实类别数 | 是；不依赖真实类别数 |
 | 保留真实节点级负样本 | 是，但只用中心节点集合 | 是，active subset | 论文是，代码实现有损失项差异 |
 | 冻结表示线性分类 | 是；代码在原图提取 encoder embedding 后 LR | 论文是；无官方代码 | 论文是；代码 test-guided 选 epoch |
-| 公开实现可信度 | 原地增强 alias 影响双视图；论文/代码 split 不同 | 无代码，不能做实现审计 | 当前脚本调用签名、pool 切片、损失项、步长和 test selection 有风险 |
+| 公开实现可信度 | 原地增强 alias 影响双视图；论文/代码 split 不同 | 无代码，不能做实现审计 | 当前脚本正项分母掩码、pool 切片、损失项、步长和 test selection 有风险 |
 
 三者都不是完全无负样本范式。E2Neg 保留真实节点负样本，但显著缩小其节点集合；AdNGCL 和 NegAmplify 保留全体节点作为 anchor，但只让部分真实节点 key 进入每个 anchor 的分母。
 
