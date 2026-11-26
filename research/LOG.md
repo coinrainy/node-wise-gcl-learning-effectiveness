@@ -1039,5 +1039,54 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 
 - 新建 `research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md`。
 - 更新 `research/STATE.md`：记录第一版问题图谱已完成，并将下一步改为问题级深入比较。
-- 本轮未修改 `RESEARCH_TOPIC.md`、`AGENTS.md`、`DECISIONS.md)，未新增论文索引条目，未修改 `main` 或两个原始专题分支。
+- 本轮未修改 `RESEARCH_TOPIC.md`、`AGENTS.md`、`DECISIONS.md`，未新增论文索引条目，未修改 `main` 或两个原始专题分支。
 - 无方法设计、无实验、无方向关闭或用户正式决策。
+
+
+## 2026-11-26 — 第四阶段第一轮：问题图谱独立审核与修订
+
+### 审核目标
+
+独立检查第一版节点间学习效果问题图谱是否准确、证据是否充分、问题层级是否合理，以及是否适合支撑后续研究。审核不为初版结论辩护，也不为否定而否定；不设计方法、不运行实验、不确定最终研究方向。
+
+### 审核资料与定向原文核查
+
+- 恢复 AGENTS、RESEARCH_TOPIC、STATE、DECISIONS、初版问题图谱、第一阶段初始研究/综合、第二阶段综合、第三阶段整体复盘、A/B 综合、学习机制索引及原始方向二/方向三的相关记录。
+- 定向核查 POT（NeurIPS 2023）、GRADE（NeurIPS 2022）、RGCCL 最终 TMLR 版本（2025-12）、HCHSM（IEEE TNNLS 2024）和 ImGCL（AAAI 2023）原文。
+- 未进行大规模文献搜索；未修改 main 和两个原始专题分支。
+
+### 独立审核的主要发现
+
+1. **初版的可靠基础：** 将节点学习条件、训练信号、实际优化作用、表示变化和冻结分类结果分开；识别 InfoNCE anchor/key 角色及共享编码器耦合；区分关系估计与关系实际进入目标的方式；区分训练期辅助表示与最终读出。
+2. **问题层级需要修正：** 初版 Q1–Q5 是主要问题/机制类别，Q6 是基础机制分析，Q7 是跨问题评价要求，不应视为七个同等独立方向。修订后保留四个主要问题群：结构条件/群体差异、关系与参与曝光、表示路径/辅助目标、当前状态/历史反馈；anchor-key/shared encoder 与训练代理到冻结分类作为跨问题维度。
+3. **证据口径需要修正：** 节点级训练信号异质性、节点组下游表现差异、作者定义的困难度、节点条件化机制、总体结果/邻近机制是不同证据类型；任务适配另行判断，不能把“邻近任务”与“证据弱”放进同一等级。
+4. **POT 位置与理论边界：** POT 应作为节点级训练信号异质性证据，不应归为结构条件方法。原文报告节点 InfoNCE loss 分布方差，并定义跨可能增强的 node compactness 下界代理；保留 InfoNCE 节点负样本并采用固定 embedding 的 logistic regression。第一阶段已有四节点路径反例记录，指出论文打印推导 Eq.19→20 可能丢失邻居索引相关项（直接计算 0.207107，论文式给出 0.418105）。本轮未独立复算，作为待复核理论疑点保留，不否定其经验观察。
+5. **GRADE 证据边界：** 通过 tail/head 节点不同的邻域插值/净化改变结构输入；使用节点级 InfoNCE，负样本为其他节点在两视图的表示；预训练无监督，冻结 embedding 后 logistic regression，并按度数分组报告下游表现。它是较直接的任务匹配工作，但作者结果是节点组层面，不是每个节点的训练轨迹。
+6. **RGCCL 元数据和任务定位：** 最终版本已于 2025-12 发表在 TMLR，题名为 Understanding Class Bias Amplification in Graph Representation Learning；早期 arXiv 题名为 Understanding Community Bias Amplification in Graph Representation Learning。理论以 class-defined communities 做局部谱分析，正对为原始节点—对应 supernode，负对只在 supernode 间采样；因此是重要群体偏差/局部谱邻近工作，但不保留传统原始节点级负样本。正式索引 C1-142 已更新最终题名、作者、年份、venue 和 OpenReview 链接。
+7. **HCHSM 证据边界：** 以 positive/negative MI agreement gap 定义作者的 hard-node proxy，筛选节点承担额外层次目标。它直接提供困难节点选择机制，但不是已验证的真实分类困难，也不是标准完整节点级 InfoNCE 负样本池；总体下游收益不能证明被选节点单独受益。
+8. **ImGCL 遗漏：** C1-029 已在第一阶段初始研究中登记，但初版图谱漏掉。它通过在线 pseudo-label 聚类、逐步均衡采样和 node centrality 调整节点曝光，报告 head/middle/tail 类别组结果；论文明确 K 等于下游真实类别数，故只能作为类别不平衡邻近机制，不满足未知类别数约束。AIGCL、NT-GCL 保留为需单独核查的类别不平衡邻近工作。
+9. **机制归类修正：** CGDS fuzzy zone 属于关系不确定性，不是当前状态反馈；AdNGCL/NegAmplify 改变负样本 key 的预算/构成，不是 anchor 抽样；PiGCL 的 pairwise similarity change 和 AdNGCL 的组级 loss plateau 属于时间变化先例，但不等于同一节点的完整历史轨迹。
+10. **A/B/C 重新判断：** A（anchor/key 双重角色）保留为 Q2/Q3 分析视角，不单独立项；B（节点特定表示是否带来节点级收益）是 Q4 和跨问题评价要求，不是独立方法问题；C 必须拆成当前状态反馈与历史轨迹，前者先例较多，后者直接证据不足但不是创新空白。
+
+### 问题图谱修订
+
+- 修订原文件 research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_PROBLEM_MAP_2026-11-26.md，保留四个主要问题群及两个跨问题分析维度。
+- 将证据类型与任务适配分开；将 HCHSM 标为作者定义困难度代理；将 RGCCL 作为 class-group 邻近证据；补入 ImGCL 类别组采样；移除 CGDS 的当前状态反馈误分类；明确 AdNGCL/NegAmplify 属于负样本 key 曝光。
+- 修复 InfoNCE 公式中的控制字符和 DECISIONS.md 行内代码标记。
+- 新建 research/PHASE4_NODE_WISE_LEARNING_EFFECTIVENESS_AUDIT_2026-11-26.md，记录独立审核依据、修正内容和下一步建议。
+
+### 下一步
+
+不沿用初版 A/B/C 作为固定研究边界。建议比较三个问题入口：
+1. 节点特定训练信号与参与/曝光（POT、HCHSM、E2Neg、AdNGCL、NegAmplify、ImGCL）；
+2. 节点特定表示路径与辅助目标（Str-GCL、ASPECT、LCN、ASP-adaptive、FB-GCL）；
+3. 当前状态、pairwise relation change、组级 loss schedule 与同一节点历史轨迹（HomoGCL、IFL-GCL、CaliGCL、PiGCL、AdNGCL v2）。
+优先从第 1 个问题开始比较，但不确定最终研究方向。
+
+### 仓库更新
+
+- 修订问题图谱；新增独立审核报告。
+- 更新 literature/INDEX.csv 中 C1-142 的最终 TMLR 元数据。
+- 更新 STATE.md，标记本轮审核完成并调整下一步入口。
+- 更新 LEARNING_MECHANISM_INDEX.md 的审核/修订导航。
+- 未修改 AGENTS.md、RESEARCH_TOPIC.md、DECISIONS.md；未修改 main 或两个原始专题分支；无新方法、无实验、无正式方向决策。
