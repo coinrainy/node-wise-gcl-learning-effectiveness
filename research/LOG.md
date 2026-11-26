@@ -1386,3 +1386,11 @@ B 路线深入研究 AdNGCL v2。以 2026-10-13 的 v2 PDF 为准，核查 HANS 
 - 新增 [共同关系训练与方法重新评估](PHASE5_JOINT_NODE_RELATION_TRAINING_REASSESSMENT_2026-11-26.md)。本轮实际核 B3、BatchSampler 原文、PDF截图及实验表，MAGI/E2Neg 正文及 E2Neg Table4；补查 Lifted Structured Feature Embedding (CVPR2016) Eq3–7、Fig3/5/6（公式及实验截图成功，另一页截图超时），HomoGCL、ProGCL 等正式摘要；HOBIT PDF内容类型不支持，仍为摘要证据；GRAIL 全文/源码未取得。跨域来源不新增 canonical 记录。
 - 发展可信正关系双端判别备选：身份正对保留，额外可信正对使用两端各自真实候选负关系的共同竞争，单一共享 GNN/表示空间；同候选独立双端损失改为 logmeanexp。代数分解表明新增作用是困难端强调，而非新的语义监督，可能放大错误关系。源 Lifted 为有监督度量学习，不能外推为冻结节点分类证据。
 - 独立建议暂不启动新训练或将上述方案定为论文方法；重新开放第五阶段整体方法探索，优先成熟 GCL 完整框架及真实作者消融中的实质推进，不必保留群体机制。双端备选若用户明确选择可做有限验证，已开放 Cora test 不作为新方法独立盲测。更新 STATE、报告及 LOG；未修改 AGENTS、RESEARCH_TOPIC、DECISIONS、正式论文索引、main、实验分支或其他分支，未建正式 methods 方案。
+
+
+## 2026-11-26 — 第五阶段：基于完整研究积累的开放式方法探索
+
+- 用户明确对双端判别不感兴趣，要求重新开放并真正恢复阶段一至五研究知识；不沿用群体为默认技术路线。恢复 AGENTS、RESEARCH_TOPIC、DECISIONS、机制索引及 200 条题录、各阶段综合和相关实验记录；不声称重新全文阅读全部论文。
+- 新增 [跨阶段开放探索报告](PHASE5_WHOLE_ACCUMULATION_METHOD_EXPLORATION_2026-11-26.md)，结合完整方法的实际训练职责、作者证据和历史试错，比较成熟节点关系学习、表示形成/辅助任务、动态学习任务及群体/跨对象。定向核 FDAGCL、FSGCL 早期预印本、IRGCL 部分正文、NML-GCL；更新三个既有索引条目证据边界，未新增论文或确认正式期刊 FSGCL 完整机制。
+- 定向恢复 Suitable/codex/relation-conditioned-factor-gcl @ 593a58d05ba9d833185c8fcca8a8a34b7ea21ace 的报告/实现：Cora FactorK81.4207 vs RandomK83.6531，单编码器种子历史内部开发；换关系仅改变0.2249%组选择，最终与容易负选择重合98.3717%。结合 H 正负作用及弱袋独立确认实验，不再次默认门控/评分/群体组织。
+- 将 LCN、Str-GCL、ASP 等节点表示形成与学习职责重新纳入开放比较；串行属性学习若仅加层间目标或预对齐，会重复旧路径或触及 D001，故未作为新方法推进。没有足够依据推荐新的完整方法，暂不启动 Codex。下一步从有真实作者消融依据的成熟完整 GCL 方法实质推进，不固定唯一框架。更新 STATE、LOG 和 INDEX；未修改正式规则、决策、研究主题、main、历史实验分支，未创建正式 methods、未运行新实验。
