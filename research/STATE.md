@@ -21,7 +21,7 @@
 
 ## 2. 当前阶段
 
-**第一至第四阶段的知识建设与综合已完成；第五阶段已完成第一轮开放式思想探索、最新 Suitable 实验—文献深化交叉整合及本轮具体学习思想发展。此前联合匹配、多来源共同对比及阶段式互补候选暂不发展；此前独立关系发现候选暂不作为默认主线；本轮在发散式比较后得到用户对群体组织思想的认可，已发展完整学习框架；具体方法尚未确认或运行新实验。**
+**第一至第四阶段的知识建设与综合已完成；第五阶段已完成第一轮开放式思想探索、最新 Suitable 实验—文献深化交叉整合及本轮具体学习思想发展。此前联合匹配、多来源共同对比及阶段式互补候选暂不发展；此前独立关系发现候选暂不作为默认主线；本轮继续深化已获用户兴趣的群体组织思想，优先形成全图关系学习与群体内条件判别候选；具体方法尚未确认或运行新实验。**
 
 - 第一阶段：广泛建立候选一相关 GCL 文献基础，并形成完整学习过程的整体认识。已完成，见 [PHASE1_SYNTHESIS.md](PHASE1_SYNTHESIS.md)。
 - 第二阶段：从已有 GCL 研究中发现和比较不同学习路径，整合方向二、方向三专题积累。已完成，见 [PHASE2_INTEGRATED_REVIEW.md](PHASE2_INTEGRATED_REVIEW.md) 和 [PHASE2_DIRECTION_DISCOVERY_2026-11-25.md](PHASE2_DIRECTION_DISCOVERY_2026-11-25.md)。
@@ -44,6 +44,8 @@
 - 第五阶段发散探索续轮：见 [学习思想比较与按结构群体组织节点对比](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)。简短复盘额外编码器路径依赖；比较多正关系组织、群体竞争任务与不同层次学习职责。复核 E2Neg、LCN 及 S3-CL 方法，补充 GRAIL 出版摘要（全文/代码未获）。候选保留原 GCL 编码和真实节点负样本，按结构区域拆分实际负样本竞争任务，分别做普通 InfoNCE 再平均；不是群体中心替换或固定权重平衡。实质贡献须核清 GRAIL 独立分母机制，并比较同候选共同分母、按组平衡采样及随机分组。没有新实验，未确认新颖性。
 
 - 第五阶段整体框架发展：见 [按群体组织节点对比整体框架](PHASE5_GROUP_CONDITIONED_GCL_FRAMEWORK_2026-11-26.md)。用户认可核心思想并要求完整考虑，尚未确认具体方案。区分关系角色判断与群体任务组织；候选采用原图固定无标签分组、共享 GNN、共同正集及保守关系保护、各真实负组的独立 InfoNCE/multi-positive 目标；组内采样、空组/小组、全节点参与、同空间读出及控制实验均已明确。GRAIL 出版页面已复核，完整 loss/代码仍未获；未训练、未确认创新边界。
+
+- 第五阶段群体关系深入研究：见 [全图关系学习与群体内关系判别](PHASE5_GROUP_RELATION_REFINEMENT_2026-11-26.md)。定向复核 GRAIL（完整 loss/代码仍未获）、MAGI 原文方法及聚类评价、RELGCL/MTGCL 相关机制、CSGCL/DCMSL 等正式摘要及 CCL-K 条件对比原文；比较分群体负竞争、节点/群体多粒度、群体条件关系判别三种完整方式。优先发展全局多正节点对比与正关系所在群体内的条件判别，群体内同时有额外正节点与有效负节点才构造局部任务；非目标组仍进入全图竞争。不将群体作为标签或原型，保留同一 GNN 和真实节点负库。揭示全局多正 CE 本已含组内条件 CE，新增任务是重组织学习重心，非恒等式创新。未运行训练、未确认新颖性；用户尚未确定具体实现。
 
 A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正负关系如何组织）是已经积累的知识视角，不是后续研究的固定边界，也不是必须拼接的两个模块。属性—结构协同方向仍开放，但不再作为默认唯一主线。
 
@@ -93,7 +95,7 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 7. 文献索引与历史资料状态
 
-- 当前正式论文索引：**199 条 canonical records**。阅读状态：`method_verified` 40、`code_checked` 30、`abstract_read` 104、`unread` 25。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；C1-052（GRASS）已完成 IJCAI 2025 原文与作者代码静态核查，未运行，详见第五阶段探索报告。C1-080（S3-CL）本轮完成正式原文可读方法/公式/消融核查，PDF 截图受限，未查代码；C1-062（GRAIL）补作者及正式摘要，正文/代码未得，保持 abstract_read。
+- 当前正式论文索引：**200 条 canonical records**。阅读状态：`method_verified` 41、`code_checked` 30、`abstract_read` 104、`unread` 25。核实状态与阅读状态独立，具体定义见 [literature/README.md](../literature/README.md)。C1-001（POT）、C1-002（HCHSM）、C1-090（GRADE）、C1-021（E2Neg）、C1-106（NegAmplify）已完成原文及作者代码静态核查，未运行复现；C1-198（AdNGCL v2）已完成原文方法核查，但未取得官方代码。C1-068（AUAR）已完成原文机制核查；C1-096（N2N）已完成原文及官方代码静态核查；C1-111（Architecture Matters）已完成官方代码静态核查。C1-142 已按最终 TMLR 2025 版本更新题名、作者、venue 和 OpenReview 链接；C1-052（GRASS）已完成 IJCAI 2025 原文与作者代码静态核查，未运行，详见第五阶段探索报告。C1-080（S3-CL）本轮完成正式原文可读方法/公式/消融核查，PDF 截图受限，未查代码；C1-062（GRAIL）补作者及正式摘要，正文/代码未得，保持 abstract_read。新增 C1-201（MAGI），原文方法与聚类评价已核，未审计代码；不是冻结线性分类直接证据。
 - C1-163 与 C1-136 是同一篇 MTGCL 论文，已合并为 canonical ID C1-136；历史报告中的 C1-163 保留为 alias，映射见 [literature/ID_ALIASES.md](../literature/ID_ALIASES.md)。
 - A/B 原始扩展共 47 个临时编号：DropMix、AdNGCL、H²CL、HGMS 转为 C1-197 至 C1-200；MGRD 映射已有 C1-121；其余 42 个临时编号尚未映射。该数量不等于去重后的独立论文数，也不代表应全部转入正式索引。
 - A/B 文献拓展、单篇机制核查、内部综合、论文持续改进案例、联合思想发现、候选压力测试及第三阶段复盘均保留在 research/ 中。先查 [学习机制索引](LEARNING_MECHANISM_INDEX.md) 和相应综合报告，再按需打开原始证据报告；不要重复完整阅读。
@@ -101,16 +103,16 @@ A/B 当前定位：A（不同来源/层次表示如何形成）和 B（节点正
 
 ## 8. 当前阶段状态与下一步
 
-**用户认可按群体组织节点对比的核心思想，要求发展完整学习过程；具体方案尚未确认。** 见 [最新整体框架](PHASE5_GROUP_CONDITIONED_GCL_FRAMEWORK_2026-11-26.md) 及 [上一轮发散比较](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)。群体不等于类别、正负角色或原型；首先区分节点关系判断与学习任务组织，再使用不同结构区域的真实负节点分别进行对比。推荐初始方案：原图无标签固定结构分组、成熟共享编码器与双视图、同节点正对+保守可信额外正/不确定关系 mask（具体已有规则可选），所有组共享正集合与同一表示空间，对剩余真实负节点按组采样，组内普通对比目标平均，最终原图冻结 H 线性分类。空组跳过，小组不重复填满，组过多可随机抽固定数；不为均衡而均衡，不加入额外编码器、群体中心、聚类目标或并行全局损失作为默认组件。具体关系规则、分组依据及是否共享/按组正集仍可讨论；不强制将当前实现变成最终方法。
+**本轮优先候选：全图关系学习 + 群体内关系判别（用户认可群体思想，未确认具体方法）。** 见 [最新研究报告](PHASE5_GROUP_RELATION_REFINEMENT_2026-11-26.md)。比较三种完整路径：上轮共同正集分群体负竞争、节点/群体多粒度对比、本轮群体条件节点关系判别；不关闭前两者，不以独立分母或固定社区为既定创新。推荐初版：在原图固定无标签结构分组（可替换为属性或联合组），使用成熟关系依据构建跨群体可信正集、mask 不确定关系；成熟共享 GNN 双视图与真实节点负样本的全局多正对比，针对至少有一个额外正节点和有效负节点的组另构造条件局部对比，组内正集仅取该组可信节点，未覆盖组仍在全局竞争。无局部任务的节点继续全局学习；同一表示和 logits 共同优化，最终原图冻结 H 线性分类。初版不新增编码器、群体原型、动态权重或预测任务。局部任务强调组内相对判别，不自动去除社区信息或保证真实语义；全局 CE 已包含组内条件成分，新意不能来自数学分解本身。假负、额外正集覆盖率、局部任务实际收益均为待检验条件。
 
-研究依据：已核 GRAIL 出版摘要及可见引言/方法预览（非 anchor 簇等量困难负样本、属性与结构多正样本、balanced loss）；全文具体公式及代码未获，不确认独立分母是否直接覆盖。ProGCL、E2Neg、HomoGCL、CSGCL、gCooL 正式摘要/已有机制记录为研究基础，不证明本方法一定有效。若认可具体框架，先定向核实直接先例，再考虑 Codex 最小验证：同 P/mask/实际负池共同分母 vs 分组独立分母，结构组 vs 随机等规模组，控制正负保护、负预算、尺度与计算成本；预定验证协议、多独立编码器种子、冻结分类，测试集不选模型。未完成全面新颖性核查或新实验；未创建正式 methods 方案。历史候选仍保留，不自动重开。D001–D005 与长期约束不变。
+证据：GRAIL 正式摘要/引言复核，完整 loss 及作者代码仍未获，不能确认具体机制差异；MAGI 原文 Eq9–11 与聚类评价已核，新增 C1-201，未审计代码，不作冻结分类证据；RELGCL、MTGCL 相关正文及 CCL-K 条件对比原文、CSGCL/DCMSL 等正式摘要均有报告链接和阅读边界。CCL-K PDF 截图403；借鉴条件采样思想，不采用其核方法。未确认全面新颖性，未运行新实验。若用户认可，定向核对直接先例后考虑 Codex：同正关系和真实节点池比较全局多正、上轮共同正集分群负对、本轮正目标所在组的局部任务、随机等规模分组及必要的仅局部/同预算重复全图控制。多独立编码器种子、固定验证与独立最终测试、冻结线性分类；若无增益不无限修改分组/门控，保留宽泛群体关系方向。D001–D005、长期约束不变，无正式 methods 方案。
 
 ## 9. 新对话恢复顺序
 
 1. `AGENTS.md`
 2. 本文件 `research/STATE.md`
 3. `research/RESEARCH_TOPIC.md` 与 `research/DECISIONS.md`
-4. [最新群体组织 GCL 整体框架](PHASE5_GROUP_CONDITIONED_GCL_FRAMEWORK_2026-11-26.md)、[此前发散学习思想比较](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)、[此前独立关系发现指导 GCL](PHASE5_INDEPENDENT_RELATION_DISCOVERY_GCL_2026-11-26.md)、[此前阶段式互补图对比研究](PHASE5_STAGEWISE_COMPLEMENTARY_GCL_2026-11-26.md)、[此前核心学习思想发展](PHASE5_CORE_LEARNING_METHOD_DEVELOPMENT_2026-11-26.md)、[最新实验—文献深化交叉整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段第一轮方法思想探索](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)；按需恢复 [第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)、问题图谱/审核、前两轮比较、实验—文献交叉整合及 [第一阶段整体认识](PHASE1_SYNTHESIS.md)、[第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
+4. [最新群体内关系判别](PHASE5_GROUP_RELATION_REFINEMENT_2026-11-26.md)、[此前群体组织 GCL 整体框架](PHASE5_GROUP_CONDITIONED_GCL_FRAMEWORK_2026-11-26.md)、[此前发散学习思想比较](PHASE5_DIVERGENT_LEARNING_TASKS_2026-11-26.md)、[此前独立关系发现指导 GCL](PHASE5_INDEPENDENT_RELATION_DISCOVERY_GCL_2026-11-26.md)、[此前阶段式互补图对比研究](PHASE5_STAGEWISE_COMPLEMENTARY_GCL_2026-11-26.md)、[此前核心学习思想发展](PHASE5_CORE_LEARNING_METHOD_DEVELOPMENT_2026-11-26.md)、[最新实验—文献深化交叉整合](PHASE5_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)、[第五阶段第一轮方法思想探索](PHASE5_OPEN_METHOD_IDEA_EXPLORATION_2026-11-26.md)；按需恢复 [第四阶段综合](PHASE4_NODE_WISE_LEARNING_SYNTHESIS_2026-11-26.md)、问题图谱/审核、前两轮比较、实验—文献交叉整合及 [第一阶段整体认识](PHASE1_SYNTHESIS.md)、[第三阶段整体复盘](PHASE3_OVERALL_REVIEW_2026-11-26.md)。
 5. `research/LEARNING_MECHANISM_INDEX.md`、`research/PHASE2_INTEGRATED_REVIEW.md`
 6. 仅按当前任务查阅对应的 A/B 综合报告、具体论文机制报告和论文索引。
 
