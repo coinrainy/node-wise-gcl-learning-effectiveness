@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/CRIPAC-DIG/GRACE",
+  "commit": "b3b5ac3fcbaabbb50e8bd69a075b46cd82a50378",
+  "license": "Apache-2.0",
+  "files": "model.py, eval.py, train.py, config.yaml, LICENSE copied without modification",
+  "reuse": "Encoder and projection directly imported. Feature/edge deletion semantics retained with an independent augmentation generator. eval.py is reference only; evaluation adapter uses fixed independent validation instead of internal CV."
+}
+

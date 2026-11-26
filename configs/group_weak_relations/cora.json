@@ -1,0 +1,88 @@
+{
+  "dataset": "Cora",
+  "data_root": "/root/autodl-tmp/datasets/grace-pyg",
+  "amazon_root": "/root/autodl-tmp/datasets/amazon",
+  "hidden": 128,
+  "projection_hidden": 128,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.00001,
+  "epochs": 200,
+  "tau": 0.4,
+  "edge_drop": [
+    0.2,
+    0.4
+  ],
+  "feature_drop": [
+    0.3,
+    0.4
+  ],
+  "relation_k": 20,
+  "ppr_alpha": 0.15,
+  "louvain_resolution": 1,
+  "community_seed": 1729,
+  "partition_seeds": [
+    2718,
+    31415
+  ],
+  "strong_weight": 0.2,
+  "strong_control_weights": [
+    0.1,
+    0.4
+  ],
+  "weak_weights": [
+    0.1,
+    0.25
+  ],
+  "development_encoder_seeds": [
+    0,
+    1,
+    2
+  ],
+  "confirmation_encoder_seeds": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "outer_split_seed": 20261126,
+  "probe_split_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "checkpoint": "last_fixed_epoch",
+  "c_exponents": [
+    -10,
+    -9,
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "photo_gate_pp": 0.2,
+  "device": "cuda:0",
+  "threads": 4
+}
+
