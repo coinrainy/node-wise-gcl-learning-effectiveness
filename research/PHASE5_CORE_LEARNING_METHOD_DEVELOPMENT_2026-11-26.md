@@ -11,7 +11,7 @@
 - 历史节点—属性和邻域集合候选仍开放，但 observed-attribute 替换目标既有不利证据，GRASS 有直接节点—属性先例；不能简单添加 GRASS 损失或换集合 pooling 就作为独立贡献。本轮不默认延续。
 - 旧 Suitable Relation-Conditioned Factor GCL 的会话复盘表明，DENS 关系门控和条件化因素路由曾弱化/退化；本轮未再次读取该独立实验分支，故不把历史会话数值作为本轮核实实验，只用于避免重复架构。
 
-本轮定向外部核查（不是新增文献池）：[RELGCL 原文正式页](https://ijcai.org/proceedings/2025/358)；[RGRL 作者代码介绍](https://github.com/Namkyeong/RGRL)；[Generative Subgraph Contrast, ECCV 2022 正式摘要](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/265_ECCV_2022_paper.php)；[StableGM UAI 2023 正式摘要](https://proceedings.mlr.press/v216/ratnayaka23a.html)；[Probabilistic PIT, Interspeech 2019 正式页](https://www.isca-archive.org/interspeech_2019/yousefi19_interspeech.html)；[ID-MixGCL 预印本](https://arxiv.org/abs/2304.10045)；[ASP 2025 正式题录/摘要](https://pubmed.ncbi.nlm.nih.gov/40117148/)；[FB-GCL 正式研究机构题录](https://research.manchester.ac.uk/en/publications/graph-contrastive-learning-for-fusion-of-graph-structure-and-attr/)；[C4MV 摘要](https://www.sciencedirect.com/science/article/pii/S0031322326002566)。新增核查主要为正式摘要/网页可见机制，未做全文/官方代码审计，不据此断言不存在直接先例。既有论文机制以已有仓库原文和代码核查等级为准。跨域来源是成熟技术参考，不声称它在 GCL 中的适配已被验证。
+待定向核查的外部文献入口（不是新增文献池）：[RELGCL 原文正式页](https://ijcai.org/proceedings/2025/358)；[RGRL 作者代码介绍](https://github.com/Namkyeong/RGRL)；[Generative Subgraph Contrast, ECCV 2022 正式摘要](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/265_ECCV_2022_paper.php)；[StableGM UAI 2023 正式摘要](https://proceedings.mlr.press/v216/ratnayaka23a.html)；[Probabilistic PIT, Interspeech 2019 正式页](https://www.isca-archive.org/interspeech_2019/yousefi19_interspeech.html)；[ID-MixGCL 预印本](https://arxiv.org/abs/2304.10045)；[ASP 2025 正式题录/摘要](https://pubmed.ncbi.nlm.nih.gov/40117148/)；[FB-GCL 正式研究机构题录](https://research.manchester.ac.uk/en/publications/graph-contrastive-learning-for-fusion-of-graph-structure-and-attr/)；[C4MV 摘要](https://www.sciencedirect.com/science/article/pii/S0031322326002566)。证据更正：本轮没有独立完成这些外部网页或摘要的实时核验，链接、题录及具体机制应视为待核线索；不能据此确认直接先例边界。未做全文/官方代码审计。既有论文机制以已有仓库原文和代码核查等级为准。跨域来源是成熟技术参考，不声称它在 GCL 中的适配已被验证。
 
 ## 2. 候选一（优先小规模验证）：相关节点联合匹配对比
 
@@ -55,4 +55,8 @@ ASP 2025（固定/自适应聚合后，分支内分别对比）、FB-GCL（融�
 ## 4. 比较、可行性和建议
 在开放比较中，还考虑了负样本竞争分配（现阶段不继续 noise-DPP/预算局部变体）、关系分布一致性（RGRL 已有研究基础，需具体自然机制，不以新分布正则为默认目标）、属性对象与集合编码（保留旧候选，不直接叠加损失/换 pooling）、Mixup（ID-MixGCL/ComGRL 有先例；图增强非默认入口）、训练历史与普通梯度协调（既有暂停项、PCGrad 不利控制；不继续无依据代理循环）。不关闭这些宽泛方向。优先选择候选一的小成本、可解释的非独立目标分配；候选二作为真正不同的学习方式备选。候选一不是已经有发表保证的完整方法，当前核心假设也可能较弱（交换权重饱和）。如果用户不感兴趣，不需要沿这两个继续收敛。
 用户确认后才交 Codex；建议 Cora 第一轮比较同一两视图、编码器、温度、实际 node key bank、训练轮数和维度：1) identity；2) identity+同关系独立多正（按相同端点、采样和混合权重）；3) identity+联合匹配；4) 随机搭档匹配（保持端点采样统计，检查图关系是否真正有用）。优先使用多个独立编码器种子、预先固定验证/测试边界；如有明确优势再扩展 CiteSeer/PubMed/Amazon Photo。仅观察交换权重分布与有效负梯度用于机制解释，不把它当作筛选新方向前的漫长代理验证。若无稳定优势，直接暂停具体实现。第二候选若另获用户认可，需等容量双来源独立、平均 logits、min 共同目标三对照，单来源及分支冻结探针检查退化。
-本轮未运行实验，未完整查重或复现外部论文；没有新增论文索引条目（新近邻文献只在本报告保存正式来源与证据等级，未逐一登记 canonical record），没有创建正式 methods 方案，不修改 AGENTS、RESEARCH_TOPIC、DECISIONS、main、Suitable 或其他分支。只更新本分支报告、STATE 和 LOG；候选优先级是研究建议，不是用户正式选择。
+本轮未运行实验，未完成本轮外部原文核验、完整查重或复现外部论文；没有新增论文索引条目（新近邻文献只在本报告保存正式来源与证据等级，未逐一登记 canonical record），没有创建正式 methods 方案，不修改 AGENTS、RESEARCH_TOPIC、DECISIONS、main、Suitable 或其他分支。只更新本分支报告、STATE 和 LOG；候选优先级是研究建议，不是用户正式选择。
+
+## 5. 后续用户反馈与证据边界更正
+
+用户反馈对本轮两个候选不是特别满意。助手复核认为：联合匹配的数学差异并没有提供充分的分类学习依据，多来源共同对比的实现仍主要是相似度函数改动，且有单分支退化风险。暂不建议投入实现或围绕二者开展变体；不将用户反馈解释为正式关闭相关研究方向。上述外部来源仅为待核线索，上一轮关于已定向核验的表述不准确；已核 GCL 机制仍以此前仓库原文/代码记录为准。本次更正无新实验或正式选题决策。
