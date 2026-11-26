@@ -143,3 +143,12 @@ def test_outer_holdout_has_exact_equal_development_halves():
     again = outer_holdout(labels, 20261126)
     np.testing.assert_array_equal(dev, again[0])
     np.testing.assert_array_equal(test, again[1])
+
+def test_group_vs_single_is_conditional_group_cross_entropy():
+    logits = torch.randn(9, 9, dtype=torch.float64)
+    rel = fixture_relation()
+    grouped = row_loss(logits, plan(rel, "weak_struct"), "weak_struct", .2, .25)[0]
+    single = row_loss(logits, plan(rel, "weak_single"), "weak_single", .2, .25)[0]
+    bag_scores = torch.stack([torch.logsumexp(logits[0, bag], dim=0) for bag in rel.bags[0]])
+    conditional = -(bag_scores - torch.logsumexp(bag_scores, dim=0)).mean()
+    torch.testing.assert_close(grouped - single, .25 * conditional)
