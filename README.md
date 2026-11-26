@@ -1,72 +1,28 @@
 # GCL Research Workspace
 
-本仓库用于持续开展一项面向真实同配属性图的无监督节点级图对比学习（GCL）研究。研究主题与任务硬约束以 [research/RESEARCH_TOPIC.md](research/RESEARCH_TOPIC.md) 为准；当前进度只以 [research/STATE.md](research/STATE.md) 为准。
+本仓库用于持续开展面向真实同配属性图的无监督节点级图对比学习（GCL）研究。研究主题、任务约束和评价以 [RESEARCH_TOPIC](research/RESEARCH_TOPIC.md) 为准。**当前研究状态只以 [STATE](research/STATE.md) 为准。** 不在本 README 重复易过时的阶段结论。
 
-## 当前研究状态
-
-当前工作分支：`phase2/integrated-review`
-
-第一至第三阶段的知识建设和方向探索已完成到可支撑下一轮研究问题发现的程度；尚未选出核心方法思想，尚无正式方法方案或本项目实验。第三阶段的 A/B 路线保留为历史知识和观察视角，不是后续固定研究边界。当前下一步是回到原始节点间学习效果主题，建立有论文依据的研究问题图谱。
+当前工作分支：`phase2/integrated-review`。
 
 ## 新对话恢复入口
 
-开始新对话时按以下顺序恢复，避免把历史建议误当成当前任务：
+阅读 [AGENTS](AGENTS.md)、[RESEARCH_TOPIC](research/RESEARCH_TOPIC.md)、[STATE](research/STATE.md) 和 [DECISIONS](research/DECISIONS.md)，再通过 [研究知识与历史经验入口](research/RESEARCH_GUIDE.md) 选择与当前任务真正有关的跨阶段研究、原文证据和历史实验。开放方法探索不局限于近期报告，也不重复阅读整个仓库。
 
-1. 阅读 [AGENTS.md](AGENTS.md)，遵循研究和仓库协作规则。
-2. 阅读 [研究主题与任务约束](research/RESEARCH_TOPIC.md)。
-3. 阅读 [当前状态](research/STATE.md) 和 [正式决策](research/DECISIONS.md)；如有冲突，以用户正式决策和最新可核实证据为准。
-4. 按当前任务选择性阅读 [第一阶段整体认识](research/PHASE1_SYNTHESIS.md)、[第二阶段整体整合](research/PHASE2_INTEGRATED_REVIEW.md)、[第三阶段整体复盘](research/PHASE3_OVERALL_REVIEW_2026-11-26.md)。
-5. 需要恢复具体机制时，先查 [学习机制索引](research/LEARNING_MECHANISM_INDEX.md)，再打开对应原始研究报告；不要因为索引提及某篇论文就认定其已全文或代码核查。
-6. 新增或核查论文前查阅 [正式论文索引](literature/INDEX.csv) 和 [历史编号映射](literature/ID_ALIASES.md)。历史研究过程见 [research/LOG.md](research/LOG.md)，通常只需查阅相关记录，不必每轮从头阅读。
+## 文件职责
 
-## 核心文件职责
-
-| 位置 | 职责 |
+| 文件 | 职责 |
 |---|---|
-| [AGENTS.md](AGENTS.md) | GPT、Codex 和协作者遵循的研究规则 |
-| [research/RESEARCH_TOPIC.md](research/RESEARCH_TOPIC.md) | 原始研究主题、任务定义和硬约束 |
-| [research/STATE.md](research/STATE.md) | 唯一当前状态入口：已完成事项、有效认识、未解决问题和下一步 |
-| [research/DECISIONS.md](research/DECISIONS.md) | 用户确认的正式研究决策及适用范围 |
-| [research/LOG.md](research/LOG.md) | 按时间追加的研究历史、证据修正和过程记录 |
-| [research/PHASE1_SYNTHESIS.md](research/PHASE1_SYNTHESIS.md) | 第一阶段形成的 GCL 整体学习认识 |
-| [research/PHASE2_INTEGRATED_REVIEW.md](research/PHASE2_INTEGRATED_REVIEW.md) | 第二阶段方向发现及前序专题研究整合 |
-| [research/PHASE3_OVERALL_REVIEW_2026-11-26.md](research/PHASE3_OVERALL_REVIEW_2026-11-26.md) | 第三阶段 A/B 研究、候选压力测试及阶段复盘 |
-| [research/LEARNING_MECHANISM_INDEX.md](research/LEARNING_MECHANISM_INDEX.md) | 按实际学习机制恢复既有知识的工作索引，不是固定方向或创新空白清单 |
-| [literature/INDEX.csv](literature/INDEX.csv) | 唯一正式论文索引及阅读/核查状态 |
-| [literature/ID_ALIASES.md](literature/ID_ALIASES.md) | 去重后历史论文编号到正式编号的映射 |
-| [methods/](methods/README.md) | 仅保存已有充分依据、值得正式设计的方法 |
-| [experiments/](experiments/README.md) | 保存可追溯的实际实验设置与结果 |
+| [AGENTS.md](AGENTS.md) | 研究与协作原则 |
+| [RESEARCH_TOPIC.md](research/RESEARCH_TOPIC.md) | 研究主题、任务定义、硬约束 |
+| [STATE.md](research/STATE.md) | 当前状态、未决问题和下一步 |
+| [DECISIONS.md](research/DECISIONS.md) | 用户正式决策及适用范围 |
+| [RESEARCH_GUIDE.md](research/RESEARCH_GUIDE.md) | 跨阶段知识、历史案例及候选去留的入口 |
+| [LEARNING_MECHANISM_INDEX.md](research/LEARNING_MECHANISM_INDEX.md) | 按实际学习机制定位报告，不是方向限制 |
+| [LOG.md](research/LOG.md) | 追加的研究过程与纠正记录 |
+| [literature/INDEX.csv](literature/INDEX.csv) | 正式文献索引及证据状态 |
+| [literature/README.md](literature/README.md) | 文献记录规则与证据分级 |
+| [literature/ID_ALIASES.md](literature/ID_ALIASES.md) | 历史编号映射 |
+| [methods/](methods/README.md) | 有充分依据的正式方法方案 |
+| [experiments/](experiments/README.md) | 实际实验设置与结果，具体实验分支入口见 STATE |
 
-## 仓库结构
-
-```text
-.
-├── README.md
-├── AGENTS.md
-├── research/
-│   ├── RESEARCH_TOPIC.md
-│   ├── STATE.md
-│   ├── DECISIONS.md
-│   ├── LOG.md
-│   ├── PHASE1_SYNTHESIS.md
-│   ├── PHASE2_INTEGRATED_REVIEW.md
-│   ├── PHASE3_*_2026-11-*.md
-│   └── LEARNING_MECHANISM_INDEX.md
-├── literature/
-│   ├── README.md
-│   ├── INDEX.csv
-│   ├── ID_ALIASES.md
-│   └── papers/
-├── methods/
-└── experiments/
-```
-
-## 基本维护原则
-
-- `STATE.md` 只描述当前状态；详细过程追加到 `LOG.md`，不在状态文件中重复堆积历史。
-- `DECISIONS.md` 只记录用户确认的正式决策；助手建议、临时候选和阶段性下一步不自动成为正式决策。
-- `LEARNING_MECHANISM_INDEX.md` 用于定位具体机制及证据，不是固定研究方向分类，也不能仅凭已有先例关闭宽泛方向。
-- `INDEX.csv` 中阅读状态、核实状态应如实记录；题录核实、摘要阅读、机制核查和代码静态检查不能互相替代。
-- 历史编号合并时使用 `literature/ID_ALIASES.md` 保留映射，不破坏旧报告引用。
-- 不批量迁移旧论文库，不为未读论文创建空笔记，不删除失败尝试和重要修正。
-- 只有方法思想有充分依据时才建立正式方法文档；只有真实运行后才记录实验结果。
+历史研究报告与实验快照原样保留；方法、论文及实验记录中的旧建议不替代当前状态。证据纠正见 [研究方式与证据复盘](research/PHASE5_RESEARCH_WORKFLOW_REVIEW_2026-11-26.md)。未经用户确认，不启动新实验或改变研究任务。
