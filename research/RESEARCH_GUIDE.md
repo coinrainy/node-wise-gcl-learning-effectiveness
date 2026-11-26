@@ -42,6 +42,8 @@
 | [共同训练群体](PHASE5_RELATION_ORGANIZED_TRAINING_GROUPS_2026-11-26.md)、[双端判别](PHASE5_JOINT_NODE_RELATION_TRAINING_REASSESSMENT_2026-11-26.md) | 未训练，组批主要改变真实候选，联合双端强调困难侧。用户明确对双端不感兴趣；不继续变体 |
 | [固定维度分工](PHASE5_TASK_SCOPED_REPRESENTATION_GCL_2026-11-26.md) | D007：用户明确暂停，额外身份任务与固定投影缺充分理由；不自动换门控/维度继续，不代表否定多任务、正负样本或表示学习 |
 
+| [相关节点间的对比关系传递](PHASE5_GRAPH_RELATION_TRANSFER_SOFT_CONTRAST_2026-11-26.md) | 本轮未选定、未训练探索候选。SCE 软目标保留身份及真实节点负样本，原图邻居共享 teacher 关系分布；实际核查 SCE 原文与 RGRL 代码。若相关节点的关系高度冗余，可能仅为普通动态多正的变体；独立收益和完整先例待核，不默认推进。 |
+
 过去的完整阶段与候选状态历史仍可在 [旧 STATE 快照](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f6baa4ce3fa0a45e218b38875c16eae022d33b2/research/STATE.md) 及 [LOG](LOG.md) 追溯；旧报告中的“下一步”不覆盖当前 STATE。
 
 ## 4. 证据使用
