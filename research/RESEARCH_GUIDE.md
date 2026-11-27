@@ -4,7 +4,9 @@
 
 最近的[整体审查](REPOSITORY_AUDIT_2026-11-26.md)重点分析知识如何转成具体研究工作。目录和论文记录基本可用；优先补好证据更正与学习机制的连续调用，不再重建文献池或另一套阶段流程。
 
-**当前W001进入实验驱动发展（用户已授权准备交接）**：[Suitable任务分支方法交接](https://github.com/coinrainy/Suitable/blob/d514e069a5eda9ba93da5646b3e70b0463af38b3/research/active/W001_GROUP_COMPETITION.md)，分支 `codex/w001-group-competition`，起点2c519a1f。核心是竞争条件组织组内共同学习，R21为可修改初始完整原型，多空间等发展路径开放。首轮以匹配多正/困难学习为参照，基于分类证据自主迭代而非重复局部调参。后续GPT应恢复Codex实际结果及STATE后再判断，不自动认定论文贡献或重启纯构思。当前仅交接文档，无新训练。最新[Suitable实验复盘](https://github.com/coinrainy/Suitable/blob/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8/reports/experiment_phenomena/README.md)纠正Cora历史20种子完整配方比较的归因（增强、H权重、图权重同时变化），R6已附注；不可当作纯正目标增益。
+**当前W001已完成Codex实验并回到GPT方法研究。** [实际实验报告](https://github.com/coinrainy/Suitable/blob/ec862dd43e48c83c28a44675c6e1a1db9b529c0a/reports/w001/report.md)（ec862dd4）及[第二十二轮方法发展](W001_GROUP_SHARED_FEATURE_ADAPTATION_2026-11-28.md)为当前入口。R21原始直接/多空间版已经重建，实际负对象替换、同维读出及软关系修订均有实验；当前具体竞争链未稳定优于匹配成熟参照。不要继续把初始交接当未执行任务。R22发展R10附录A的群体共用处理函数：以其他成员实际节点对比任务选择共享特征处理规则，而非把群体关系直接当正负对。新候选未训练、未正式选题；群体共同学习范围开放。C²GMoE正式摘要已有相近群体路由，全文未得，不宣称排重。证据及详细机制见报告、当前权限见STATE。
+
+**历史交接记录：W001进入实验驱动发展（用户已授权准备交接）**：[Suitable任务分支方法交接](https://github.com/coinrainy/Suitable/blob/d514e069a5eda9ba93da5646b3e70b0463af38b3/research/active/W001_GROUP_COMPETITION.md)，分支 `codex/w001-group-competition`，起点2c519a1f。核心是竞争条件组织组内共同学习，R21为可修改初始完整原型，多空间等发展路径开放。首轮以匹配多正/困难学习为参照，基于分类证据自主迭代而非重复局部调参。后续GPT应恢复Codex实际结果及STATE后再判断，不自动认定论文贡献或重启纯构思。当前仅交接文档，无新训练。最新[Suitable实验复盘](https://github.com/coinrainy/Suitable/blob/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8/reports/experiment_phenomena/README.md)纠正Cora历史20种子完整配方比较的归因（增强、H权重、图权重同时变化），R6已附注；不可当作纯正目标增益。
 
 最新方法原型见[第二十一轮：群体竞争引导的成员共同对比](W001_COMPETITION_CONDITIONED_MEMBER_CONTRAST_2026-11-27.md)。用户指出R20仍不具体，已发展可实现原型：多依据可靠P图/Leiden，EMA全图近邻发现群体对手，当前对手的接触差别组织组内正成员与实际竞争负，最终r直接接受全局与局部任务；另完整发展全图共享的任务条件比较空间并保留联合r。新核CnC/DCMIP/HSAN，HSAN Eq10分子仍同节点，不能误称异节点吸引，新增C1-208。未证分类增益或论文贡献，累计21轮，第八次阶段检查后0轮，未实验。
 
