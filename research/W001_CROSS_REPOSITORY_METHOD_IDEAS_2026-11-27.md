@@ -49,6 +49,8 @@ Suitable 当前已有下列完整作者机制参照。表中是移植到项目�
 
 20个编码器种子的 [context_replication](https://github.com/coinrainy/Suitable/blob/47050415e0d4b970416d46db27d668fba56a7a5f/runs/context_replication/comparison.json) 中，Cora contextual-positive 为85.5231，identity为85.1338，平均+0.3893个百分点，19/20种子为正；后增加10种子仍约+0.3981。CiteSeer全部20种子约+0.0353，后10种子仅+0.0045。此前10种子角色 factorial 的 identity 配方略不同，不能混作同一消融。
 
+> 实验交接补核（2026-11-27）：Suitable最新[实验现象梳理，现象3](https://github.com/coinrainy/Suitable/blob/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8/reports/experiment_phenomena/README.md#现象3-20种子的好结果存在但cora比较并非只改变上下文目标)回读原始配置及80份测试文件，确认Cora此20种子比较还改变边/属性丢弃率、H损失权重及图消息权重（上下文/身份分别0.2/0.3与0.3/0.4、8与2、0.5强度图权重与无该项）；因此以上差值支持完整配方的重复优势，不是上下文正目标的独立因果增量。CiteSeer对应对照仅改变H目标，净收益小。纯目标的同配方证据应另查10种子正负角色对照及纯GCN五种子对照。本次按新审查报告核对证据边界，未重跑或再次核查全部原始训练。
+
 同一批编码器补做 [public split](https://github.com/coinrainy/Suitable/blob/47050415e0d4b970416d46db27d668fba56a7a5f/runs/public_split/comparison.json)，Cora差值+0.525，CiteSeer+0.270。这是评价协议补证，不是新图盲测。历史训练选择有test-guided开发，不将追加种子称全研究历史盲测。
 
 [来源控制](https://github.com/coinrainy/Suitable/blob/47050415e0d4b970416d46db27d668fba56a7a5f/runs/context_source_repeat/comparison.json) 的Cora两种子为：identity85.0992、属性单源85.4013、结构与属性联合85.6227。这提供两种来源可能互补的积极线索；旧方法先联合成一个固定算子，尚未检验两种来源分别拥有可学比较空间。
