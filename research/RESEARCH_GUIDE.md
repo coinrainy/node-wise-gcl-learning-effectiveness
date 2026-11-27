@@ -4,17 +4,19 @@
 
 最近的[整体审查](REPOSITORY_AUDIT_2026-11-26.md)重点分析知识如何转成具体研究工作。目录和论文记录基本可用；优先补好证据更正与学习机制的连续调用，不再重建文献池或另一套阶段流程。
 
-**W001最新发展（R25）：** [可靠困难度与负样本集合覆盖](W001_REPRESENTATIVE_NEGATIVE_SET_LEARNING_2026-11-28.md)。新增直接GCL先例PNS（ECML PKDD 2021，C1-209），作者DPP单组件有正面结果，源子图框架及实际损失/协议边界保留。R25在成熟GRACE/ProGCL依据下，背景真实负与候选池中新增有效覆盖的可靠代表共同参与同一负分母；集合选择依赖已选成员，不再只独立赋权。成熟简单贪心/quality-DPP与同预算质量top均为重要参照；R24保留全库对照。尚无本项目新训练，GRAIL全文未获。
+**W001当前任务（第二次实验交接，2026-11-28）：** 用户要求以R24/R25为两个开放起点，研究负节点关系、有效竞争与代表集合，进入GPT/Codex协同实验。已在Suitable从ec862dd4创建独立分支 `codex/w001-negative-set`，详见[当前方法与实验交接](https://github.com/coinrainy/Suitable/blob/a9367e22340a652fef0d15eb198a62b747c2366f/research/active/W001_NEGATIVE_SET.md)（a9367e22）。默认纯GRACE，先Cora；以ProGCL型成熟可靠困难学习、匹配全库权重及同预算负选择、简单贪心/quality-DPP为参照，按证据自主调整方法，不固定最终实现。旧实验可复用资产需实际核实；新训练尚未启动，GRAIL全文/代码仍未获。当前权限与后续接续见STATE。
+
+**R25方法研究：** [可靠困难度与负样本集合覆盖](W001_REPRESENTATIVE_NEGATIVE_SET_LEARNING_2026-11-28.md)。新增直接GCL先例PNS（ECML PKDD 2021，C1-209），作者DPP单组件有正面结果，源子图框架及实际损失/协议边界保留。R25在成熟GRACE/ProGCL依据下，背景真实负与候选池中新增有效覆盖的可靠代表共同参与同一负分母；集合选择依赖已选成员，不再只独立赋权。成熟简单贪心/quality-DPP与同预算质量top均为重要参照；R24保留全库对照。尚无本项目新训练，GRAIL全文未获。
 
 **历史候选（R24）：** [负节点间软冗余与共同竞争](W001_NEGATIVE_REDUNDANCY_COMPETITION_2026-11-28.md)。用户质疑近期核心假设过多，撤回R22/R23默认实验建议，从ProGCL-weight的可靠困难度、E2Neg代表节点、GRAIL/BCL群体负质量等成熟证据发展：保留完整节点级GRACE，以负节点之间两视图高相似软关系修正重复竞争，全部真实负仍参与同一分母，最终H不变。与R17 anchor→negative可靠性、R21局部难负、历史组独立分母及DPP/HT近似全库区分。GRAIL全文仍未获，暂无新实验或论文贡献证明。完成第九次阶段检查，当前状态见STATE。
 
 **历史候选（R23）：** [跨成员协同的组合式GCL](W001_CROSS_MEMBER_COMPOSITIONAL_LEARNING_2026-11-28.md)。结合MiCE/Modular Meta-learning/TAG/SAGCL完整机制，R22的单步系数梯度不自动代表成员迁移；改由同组两半成员实际完整对比任务选出共享函数组合并交叉应用，全部实际r按原GRACE训练。优先候选非定稿，普通共享残差、节点/群体gate及随机组为强替代。C²GMoE全文未取得。R22及其它合理群体学习组织仍开放；无实验。
 
-**当前W001已完成Codex实验并回到GPT方法研究。** [实际实验报告](https://github.com/coinrainy/Suitable/blob/ec862dd43e48c83c28a44675c6e1a1db9b529c0a/reports/w001/report.md)（ec862dd4）及[第二十二轮方法发展](W001_GROUP_SHARED_FEATURE_ADAPTATION_2026-11-28.md)为当前入口。R21原始直接/多空间版已经重建，实际负对象替换、同维读出及软关系修订均有实验；当前具体竞争链未稳定优于匹配成熟参照。不要继续把初始交接当未执行任务。R22发展R10附录A的群体共用处理函数：以其他成员实际节点对比任务选择共享特征处理规则，而非把群体关系直接当正负对。新候选未训练、未正式选题；群体共同学习范围开放。C²GMoE正式摘要已有相近群体路由，全文未得，不宣称排重。证据及详细机制见报告、当前权限见STATE。
+**R21实验结束后的历史承接：** [实际实验报告](https://github.com/coinrainy/Suitable/blob/ec862dd43e48c83c28a44675c6e1a1db9b529c0a/reports/w001/report.md)（ec862dd4）及[第二十二轮方法发展](W001_GROUP_SHARED_FEATURE_ADAPTATION_2026-11-28.md)为该次承接入口。R21原始直接/多空间版已经重建，实际负对象替换、同维读出及软关系修订均有实验；当前具体竞争链未稳定优于匹配成熟参照。不要继续把初始交接当未执行任务。R22发展R10附录A的群体共用处理函数：以其他成员实际节点对比任务选择共享特征处理规则，而非把群体关系直接当正负对。新候选未训练、未正式选题；群体共同学习范围开放。C²GMoE正式摘要已有相近群体路由，全文未得，不宣称排重。证据及详细机制见报告、当前权限见STATE。
 
 **历史交接记录：W001进入实验驱动发展（用户已授权准备交接）**：[Suitable任务分支方法交接](https://github.com/coinrainy/Suitable/blob/d514e069a5eda9ba93da5646b3e70b0463af38b3/research/active/W001_GROUP_COMPETITION.md)，分支 `codex/w001-group-competition`，起点2c519a1f。核心是竞争条件组织组内共同学习，R21为可修改初始完整原型，多空间等发展路径开放。首轮以匹配多正/困难学习为参照，基于分类证据自主迭代而非重复局部调参。后续GPT应恢复Codex实际结果及STATE后再判断，不自动认定论文贡献或重启纯构思。当前仅交接文档，无新训练。最新[Suitable实验复盘](https://github.com/coinrainy/Suitable/blob/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8/reports/experiment_phenomena/README.md)纠正Cora历史20种子完整配方比较的归因（增强、H权重、图权重同时变化），R6已附注；不可当作纯正目标增益。
 
-最新方法原型见[第二十一轮：群体竞争引导的成员共同对比](W001_COMPETITION_CONDITIONED_MEMBER_CONTRAST_2026-11-27.md)。用户指出R20仍不具体，已发展可实现原型：多依据可靠P图/Leiden，EMA全图近邻发现群体对手，当前对手的接触差别组织组内正成员与实际竞争负，最终r直接接受全局与局部任务；另完整发展全图共享的任务条件比较空间并保留联合r。新核CnC/DCMIP/HSAN，HSAN Eq10分子仍同节点，不能误称异节点吸引，新增C1-208。未证分类增益或论文贡献，累计21轮，第八次阶段检查后0轮，未实验。
+此前方法原型见[第二十一轮：群体竞争引导的成员共同对比](W001_COMPETITION_CONDITIONED_MEMBER_CONTRAST_2026-11-27.md)。用户指出R20仍不具体，已发展可实现原型：多依据可靠P图/Leiden，EMA全图近邻发现群体对手，当前对手的接触差别组织组内正成员与实际竞争负，最终r直接接受全局与局部任务；另完整发展全图共享的任务条件比较空间并保留联合r。新核CnC/DCMIP/HSAN，HSAN Eq10分子仍同节点，不能误称异节点吸引，新增C1-208。未证分类增益或论文贡献，累计21轮，第八次阶段检查后0轮，未实验。
 
 此前[第二十轮：交叉成员关系与互补节点对比](W001_CROSS_RELATION_CONTRASTIVE_TASKS_2026-11-27.md)。由一种关系决定保留的共同性，另一种关系决定跨越的变化及相近竞争条件；正对象和竞争要求成套组织，全图共享关系表示并保留到最终r，r本身接受节点对比。明确继承R6来源分头和R19角色变化，不为多头/拼接/角色翻转主张首创。新核SCE-Net/DiscoverNet条件相似机制、FSGCL早期预印本及CoMM2025联合学习，比较MiCE/SepCLR与历史阶段方案。未建立分类增益或独立论文贡献；累计20轮，第七次检查后2轮，无实验。C1-069记录早期版本实核范围，正式全文仍未得。
 
