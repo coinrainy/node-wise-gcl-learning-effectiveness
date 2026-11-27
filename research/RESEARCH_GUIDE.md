@@ -4,7 +4,9 @@
 
 最近的[整体审查](REPOSITORY_AUDIT_2026-11-26.md)重点分析知识如何转成具体研究工作。目录和论文记录基本可用；优先补好证据更正与学习机制的连续调用，不再重建文献池或另一套阶段流程。
 
-当前按用户要求围绕多粒度学习明确目的并审查对比目标。最新见[第九轮：从学习目的审查并修订训练目标](research/W001_LEARNING_GOALS_AND_CONTRASTIVE_OBJECTIVES_2026-11-27.md)：A的完整联合编码配最终节点InfoNCE是合理选择，不要求loss创新或强制双向互教；B散布项改为旋转不变RMS，并保留有限统计/平滑边界。另写完整群体关系软正目标参照，弱证据不强制固定正质量；HomoGCL已覆盖主要范式，当前不包装成新核心方法或自动替代A。
+用户已选择 A 再进行一轮实质性方法发展。最新见[第十轮：群体成员模式参与真实节点消息](W001_METHOD_A_CONTEXTUAL_MESSAGE_DEVELOPMENT_2026-11-27.md)：真实边两端提出读取需求，从发送者群体的其他成员中按需取用内容，形成具体消息后聚合为最终 R；R 直接接受真实节点 InfoNCE，并完整保留到冻结分类。本轮同时比较群体共用编码规则、节点查询和成员观察变化，未将它们叠加成主方案。A10 是具体候选，不是正式选题或已证实论文贡献。
+
+[第九轮：从学习目的审查并修订训练目标](W001_LEARNING_GOALS_AND_CONTRASTIVE_OBJECTIVES_2026-11-27.md)保留目的与目标的更正：A使用普通 InfoNCE 合理，不要求 loss 创新或强制双向互教；B的 RMS 散布及群体关系软正目标作为历史成果保留，未自动成为本轮主线。HomoGCL的指定代码核查继续有效。
 
 [第八轮：多粒度学习的具体发展与方法比较](W001_MULTI_GRANULARITY_LEARNING_DEVELOPMENT_2026-11-27.md)保留A的逐成员组合→细图汇聚、B的原始定义、最近层次架构与统计替代；B最新目标以第九轮为准。两套原型未训练、未正式选题。优先研究A的具体价值，不能因改动发生在编码器而降级，也不能只凭配对信息的代数例子宣布贡献。
 
@@ -45,8 +47,9 @@
 
 | 候选 | 当前定位及原因 |
 |---|---|
-| [W001第九轮：学习目的与对比目标](research/W001_LEARNING_GOALS_AND_CONTRASTIVE_OBJECTIVES_2026-11-27.md) | 当前目标匹配与修订入口。A保留节点NCE；B改RMS散布而非强迫全坐标变化；群体关系weighted-log为成熟参照。纠正“普通loss所以不够GCL”和强制双向互教，不自动换方向。 |
-| [W001第八轮：成员与群体共同编码、最终节点群体统计](W001_MULTI_GRANULARITY_LEARNING_DEVELOPMENT_2026-11-27.md) | 完整原型，未选定、未训练；B散布项以第九轮修订为准。A先逐成员组合再细图汇聚，已有HC-GNN架构近先例；B为真实节点NCE加组均值稳定与有限总散布，与社区平滑密切相关。优先深入A的具体学习内容，B保留；内部三元判别经两轮修订后暂不优先，不关闭方向。 |
+| [W001第十轮：A的群体条件消息](W001_METHOD_A_CONTEXTUAL_MESSAGE_DEVELOPMENT_2026-11-27.md) | 当前 A 的具体发展入口。用户选择 A 继续研究；由真实边两端查询发送者群体其他成员、形成内容相关的消息，完整 R 节点对比及冻结读出。节点查询、富统计摘要及 N2C/SINC 成熟组合均保留为强参照；尚无独立贡献或增益证据，未实验。 |
+| [W001第九轮：学习目的与对比目标](W001_LEARNING_GOALS_AND_CONTRASTIVE_OBJECTIVES_2026-11-27.md) | 目标匹配与修订历史入口，A的当前具体实现见第十轮。A保留节点NCE；B改RMS散布而非强迫全坐标变化；群体关系weighted-log为成熟参照。纠正“普通loss所以不够GCL”和强制双向互教，不自动换方向。 |
+| [W001第八轮：成员与群体共同编码、最终节点群体统计](W001_MULTI_GRANULARITY_LEARNING_DEVELOPMENT_2026-11-27.md) | 历史完整原型，未训练；用户已选A继续发展，当前实现以第十轮为准，B散布项以第九轮修订为准。A先逐成员组合再细图汇聚，已有HC-GNN架构近先例；B为真实节点NCE加组均值稳定与有限总散布，与社区平滑密切相关。优先深入A的具体学习内容，B保留；内部三元判别经两轮修订后暂不优先，不关闭方向。 |
 | [W001第六轮：两仓库整合与来源/集合学习](W001_CROSS_REPOSITORY_METHOD_IDEAS_2026-11-27.md) | 203条文献与Suitable47050415的新实验入口保留；来源分工优先问题有更近的项目证据，两个新完整方案本身尚未验证。联合R/Q训练已保留集合，不应被后来候选误写为丢弃Q。 |
 | [W001第七轮：有根邻域组成、有限共享成分组合](W001_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md) | 两个已具体化并修订的完整候选，未选定、未训练；按最新用户反馈暂缓推进OT/量化。前者共享参照组织成员信息，后者限制最终表示为硬码字组合；均保留真实节点负项。在两个新增候选间优先深入共享成分的建议不是总体替代或精度排名；不自动将两个新稿设为长期路线。 |
 | [W001第五轮：多范围融合、区域辅助对比](W001_MULTI_GRANULARITY_DESIGN_REVISION_2026-11-27.md) | 用户指出思想发展不足，不默认继续。已修订的工程组织和成熟参照仍保留，未由实验证伪。第三/四轮旧优先级不生效。 |
@@ -73,7 +76,8 @@
 
 | 需要的成熟参考 | 最新记录与证据边界 |
 |---|---|
-| 按学习目的组织对比：HomoGCL、CoMM、VICReg | [第九轮§2–6](research/W001_LEARNING_GOALS_AND_CONTRASTIVE_OBJECTIVES_2026-11-27.md)。HomoGCL原文及固定提交main/model/utils静态核，saliency未整体detach、代码分母跨视图自身项重复等边界回写C1-007；CoMM完整目标含单来源—融合项；VICReg说明方差/标准差梯度，不转称本项目保证。 |
+| 条件读取与具体消息：AdamGNN、HC-GNN、N2C/Cluster-GT、NCMP/SINC；Hyper-CL | [第十轮§4–11及附录](W001_METHOD_A_CONTEXTUAL_MESSAGE_DEVELOPMENT_2026-11-27.md)。AdamGNN补读arXiv v3 §III-B—F/Eq2–10，不再仅依据摘要；N2C官方全文§3/4实际query/output在群体层，KV与查询已有先例；NCMP v2 §III Eq12–16及§IV-B为上下文改变消息的近先例，OpenReview最终版本未取得。Hyper-CL条件函数用于完整替代，监督条件/任务不移用；均未核新代码或实验。 |
+| 按学习目的组织对比：HomoGCL、CoMM、VICReg | [第九轮§2–6](W001_LEARNING_GOALS_AND_CONTRASTIVE_OBJECTIVES_2026-11-27.md)。HomoGCL原文及固定提交main/model/utils静态核，saliency未整体detach、代码分母跨视图自身项重复等边界回写C1-007；CoMM完整目标含单来源—融合项；VICReg说明方差/标准差梯度，不转称本项目保证。 |
 | 多粒度完整学习与成熟替代：DCMSL、STAR、HPoolGCL、MCGRL、HC-GNN；CoMM/VICReg/Symile | [第八轮§2–7](W001_MULTI_GRANULARITY_LEARNING_DEVELOPMENT_2026-11-27.md)。重读输入/目标/最终表示并区分标签、类别数和评价边界；MCGRL已有C1-203，不重复新增。HPoolGCL本轮官方索引与历史全文、HC-GNN有监督架构先例、跨领域条件边界分别保留。A的配对信息例子和B的方差分解是本项目分析，不是作者分类证据。 |
 | 集合组成及完整节点训练：FOSSIL、STAR、OTKE、ConSM | [第七轮§2–3、§8](W001_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md)。FOSSIL、STAR原文方法及最终读出已核；OTKE为成熟跨领域机制；ConSM仅核出版社索引正文，完整方法用真实标签，不作无标签GCL先例。 |
 | 共享成分与量化：SPQ、GQT、SimCIT、DualVC、RGVQ | [第七轮§4、§8](W001_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md)。图端RVQ求和已有GQT先例；纯对比量化已有SPQ/SimCIT；DualVC仅核官方索引正文，最终连续H及发表状态边界明确。不能将邻近任务结果当本项目冻结分类收益。 |
