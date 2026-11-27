@@ -1778,3 +1778,10 @@ CTIC 是一个值得继续具体化的临时候选，但尚未证明独立贡献
 - 核对Suitable当前codex/cora-relations-training头2c519a1f、现行AGENTS、实验及资料规范、GRACE冻结参照、R6完整方法参照和最新[实验现象梳理](https://github.com/coinrainy/Suitable/blob/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8/reports/experiment_phenomena/README.md)。最新报告核实Cora20种子配方对照同时改变增强、H权重和图消息权重，旧结果不能作纯正目标增益，已在R6及GUIDE/STATE补注；本轮未重读全部历史原始训练产物。
 - 在Suitable从2c519a1f创建专用任务分支 `codex/w001-group-competition`，新增并核实[W001方法和实验交接](https://github.com/coinrainy/Suitable/blob/d514e069a5eda9ba93da5646b3e70b0463af38b3/research/active/W001_GROUP_COMPETITION.md)（d514e069）。保留R21可运行起点及多空间等开放发展，明确匹配多正/困难样本/同负库不同正选择的核心比较，先Cora再按证据多种子/跨图，按现行评价协议隔离测试，设置有依据的迭代和止损判断。初始数据及建议种子数为交接选择，可按实际研究价值调整。
 - 同步STATE、GUIDE与R6证据边界。Codex Goal提示词由用户发出，设备/服务器及本地工作树未核实、没有新设备授权；无训练、分类拟合、作者代码执行或正式方法定稿。两仓库main及其他研究/实验分支未修改。下一步读取实际Codex实验结果，结合成熟GCL研究判断发展价值，不默认重复构思或无目的追加实验。
+
+## 2026-11-28 — W001第二十二轮：由群体关系组织发展共同特征提取
+
+- 用户要求先核实现再方法分析、随后深入思考。核Suitable实验分支HEAD ec862dd4；承接此前GPT静态代码及审计交叉核查，未独立重跑。实验34+136+115分支含共享前缀/重放/诊断，不能称独立初始化；已完成的R21重建、负对象替换、读出修复、软关系传递及强GRACE边界见[报告](https://github.com/coinrainy/Suitable/blob/ec862dd43e48c83c28a44675c6e1a1db9b529c0a/reports/w001/report.md)。
+- 新增[第二十二轮报告](W001_GROUP_SHARED_FEATURE_ADAPTATION_2026-11-28.md)，恢复R7/R10附录A/R11/R13/R18，暂缓原型具体修订链而不否定群体方向。发展“由其他成员实际全图节点对比任务决定共享处理函数如何组合”：实际混合系数一步调整、外层正常真实节点对比、最终完整r冻结；不新增跨节点正关系或局部困难负。比较R10普通群体路由、DnC专门学习/汇合、集合学习等，保留合理替代，不默认锁定梯度门控和多专家。由单独专家评分修订为实际混合规则的损失方向，承认基础键不对称、路由捷径及实例损失和分类之间的差距。
+- 本轮读GMoE v2方法、LIMoE方法并成功截图，继承DnC历史原文证据，C²GMoE ICML2026正式摘要核实但PDF/OpenReview访问失败；未完成近邻排重，非本任务性能证据。跨域及邻近证据放报告，不新增未核查的直接GCL索引。
+- 同步STATE/GUIDE。累计22轮，第八次检查后1轮；目标不变，由具体竞争样本任务拓宽至群体共同特征学习，保留实际负竞争和其它学习方式。新候选供用户判断，未训练或正式选题。未修改Suitable、main、其他分支或正式决策。
