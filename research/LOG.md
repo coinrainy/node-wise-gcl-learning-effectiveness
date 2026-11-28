@@ -542,3 +542,8 @@
 ## 2026-11-28 — E14-M9第一轮记录更正：复用历史GL-GCL报告，不重复建档
 
 恢复历史main分支的[PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md)后，确认GL-GCL已在2026-11-26依据出版社预览进行过机制研究，并补读LS-GCL v1原文、比较三种表示/三项目标与GL-GCL公开可见的两图层级/四视角变化。E分支也已有LS-GCL主文档。本轮应复用历史报告，不另建GL-GCL副本。已删除新建的GL_GCL.md，将E方法索引改为指向历史报告；M9报告补充LS-GCL与GL-GCL的机制联系及证据边界。当前M9本轮实际新增CGKS、TKDE Injective Multi-Scale GCL两份主文档，累计58份（56图相关＋2跨域）。两篇论文仍为摘要级，GL-GCL全文/负池/读出缺口不因重复阅读而升级。
+
+
+## 2026-11-28 — E14-M9第二轮：子图对齐与子图核引导的节点关系学习（第24轮，部分完成）
+
+新增[SAMCL](w005_methods/SAMCL.md)、[GCLPS](w005_methods/GCLPS.md)两份主文档及[E14-M9第二轮固定报告](W005_E14_M9_SECOND_ROUND_SUBGRAPH_ALIGNMENT_AND_KERNEL_GUIDED_POSITIVES_2026-11-28.md)。SAMCL（IEEE TNNLS2025）摘要与论文链接代码静态核查：两种局部子图视图，节点—子图CoLa判别，使用target-conditioned marginals及拓扑距离重标定的Sinkhorn/EMD对齐非对齐子图，另有masked target reconstruction；任务为GAD，负对象为batch子图，代码存在transport plan detach、负分数detach和排序选低相似负等疑点，未运行。GCLPS（Applied Soft Computing2026）出版社摘要/方法片段确认原图一跳邻居与k-hop子图核语义正样本取交集，剩余node pairs为负；它仍是node-node对比，子图核只是正关系评分器，全文/代码/冻结读出未核。补充ArieL的graph-level定义：多个独立图实例作为super-node，不等同单图内子图任务。当前60份方法文档（58图相关＋2跨域），无代码运行、无复现、无训练、无正式综合或选题。下一项E14-M9第三轮优先补核GCLPS新全文/代码来源及更直接的普通属性图node-subgraph/subgraph-subgraph方法。
