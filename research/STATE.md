@@ -15,7 +15,7 @@
 | W002 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w002-open-gcl/research/STATE.md)：3轮，具体参照、交替关系及完整/部分观察候选暂缓，无实验；独立开放构思。 |
 | W003 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/STATE.md)：8轮，R8已实际完成48条件训练并停止该实现，后续内容校准无新训练；不默认继续困难正。 |
 | W004 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md)：8轮，179组训练/续训条件及Diag20已记录，逐对负作用有有限线索，成员独立价值与跨图收益未证；V20仅计划于已提交记录。 |
-| W005 | [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md)：B已完成16轮，S3.2主题一至四阶段性收束，下一项B-S3.3作者证据与Suitable历史实验整合；E已完成30轮，S3.1–S3.4全部完成并形成四个发展入口；F已完成R1–R29及S3.1/S3.2全部整合，形成四个有依据的发展入口。W005总体R1/R2已完成阶段性B/E/F交叉整合，R2形成四个跨方向发展入口；因B-S3.3尚待完成，W005总体综合仍未最终完成。B/E/F独立维护资产和状态，正式方向与训练授权仍由用户决定。 |
+| W005 | [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md)：B已完成16轮及S3.1/S3.2/S3.3，形成作者证据—Suitable实验交叉地图，下一项B-S3.4方向整体综合；E已完成30轮，S3.1–S3.4全部完成并形成四个发展入口；F已完成R1–R29及S3.1/S3.2全部整合，形成四个有依据的发展入口。W005总体R1/R2已完成阶段性B/E/F交叉整合；待B-S3.4完成后开展总体R3，继续核查四个跨方向入口的证据强弱、联系和关键分岔。正式方向与训练授权仍由用户决定。 |
 
 后续建议从有依据且实质不同的完整 GCL 学习方式开展一至两个工作，其余 W 可独立联想、比较或待机。各 W 不是固定论文选题，不强制分工或同时推进。正面知识及反例跨分支共享，用户决定新增投入及选题。共同实验报告链接见 SHARED_METHOD_DEVELOPMENT。
 
