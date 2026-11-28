@@ -90,6 +90,6 @@
 
 [ B10-F3专项覆盖复核报告 ](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4824a14f295766a1e57799dd2a0ba5f22ccc9241/research/W005_B10_F3_FALSE_NEGATIVE_COVERAGE_REASSESSMENT_2026-11-28.md)。F3当时63研究资产入口（本分支53份、共享10份），含完整、部分、跨域、不合规与摘要线索；不能按入口数认定充分覆盖。R15/R16新增LCN、HCHSM、DCGCL、HSAN四份主文档后，当前67个研究资产入口（本分支57份、共享10份）。
 
-**R15动态负样本调整补充：** [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/eb89256441411de6f26082e0919df6f66bf54fee/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)。将动态变化区分为候选身份、参与数量、权重、角色和负对象生成；补充HCHSM/DCGCL/HSAN，修订ConCur证据边界；HSAN的pair权重机制有代码证据，但使用真实簇数及测试标签选checkpoint，属邻近方法。足以形成动态机制地图，不等于论文穷尽。
+**R15动态负样本调整补充：** [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e153e40bb2393a67b504469088fa453f86fb3c77/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)。将动态变化区分为候选身份、参与数量、权重、角色和负对象生成；补充HCHSM/DCGCL/HSAN，修订ConCur证据边界；HSAN的pair权重机制有代码证据，但使用真实簇数及测试标签选checkpoint，属邻近方法。足以形成动态机制地图，不等于论文穷尽。
 
 **R16不同负比较任务协同补充：** [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)。新增LCN直接方法资产，比较LCN/GraphECL/SUGRL/C2F/NCLA/RELGCL/HCHSM等不同协同形式；足以支持后续完整方法构思，但不同方法的任务适配与证据等级仍需区分。
