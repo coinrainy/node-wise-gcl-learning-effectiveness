@@ -1,6 +1,6 @@
 # Current Research State — W005-E 群体与成员关系、多层次表示
 
-> 2026-11-28，W005 子工作，已完成二十九轮实质关联研究（29轮），已有五个关联入口的实质研究；R13后专项覆盖审查已完成，六项审查入口均不能判定覆盖充分，E14-M1及E14-M2部分完成，E14-M3部分完成，E14-M4完成本轮证据补强但目标论文正文仍受限，E14-M5完成社区引导节点对比与子图角色核查，E14-M6完成跨层级社区对比与多粒度节点学习核查，E14-M7完成重叠成员、层次群体与动态非对齐多成员学习核查，E14-M8完成两轮正样本关系质量与实例级可靠性机制研究（方向覆盖部分完成），E14-M9前三轮部分完成，已区分集合排序、node-subgraph多目标、子图对齐、子图核正样本筛选及node-subgraph驱动邻居分组；E14-M10第一轮、第二轮均部分完成：第二轮研究CEGCL v1/v2（CueGCL）medoid伪监督与AGC聚类空间对齐；E14-M11专题覆盖复查已完成；E14-M12第一、二轮已完成：新增MGDRL并完成Community-CL/FOSSIL/MGDRL/CueGCL/NCLA/N2N等多成员学习方式对照；E2机制地图已足以进入局部整合，严格项目适配仍有缺口。下一项转E14-M12第三轮E4多层次表示与读出定向补强；暂不进入E方向整体综合。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作的完成轮次。
+> 2026-11-28，W005 子工作，已完成三十轮实质关联研究（30轮），已有五个关联入口的实质研究；R13后专项覆盖审查已完成，六项审查入口均不能判定覆盖充分，E14-M1及E14-M2部分完成，E14-M3部分完成，E14-M4完成本轮证据补强但目标论文正文仍受限，E14-M5完成社区引导节点对比与子图角色核查，E14-M6完成跨层级社区对比与多粒度节点学习核查，E14-M7完成重叠成员、层次群体与动态非对齐多成员学习核查，E14-M8完成两轮正样本关系质量与实例级可靠性机制研究（方向覆盖部分完成），E14-M9前三轮部分完成，已区分集合排序、node-subgraph多目标、子图对齐、子图核正样本筛选及node-subgraph驱动邻居分组；E14-M10第一轮、第二轮均部分完成：第二轮研究CEGCL v1/v2（CueGCL）medoid伪监督与AGC聚类空间对齐；E14-M11专题覆盖复查已完成；E14-M12第一至三轮已完成：新增MGDRL，完成E2多成员学习方式比较；E4复用MTGCL/G-Zoom并新增GLPACO部分资产，明确多粒度任务和负样本单位差异。E1–E5已达到有边界的方向内整合条件；下一项进入E方向内部知识整合，再返回W005总协调；暂不构思方法或训练。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作的完成轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -20,7 +20,7 @@
 | E1 节点与群体学习协同 | gCooL/HomoGCL/CSGCL；DPCAC/DCMSL/MCGRL/AUAR；CAP/CAGCL；CueGCL群体伪监督 | 机制覆盖较广；不再无边界搜索社区对比变体。重点比较不同群体作用位置、真实负池、反馈与最终读出 |
 | E2 成员共同学习 | Community-CL成员分配列向量对比；GSC/FOSSIL子图运输；N2N/NCLA逐成员/邻域；MGDRL重叠ego-subgraph模糊聚合；CueGCL medoid伪监督；STAR集合表示；PASCAL/ROSEN高阶结构 | 机制覆盖已足以形成局部地图；严格项目适配仍弱。暂止无边界扩展，局部整合时比较K、负样本单位、成员对象和读出 |
 | E3 群体形成与利用 | 固定、在线硬分配、软成员、可学习中心、双视角群体、跨拓扑匹配、重叠/层次群体、medoid伪监督 | 形成方式较广；K独立性、错误反馈、群体间真实比较仍未充分。已有资产可先做局部整合 |
-| E4 多层次表示与读出 | S3-CL/DCMSL；LCN/Str-GCL/ASP；LS/GL-GCL；CGKS/M3SGCL/Injective Multi-Scale；SAMCL/GCLPS；MGDRL node-subgraph/subgraph-subgraph；复用F的MUSE/FB-GCL/MUL/ASPECT | 当前下一项重点。定向核普通节点图上的不同粒度任务、负池/梯度及最终冻结表示读出 |
+| E4 多层次表示与读出 | MTGCL全局node-node＋局部结构对比；G-Zoom micro/meso/macro；MGDRL node-subgraph/subgraph-subgraph；GLPACO local/global adaptive calibration；S3-CL/DCMSL、LCN/Str-GCL/ASP、LS/GL-GCL、CGKS/M3SGCL/Injective Multi-Scale；复用F的MUSE/FB-GCL/MUL/ASPECT | 机制覆盖足以整合，证据不均。保留GLPACO/GL-GCL等负池与读出缺口，不再无边界搜索 |
 | E5 高阶成员与结构模式 | TriCL/H²CL/PASCAL；CTAug/InfoMotif/ROSEN | 部分覆盖，保持开放；暂不单独扩大，随E2/E4自然关联补充 |
 
 横向问题仍保留：共同/个体语义及多来源表示分工（复用F）；结构角色与等价关系（复用B及PASCAL/InfoMotif/ROSEN）。它们不强制归入某一个E入口。E1/E3可开始局部知识整合，E2/E4需要定向补强后再形成完整方向内地图。不能把邻近任务、摘要级线索或不满足项目约束的方法计为直接合规证据。
@@ -420,3 +420,16 @@ E1节点—群体协同、E2成员共同任务、E4多层次表示已分别取�
 - **筛查边界：** 对generic hierarchical GCL under-review稿、GADREMC、CL-GCL、HAUL及M3SGCL现有摘要级证据进行定向筛选；不因标题含multi-scale/subgraph/group就新增资产或重复阅读。
 - **质量：** 本轮完成E2不同学习组织比较；未新增论文文档、未运行代码、未训练、未选题。
 - **下一项：** E14-M12第三轮转E4多层次表示与读出定向补强，之后再完成E方向整体知识整合。
+
+
+## E14-M12 第三轮已完成工作及质量（第30轮，部分完成）
+
+[固定研究报告](W005_E14_M12_R3_E4_MULTIGRANULAR_TASKS_2026-11-28.md)；新增[GLPACO主文档](w005_methods/GLPACO.md)，补充[MTGCL主文档](w005_methods/MTGCL.md)。
+
+- **E4完整方法比较：** MTGCL全局节点身份对比＋局部树结构判别；G-Zoom micro/meso/macro节点、邻域和采样子图三任务；MGDRL node-subgraph/subgraph-subgraph；LS/GL-GCL多视角对象；GLPACO local/global表示协同与自适应loss calibration（仅摘要级）。
+- **负样本单位：** MTGCL保留全局真实节点负并将非邻接节点作为局部结构负；G-Zoom只有micro用真实节点负、meso/macro用腐化负；MGDRL用非成员真实节点和非重叠子图作负，但无node-node InfoNCE；GLPACO负池未核。
+- **读出：** MTGCL报告L2逻辑回归但最终表示分支仍需澄清；G-Zoom冻结原图/扩散视图节点表示；MGDRL报告L2逻辑回归但最终输出分支需澄清；GLPACO只确认linear-probe，严格协议未核。
+- **MTGCL风险：** 多跳非邻接节点作为局部负样本，可能在同配图上造成假负压力；原文树边/正负集合、p_i权重和最终读出存在待澄清点。
+- **GLPACO：** ESWA2026摘要确认多通道子图扰动、三通道、局部/全局表示及自适应loss calibration；作者报告6数据集linear-probe，4个有提升、Amazon-Computers低于部分基线。正文付费、负池/K/代码/冻结协议未核，因此只作为部分证据资产。
+- **质量：** E4已有足够多的实质不同学习方式形成方向地图，不需要继续无边界搜集“多尺度”论文；证据边界仍保留。当前65份方法文档（63份图相关资产＋2份跨域资产，含邻近/部分核查，不等于65个合规方法）。无训练或选题。
+- **下一项：** 进入E方向内部知识整合，形成E1–E5完整学习过程地图；不进入新方法构思或训练。之后返回W005总协调与B/F交叉整合。
