@@ -1,6 +1,6 @@
 # Current Research State — W005-B 负样本学习
 
-> 2026-11-28，W005子工作，已完成16轮实质关联研究（R3初步综合后重新开放；第14轮为B10-F3，第15轮补充训练动态负样本调整，第16轮补充不同负比较任务协同）。已进入阶段3“方向内部知识整合”；B-S3.1第一版统一学习过程地图已完成，主题一和主题二均已阶段性收束，当前转入主题三“负样本对象如何构造与组合”。主题二三轮比较分别覆盖候选池/active集合/anchor-key角色、动态参与日程/区域配额/代表性组织、多个负样本在对比损失中的使用方式。关键术语已明确：常见节点级InfoNCE中各负样本分别与anchor计算相似度并共同进入分母，梯度通过共同分母归一化耦合，但不等于存在负样本—负样本直接相似度项；PNS的DPP发生于负集合选择且核索引有疑点；NegAmplify/AdNGCL按难度分组后仍使用共同InfoNCE分母；GRAIL提出balanced contrastive loss但公式/实现缺失；B²迭代选择并修订正负pair关系，不等于负样本之间直接对比。下一项恢复R3及ProGCL-mix、M-Mix、ID-MixGCL、HNGCL、WLGCL、DCGCL单篇方法文档，比较混合/生成负样本对象身份、正负目标、与原真实节点负样本的共同分母关系及最终读出。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
+> 2026-11-28，W005子工作，已完成16轮实质关联研究（R3初步综合后重新开放；第14轮为B10-F3，第15轮补充训练动态负样本调整，第16轮补充不同负比较任务协同）。已进入阶段3“方向内部知识整合”；B-S3.1第一版统一学习过程地图已完成，主题一和主题二均已阶段性收束，主题三第一轮负样本表示构造比较已完成并继续开放。主题三第一轮比较ProGCL-mix额外负样本key、M-Mix混合anchor、ID-MixGCL混合anchor与身份目标、HNGCL共享生成负样本集合、WLGCL关系不一致候选及插值负样本、HiTCo-GCL扰动特征后重新编码、DropMix节点—图摘要BCE及DCGCL证据受限的双通道生成。已明确混合/生成表示在GCL中的角色不同：额外负样本key、混合anchor、加权正样本身份目标、扰动输入后重新编码及节点—图摘要判别不能混为一类；原真实节点负样本是否保留、InfoNCE分母、编码器梯度路径和最终读出需逐项核实。M-Mix论文与代码、DropMix论文与代码存在重要差异；ID-MixGCL改变正样本目标；DCGCL对象粒度仍未知。下一项主题三第二轮，补充非混合式负样本表示构造、图/特征扰动生成和反事实负样本，优先HiTCo-GCL、DCGCL及CGC/CCGC等尚未充分核实的工作。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
 
 ## 研究定位及恢复入口
 - [W005整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断及其他子工作。
@@ -143,7 +143,7 @@
 
 **目标达成：完成第一版可核对底图；尚未完成方向内知识综合。** 仍未统一比较各方法的公式/梯度、作者消融与Suitable正反证据；不对67个入口做同等深读，不声称文献穷尽，不提出新方法或启动训练。
 
-## 当前下一步：B-S3.2 主题三第一轮——负样本对象如何构造与组合
+## 当前下一步：B-S3.2 主题三第二轮——非混合式负样本表示构造与图/特征扰动生成
 
 [阶段3整合计划](W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)、[统一学习过程地图](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)采用四个比较主题与三个贯穿维度。
 
@@ -153,29 +153,22 @@
 - [关系证据覆盖检查](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)。
 
 **主题二已完成三轮比较并阶段性收束：**
-1. [候选集合、active集合与Anchor/Key角色](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)：PNS集合级选择、NegAmplify难度分层、AdNGCL v2候选池/全局预算/跨epoch刷新、E2Neg中心anchor/key缩减。
-2. [动态参与日程、候选刷新与区域/代表性组织](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)：PHASES动态屏蔽、CGDS正负集合扩展、ConCur有序提供、GraphTP原型过滤、GRAIL伪簇配额、B²代表性覆盖/关系修订。
-3. [多个负样本在对比损失中的组织与梯度作用](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)：明确常见InfoNCE中负样本各自与anchor比较并共同进入分母，梯度通过共同分母归一化耦合，但没有因此形成负样本—负样本直接比较。NegAmplify/AdNGCL分组后仍用共同分母；PNS的DPP只作用于集合选择且核索引有疑点；GRAIL提出balanced contrastive loss但公式/实现缺失；B²修订正负pair关系不等于负样本间直接对比。
+1. [候选集合、active集合与Anchor/Key角色](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)；
+2. [动态参与日程、候选刷新与区域/代表性组织](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)；
+3. [多个负样本在对比损失中的组织与梯度作用](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)。
 
-主题二的核心比较已足以阶段性收束；GRAIL完整loss、B²的GCA实现、PNS合法DPP核等缺口继续保留，不以未取得材料阻塞后续主题。
+**主题三第一轮已完成：** [负样本表示的构造方式及其在GCL中的实际角色](W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)。比较ProGCL-mix额外负样本key、M-Mix混合anchor、ID-MixGCL混合anchor与身份目标、HNGCL共享生成负样本集合、WLGCL关系不一致候选及插值负样本、HiTCo-GCL扰动特征后重新编码、DropMix节点—图摘要BCE及DCGCL部分证据。关键认识：混合/生成表示并不都成为负样本；必须区分额外负样本key、混合anchor、身份目标调整、扰动输入后重新编码及节点—图摘要判别。M-Mix论文与代码、DropMix论文与代码存在重要差异；ID-MixGCL改变正样本身份目标；DCGCL对象粒度未知。主题三继续开放。
 
-**下一项转入主题三：负样本对象如何构造与组合。** 恢复R3及以下单篇方法文档：
-- ProGCL-mix；
-- M-Mix；
-- ID-MixGCL；
-- HNGCL；
-- WLGCL；
-- DCGCL。
+**下一项：主题三第二轮——非混合式负样本表示构造与图/特征扰动生成。**
+优先：
+1. **HiTCo-GCL**：在现有代码核查基础上，定向确认论文完整目标、额外扰动视图如何进入损失、正样本与真实负样本如何共同归一化，以及论文不同入口是否对应不同训练目标。
+2. **DCGCL**：补充可取得的正文/公式/作者代码，确认生成对象是节点表示、节点对还是扰动图视图，后期注入如何进入节点级对比损失，原真实节点负样本是否保留。
+3. **CGC/CCGC及相关工作**：先判断其负对象是节点级表示还是图级样本；若仅为图级负图，不计作本项目直接节点级机制，但可保留其对象构造思想的邻近参考。
+4. 根据原文和代码再寻找不通过向量插值、而通过图结构/特征改变形成额外负样本表示的成熟GCL方法，避免把“生成”当成同一机制。
 
-比较重点：
-1. 负样本仍是单个真实节点表示，还是由多个节点表示混合/生成一个新负样本对象；
-2. 新对象是否保留原节点身份、正负关系及来源节点的表示路径；
-3. 新对象与原始真实节点负样本是否同时进入同一个对比损失；
-4. 对象构造是否改变正样本目标、负样本分母或编码器梯度；
-5. 论文目标、作者实现和最终冻结读出是否一致。
-先恢复已有R3报告与单篇文档，不重复重读已核完整机制；仅在关键对象构造/损失衔接存在缺口时定向补核。
+统一检查：生成对象单位、anchor/正样本/负样本角色、是否与原真实节点负样本共同进入分母、是否替换原负样本、编码器/生成器梯度路径、最终冻结节点表示读出。部分证据只记录已确认内容，不补写缺失公式。主题四仍独立保留。
 
-**术语要求：** 全程使用GCL中的anchor、正样本、负样本、负样本集合、相似度、对比损失、分母、梯度和表示等准确术语。区分负样本集合选择与损失目标；不把共享分母的梯度归一化耦合说成负样本之间直接对比，不把伪簇称作真实类别，也不使用其他领域术语替代论文实际机制。
+**术语要求：** 使用GCL中的节点、视图、anchor、正样本、负样本、节点表示、对比损失、分母和梯度等术语。不要把混合anchor说成新增负样本，不把身份目标混合说成类别标签监督，不把节点—图摘要BCE说成节点—节点InfoNCE，不把扰动输入自动称作语义反事实。
 
 **本分支不自动定题、不自动启动训练**；B方向阶段3成果待W005总协调吸收。
 ## 待总体整合/共享成果
@@ -235,3 +228,6 @@
 
 
 未整合：主题二第三轮[多个负样本在对比损失中的组织与梯度作用](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)。明确共同InfoNCE分母的归一化耦合不等于负样本间直接对比；PNS DPP选择层与损失层边界、GRAIL balanced loss证据缺口、B² pair关系标记边界已写入报告。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二阶段性收束，转入主题三。仅B分支，待W005总协调吸收。
+
+
+未整合：主题三第一轮[负样本表示的构造方式及其在GCL中的实际角色](W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)。区分ProGCL-mix/HNGCL/WLGCL额外负样本key、M-Mix混合anchor、ID-MixGCL混合anchor与身份目标、HiTCo-GCL扰动输入后重新编码、DropMix节点—图摘要BCE及DCGCL对象粒度未知。仅B分支，待W005总协调吸收。
