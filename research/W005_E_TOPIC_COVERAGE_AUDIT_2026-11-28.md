@@ -153,3 +153,16 @@
 - **独立判断**：attention/成员重要性与成员可靠性是不同量。Bayes-MIL提供实例级不确定性机制；UAMIPL摘要进一步明确可靠性信号校准attention。当前已核图GCL仍未给出满足本项目所有硬约束的群体成员可靠性方法。此为证据状态，不是宣称没有其他研究。
 - E14-M8两轮共新增2份主文档（SPGCL、Bayes-MIL），累计56份（54图相关＋2跨域资产，含邻近/部分核查）。下一项E14-M9转向多个真实成员如何共同形成群体表示与判别任务，继续比较逐成员、聚合、加权和成员关系建模。
 详见[E14-M8固定报告](W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)。
+
+
+## E14-M9第一轮补充（2026-11-28）
+本轮围绕多成员整体学习之后的跨粒度节点—子图—粗图视图关系，补充三种不同的学习对象组织；不改变原始六专题审查时点，也不宣布覆盖充分。
+
+- **GL-GCL（Physica A 2025）**：出版社摘要/预览和SSRN摘要确认原图/全局增强图两个层次，KNN形成global-structure graph，PPR构造局部子图；共享GNN得到局部目标节点表示，平均池化得到子图表示，global侧使用GNN+MLP；四种目标为global node-node、local node-node、node-subgraph、subgraph-subgraph。全文/公式/负池/标签类别数/冻结线性/代码未核。是直接GCL相关方法，但增强是核心，不能认定符合项目全部约束。
+- **CGKS（KDD2023）**：官方KDD proceedings及作者/学校记录确认graph pyramid、拓扑感知coarsening扩展Laplacian Eigenmaps并使用negative sampling、任意两粗粒度图视图间pairwise contrastive synergy。ACM全文/代码未得；不能将coarsening负采样等同于节点级InfoNCE真实负，图/节点任务单位及读出未核。
+- **TKDE Injective Multi-Scale GCL（2024）**：IEEE摘要确认injective node augmentation、每节点邻居子图、subgraph-level augmented/original view目标，以及原图graph-level/node-level上下文目标；四数据集node classification。全文公式、负池、类数、冻结读出和代码未核。
+- **历史去重**：GSCL/RELGCL已在E14-M1完成Pairwise/Listwise相对排序、采样和作者实验对照；不在M9重读或另建文档。原计划重复安排已纠正。
+- **与已有方法的关系**：GSC/FOSSIL以WD/GW/FGWD运输匹配子图成员；STAR用集合函数形成set embedding并进行set contrast；N2N先聚合邻域、NCLA逐成员比较；M3SGCL使用多尺度子图视图和online/target；GL-GCL的可见框架则增加node-subgraph和subgraph-subgraph目标；CGKS在coarse graph views间比较。它们的对象和目标不同。
+- **覆盖判断**：E2的多成员对象学习与E4的跨粒度表示均获得新的研究入口，但三篇新论文均未核完整负池/真实类别数/冻结线性/作者代码。不能把它们计为项目合规方法或已验证收益。E2/E4仍未充分覆盖，E方向不进入正式综合。
+- 当前E分支59份方法主文档（57图相关＋2跨域，含邻近/部分核查），不等于59个合规方法。下一轮E14-M9第二轮继续寻找全文/作者实现及更直接的普通属性图节点级证据。
+详见[E14-M9第一轮固定报告](W005_E14_M9_CROSS_GRANULARITY_NODE_SUBGRAPH_GRAPH_LEARNING_2026-11-28.md)。
