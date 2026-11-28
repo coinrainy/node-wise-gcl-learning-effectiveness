@@ -685,3 +685,22 @@ R2目标完成。没有新增论文、实验、方法候选或正式选题。下
 - 本轮没有形成正式方法候选、选题或实验结论。
 
 目标达成：F-S3.2 R1完成。下一项R2比较多任务联合反传、交替更新、EMA/target、MGDA梯度协调、block级时间调度、独立任务训练后融合及最终readout。继续只调用已有主文档，关键梯度/optimizer/readout缺口才定向补核。
+
+
+## 2026-11-29 — F-S3.2 R2：训练协调、梯度路径与最终读出比较
+
+固定报告：[R2训练协调、梯度路径与最终读出比较](W005_F_S3_2_R2_TRAINING_COORDINATION_GRADIENT_PATH_AND_READOUT_2026-11-29.md)。
+
+本轮复用F/B/E既有单篇方法资产及Suitable历史结果，不新增论文池。重点比较gCooL、DCMSL、S3-CL、MERIT、LCN、MUX-GCL、CaliGCL、FOSSIL、MUSE、ASP、AutoSSL、PARETOGNN、ControlG、GraphTCM等不同完整训练组织。
+- 区分独立loss共同反传与多个比较项进入同一InfoNCE分母；前者各自归一化后在共享参数处累加梯度，后者通过共同分母相互影响。
+- gCooL的DeCA输入detach、community key detach，DeCA主要更新社区中心；DCMSL的社区均值可微，节点/社区目标共同更新表示；S3-CL在M-step联合更新结构与语义目标，E-step/EMA负责原型参照。三者虽都涉及群体，但梯度职责不同。
+- MERIT的online承担cross-network和cross-view两类真实节点比较，target不接收梯度、由EMA更新；最终读出为online原图/扩散图GCN表示，不读target。
+- LCN/MUX-GCL主要在同一节点身份目标下组织跨层比较；中间层是否进入最终readout与其是否接收训练梯度分开记录。
+- CaliGCL、FOSSIL、MUSE交替更新的对象不同；不能把所有双阶段训练都称为两个GCL任务轮流执行。
+- AutoSSL的全局loss权重搜索、PARETOGNN的共享encoder梯度合成、ControlG的block时间分配控制位置不同。它们的任务池/评价有预测重建或其他非项目GCL边界，仅作为邻近机制参考。
+- GraphTCM先独立训练任务，再估计冻结表示间的线性迁移关系并融合，不存在共享encoder联合梯度。
+- MUSE/FOSSIL/ASP/GraphTCM说明最终融合表示是否直接参与对比目标、门控是否单独训练、任务表示是否独立预训练，是不同读出组织。
+- 交叉Suitable历史：W004成员辅助与自身属性辅助Cora只差0.0864pp且CiteSeer低于GRACE H；W003关系条件目标改变了梯度但与统一鲁棒方向高度相似、未建立独立分类收益；H/Z/上下文正目标保留正面结果，但不能把整套配置提升归因于单一目标。
+- 作者消融支持具体配方，不证明多目标普遍互补或冲突；本轮没有测量新的梯度冲突，也没有运行代码/训练。
+
+目标达成：F-S3.2 R2完成。下一项F-S3.2 R3：将R1任务对象/关系作用位置与R2训练协调/梯度/readout结合，进行完整学习组织综合及作者/项目证据交叉判断，形成有证据的可发展入口；不新增论文池、不构思方法、不选题、不实验。
