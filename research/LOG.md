@@ -561,3 +561,12 @@
 - **AdaGCL+（TPAMI2025）**：正式摘要及作者SAINT/Cluster-GCN代码已核；代码使用真实标签构造正负mask并优化分类CE，loss变化调节edge-drop rate。属于监督动态增强，不是无监督任务调度。
 
 更新F方法索引、C1–C6覆盖审查、STATE和main共享研究基础。C5/C6得到实质补强，但普通同配属性图上同时满足无标签预训练、真实节点负样本和冻结线性评价的逐节点任务分配/动态组织方法仍不足；C3/C4也未完成。MS-CIA、DCLN、HeGCL全文仍未取得，AdaGCL+全文仍未取得。R23部分完成，未训练、未构思、未选题、未整体综合。下一轮R24继续逐节点任务组织并扩展C3/C4。
+
+
+## 2026-11-28 — F-R24：跨尺度表示职责与多层次任务开放拓展（部分完成）
+
+- 新增单篇文档：MUX-GCL、h-GCL、UGT-GCL、USAF-GCL；证据等级分别为正式全文+作者代码静态核查、摘要/算法预览、摘要级、摘要级。
+- MUX-GCL完整核查跨层比较、PAE真实节点负样本软加权、最终读出及作者代码缺失依赖/配置、默认权重与test-selection问题。
+- 复用E分支Community-CL、MLGCL、DPCAC、MTGCL、M3SGCL、Injective Multi-Scale GCL；复用B分支CGDS；复用F-R13 DAMR，不重复建档。
+- C3实质补强；C4补充跨层effective patch和node/local/global候选；C5没有新增已完整核实的逐节点任务分配；C6增加target更新、样本课程、全局结构动态调整等不同证据。
+- R24部分完成；不进入方法构思、整体综合、实验或Suitable修改。下一项R25继续C3/C4开放拓展并保持C5/C6查漏。
