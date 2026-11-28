@@ -418,3 +418,10 @@
 ## 2026-11-28 — W005-B R4：潜在假负关系实际学习角色及反馈
 
 恢复B覆盖复核、共同任务、总路线、资产规范及三个目录。核FD4GCL既有英文记录与同作者中文正文（截图失败/英文访问受限）、IFL-GCL原文及4ebb358c源码、DGCL-PU正式PDF算法/目标/实验、GDCL正式原文及公开train.py。四份新增单篇主文档，16个入口（14本分支、2共享，含不同证据级别/不完全合规/邻近）。[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/59846150f0899c419c15b9b4802118753b93ee99/research/W005_B_R4_FALSE_NEGATIVE_ROLE_AND_RELATION_FEEDBACK_2026-11-28.md)。IFL完整真实候选分母中的加权匹配不同于硬移除，发现全局计数归一及方向缓存差异、下游全标签class_weight；DGCL-PU保留真实负并融合预计算倾向和在线难度，K/标记/梯度待核；GDCL公开代码真实类数、标签checkpoint与测试选epoch不合规；FD4GCL阈值方向矛盾，精确分母待补。LocWGCL、CGDS、PMGCL/LAD部分/访问受限证据保留，不新增空壳文档，不宣布B4穷尽。未运行、未正式定题、未确认项目增益。累计4轮。B5下一轮先研究不同负学习目标及困难响应（AdaS、SGCL、CaliGCL等及实际关联近邻），保留B4剩余及B6/B7。仅B分支修改，待总体吸收。
+
+
+---
+
+## 2026-11-28 — W005-B R5：负学习目标与困难响应
+
+恢复main、W005总路线/STATE、B/E/F目录、B覆盖复核及既有原文研究。读AdaS作者全文、SGCL v2及固定338e3646代码、NeRS作者全文、UGCL正式PDF主文，复用F固定536857ff CaliGCL独立主文档并复核原图示；PUGCL原文完整目标未得。新增AdaS/SGCL/NeRS/UGCL四份主文档，共享登记CaliGCL，累计21入口（18本分支/3共享，非完全合规/复现计数）。[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/299a77303e78aa2fff38f16a4f1e44ae41a4538e/research/W005_B_R5_NEGATIVE_OBJECTIVES_AND_DIFFICULTY_RESPONSE_2026-11-28.md)。区分非单调采样+极化反馈、平方相似目标、signed target额外排斥、分块比较与判别反馈、观察及负分母协调；直接核Suitable SGCL CiteSeer历史pilot70.5708（1encoder seed、10划分、历史test-guided）。记录作者消融、SGCL论文/实现差异、AdaS先验及NeRS融合/严格线性/UGCL K与读出及CaliGCL公式边界，不能推断项目增益。第五组达到可接续质量，不宣布全部B覆盖或选择方向。下一组B6多真实负竞争、区域均衡及参与，恢复E2Neg并按实际关联研究GRAIL/B2-Sampling/GraphTP及共享DPCAC/DCMSL等，B4/B5未核与B7开放。仅B更新，待总协调吸收；无训练、正式选题或新候选。
