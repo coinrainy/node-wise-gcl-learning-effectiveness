@@ -1,6 +1,6 @@
-# W005-E 单篇方法研究目录（E14-M9第二轮部分完成；60份方法文档，含邻近/部分核查）
+# W005-E 单篇方法研究目录（E14-M9第三轮部分完成；61份方法文档，含邻近/部分核查）
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9第一、二轮 已研究资产；每篇唯一主文档。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9前三轮 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -63,6 +63,7 @@
 | [MLGCL](MLGCL.md) | E14-M3；Neurocomputing2024正式题录/2021预印本全文，节点真实负＋图级腐化负联合；Eq4公式疑点/代码待核 |
 | [MSSGCL](MSSGCL.md) | E14-M3；IJCAI2023正式全文，图级local/global子图三种不同关系任务，非节点级直接方法 |
 | [GL-GCL（复用历史机制报告）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md) | E14-M9复用；Physica A 2025预览及LS-GCL v1发展脉络已在历史报告核查；不重复建立副本。全文/负池/冻结读出仍未核 |
+| [DCL-GFD](DCL_GFD.md) | E14-M9；AAAI2025正式全文Eq2–13/实验；node-subgraph cosine异常倾向＋部分标签contrastive，驱动benign/fraud两路邻居聚合；部分监督fraud detection，不是无监督节点GCL，标签/CE直接参与 |
 | [SAMCL](SAMCL.md) | E14-M9；IEEE TNNLS2025摘要＋论文链接代码静态核查；非对齐子图EMD/Sinkhorn、节点—子图判别及masked reconstruction；GAD任务，子图负而非完整节点负，重构核心，代码存在梯度/负筛选疑点，未运行 |
 | [GCLPS](GCLPS.md) | E14-M9；Applied Soft Computing2026出版社摘要/方法片段；原图一跳邻居与k-hop子图核语义正样本取交集，剩余节点对为负；node-node目标而非subgraph contrast，全文/分母/类数/冻结读出/代码未核 |
 | [CGKS](CGKS.md) | E14-M9；KDD2023官方会议/作者摘要；graph pyramid、拓扑感知coarsening扩展Laplacian Eigenmaps、粗图视图pairwise synergy；ACM全文/代码、任务单位、节点负池及读出未核 |
@@ -139,3 +140,6 @@
 
 
 [E14-M9第二轮固定报告](W005_E14_M9_SECOND_ROUND_SUBGRAPH_ALIGNMENT_AND_KERNEL_GUIDED_POSITIVES_2026-11-28.md)：新增SAMCL（GAD邻近，EMD对齐非对齐子图并做节点—子图任务）与GCLPS（子图核仅用于node-node正样本筛选）两份方法主文档；补充ArieL图实例级目标边界。当前60份方法文档，M9两轮均部分完成，仍未进入正式方向综合。
+
+
+[E14-M9第三轮固定报告](W005_E14_M9_THIRD_ROUND_NODE_SUBGRAPH_GUIDED_NEIGHBOR_GROUPING_2026-11-28.md)：新增DCL-GFD（AAAI2025）完整原文资产，补充node-subgraph关系作为邻居角色评分并改变消息聚合的实例；任务为部分监督fraud detection，不能当作无监督GCL。M9三轮局部研究后，下一项E14-M10转向群体形成与节点表示反馈，M9缺口保留。
