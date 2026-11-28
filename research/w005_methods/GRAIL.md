@@ -2,7 +2,9 @@
 Xu, Wang, Chen, Chen, Li, Pan. Information Processing & Management 62(5), 104211 (2025). [正式DOI](https://doi.org/10.1016/j.ipm.2025.104211)、[出版社预览](https://www.sciencedirect.com/science/article/pii/S0306457325001529)。**部分已核：作者摘要/引言/方法预览和公开外围训练、编码、评价；关键选择和balanced loss缺失，全文未取得。** B-R6实质新增：原链接xushucheng-coder/GRAIL API返回Moved Permanently，仓库ID970406988元数据确认迁至[ccxu0226/GRAIL](https://github.com/ccxu0226/GRAIL/tree/a1e1f24dab7d44ac5bd55edeeb884042312dcf8d)，当前可见唯一commit a1e1f24d。历史[覆盖复核](../W005_B_COVERAGE_REASSESSMENT_2026-11-28.md)及W004的访问限制得到部分解决，不声称读到了缺失的核心实现。
 
 ## 学习问题与作者完整思想（已知部分）
-作者针对不均衡图，认为大类负节点占据较多排斥作用；平衡anchor不足以解决此问题。对增强后的表示聚类得伪标签，按anchor与候选及中心的多头相似度（作者称混合概率分布相关度量）在每个非anchor簇等量选困难负节点，另依据属性/结构关系扩展正节点，并采用balanced contrastive loss。作者报告6个不均衡图的分类/聚类/链路预测，与16个baseline比较；未取得数值表/消融或精确损失，不据摘要填公式、簇数量设置、比例、实际梯度或性能数值。伪簇非真实类，不将作者“梯度平衡”动机当已证明结果。
+作者针对不均衡图，认为大类负节点占据较多排斥作用；平衡anchor不足以解决此问题。出版社正式文章预览进一步明确：在增强视图表示上聚类得到伪标签；多头相似度同时考虑anchor—candidate及candidate—cluster centroid关系，并结合维度元素相关的混合概率分布；从每个非anchor伪簇等量选择hard negatives。正样本侧另用WL子图结构相似度结合特征相似度扩展多个高正确率正样本；最终采用balanced contrastive loss。作者声称该损失用于平衡不同负类别的梯度贡献。
+
+因此GRAIL不只是“每个簇抽相同数量”：它还明确设计balanced loss，试图平衡各负类别的梯度质量。等量样本本身不自动保证梯度相等，真实作用仍取决于完整loss公式。该公式、数值表/消融和核心选择代码尚未取得，不能填补其具体梯度、簇数量设置、比例或实际更新。作者报告6个不均衡图的分类/聚类/链路预测，与16个baseline比较；伪簇非真实类，不将作者“梯度平衡”动机当已证明结果。
 
 ## 公开实现实际能确认的框架
 - [train.py](https://github.com/ccxu0226/GRAIL/blob/a1e1f24dab7d44ac5bd55edeeb884042312dcf8d/train.py)（30c30086…）每轮随机删边、属性列mask，各自输入共享两层GCN（2d→d，ReLU），原H1/H2送Sel_Pos(num_nodes,edge_index,hop=1,lamda)及Sel_Neg(num_clusters,epoch,device)，后者接收H1、pos_indices、H2和top_neg等；ELU两层共享projection得Z1/Z2，再以选择结果调用cont_loss，Adam更新。test读取原图未投影H，no_grad。train签名传y但该可见函数体未用y；不能由此认证缺失模块无标签依赖或论文真实训练协议。
