@@ -240,3 +240,23 @@ R22进一步扩展了F对跨层节点身份比较、跨尺度节点任务及多�
 - C6中“epoch级课程”与“增强率反馈”改变的对象不同；
 - C3中训练参照分支不一定进入最终节点读出，NHGMI是一个实现案例；
 - 上述方法多数为异构图、有向图、聚类目标或监督任务邻近，不能计为满足真实同配属性图、无标签预训练、传统真实节点负样本和冻结线性分类全部约束的直接方法。
+
+
+## W005-F R24：跨层表示职责与节点/局部/全局任务（2026-11-28）
+
+R24新增MUX-GCL完整方法核查及h-GCL、UGT-GCL、USAF-GCL的证据受限记录，并复用E/B分支已有资产，不重复建档。
+
+- **MUX-GCL（Electronics 2025）**：最终层节点表示与另一视图的第0至L层表示逐尺度对比；中间层是训练参照而非最终读出。负样本仍是其他真实节点，但按拓扑effective-patch affinity降低可能结构重叠节点的负贡献。它是跨层节点身份目标，不是独立node-to-graph或community任务。作者代码当前快照存在缺失依赖/配置、默认权重只启用部分尺度、test-selection问题，不能视为已复现。
+- **h-GCL（2026，部分证据）**：node/local/global正样本层次、online/target编码器和target更新可见；算法最终返回online表示。真实节点负池和冻结读出尚未确认，不能计为项目合规方法。
+- **UGT-GCL（TKDE 2024，摘要级）**：augmentation-free Graph Transformer、nearest-neighbor正样本、多尺度表示及不同正负相似度；精确负样本单位、类数与读出待核。
+- **USAF-GCL（Pattern Recognition 2024，摘要级）**：使用global/local语义视图和pseudo-homology；作者称无外部标签，但摘要中“predicted and true labels”目标的确切含义仍需原文核查。
+
+跨分支边界：
+- Community-CL是节点身份任务与社区任务共同训练，但使用真实类别数作为社区数，最终输出社区分配；
+- MLGCL是节点级真实节点负任务与图级corruption任务共同训练，最终仍读节点表示；
+- DPCAC含节点与聚类/群体层次的负样本组织，但聚类数与真实类别数关联；
+- MTGCL等多尺度局部结构方法不自动等于node-global表示任务；
+- B分支CGDS改变逐节点正/负/模糊候选集合及课程边界，不等于CurGL式逐节点任务类型分配；
+- DAMR中的global指全局图结构动态重构，不应直接称为node-global embedding任务。
+
+这些证据进一步区分：层间表示作为训练参照、target encoder作为训练参照、图级summary作为辅助任务、社区分配任务，以及全局图结构重构。它们作用于不同学习对象，不能仅因都含有“multi-scale/global/local”而合并。C3有实质补强，C4继续扩展；C5/C6仍需查漏。R24没有进行方法构思、方向综合、选题或实验。
