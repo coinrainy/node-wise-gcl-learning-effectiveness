@@ -337,3 +337,21 @@ E4现有证据已覆盖node-node、node-neighborhood、node-subgraph、node-grap
 - W004成员辅助相对自身属性辅助差距很小，W001局部困难负集中曾损害全局节点区别；不默认群体约束越强越好。
 
 主题三两轮达到进入主题四的知识整合质量。下一项主题四第一轮，研究不同粒度表示和任务如何共同塑造节点表示。
+
+
+## W005-E阶段3 S3.2主题四第一轮：不同层次的表示和学习任务怎样共同塑造节点表示（2026-11-28）
+
+完成[主题四第一轮比较报告](W005_E_S3_2_THEME4_MULTIGRANULAR_TASKS_AND_NODE_READOUT_R1_2026-11-28.md)。复用E分支S3-CL、MLGCL、MTGCL、LS-GCL、LCN、Str-GCL、HCL、HPoolGCL、Mazi、MGDRL、GSC/FOSSIL等方法，以及F分支G-Zoom、STAR等主文档和历史GL-GCL报告。
+
+主要学习组织地图：
+- **node-node＋node-neighborhood＋node-sampled-subgraph：** G-Zoom，只有micro使用真实节点负，meso/macro使用腐化表示。
+- **node-node＋graph-graph：** MLGCL，节点任务用真实节点负，图任务用腐化图摘要；最终读节点编码器表示。
+- **global node-node＋local structure node-node：** MTGCL，两项都用真实节点负；局部树边与读出仍有疑点。
+- **node-subgraph center/subgraph summary/global node配对：** LS-GCL三种配对；真实节点负只明确出现在其中一项，公式方向与读出待核；GL-GCL仅预览级。
+- **不同传播范围＋原型：** S3-CL，真实节点负按不同伪原型筛选，另有node-prototype语义任务。
+- **不同GNN层：** LCN，同节点浅/深层为正、其他真实节点为负，最终读取最深层。
+- **池化层次：** HCL逐层node-graph summary并使用腐化负；HPoolGCL粗层使用累计舍弃的真实节点作为负，但缺完整传统node-node实例任务，池化评分梯度和评价有边界。
+- **辅助表示分支：** Str-GCL保留主节点InfoNCE及真实负，规则分支训练后舍弃，主表示通过共享编码器受影响。
+- **非GCL邻近参考：** Mazi的嵌套社区树与节点表示交替更新，但使用Skip-gram负采样，不作为本项目GCL直接方法。
+
+本轮纠正几个容易混淆的说法：全图节点向量不等于整图池化向量；采样子图摘要不等于整图摘要；不同GNN层、传播范围、池化图层次和局部群体不是同一种“多尺度”；一个任务保留真实节点负不代表其他粒度任务也保留。下一轮定向核对梯度路径、最终读出和作者消融，不扩大普通多尺度论文池。
