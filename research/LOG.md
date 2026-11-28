@@ -661,3 +661,27 @@
 - 发现F/E间DCMSL、LCN、Str-GCL、SubG-Con等文档存在重复或共享归属，待W005总协调确认唯一主文档；本轮未改动E/B分支。
 
 R2目标完成。没有新增论文、实验、方法候选或正式选题。下一项F-S3.1 R3：选取不同机制的代表资产反向压力审查统一地图，检查任务/条件/控制/表示来源、负对象、梯度路径及读出是否误分类；仅对影响判断的具体缺口定向补核。
+
+
+## 2026-11-28 — F-S3.1 R3：统一学习任务地图反向压力审查
+
+固定报告：[R3反向压力审查](W005_F_S3_1_R3_REVERSE_PRESSURE_AUDIT_2026-11-28.md)。本轮不新增论文、不重映射84份资产，而以不同机制的已有方法反向检查R1七环节地图和R2任务/控制索引。
+- 压力样本覆盖MUL/COIN、DGI/MVGRL/G-Zoom、NHGMI/ML²-GCL/HALO、S3-CL/DCMSL/CGWD、AutoSSL/PARETOGNN/ControlG、GraphTCM/MHGCL-HA/MUX-GCL。
+- 确认任务/任务条件/控制机制/表示来源四种记录单位有效；多视图、head、hop不自动等于多任务。
+- 确认候选筛选、pair贡献、逐节点任务路由、全局时间条件、任务权重/梯度协调和独立预训练后融合不同。
+- 负对象索引补充N-edge和N-feature，并要求N-context继续细分node-subgraph、node-global、graph-summary。
+- R1七环节骨架通过反向审查，应理解为带反馈边的多维过程图，不增加新的顺序阶段。
+- R3完成后进入F-S3.2，不开展方法构思、选题或实验。
+
+## 2026-11-29 — F-S3.2 R1：学习对象与关系信息作用位置比较
+
+固定报告：[R1任务对象与关系控制比较](W005_F_S3_2_R1_TASK_OBJECTS_AND_RELATION_CONTROL_COMPARISON_2026-11-29.md)。
+
+本轮先比较同一身份任务在不同表示来源上的组织，与真正改变比较对象的多粒度任务；再比较群体关系分别进入负候选、pair贡献、独立群体目标、逐节点任务路由和负对象替代的差别。
+- LCN、MHGCL-HA、MUX-GCL、MDGCL、Sp2GCL说明多层/多视图/多编码器仍可能只是同一身份比较任务，但实际负分母、共享梯度和最终readout不同。
+- G-Zoom有micro/node identity、meso/node-neighborhood、macro/node-subgraph三项任务，但只有micro明确使用真实节点负；DGI/MVGRL的node-global使用corruption negatives，不能与采样子图任务混称。
+- S3-CL过滤真实节点负候选并增加node-to-prototype任务；gCooL保留身份负并增加群体任务；DCMSL同时改变pair贡献并增加社区均值任务；HALO改变pair贡献并训练assignment consistency；CurGL逐节点切换任务；CGWD用centroid替代真实节点负。
+- 使用A/B属于G1、C/D属于G2的具体节点例子，区分不同机制对候选、分母、梯度和实际比较对象的改变；作者实验和项目适配边界按各自证据单独记录。
+- 本轮没有形成正式方法候选、选题或实验结论。
+
+目标达成：F-S3.2 R1完成。下一项R2比较多任务联合反传、交替更新、EMA/target、MGDA梯度协调、block级时间调度、独立任务训练后融合及最终readout。继续只调用已有主文档，关键梯度/optimizer/readout缺口才定向补核。
