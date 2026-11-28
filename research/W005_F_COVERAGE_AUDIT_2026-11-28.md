@@ -319,3 +319,44 @@ C3获得实质补强，C4获得多种任务对象的进一步区分；C5/C6继�
 ### 下一项 R25
 
 继续扩展C3/C4，重点核实h-GCL、Unsupervised Graph Transformer和USAF-GCL的核心损失、真实节点负样本、标签/类数使用与冻结读出；同时继续寻找节点/群体/全局表示作为不同学习对象共同优化的单图节点级GCL。C5/C6继续复用NHGMI、CurGL、DiGCL、CGDS、DAMR等既有资产，区分样本集合、任务类型、训练时间表和图结构动态。仍不进入方法构思、整体综合或实验。
+
+
+---
+
+## R25 补充：表示空间分工、群体原型任务与逐节点邻居正样本（2026-11-28）
+
+[R25固定报告](W005_F_R25_REPRESENTATION_SPACE_SEPARATION_AND_NODEWISE_POSITIVE_SELECTION_2026-11-28.md)。
+
+### C3：不同表示空间的学习职责
+
+- **MLG-CPC（新F文档，IJCAI2023）**：feature-level H通过跨视图MSE与正交约束学习；prototype-level Z/M通过ProDisc对齐同一cluster prototype并排斥其他prototype；cluster-level P/Q通过assignment和cluster-statistics consistency学习。三项分别作用于不同表示空间，但共享编码器/投影头联合优化。
+- MLG-CPC作者声称分空间目标可缓解多粒度目标冲突；独立分析指出，共享encoder仍接收所有损失梯度，分空间本身不证明梯度冲突已消失。
+- MLG-CPC使用真实类别数K作为cluster predictor输出维度，最终返回cluster assignments，不能作为项目合规节点表示方法。
+- **MCGRL（E分支复用）**：global/local节点表示与cluster-level SIoU群体匹配共同训练；MP1/MP2保留真实节点负样本，但K-means使用真实类别数，作者下游采用半监督评价。
+
+### C4：prototype、cluster与global/local node不能混称
+
+- MLG-CPC的prototype是软cluster assignment加权形成的群体向量；cluster assignment P是每个节点的K维分配；cluster statistics Q是P的列统计。三者不是同一种“群体表示”。
+- MCGRL的global/local是每个节点的两种粒度表示，cluster是多个节点的群体关系；这与MLG-CPC在三个latent spaces分别优化的结构不同。
+- MUX-GCL的effective patch是中间层节点表示隐式代表k-hop ego-network；LCN是浅/深层同节点身份比较。它们都不是prototype-level cluster task。
+
+### C5/C6：邻居样本选择与图增强动态
+
+- **GCL-GATH（新F文档，部分证据）**：作者摘要称同时利用结构和属性信息从邻居中选正样本；边权参与自适应图增强。它属于邻居正样本参与和视图构造动态，不是逐节点任务类型路由或epoch级课程。
+- Figure2标出element-wise view consistency、intra/inter-view positive pairs与negative pairs，但完整公式、负样本候选池和损失聚合尚未取得；不据图示推断传统真实节点负样本。
+- 对照NHGMI的相似度矩阵样本集合选择、CurGL的任务类型分配、DiGCL的epoch课程、CGDS的样本边界课程，保持不同控制对象的区分。
+
+### R25证据与项目适配边界
+
+| 方法 | 新增/复用 | 项目适配边界 |
+|---|---|---|
+| MLG-CPC | 新增，完整原文 | 使用真实类别数K；聚类assignment读出；无传统节点embedding负池 |
+| GCL-GATH | 新增，摘要/图示/算法预览 | 真实负池、标签/类数和冻结线性读出待核；作者ZIP未静态检查 |
+| MCGRL | E分支复用 | 真实节点负样本存在，但K-means使用真实类别数且下游半监督 |
+| LCN/MUX-GCL/h-GCL | F分支复用 | 保持各自原证据边界，不重复建档 |
+
+C3/C4获得实质补充，但新增完整方法证据主要来自聚类邻近工作；普通同配属性图上保留传统真实节点负、未知类别数并冻结线性读出的多对象GCL仍需要更多直接证据。C5/C6增加一个值得后续补核的普通属性图候选，但尚未核实其负池和读出。**C1–C6均不宣布覆盖充分。**
+
+### 下一项 R26
+
+继续寻找普通同配属性图上保留传统真实节点embedding负样本、并让节点与局部/群体/全局表示承担不同职责的完整GCL。对GCL-GATH仅在可取得完整公式/源码时补核；对h-GCL、Unsupervised Graph Transformer、USAF-GCL寻找新可读来源。C5/C6继续区分样本选择、任务类型分配、时间课程和增强参数变化。仍不进入方法构思、整体综合或实验。
