@@ -506,3 +506,10 @@
 ## 2026-11-28 — W005-F R18：局部/全局/多尺度任务组织关联拓展
 
 [关联报告](W005_F_R18_LOCAL_GLOBAL_MULTISCALE_TASKS_2026-11-28.md)。新增 HyperGCL（IJCNN2025 完整 arXiv：属性/局部/全局三视图、三项跨视图节点级对比任务、共享 NetCL 多正样本与真实节点负样本；但总目标含真实标签 CE，非严格无监督）；新增 MDGCL-Multiple Diffusion（Neural Processing Letters2024 完整原文：PPR/Markov 扩散进入视图、单一 local-local 节点 InfoNCE、真实节点负样本、冻结 L2 Logistic Regression），并纠正其与 B 分支 MDGCL-Model Discrepancy 的缩写冲突；新增 MHVGCL（多跳视图同身份对比，全文/代码及精确负分母待核）；新增拓扑保持图/超图 GCL（附录 A 显示单一节点级跨视图目标+结构敏感项，主文/完整训练协议待核）。补充同组 UniGCL/SDCL/MHGCL-HA 研究线，不将作者重合误判为直接引用链；确认 SMHCL 明确引用 MHVGCL，但其方法总目标含真实标签分类损失，与实验节“无监督表示后接LR”存在矛盾，已更新单篇文档。复用E的SLGGCL/M3SGCL/MTGCL与EA-MGCL审查，不重复建档。C2仍未判充分，核心缺口转为SLGGCL、M3SGCL、MS-CIA、EA-MGCL的完整任务对象、负池、标签使用和冻结读出。新增4份图相关方法文档，当前44份图相关文档（含邻近/部分证据）、3份跨域及1项H/Z资产；未训练、未构思、未选题、未整体综合。下一轮R19继续逐篇补证，仅F更新。
+
+
+---
+
+## 2026-11-28 — W005-F R19：直接多粒度 GCL 任务对象与负池补证（部分完成）
+
+[关联报告](W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)。补查SLGGCL（E主文档复用）：出版页明确local-local与local-global两项MI关系，但精确对象/估计器/真实节点负池未核；M3SGCL（E主文档复用）：确认multiple structure views、sampled subgraph sets、high-order/global views、online/target、multi-path subgraph-level loss，作者既称减少negative pairs依赖又称构造positive/negative pairs，不能视为negative-free，具体负池和EMA/读出未知；MS-CIA（F文档更新）：作者摘要三粒度任务，二级survey同时列InfoNCE node-instance和JS node-graph判别，提示混合目标可能性但不作为原文公式证据；EA-MGCL（E旧审查复用）：出版社页面增量确认community center matrix、density-based与pooling community contrastive tasks，社区数/算法/真实节点负池/梯度仍未知；SDCL补正式IJCNN2025题录/DOI，全文代码未得。更新MS-CIA文档、F方法目录和C2覆盖地图。R19部分完成，未把任何摘要或二级分类当作完整机制，不训练、不构思、不选题、不整体综合。下一轮R20继续拓展节点—图/子图判别及多粒度任务脉络，保持其他任务入口开放。
