@@ -168,7 +168,7 @@ E提供不同学习对象和关系：节点、群体中心/原型、成员集合
 
 ## 7. 有依据的发展入口及其层级关系
 
-以下A–D是**E分支内部的研究观察入口**，来自E方向已有研究。注意三套编号不可混用：E1–E5是前期论文覆盖地图的五个关联组；本节A–D是E内部发展观察入口；W005总协调R2的A–D是B/E/F交叉后的四个跨方向发展入口。本节A–D不是四个互斥、同层级、可以直接排名的研究方向，也不是W005总协调R2的跨方向入口；两套A–D不能互换。跨方向入口以[W005总体整合R2报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)为准。E内部A–D从不同位置观察群体/成员信息如何进入节点级GCL：
+以下A–D是**E分支内部的研究观察入口**，来自E方向已有研究。注意几套名称不可混用：E1–E5是前期论文覆盖地图的五个关联组；本节A–D是E内部发展观察入口；W005总协调R2的A–D是B/E/F交叉后的四个跨方向发展入口。E内部入口B（节点—群体代表比较）不是W005-B负样本学习子工作。本节A–D不是四个互斥、同层级、可以直接排名的研究方向，也不是W005总协调R2的跨方向入口；两套A–D不能互换。跨方向入口以[W005总体整合R2报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)为准。E内部A–D从不同位置观察群体/成员信息如何进入节点级GCL：
 
 - A观察群体/成员关系怎样改变节点级正负比较，也关注它是否改变邻居信息聚合或图观察构造；
 - B观察单个节点与群体中心或原型怎样直接比较；
