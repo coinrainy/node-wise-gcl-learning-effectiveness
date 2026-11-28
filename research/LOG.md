@@ -398,3 +398,10 @@
 ## 2026-11-28 — W005-B R2：多负样本竞争与集合组织
 
 恢复main、W005路线与资产规范、三个子分支方法目录、B R1 STATE。核PNS正式出版身份/公开稿框架与消融（代码和精确DPP核未得），复核NegAmplify v1原文及固定公开主代码，复核AdNGCL v2 PDF正文并复用已有独立完整专篇（部分截图错返v1，未用作v2证据，源码/S1未得）。新增PNS、NegAmplify主文档、登记共享AdNGCL，形成[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/d149f697879e6ed2cd7cbbf927ff2174d6fc5b2d/research/W005_B_R2_NEGATIVE_SET_ORGANIZATION_2026-11-28.md)。与Suitable W001 R25实际同预算反例联系，区别同轮负间多样性、难度覆盖、跨轮身份刷新、候选与实际参与、节点不同角色和实际梯度/计数混杂。第二组达到可接续质量，仍未穷尽近邻或证实新效果；未训练、未选题。累计2轮。下一组研究负对象构造及不同学习作用（不恢复旧混合候选），之后阶段检查。只写B分支，待总协调吸收共享认识。
+
+
+---
+
+## 2026-11-28 — W005-B R3：负对象构造与学习职责；三轮阶段综合
+
+恢复main共同指导、W005总路线与STATE、B/E/F最新方法资产目录和历史混合/真实负研究。核M-Mix原文及固定f853f484公开node实现、ID-MixGCL v2正文/算法、HNGCL正式题录与固定f335acbb主代码（正式全文403），复用ProGCL与历史DropMix完整主文档。新增M-Mix、ID-MixGCL、HNGCL三份主文档，共享登记DropMix；当前12个方法入口，含10份本分支文档、2份共享及明确邻近任务边界。完成[第三组关联研究](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/37ce5242f1af24f89cecb56b7b26afe410d86e78/research/W005_B_R3_NEGATIVE_OBJECT_CONSTRUCTION_2026-11-28.md)及[三轮阶段综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7a19d99003df402287f0201368626ef5f4ae8115/research/W005_B_PHASE_SYNTHESIS_2026-11-28.md)，区分附加负、混合身份/查询、表示改变与可学习负对象；联系既有项目真实反例。未复现或确认分类增益，保留数据/原文/源码/冻结协议及新近文献缺口。B达到阶段性汇合质量，非穷尽或定题；建议总协调比较B/E/F后由用户选择方法发展，若继续B则针对真实负角色/反馈有限补核，不机械新增组次。仅写B分支，无实验、无正式选题或其他分支改动；待总体吸收。累计3轮关联研究。
