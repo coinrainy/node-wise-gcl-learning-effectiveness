@@ -13,12 +13,12 @@
 
 USAF-GCL aims to learn graph representations without conventional graph augmentation.
 
-The abstract describes:
+The abstract and publisher-indexed method text describe:
 
 1. Graph learners and post-processing schemes to improve the original graph structure.
-2. Contrastive views constructed from global and local semantics rather than from graph augmentation operations.
-3. A pseudo-homology mechanism intended to align embedding similarity with original feature similarity, described as maximizing mutual information between predicted and true labels.
-4. Experiments on eight benchmark datasets.
+2. Two positive embedding sources for contrastive learning: a structural positive embedding and a neighbor positive embedding, derived from global and local semantics rather than conventional graph augmentation.
+3. A pseudo-homology mechanism intended to align embedding similarity with original feature similarity, described as maximizing mutual information between predicted and actual/target labels.
+4. Experiments on eight benchmark datasets: Cora, CiteSeer, PubMed, Coauthor-CS, Coauthor-Physics, Amazon-Computers, Amazon-Photo and ogbn-arxiv.
 
 This makes USAF-GCL relevant to the question of how global and local semantic information can jointly shape node representations without relying on the usual edge-drop/feature-mask view construction.
 
