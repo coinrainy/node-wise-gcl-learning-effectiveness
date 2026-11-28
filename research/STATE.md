@@ -164,7 +164,7 @@
 
 ## 待总体整合/共享成果
 
-未整合：[B-S3.3作者证据与Suitable历史实验交叉整合](W005_B_S3_3_AUTHOR_AND_SUITABLE_EVIDENCE_MAP_2026-11-29.md)。S3.3将作者证据与Suitable历史实验放回完整GCL过程，保留negative_effects/negative_updates/negative-routing、W001负集合/群体竞争、W003、W004和节点效用邻近诊断的具体实验边界。主要共同判断：关系来源不等于语义真值；候选、active、anchor/key、分母和负表示不同；复杂集合机制必须超过简单替代；正目标和负库用途不对称；负权/梯度变化不自动带来冻结分类收益。总协调吸收时应保留各实验的encoder seed、readout和test-guided边界，不跨协议排名。
+已交W005总协调并同步main共同知识：[B-S3.3作者证据与Suitable历史实验交叉整合](W005_B_S3_3_AUTHOR_AND_SUITABLE_EVIDENCE_MAP_2026-11-29.md)。S3.3将作者证据与Suitable历史实验放回完整GCL过程，保留negative_effects/negative_updates/negative-routing、W001负集合/群体竞争、W003、W004和节点效用邻近诊断的具体实验边界。主要共同判断：关系来源不等于语义真值；候选、active、anchor/key、分母和负表示不同；复杂集合机制必须超过简单替代；正目标和负库用途不对称；负权/梯度变化不自动带来冻结分类收益。总协调吸收时应保留各实验的encoder seed、readout和test-guided边界，不跨协议排名。
 
 未整合：R1固定证据 [报告提交4819ef29](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §3.3–3.5、§4–6。GRAPE实际两种角色学习及软mask纠正、AUGCL图级/节点边界、NML学习反馈和适合性/困难性/实际作用的统一认识可供E/F与其他W调用。总协调按实际读取版本核实后写入共同知识；本轮仅写B分支，不并发修改main或W005总分支，不改Suitable。
 
