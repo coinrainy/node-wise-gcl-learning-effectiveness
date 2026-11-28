@@ -15,7 +15,7 @@
 | W002 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w002-open-gcl/research/STATE.md)：3轮，具体参照、交替关系及完整/部分观察候选暂缓，无实验；独立开放构思。 |
 | W003 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/STATE.md)：8轮，R8已实际完成48条件训练并停止该实现，后续内容校准无新训练；不默认继续困难正。 |
 | W004 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md)：8轮，179组训练/续训条件及Diag20已记录，逐对负作用有有限线索，成员独立价值与跨图收益未证；V20仅计划于已提交记录。 |
-| W005 | [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md)：B已完成16轮并推进S3.2方向内整合；E已完成30轮，阶段3 S3.1–S3.4全部完成，形成四个发展入口及作者/项目证据对照，待总协调与B/F最新成果汇合；F已完成R1–R29论文关联研究；F-S3.1 R1地图骨架/压力测试及R2本地84份资产映射/反向审查已完成，下一项F-S3.1 R3统一地图反向压力审查。C1–C6不宣称覆盖充分。B/E/F独立维护资产和状态，整体综合、选题与训练授权以W005总协调和用户决策为准。实时进展见各子分支STATE；未新增训练或正式选题。 |
+| W005 | [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md)：B已完成16轮并推进S3.2方向内整合；E已完成30轮，阶段3 S3.1–S3.4全部完成，形成四个发展入口及作者/项目证据对照，待总协调与B/F最新成果汇合；F已完成R1–R29论文关联研究；F-S3.1 R1地图骨架/压力测试、R2本地84份资产映射、R3反向压力审查均已完成，下一项F-S3.2比较不同学习组织方式。C1–C6不宣称覆盖充分。B/E/F独立维护资产和状态，整体综合、选题与训练授权以W005总协调和用户决策为准。实时进展见各子分支STATE；未新增训练或正式选题。 |
 
 后续建议从有依据且实质不同的完整 GCL 学习方式开展一至两个工作，其余 W 可独立联想、比较或待机。各 W 不是固定论文选题，不强制分工或同时推进。正面知识及反例跨分支共享，用户决定新增投入及选题。共同实验报告链接见 SHARED_METHOD_DEVELOPMENT。
 
