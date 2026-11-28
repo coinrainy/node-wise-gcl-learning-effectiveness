@@ -40,7 +40,7 @@
 - 第七组（关系形成/反馈/非混合负对象）：完成首轮，核HiTCo公开ZIP、WLGCL稿/代码、GALE原图关系比较及Hafidi GraphCL真实负采样；DCGCL仍为摘要证据。
 - 第八组（不确定关系的保留、暂缓及重新组织）：部分完成；CGDS预排序扩参与、AGE在线重排收缩、MDGCL去偏消除/缩放、FNC/IFND不同关系使用及日程；直接GCL全文与实际反馈缺口仍在。
 - 第九组（多真实负的不同判别要求）：SUGRL完整主路径、GCL-GT部分及NCLA/GraphECL/SimGRL/C2F/RELGCL共享比较；区分同负不同要求、不同表示/参照的负分区及真实负集合相对任务，实际多负互补机制仍需发展或补核。
-- 第十组（训练过程中的动态负样本调整，R15）：补充PHASES、AdNGCL、ConCur、CGDS、AdaS、GRAPE、IFL、ProGCL等动态变化机制；新增DCGCL部分证据与HCHSM邻近机制。区分候选身份、参与数量、权重、角色及负对象生成，区分当前模型反馈与预设课程日程。ConCur/CGDS/DCGCL等关键实现仍待核。
+- 第十组（训练过程中的动态负样本调整，R15）：补充PHASES、AdNGCL、ConCur、CGDS、AdaS、GRAPE、IFL、ProGCL等动态变化机制；新增DCGCL部分证据、HCHSM多粒度选择及HSAN周期性pair权重更新。HSAN使用真实簇数和标签指标选checkpoint，作为图聚类邻近参考。区分候选身份、参与数量、权重、角色及负对象生成，区分当前模型反馈与预设课程日程。ConCur/CGDS/DCGCL等关键实现仍待核。
 - 第十一组（不同负样本比较任务协同，R16）：复用GraphECL、SUGRL、NCLA、C2F、RELGCL、SimGRL等共享资产，新增LCN直接节点级案例及HCHSM多层次邻近案例。区分多负来源共同分母、同一负集合承担不同要求、关系角色变化和多粒度任务。已形成可接续的协同方式地图，但不同论文的任务适配性不同。
 - B七轮后及R15/R16后均已进行覆盖检查：困难负/假负、动态调整、比较任务协同已有较广实质机制和代表证据，仍有原文/实现缺口；不将入口数视为穷尽，不默认选题或训练。
 
