@@ -517,3 +517,8 @@
 ## 2026-11-28 — E14-M6：跨层级社区对比与多粒度节点学习（第19轮）
 
 新增[CAG](w005_methods/CAG.md)、[CCCL](w005_methods/CCCL.md)、[GraphAD-CMCL](w005_methods/GraphAD_CMCL.md)、[CAGCL](w005_methods/CAGCL.md)四份主文档及[E14-M6固定报告](W005_E14_M6_CROSS_LEVEL_COMMUNITY_CONTRAST_AND_COMMUNITY_AWARE_GCL_2026-11-28.md)。CAG摘要/引言确认MCTS Community Subgraph Explorer选择稠密代表子图以增强全局特征，和CAP有四位共同作者但完整机制未核；不算独立验证。CCCL正式预览确认edge-dropped node graph与coarsened community graph跨视图对比，目标为社区价值回归；具体配对/负池/代码未核。GraphAD-CMCL摘要确认node-community、node-graph双层目标及synthetic anomalies负样本，任务为异常检测。CAGCL新增作者代码静态核查：DANMF结构表示+KMeans(2)，同社区真实节点正、异社区真实节点负，社区one-hot进入输入且同社区边额外增强；总目标是监督CE+对比，K=2依赖二分类类别数，公开脚本按test挑5个seed中最佳，不符合项目约束。当前新增4份方法文档，累计51份；无代码运行、复现、训练、正式综合或选题。下一项E14-M7转向群体成员可靠性、重叠/层次群体和多群体共同学习，保持普通图节点级方法开放。
+
+
+## 2026-11-28 — E14-M7：重叠成员、层次群体与非对齐多成员学习（第20轮）
+
+新增[FCGL](w005_methods/FCGL.md)、[Mazi](w005_methods/Mazi.md)、[CL-OND](w005_methods/CL_OND.md)三份方法主文档及[E14-M7固定报告](W005_E14_M7_OVERLAPPING_HIERARCHICAL_AND_NONALIGNED_GROUP_LEARNING_2026-11-28.md)。FCGL正式摘要/引言/框架片段确认模糊成员矩阵、fuzzy Jaccard加权对比、成员感知双视图和聚类/拓扑重构多任务；全文公式、负池、K、代码、冻结读出未核。Mazi全文确认层次硬社区与节点表示通过Skip-gram邻居正负、节点-parent相似和模块度交替更新；每层不重叠，非GCL、无属性输入。CL-OND全文确认相邻快照作为视图，身份/邻居为多正样本、非邻居真实节点为负，并联合社区结构目标；动态非重叠社区检测，K使用真实类别数。比较NCLA逐成员比较、N2N邻域聚合、CL-OND动态非对齐邻居正样本；明确模糊归属度不等于成员可靠性。当前54份方法主文档（53图相关＋1跨域视觉）；无代码运行、复现、训练、正式综合或选题。下一项E14-M8聚焦显式成员质量/可靠性进入多成员学习的成熟方法。
