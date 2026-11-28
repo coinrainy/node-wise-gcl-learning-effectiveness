@@ -7,9 +7,15 @@
 - [main 共同指导](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)、[共同研究基础](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)、[任务定义](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md) 始终读最新。
 - F入口：不同学习对象与目标、不同表示承担的任务、任务间协作、共同与个体语义、训练过程组织；不等同多头、额外损失、群体辅助。不预设论文题目或基础框架，完整无监督节点级GCL、真实传统节点负、冻结线性分类等共同边界保持。
 
-## 单篇方法研究资产（2026-11-28，当前生效）
-用户确认三个子工作同步采用[W005共同方法资产规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。恢复任务时先读[本分支单篇方法目录](w005_methods/README.md)及总指南的其他子分支最新目录；重要相关论文维护一份主文档，已存在则复用，证据缺口按研究价值补核。开展下一项关联研究时同步积累/修订单篇文档，关联报告引用主文档并比较完整学习方式；每轮更新目录、STATE、LOG。其他分支资产的新证据按归属提交待整合，不并发改写对方文件。
-已整理首轮资产：[固定目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4bc67c2667d598f36366ad904b1e421793baf484/research/w005_methods/README.md)，GraphECL、Sp2GCL、FB-GCL（3篇），另H/Z项目内部资产（非论文）。本次复用首轮及既有原文/代码记录，保留未核部分，不新增文献研究轮次、训练或选题；此后F-R2新增RGRL、RELGCL主文档，F-R3新增STAR、DCMSL，F-R4新增CaliGCL、CurGL，F-R5新增WCL/TS两篇跨域资产，F-R6新增ASPECT/MHGCL-HA，F-R7新增MUL/IFM，F-R8新增SimGRL/C2F，F-R9新增LCN/Str-GCL/COIN三份历史论文主文档，F-R10新增E²GCL/GCL-LRR及SMHCL（半监督邻近方法），F-R11新增GradGCL/DNGCL/HAGCL/MASS四份主文档，F-R12新增CDLG/GTCA/Local-GCL三份主文档，F-R13新增MERIT/SSD/IDEAL三份主文档，F-R14新增Contrast-Reg/POT/ControlG三份主文档，F-R15新增Architecture Matters/UGCL(ICDM2022)/GraphTCM三份主文档，补充共享PyGCL目标实验（不重复计数）；F-R16新增AutoSSL/PARETOGNN两份邻近图SSL主文档，F-R16以后继续新增多粒度、局部/全局、跨层与动态任务相关资产；当前论文证据数量和适配边界以最新方法索引为准，不以文档数量代表合规方法数量（DCMSL、LCN、Str-GCL、CDLG与E并行重复记录待归并）；开放入口保持。不是要求先整理全库再开始研究。
+## 单篇方法研究资产与目录（2026-11-29更新）
+
+用户确认W005三个子工作统一维护单篇完整方法研究文档。规范见[W005共同方法资产指南](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。本分支的唯一日常资产导航为[W005-F方法目录](w005_methods/README.md)。
+
+当前目录含84份本地Markdown方法/项目资产；F-S3.1 R2已将84项全部纳入统一任务—机制映射。每份资产的具体证据等级、原文/代码状态、任务作用和项目适配边界以单篇主文档为准。84份资产不等于84篇完整复现或全部符合项目约束的方法。
+
+DCMSL、LCN、Str-GCL、CDLG等与E分支存在重复或共享记录。当前保留双方已有内容和归属标记，不在本分支单方面删除或改写E文件；后续只有在用户要求资产归并或跨方向整合时再处理唯一主文档和互补证据。
+
+恢复F研究时，先读取本分支STATE、LOG和方法目录；只在具体研究判断依赖未核公式、代码、负池、梯度或最终readout时定向补核，不重复阅读已核资产，也不以新增文档数量衡量研究进展。
 
 ## 当前阶段与研究进展（2026-11-29更新）
 
