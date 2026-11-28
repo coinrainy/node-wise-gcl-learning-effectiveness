@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R22关联研究（R22补强跨层节点身份对比、节点—子图多目标及多图graph-level局部/全局任务）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R23关联研究（R23补强逐节点样本选择、逐节点任务分配及训练时间轴/任务权重动态组织；R23部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -80,7 +80,7 @@
 [R15 C1/C2专项补强](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4b4c5f7b075a563789a8a96360b7db19b6ea45e6/research/W005_F_R15_C1_C2_TASK_COVERAGE_2026-11-28.md)：三份主文档，复用B统一基准并补读对比对象/目标证据（不计新单篇）；36篇图相关资产（含邻近），3篇跨域及H/Z。C1/C2均未宣布覆盖充分，继续C2第二组，C1重要入口及C3–C6专项开放。
 [F-R16 C2任务协作补强](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2376290723f63bf6ccceadfc0b0d77c68f001fcb/research/W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)；[AutoSSL@97d009e6](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/97d009e66bd0cd0b3cb6b5feb58a4ef007eca3ae/research/w005_methods/AutoSSL.md)、[PARETOGNN@5ea1aa45](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5ea1aa45dfba809f797fe17109f7594597c972fe/research/w005_methods/PARETOGNN.md)。任务关系测量、全局代理权重、共享梯度协调与逐节点/时间调度的区别；当前38篇图相关资产（含邻近），非全部合规。C2继续补直接GCL协作证据，C1与C3–C6保留。
 
-[F-R17 C2直接GCL多任务协作](W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)（[固定ab4fe16b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ab4fe16b813e2ca3ae621e711c6c2a59b2d0aecb/research/W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)）；[C-AFGCL@34f119cc](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/34f119cc6054aef442a7a03f0904bddf60f6bf82/research/w005_methods/C_AFGCL.md)、[MS-CIA@a7ffcbcd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a7ffcbcd9714c5a128bb06561b79e31d5c7d6b91/research/w005_methods/MS_CIA.md)。复用E的EA-MGCL审查，新增出版页信息，不复制E文档。当前44篇图相关方法主文档（含邻近/部分核查），不等于40个合规基线。下一轮R18继续局部/全局/多尺度直接GCL任务引用链与真实负池补强。
+[F-R17 C2直接GCL多任务协作](W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)（[固定ab4fe16b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ab4fe16b813e2ca3ae621e711c6c2a59b2d0aecb/research/W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)）；[C-AFGCL@34f119cc](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/34f119cc6054aef442a7a03f0904bddf60f6bf82/research/w005_methods/C_AFGCL.md)、[MS-CIA@a7ffcbcd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a7ffcbcd9714c5a128bb06561b79e31d5c7d6b91/research/w005_methods/MS_CIA.md)。复用E的EA-MGCL审查，新增出版页信息，不复制E文档。当前47篇图相关方法主文档（含邻近/部分核查），不等于47个合规基线。后续覆盖按实际研究问题继续维护，不以文档数量判断充分性。
 
 
 ## R18 新增单篇方法资产（2026-11-28）
@@ -150,3 +150,19 @@
 - [InfoMotif（E分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/InfoMotif.md)：复用，不重复建档。
 
 [R22 固定报告](../W005_F_R22_CROSS_SCALE_NODE_AND_MULTIGRAPH_TASKS_2026-11-28.md)：新增GraphLoG主文档，补强LCN，复用LS-GCL/MSSGCL等；区分单图节点任务与多图graph-level任务、真实节点负样本与图/子图/原型错配负样本。R22完成本轮拓展，但C1/C2仍未判充分；下一轮R23继续开放扩展。
+
+
+## R23 新增单篇方法资产（2026-11-28）
+
+| 主文档 | 论文与证据状态 | 对 F 的定位 |
+|---|---|---|
+| [NHGMI](NHGMI.md) | Knowledge-Based Systems2024；正式摘要/可检索方法片段与作者模型、样本掩码、训练/评价代码已核；get_hybrid_sim外部依赖缺失 | 异构图node-wise样本集合选择；按节点相似度选多正与真实节点负，meta-path/schema inter-intra联合；schema训练分支不进入最终读出，验证代码有test-selection泄漏 |
+| [DiGCL](DiGCL.md) | NeurIPS2021；正式全文与作者训练/评价代码已核 | 有向图节点身份对比的epoch-level多任务课程；任务仅改变Laplacian perturbation强度，论文/默认代码负池不一致 |
+| [AdaGCL+](AdaGCL_Plus.md) | TPAMI2025；正式摘要与作者SAINT/Cluster-GCN代码已核，完整正文未取得 | 动态调整增强率，但代码用真实标签构造正负mask并优化分类CE，属于监督方法，不是无监督任务调度 |
+
+**复用而不重复建档：**
+- [CurGL](CurGL.md)：逐节点在身份判别与簇中心判别之间分配任务；聚类任务不再使用传统真实节点负样本，k选择和作者代码仍有缺口。
+- [AutoSSL](AutoSSL.md)：全局任务权重由伪同配性代理/元梯度调整，不是逐节点任务分配。
+- [GraphTCM](GraphTCM.md)：先独立训练多任务，再估计任务迁移关系并后融合，不是共享encoder的联合多任务训练。
+
+[R23 固定报告](../W005_F_R23_NODEWISE_TASK_ROUTING_AND_TRAINING_DYNAMICS_2026-11-28.md)：区分逐节点样本选择、逐节点任务分配、epoch级任务课程、全局任务权重、训练后任务相关性组合和动态增强参数。R23部分完成，C5/C6获得实质补强，但C1–C6仍未宣布覆盖充分；下一轮R24继续开放扩展。
