@@ -532,3 +532,8 @@
 ## 2026-11-28 — E14-M8第二轮：跨领域实例贡献与可靠性校准（第22轮）
 
 新增跨域[Bayes-MIL](w005_methods/Bayes_MIL.md)主文档，并将其与第一轮SPGCL、HEATS/GPS/ASFS及B分支方法整合进[E14-M8固定报告](W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)。Bayes-MIL（ICLR2023）全文确认概率化attention参数后验、实例级model/data uncertainty、bag标签条件SDPR和局部CRF；其贡献是将实例重要性与贡献不确定性分开，但依赖bag级弱监督，不是GCL。UAMIPL（Neurocomputing2026）摘要确认global Bayesian与local evidential uncertainty校准attention；E2-MIL摘要确认uncertainty用于过滤伪标签。当前正样本pair质量已有多个GCL先例，实例级可靠性有跨域成熟机制，但本轮已核图GCL仍未满足静态同配图、无标签/类别数、真实节点负和冻结线性全部约束。E14-M8两轮完成但方向覆盖部分完成；两轮新增SPGCL/Bayes-MIL两份资产，累计56份；无训练、无正式综合、无选题。下一项E14-M9研究多个真实成员如何共同形成群体表示与判别任务。
+
+
+## 2026-11-28 — E14-M9第一轮：跨粒度节点—子图—图对象学习（第23轮，部分完成）
+
+新增[GL-GCL](w005_methods/GL_GCL.md)、[CGKS](w005_methods/CGKS.md)、[Injective Multi-Scale GCL](w005_methods/Injective_MultiScale_GCL.md)三份部分核查主文档及[E14-M9第一轮固定报告](W005_E14_M9_CROSS_GRANULARITY_NODE_SUBGRAPH_GRAPH_LEARNING_2026-11-28.md)。GL-GCL（Physica A2025）摘要/预览确认原图与KNN增强图两层、PPR局部子图、共享GNN、平均池化子图表示和四种global/local node-node、node-subgraph、subgraph-subgraph目标；全文/负池/冻结读出未核。CGKS（KDD2023）官方会议/作者摘要确认graph pyramid、扩展Laplacian Eigenmaps的topology-aware coarsening与粗图视图pairwise synergy；ACM全文/代码、任务单位和节点负池未核。TKDE Injective Multi-Scale GCL（2024）IEEE摘要确认injective node augmentation及subgraph/node/graph三粒度目标；全文、负池、读出未核。复用GSC/FOSSIL/STAR/N2N/NCLA/M3SGCL/HPoolGCL等，区分运输匹配、集合函数、node-subgraph任务和coarse-view-to-coarse-view对比。纠正重复安排：GSCL/RELGCL已在E14-M1研究，本轮不重复。当前59份方法主文档（57图相关＋2跨域）；无代码运行、复现、训练、正式综合或选题。下一项E14-M9第二轮补全文/代码和更直接普通图节点级证据。
