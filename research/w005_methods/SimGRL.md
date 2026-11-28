@@ -1,0 +1,11 @@
+# SimGRL — A simple self-supervised graph representation learning framework via triplets
+Da Huang, Fangyuan Lei, Xi Zeng. Complex & Intelligent Systems 9 (2023), 5049–5062, [DOI/正式全文](https://doi.org/10.1007/s40747-023-00997-6), [PDF](https://link.springer.com/content/pdf/10.1007/s40747-023-00997-6.pdf). W005-F R8 2026-11-28。**原文核心完整机制已核，实际源码未得。** 核§4–5 Eq1–6、Alg1、Table2/5/6、Fig3–6；截图PDF零基索引4/5/7/10。定向题名、简称、作者及GitHub检索未定位可确认作者仓库，不声称未发布。未运行。
+## 完整训练方式
+作者以单图学习减少增强、重复编码和大负池开销。原图A/X→带自环对称归一邻接的一层GCN（Eq1，PReLU），H为实际输出，没有额外投影。每轮先算全图H，再由distributor为每个anchor i从一阶邻居均匀抽正节点j，从全图均匀抽真实节点k作为负，形成(h_i,h_j,h_k)。Eq4 triplet hinge为 max(0,||h_i-h_j||−||h_i-h_k||+M)，每节点平均；同一H中三个对象均为真实节点表示，原文未引入detach/目标编码器。Adam更新原encoder，最终用H训练线性分类器。不是普通同ID跨视图对齐或全库InfoNCE。
+注意原文Eq3的全图随机集合没有显式排除i或j；§4另提非邻居采样，§5.6把这作为比较选择器，不能把主方法一律说成仅非邻居负，也不能保证默认不会抽自身/正例。空邻域节点、负采样排重、多负版本如何聚合、梯度实现和评价源码未核。正负关系用无标签结构，不需要真类数；Table2真标签同配率为数据统计/动机，不作为项目预训练或选参信号。实际传统真实节点负机制仍存在（采样），但不等同完整普通身份实例对比，若后续与后者组合需明确其职责。
+## 与现有目标的实质区别（独立分析）
+固定一个triplet，若d(i,k)≥d(i,j)+M，hinge为0，该比较不再产生梯度（等号处次梯度依实现）。这不是IFM的固定统一margin对同一行InfoNCE的整体缩放：目标、距离、候选及满足条件不同。对同一距离差，单负InfoNCE可写softplus((d_pos−d_neg)/tau)，始终平滑施加压力；triplet在要求满足后直接停止。此为匹配距离打分时的数学比较，不声称原方法同候选/同尺度。Eq1/4未明确单位范数约束，若d_neg>d_pos，统一放大未归一表示可使间隔满足；不能从满足margin推出语义分离、全图排序或冻结线性分类提升。即便某triplet停止，节点作为其他triplet成员及共享参数更新仍可能改变。与RELGCL的集合指数和比例阈值不同，逐对距离差与组质量比例不是同一完成条件。
+## 作者实证与边界
+作者一层输出512、Adam lr=.01，Cora/CiteSeer M=1，PubMed M=.2，CiteSeer wd=.0005。Table2节点公开规模划分Cora 140/500/1000、CiteSeer120/500/1000、PubMed60/500/1000。§5.2说采用DGI式线性评价，10次训练线性classifier；不把它等同10次独立encoder seed。Table5 ACC%：GRACE 83.3/72.1/79.5，GraphCL83.6/72.5/79.8，SimGRL84.8/72.7/80.7（std .3/.4/.4）。Table6 ogbn-arxiv71.5、products72.2，前者低于监督GCN71.7；不同协议/旧基线不可跨文排名。Fig5 非邻居 vs 全图随机负 Cora84.4/84.8、CiteSeer72.4/72.7、PubMed80.9/80.7；Fig4随机一阶邻居与均值正差距小。Fig3作者报告增加负数仍改善，Cora/CiteSeer约200后趋平，PubMed仍有上升；未核多负loss实现，不能把“一负足够”理解为普适最优。Fig6互换正负构造噪声总体下降，非假负语义检测实验。作者选择各数据集margin的具体验证/测试隔离未明确，不宣称严格独立评估。无本轮Suitable结果。
+## 研究价值
+成熟直接先例表明在单个H上可以学习具有完成条件的相对区别；并非额外头、正样本构造或负权就是全部研究价值。可将不同真实比较任务的有限要求与传统实例竞争作为不同学习职责考察；现有RELGCL、LS-GCL及通用triplet已覆盖基本相对约束，不把它重新命名为创新。不预设margin/三元组为后续底座；真实节点关系可靠性、尺度、任务间相互影响、冻结读出须匹配对照。关联见F-R8。
