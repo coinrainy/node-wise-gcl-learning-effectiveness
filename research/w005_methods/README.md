@@ -285,17 +285,10 @@
 [R29固定报告](../W005_F_R29_TARGETED_COVERAGE_AND_STAGE_REASSESSMENT_2026-11-28.md)。R29部分完成，未进入方法构思、选题或实验。
 
 
-## F-S3.1 方向内部知识整合（2026-11-28）
+## F-S3.1 R3 统一学习任务地图反向压力审查（2026-11-28）
 
-- [R1：统一学习任务地图骨架与代表方法压力测试](../W005_F_S3_1_R1_MAP_SKELETON_AND_PRESSURE_TEST_2026-11-28.md)
-- [R1：任务—机制对应矩阵](../W005_F_S3_1_R1_TASK_MECHANISM_MATRIX_2026-11-28.md)
-
-R1以FB-GCL、RELGCL、S3-CL、MHGC、HALO、CurGL、DiGCL、GraphTCM八种主要方法及E分支gCooL补充测试地图，确认需要分别记录表示来源、比较对象单位、候选/实际参与、独立目标、节点参与范围、训练时间、参数梯度路径和最终readout。
-
-R2已完成F本地84份方法/项目资产全量映射，并纳入F研究实际调用的B/E跨W共享资产：
-- [R2全量学习任务—机制对应矩阵](../W005_F_S3_1_R2_FULL_TASK_MECHANISM_MAP_2026-11-28.md)
+- [R2全量学习任务—机制映射](../W005_F_S3_1_R2_FULL_TASK_MECHANISM_MAP_2026-11-28.md)
 - [R2映射复核报告](../W005_F_S3_1_R2_MAPPING_REVIEW_2026-11-28.md)
+- [R3反向压力审查报告](../W005_F_S3_1_R3_REVERSE_PRESSURE_AUDIT_2026-11-28.md)
 
-R2按T1–T8学习任务与C1–C6控制机制映射资产，逐项保留比较对象、候选/实际负对象、共享/独立表示、online/target职责、最终readout及证据边界。84份本地资产包含H/Z项目配方、跨领域和邻近方法，不等于84篇完整核验且符合项目约束的论文。R2发现DCMSL、LCN、Str-GCL、SubG-Con等与E分支存在重复或共享归属，待总协调确认唯一主文档，不在F单方面修改E。
-
-下一项F-S3.1 R3：反向压力审查统一地图，检查任务/条件/控制/表示来源、负对象、梯度路径及读出是否误分类；不扩展论文池、不进入方法构思、选题或实验。
+R3确认R1七环节地图和R2的T1–T8/C1–C6索引可以描述现有主要资产。后续比较时显式区分anchor/key/context参与、目标来源与梯度路径、任务间耦合方式；负对象继续区分N-real、N-group、N-context、N-corrupt、N-mismatch，并补充N-edge/N-feature子类。R1–R3完成，下一项F-S3.2。
