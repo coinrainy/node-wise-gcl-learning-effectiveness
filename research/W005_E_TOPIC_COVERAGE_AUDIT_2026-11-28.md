@@ -1,0 +1,70 @@
+# W005-E 专题与文献覆盖审查（R13后）
+
+日期：2026-11-28。依据用户提出的“像负样本方向一样检查各专项的覆盖”，暂缓原定R14的开放关联研究，先做覆盖审查。**本报告不是第14轮实质关联研究，不是方向内正式综合，不是选题，不授权训练。** 已有13轮、36份本地方法主文档保留（其中有邻近任务、跨域及部分核查资产，非36个合规方法）。
+
+## 1. 实际审查范围、证据口径与结论
+
+### 审查范围
+- [E当前STATE](STATE.md)审查前blob `ca7713104885de090dd44412e1af3e9cf86cb025`；[E方法目录](w005_methods/README.md)审查前blob `e1d7d581b23a1c8e28adb0b20bd306b960c0db91`，R1–R13关联报告及待整合项。
+- [B覆盖审查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5bb1124c466c5b9a403efffd9444835ab5952e13/research/W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)的做法：不以累计论文数推断专题覆盖；分别核实重要缺失文献、证据等级、机制覆盖与实际实验。交叉查[B方法目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md) blob `b44ca8902c41554c743f2f3b216c110177bf1cf5`、[F方法目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/README.md) blob `2d0f93a5a31ed4b40d922a31ea5c10c1781d0ff5`，复用而非复制已有主文档。
+- [历史文献索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/literature/INDEX.csv) blob `095b97574e9a643df38a24608ec6094af16353ab`（210行含200条C1-编号记录；不是210篇已读论文）；[历史机制索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/LEARNING_MECHANISM_INDEX.md) blob `22b6e747dc8cb73cf3444b9860c601a6dd061261`；[旧方向二EA-MGCL核查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/EA_MGCL_AUDIT_AND_DIRECTION_DECISION_2026-11-25.md)、[POT/HCHSM/GRADE报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE4_NODE_TRAINING_SIGNAL_COMPARISON_POT_HCHSM_GRADE_2026-11-26.md)。
+- 外部定向检索覆盖 node/community/prototype、group/group discrimination、subgraph/member/set、multi-scale/hierarchy/cross-scale、semantic/contextual/shared-complementary representations、structural role/equivalence/ranking 等关键词与2023–2026文献；必要时回查早期重要基准。沿FOSSIL参考文献及比较实验追MUSE；核EA-MGCL出版预览中gCooL的关联；查GSCL的正式作者稿、M3SGCL/GLPACO/DAMR等题录与预览，并区分图级、异构、超图、聚类、半监督和普通节点级任务。MUSE实际读到作者预印本§4–5、关键页截图（索引3–5）；FOSSIL相关工作页截图核实MUSE。不是对所有检索引擎或全部引用的穷尽普查。
+- 检索遗漏判定：逐项查论文简称、题名、DOI/arXiv标识在上述索引的出现情况，区分**在已审查目录中未登记**与**已登记但未深入**。不声称在所有历史分支、聊天或外部数据库从未出现。F新增成果仍可能并发变化；以已查快照为准。
+
+### 证据判断规则
+按三个独立维度记录：①是否确实属于该学习问题（主要机制／相关机制／邻近）；②是否核到全文核心、代码与作者消融（已核／部分／线索，区别论文主张和实际实现）；③是否与普通真实同配图、无标签与未知类数预训练、传统真实节点负样本、冻结线性评价相容。任务边界不因论文知名、数量多或报告准确率高而消失。邻近方法可借鉴，不计为直接任务覆盖；访问受限不表示无效，也不持续重复失败的链接。没有新训练、代码运行或复现。
+
+### 核心判断
+已有研究覆盖了多种组织方式，但**六个重要学习问题还没有足够证据支持“覆盖充分”**。相对充分的是跨来源多表示框架的机制对照；最薄弱的是把多个成员作为共同学习对象、把群体间关系用作真实比较任务，以及这两者与个体实例区别的协同；真实层级结构、群体形成与学习之间的闭环及节点语义原型亦有明显缺口。过去每轮三篇与关联入口推进帮助拓展视野，但可能绕开重点文献的核心缺口，并出现不同任务文章替代直接GCL证据的现象。36份不是覆盖率，更不是36篇合规基线。
+
+## 2. 六个核心专题的覆盖地图
+
+六项是审查入口，不是互斥分类、固定论文题目或六个必做模块；同一方法可有多个真实作用。
+
+| 专项 | 已有实际研究方式及主要证据 | 需要补的直接机制与代表入口 | 当前判断 |
+|---|---|---|---|
+| A 群体怎样形成、怎样参与节点学习 | gCooL密度/中心任务，HomoGCL软关系，CSGCL固定Leiden与强度，DPCAC双聚类，DCMSL固定社区，MCGRL在线多拓扑，IGCL-CS/StructComp粗化，ROSEN局部成员关系；B的GRAPE/GALE/GDCL等按实际关系复用 | EA-MGCL真实社区形成/更新与类数，AUAR节点到中心及其分配，CAG仅预览需判任务；区分原图社区、属性关系群体、表示形成的软/重叠群体、动态关系反馈，核实它们对哪个目标有效，而不是比较更多聚类算法 | 形成方式有基础；作用反馈和完整任务覆盖不足 |
+| B 多成员怎样共同学习、集合内部关系怎样参加比较 | GSC/FOSSIL保留子图成员、N2N先聚合、NCLA逐邻居比较、PASCAL结构计数、QARe跨域集合结构；F的STAR集合学习；TriCL/H²CL超图；InfoMotif半监督、SUBG-CON区域摘要、ROSEN成员整体推断 | 新登记M3SGCL（真实负和多路径任务待核）；GSCL/RELGCL相对关系与成员组织对照；GCLPS节点/子图学习、GL-GCL局部子图—子图、STAR真实负与少样本读出；GroupCL/GroupIG只作邻近集合组织；关注重叠成员、联合关系、不同成员子集及整体比较，不把多正求和、均值池化或传播层增加当作充分覆盖 | **高优先缺口**：独立群体对象任务及有真实实例负的普通图证据仍薄 |
+| C 群体与群体的关系及共同竞争如何组织 | DCMSL独立社区目标+节点负；MCGRL跨拓扑群体匹配；gCooL/DPCAC节点—中心；DKGCCL双核比较、IGCL-CS/CL-GCL社区负替代；F RELGCL相对关系、STAR集合；B E2Neg/PNS等是真实负选择/组织近邻 | EA-MGCL作者主张三层任务但全文/代码缺口；CGKS粗化视图间比较；补群体之间相似、重叠、差异/竞争关系是否进入同一目标、各成员实际负贡献及anchor侧作用；区分群体中心竞争、多个真实成员共同作为负对象、群体关系指导个体竞争三种不同问题；不把所有方法强行归为竞争 | **高优先缺口**：相关方法有，但以真实节点负同时组织群体间任务的证据较少，不能假定尚无人研究 |
+| D 多尺度/层级及不同结构范围如何协同 | HCL/HPoolGCL、MTGCL、LS-GCL、S3-CL、MCGRL、CTAug，F的MHGCL-HA/E²GCL/MERIT、历史HCHSM | CGKS、结构熵编码树GCL、TKDE多尺度注入、GL-GCL/SLGGCL/MLGCL、M3SGCL、GLPACO、DAMR；同一节点不同hop与独立群体层级、图粗化和表示深度并不等价；MVGRL早期多尺度/多视图比较反证需明确 | 有基础；嵌套层级、跨尺度不同对象关系及普通图完整证据未充分 |
+| E 群体语义形成与个体判别怎样协同 | gCooL/S3-CL/DPCAC/MCGRL、DCMSL、HomoGCL；F的GCL-LRR、STAR、MASS/CurGL、历史H/Z | 原定R14的实质问题保留；EA-MGCL、AUAR以及真实节点负+群体原型联合的直接近邻；核训练真实类数依赖、固定原型/在线成员是否可微、节点读出、消融；MLG-CPC、Community-CL、GPCL和近期图聚类仅在任务匹配后作邻近 | 证据不足：已有多种原型/群体语义学习先例，不可据此关闭方向；真类数依赖和评价边界尤其重要 |
+| F 共同/个体语义、多来源表示分工与最终读出 | FOSSIL、LCN、Str-GCL、ASP2023/2025、AMPGCL、CDLG/SMDGCL、PASCAL、CAMEL、图级DGCL；F共享FB-GCL/MUL/ASPECT/COIN/GTCA、GCL-LRR等 | **MUSE**原文已确认的自身/邻域/融合三任务及交替控制；MGRD共享互补仍缺可靠正文，ML²-GCL/AUAR旧记录应按价值恢复；GCHL/GCLPS/LineGCL/GLPACO仍按证据补核；区分来源内部任务、跨来源任务、实际融合目标、融合后是否仍有独立个体区别 | 相对较丰富，但重要直接比较遗漏与共享互补的证据缺口仍存在 |
+
+横向检查：**结构角色、位置与等价性**。旧机制索引已有此主题；此前E更多研究邻域同质、社区、motif或聚合，不应将结构角色自动等同社区语义。GALE (ICML2025) 在B已有主资产，[作者论文](https://proceedings.mlr.press/v267/wang25ez.html)涉及结构/属性等价关系；可与PASCAL、InfoMotif、ROSEN及GCHL旧线索比较实际学习对象。先作为贯穿A–F的覆盖问题而非新增第七条强制主线；不把异配/纯结构角色识别当本项目默认任务。
+
+## 3. 实际发现的缺失或长期缺证条目
+
+| 方法及来源 | 审查前状态 | 本次新增证据及实际关联 | 后续优先判断 |
+|---|---|---|---|
+| MUSE，CIKM2023，[arXiv:2307.16026](https://arxiv.org/abs/2307.16026)，[作者稿PDF](https://arxiv.org/pdf/2307.16026) | E/B/F方法目录、旧CSV/机制索引按简称、题名和arXiv号未检出；FOSSIL全文明确将MUSE列为相关工作及比较对象 | §4 Fig2及Eq6–18、§5.1–2：共享GNN参数，两种来源为自身特征(I)及邻域结构(A)，分别对比，融合H_s+λ_i H_c后另做对比；控制器使用两来源表示及度，具有相似度和整体分布约束，并与表示目标交替训练。Eq6保留其他真实节点；作者用冻结表示线性分类。三个同配数据集不是全面优势（原文CiteSeer低于GRACE，PubMed强于GRACE），作者主要解决异配。聚类下游才明确使用真实K，不能据此说预训练使用K。§4–5已读关键原文，源码/正式最终版/完整选参尚未核，不冒称完整复现 | F专题重要遗漏，待正式建立主文档；不因此重启异配或传播方向 |
+| M3SGCL，Applied Soft Computing 2025，[DOI](https://doi.org/10.1016/j.asoc.2025.113608) | 已审查目录/旧CSV未检出，不等于全仓库无记录 | 公开摘要/引言说明高阶及全局子图、多个对比路径及online/target编码器，节点分类任务；正文未取得。传统真实节点负、实际比较单位、读出、是否仅偏无负样本自蒸馏仍未知。区别MSSGCL图级及其他MHGCL缩写 | B/D专题候选，**不计已核机制** |
+| EA-MGCL，Neurocomputing 2025，[DOI](https://doi.org/10.1016/j.neucom.2025.129650)，[作者预印本入口](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4633298)，[作者仓库](https://github.com/ZZY-GraphMiningLab/EA-MGCL) | 旧方向二已核摘要与出版预览，R3未获完整正文/损失代码，非新发现 | 再核出版预览：作者将gCooL的节点、节点—社区学习作为关联基础，EA-MGCL提出节点/节点—社区/社区三层对比；六数据集。仅这一证据不能确认其具体负池/社区数量和三项梯度；旧代码入口仅ZIP且未能读取 | A/C/E关键长期缺口，优先找新可靠来源或可读作者实现；未获取时原样保留，不循环访问/猜测 |
+| GSCL，[Graph Soft-Contrastive Learning via Neighborhood Ranking](https://arxiv.org/abs/2209.13964) | 旧方向二曾列关联线索；不在已查E/B/F主目录及旧CSV/机制索引中按题名/简称检出 | 作者稿摘要明确pairwise/listwise gated ranking InfoNCE与邻域排序、采样；不是简单社区均值。和F的RELGCL可作同问题对照；真实传统身份负是否保留须核具体分母 | B/C优先完整研究；不混名、不把原文方法结论补猜为合规 |
+| GLPACO，ESWA 2026，[DOI](https://doi.org/10.1016/j.eswa.2025.130898) | F-R12已留预览线索，E未深入 | 出版预览说明局部/全局对比、三通道子图与学习权重、六普通节点分类数据集线性评价；作者报告Computers未超过若干强基线。真实负、实际梯度与代码未知 | D/F与F共享待核，不称全新发现 |
+| DAMR，KBS 2025，[DOI](https://doi.org/10.1016/j.knosys.2025.114482) | 旧C1-053，F-R13已留线索 | 预览明确关联NCLA，局部邻居贡献修正和全局图重建，既有相关问题又有项目核心重建边界 | B/D相关；有必要再核实际对比部分，不默认移植重建 |
+| AUAR，WSDM2024，[DOI](https://doi.org/10.1145/3616855.3635789) | 旧C1-068、PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION已有原文机制记录；当前E未单独深入 | 先复用旧节点—中心对齐、跨通道全节点对齐及中心均匀机制、真实类数依赖未完全确认记录；与gCooL/S3-CL、H/Z有实际交叉 | A/E有价值，不重复阅读已核部分，不恢复几何正则主线 |
+| ML²-GCL，ICML2025，[原文](https://proceedings.mlr.press/v267/liang25h.html) | 旧C1-058 code_checked，F曾关联 | 先恢复原记录及实现，再判断真实与群体/多来源关系是否实质相关；不从流形题名推出群体比较 | A/F次优先，非新发现 |
+| HCHSM，TNNLS2024，[DOI](https://doi.org/10.1109/TNNLS.2023.3297607) | 旧C1-002与完整旧报告/代码静态核查 | 基础全图目标+困难节点额外子图/节点任务；腐化负非真实实例池。可借鉴个体获得不同群体任务，但不能填补传统负任务直接证据 | D/E邻近共享，不重复建档 |
+| AdaGCL+，TPAMI2025，[DOI](https://doi.org/10.1109/TPAMI.2025.3574354) | 已查索引未检出 | 作者摘要涉及子图批训练中的拓扑偏差；子图首先可能为计算组织，不保证集合级学习或群体负 | B/D外围候选，先判实际任务 |
+| GGD，NeurIPS2022，[原文入口](https://arxiv.org/abs/2206.01535) | C1-086旧题录 | 用group discrimination区分真实/扰动节点，不能因group名将其当群体间语义竞争或标准节点负 | 邻近，低优先；不算直接漏读 |
+| CGKS，KDD2023，[DOI](https://doi.org/10.1145/3580305.3599286)；编码树GCL，[DOI](https://doi.org/10.1177/1088467X251395501)；TKDE多尺度注入，[DOI](https://doi.org/10.1109/TKDE.2023.3278463) | R6/R10等持续待核 | CGKS摘要明确多层图金字塔及粗粒度视图间成对目标；其他此前题录/摘要证据不提升为机制核实。均需确认实际真实节点负、成员映射、层间任务、冻结节点分类 | C/D重点保留，得到原文/源码再精读 |
+
+对检索产生的边界方法做独立筛选：HAUL（[DOI](https://doi.org/10.1016/j.neucom.2026.133691)，无负）、GGD（腐化组判别）、GroupCL/GroupIG（[TPAMI2023](https://doi.org/10.1109/TPAMI.2022.3177295)，图级多子空间）、GPCL（[DOI](https://doi.org/10.1016/j.ins.2022.09.013)，图级原型）、[Multi-Scale Subgraph Contrastive Learning](https://doi.org/10.24963/ijcai.2023/246)（IJCAI2023图级，区别M3SGCL）、Community-CL（社区检测及GAE）、GBGCL（[DOI](https://doi.org/10.1109/TPAMI.2026.3720194)，异构图）、CAG（[DOI](https://doi.org/10.1109/TAI.2025.3638338)，稠密代表子图、任务待核）、SCGAT（[DOI](https://doi.org/10.1016/j.chaos.2026.118293)，社区检测）。这些可在机制相关时参考，不当作普通属性图真实负GCL的充分覆盖。仍保留旧GL-GCL/SLGGCL/MLGCL、GCHL/MGRD/GCLPS/LineGCL等不同深度的入口。
+
+## 4. 需要加强的不是论文数量，而是比较证据
+
+- **成员共同任务**：FOSSIL的节点+子图目标是重要直接先例，但原文缺同架构纯节点的严格隔离对照，均值等简单替代在部分图有竞争力；STAR有真实实例项，但少样本评价与最终读出需匹配；GSC、SUBG-CON、NCLA、TriCL等各有负池/任务边界。不能把已有群体损失都当已证明“成员联合优于个体学习”。
+- **群体竞争**：DCMSL实际节点负保留与社区目标、DPCAC实际节点—社区目标和双划分降权、CSGCL候选加权，不是同一种群体机制；MCGRL的群体匹配与真实类别数边界、DKGCCL/IGCL-CS/CL-GCL的替代性比较，需分别对待。B的PNS/E2Neg等候选集合组织可用于交叉比较，但负对象作为集合出现，不等于存在群体—群体比较目标。
+- **多尺度与表示**：经典[MVGRL（ICML2020）](https://proceedings.mlr.press/v119/hassani20a.html)作者在其设置下报告增加到更多视图/多尺度编码对比未改善效果，不能推广为所有层级目标无效，却应成为重要历史比较边界。MUSE自身/邻域/融合任务有实证但同配优势不一致。不同来源的互补是否成立，必须看真实任务及冻结读出而非仅低相关、更多通道或加权和。
+- **项目历史**：主共享基础中W001局部困难负集中反例、W004成员逐对85.0000与自身属性辅助84.9136接近且CiteSeer未超GRACE、同配置10seed Cora关系组合正目标+0.4746pp等，要求后续区别通用额外优化、成员/群体作用及最终判别收益。这里只恢复证据，不将旧失败理解成整个方向不可行。
+
+## 5. 专项补强安排与验收
+
+**先安排E14-M1（下一实质轮）：多成员共同学习与群体关系。** B/C是此次高优先缺口。优先沿GSC→FOSSIL及STAR、GSCL/RELGCL、gCooL→EA-MGCL主张、DCMSL/MCGRL的实际联系寻找可靠原文和作者代码；新M3SGCL先判真实负及学习单位；GCLPS/GL-GCL/EA-MGCL受限只在有新入口时补证。不是要求一轮读完，不把仅邻居多正/传播/群体均值作为唯一方案。可按证据再分M2等轮。核普通图中多个真实成员是否真正作为集合或比较对象、成员关系与群体关系怎样构成任务、真实节点负、重叠群体的学习作用、梯度、最终冻结表示及作者消融；比较相对、集合、个体+群体多任务等完整学习组织。避免重复主文档。
+
+随后择需推进（并非封闭顺序，用户可调整）：
+- 群体形成、语义与个体判别专项：A/E，保留原R14目标，AUAR/EA-MGCL/S3-CL/DPCAC/DCMSL及有证据的实际新方法。不能以固定真实类别数、节点聚类或预测作为默认。
+- 跨尺度与层级专项：D，核CGKS/编码树/TKDE多尺度等有新入口的文献，结合HPoolGCL、HCL、LS-GCL、MTGCL、M3SGCL、GLPACO/MVGRL等真实学习对象和反例。
+- 多表示分工与共同/个体语义专项：F，优先把MUSE实际原文补成可复用主文档，关联F已有FB-GCL/MUL/ASPECT及E ASP/AMPGCL/FOSSIL；MGRD等原文有新入口再核。结构角色/等价作为A–F交叉检查，不强制成为独立论文题。
+
+每项完成度看：（1）主要学习组织是否有代表证据；（2）核心近邻、引用及比较方法有无关键遗漏；（3）完整机制、作者结果、消融、实际实现、负池、类数与冻结读出能否支持后续研究；（4）相反结果、已知反例及任务不匹配是否有记录。每次新增论文保持具体身份、来源、证据级别和归属；重要未获全文的论文不被误标完成。对某专题充分到可以形成研究认识时提交用户判断，**不因次数/篇数自动宣布覆盖完整或进入综合**，也不以必须穷尽所有论文阻塞发展。此轮只更新E报告、STATE、LOG及目录导航，13轮/36份主文档计数不变；不启动训练、选题、正式综合，不修改main、总协调、B、F或Suitable。
