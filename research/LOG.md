@@ -402,3 +402,9 @@
 ## 2026-11-28 — W005-F R3：共同与个体学习任务（F3）及三轮检查
 
 [关联报告](W005_F_R3_COMMON_INDIVIDUAL_TASK_COORDINATION_2026-11-28.md)、[固定31fa5675](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/31fa56757467a32fc1e6f3a69fa81cbd252c623d/research/W005_F_R3_COMMON_INDIVIDUAL_TASK_COORDINATION_2026-11-28.md)。核B/E/F最新索引，新增[STAR](w005_methods/STAR.md)原文与核心代码/少样本边界、[DCMSL](w005_methods/DCMSL.md)固定a8d7a1e6核心训练代码及作者预览（全文403，消融未核）；不重复E五篇资产。STAR个体/集合任务、最终H||S、代码验证H与测试OT读出不同；DCMSL同一固定社区组织异组节点权和可微社区NCE，保留真实传统负、最终H，实际索引及NNI评价边界。重读W004固定报告，成员vs自身原属性辅助仅+0.0864pp、新关系−0.0864，不能证明成员特异性。F3首轮完成，三轮具备局部汇合质量但F4尚未研究；下一项F4训练过程组织，之后方向内综合，可提前按用户选择汇合/发展。未训练、未选题、不关闭宽泛方向，只更新F分支，待总协调吸收。
+
+---
+
+## 2026-11-28 — W005-F R4：训练任务组织（F4首轮），暂缓整体综合
+
+[关联报告](W005_F_R4_DYNAMIC_TASK_ORGANIZATION_2026-11-28.md)、[固定c2ca2847](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/c2ca28478547c6b834c366b0b9ed75f3087620b6/research/W005_F_R4_DYNAMIC_TASK_ORGANIZATION_2026-11-28.md)。用户明确继续但不急综合。新增[CaliGCL](w005_methods/CaliGCL.md)、[CurGL](w005_methods/CurGL.md)正式原文核心机制；作者代码ZIP无法读取/未定位官方代码，不伪称实核。与既有CoCLR、gCooL、FOSSIL、RGRL比较真实角色反馈、节点任务转换、参数交替及固定日程；CaliGCL线性F1与交替独立收益边界、CurGL聚类而非线性且后期退出真实身份负、公式实现歧义已记。恢复E最新DCMSL资产并直接检查四个作者param，delta均小于1，修正上一轮异社区负增强示例（已补正原主文档），F/E重复待总协调归并。F4首组完成、整体综合暂缓，无训练、无正式选题、未改其他分支。下一项F4第二轮训练状态与困难比较/任务变化，保持开放研究空间。
