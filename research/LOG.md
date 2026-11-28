@@ -499,3 +499,10 @@
 ## 2026-11-28 — W005-F R17：C2直接节点级GCL多任务协作第三组
 
 恢复R16、C1–C6覆盖地图及B/E/F最新方法目录；补核C-AFGCL正式出版方摘要/引言/框架片段（局部邻居正与其他节点真实负、全局传播补全、属性重建）及MS-CIA作者摘要/正式题录（subgraph/graph/node三粒度目标、injective node augmentation），新增两份部分证据单篇文档：[C-AFGCL@34f119cc](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/34f119cc6054aef442a7a03f0904bddf60f6bf82/research/w005_methods/C_AFGCL.md)、[MS-CIA@a7ffcbcd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a7ffcbcd9714c5a128bb06561b79e31d5c7d6b91/research/w005_methods/MS_CIA.md)。复用E的EA-MGCL审查，补充ScienceDirect正式出版页对attribute masking/edge dropping、multi-layer information weighting encoder augmentation及node/node-community/community三任务的增量证据，不重复建档或修改E。对照MUSE、ASP/AMPGCL、MERIT、Str-GCL、Contrast-Reg、POT、HAGCL、CurGL、MHGCL-HA等现有直接GCL资产，区分同ID多视图、不同粒度任务、主对比+辅助目标、逐节点任务切换；尤其MHGCL-HA多头默认仍是同一身份InfoNCE，不能视为独立多任务。C-AFGCL/MS-CIA全文、公式、代码、负池及冻结读出未核；EA-MGCL社区数/正负池/类数/联合梯度/冻结评价仍未知。C2未判充分。未运行实验、未选题、未提出方法候选、未整体综合；仅更新F。当前40篇图相关文档（含邻近/部分核查）、3篇跨域、1项H/Z。下一项R18：局部/全局/多尺度直接GCL任务的引用脉络与完整负池补强。
+
+
+---
+
+## 2026-11-28 — W005-F R18：局部/全局/多尺度任务组织关联拓展
+
+[关联报告](W005_F_R18_LOCAL_GLOBAL_MULTISCALE_TASKS_2026-11-28.md)。新增 HyperGCL（IJCNN2025 完整 arXiv：属性/局部/全局三视图、三项跨视图节点级对比任务、共享 NetCL 多正样本与真实节点负样本；但总目标含真实标签 CE，非严格无监督）；新增 MDGCL-Multiple Diffusion（Neural Processing Letters2024 完整原文：PPR/Markov 扩散进入视图、单一 local-local 节点 InfoNCE、真实节点负样本、冻结 L2 Logistic Regression），并纠正其与 B 分支 MDGCL-Model Discrepancy 的缩写冲突；新增 MHVGCL（多跳视图同身份对比，全文/代码及精确负分母待核）；新增拓扑保持图/超图 GCL（附录 A 显示单一节点级跨视图目标+结构敏感项，主文/完整训练协议待核）。补充同组 UniGCL/SDCL/MHGCL-HA 研究线，不将作者重合误判为直接引用链；确认 SMHCL 明确引用 MHVGCL，但其方法总目标含真实标签分类损失，与实验节“无监督表示后接LR”存在矛盾，已更新单篇文档。复用E的SLGGCL/M3SGCL/MTGCL与EA-MGCL审查，不重复建档。C2仍未判充分，核心缺口转为SLGGCL、M3SGCL、MS-CIA、EA-MGCL的完整任务对象、负池、标签使用和冻结读出。新增4份图相关方法文档，当前44份图相关文档（含邻近/部分证据）、3份跨域及1项H/Z资产；未训练、未构思、未选题、未整体综合。下一轮R19继续逐篇补证，仅F更新。
