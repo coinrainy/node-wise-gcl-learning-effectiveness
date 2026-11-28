@@ -587,3 +587,8 @@
 ## 2026-11-28 — E14-M12第三轮补充：E4多层次任务单位与负样本比较（非新增轮次）
 
 新增[第三轮补充报告](W005_E14_M12_R3_MULTILEVEL_TASKS_AND_READOUT_2026-11-28.md)，并回填原[E14-M12第三轮报告](W005_E14_M12_R3_E4_MULTIGRANULAR_TASKS_2026-11-28.md)；复用F分支G-Zoom，并对照E分支MLGCL、LS-GCL、S3-CL、tree-guided MTGCL、MGDRL、GSC/FOSSIL、HCL/HPoolGCL、CGKS、M3SGCL、Injective、SLGGCL等资产。明确区分node-node、node-neighborhood、node-subgraph、node-graph summary、subgraph-subgraph、多跳node views、node-prototype和层次池化任务。G-Zoom只有micro保留真实节点负；S3-CL保留其他节点负并按伪簇过滤；MLGCL节点InfoNCE+腐化图摘要；tree-guided MTGCL全局/局部两条节点真实负路径，但局部树边定义与正负范围存在原文歧义。E4第一版任务对象地图形成；层次表示形成、跨层梯度和最终读出作为整合时的证据缺口保留，不再另开第四轮。此为原第三轮补充，不新增研究轮次、方法主文档或训练。当前按STATE进入E方向内部知识整合。
+
+
+## 2026-11-28 — E方向内部整合第一轮：E1–E5统一学习过程地图
+
+新增[固定整合报告](W005_E_INTEGRATION_R1_UNIFIED_LEARNING_PROCESS_MAP_2026-11-28.md)。综合E1–E5及R1–R13、E14-M1–M12的成熟方法资产，形成“输入观察/关系来源—节点与多层次表示—群体/成员对象—关系与比较任务—联合训练/反馈—最终节点读出”的统一过程地图。明确群体形成与群体作用、逐成员多正与集合整体判别、多尺度表示与多粒度对象、不同负样本单位、离散/可微/EMA/交替反馈及训练任务/最终读出的区别。建立E与B负样本学习、F任务组织的交叉入口。判断E已具备第一版统一地图，但尚需第二轮少量完整框架端到端对照，随后返回W005总协调。无方法构思、训练或正式选题。
