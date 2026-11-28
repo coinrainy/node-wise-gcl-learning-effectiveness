@@ -1,7 +1,7 @@
 # AutoSSL — Automated Self-Supervised Learning for Graphs
 
 ## 身份与证据
-Ying Jin, Xuan Zhang, Shumin Deng, Wei Liu, Siheng Chen, Xin Wang, et al. ICLR 2022，[正式OpenReview论文](https://openreview.net/forum?id=rFbR4Fv-D6-)、[PDF](https://openreview.net/pdf?id=rFbR4Fv-D6-)；[作者代码固定提交a136cfdd](https://github.com/ChandlerBang/AutoSSL/tree/a136cfdd97606dab4cf974188b85efd812c17c0c)。F-R16，2026-11-28，历史C1-021线索及R14 C2补强任务，非首次发现。原文§3.1–3.2/4.1–4.3、Table1/2/4、Appendix C/E及核心代码auto_ssl.py/meta_auto_ssl_homo.py/train_es.py/train_meta.py与5个task实现已核；未运行。**这是一般图SSL任务组合框架，不是完整节点身份负样本GCL。**
+Wei Jin, Xiaorui Liu, Xiaoyu Zhao, Yao Ma, Neil Shah, Jiliang Tang. ICLR 2022，[正式OpenReview论文](https://openreview.net/forum?id=rFbR4Fv-D6-)、[PDF](https://openreview.net/pdf?id=rFbR4Fv-D6-)；[作者代码固定提交a136cfdd](https://github.com/ChandlerBang/AutoSSL/tree/a136cfdd97606dab4cf974188b85efd812c17c0c)。F-R16，2026-11-28，历史C1-021线索及R14 C2补强任务，非首次发现。原文§3.1–3.2/4.1–4.3、Table1/2/4、Appendix C/E及核心代码auto_ssl.py/meta_auto_ssl_homo.py/train_es.py/train_meta.py与5个task实现已核；未运行。**这是一般图SSL任务组合框架，不是完整节点身份负样本GCL。**
 
 ## 完整学习框架与五项任务
 单图X/A，共享一套一层GCN encoder，五项任务各有task-specific discriminator/预测头。每项任务的loss加权和更新共享encoder，任务头分别由各任务损失训练；任务权重不是编码器/任务分支独立训练。
