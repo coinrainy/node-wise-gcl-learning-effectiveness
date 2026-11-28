@@ -8,6 +8,12 @@ Adnan Ali, Jinlong Li, Huanhuan Chen, Ali Kashif Bashir；Applied Soft Computing
 ## 论文完整框架
 原属性图A/X→两次随机edge dropping/feature masking→共享GCN→MLP投影→每个节点跨视图同ID正样本；其余实际同/跨视图表示为候选负。对每个anchor按相似度排序，低25%、中50%、高25%为E/M/H（不是语义类别）。CSS从各池用相同kappa采样，初始10%，组成当前实际负集合；跨epoch采样身份变化与全局数量增加均参与。论文Eq14为标准分母（身份正exp+实际同视图负exp+实际跨视图负exp），温度点积，两方向节点对比更新共享网络。根据全局loss历史窗口是否明显下降，决定保持或每次增加采样比例，设最大比例。Eq15/Alg1中不等式/initial记号与自然语言有疑点，不以文本修订当作者实现。所有节点仍各自承担anchor/正key，并参与全图GNN聚合；抽取的是某anchor的负key，非全局节点丢弃。最终原图未投影编码器表示作L2正则logistic regression，1:1:8划分，Micro-F1。未用真实类别数建难度池。
 
+## 多难度池与对比损失的关系（2026-11-28补充）
+
+论文Eq.14把从Easy、Medium、Hard池选出的负样本共同放入同一个对比损失分母；同视图与跨视图负项也在该分母中相加。E/M/H是候选负样本的难度分组，不是三个独立对比任务，也没有证据表明论文为三个池分别定义独立InfoNCE损失或不同的组权重。CSS改变的是进入同一个分母的负样本身份和数量。
+
+因此，池间样本数量相同不代表其对损失的梯度贡献相同；实际贡献仍由各anchor–negative相似度、共同分母归一化和温度决定。该结论依据论文Eq.14，不应被固定公开代码的实现差异覆盖或混同。
+
 ## 实际固定代码（新复核）
 - GConv两层128 ReLU，Encoder返回原图z及双增强z1/z2，ELU两层project训练h1/h2；Adam联合更新。train忽略实例化的DualBranchContrast，实际使用getMasks(h1,h2)及逆向，只有跨视图余弦矩阵。每行包含对角后argsort；不是论文的同/跨视图候选全库。
 - easy选择排序头部、hard尾部、middle选择sorted_indices[:, num_middle:num_middle+num_middle]，不是固定25%–75%中间池。初始easy/hard/middle分别占全行.025/.025/.05；没有在每个完整分层池中随机sample，固定分数时选择完全由排序决定。不同epoch的表示和增强才可能改变身份。随比例增大区间可能重叠，M=三个mask相加也可能>1；不能把M默认布尔集合。num_hard=0的负零切片还可能选全行，属于小样本/比例边界，未运行。
