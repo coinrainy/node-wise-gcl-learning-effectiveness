@@ -75,6 +75,8 @@
 | [DNGCL](DNGCL.md) | B-S3.2主题三；Fundamental Research2025全文已核，无代码；原始/增强节点差异与跨尺度MI，非传统节点—节点负样本机制 |
 | [GraphACL (NeurIPS 2023)](GraphACL_NeurIPS2023.md) | B-S3.2主题四；正式论文与官方同配图代码已核；一跳邻居预测与online节点均匀性负项联合目标，预测任务为主，作为邻近参照 |
 | [gCooL](gCooL.md) | B-S3.2主题四；WWW2022论文与固定作者代码沿用W005 R4完整核查；节点实例对比、DeCA社区分配、节点—社区对比三目标，K与代码梯度/评价边界需注意 |
+| [GraphACL (NeurIPS 2023)](GraphACL_NeurIPS2023.md) | B-S3.2主题四；正式论文与官方同配图代码已核；一跳邻居预测与online节点均匀性负项联合目标，预测任务为主，作为邻近参照 |
+| [gCooL](gCooL.md) | B-S3.2主题四；WWW2022论文与固定作者代码沿用W005 R4完整核查；节点实例对比、DeCA社区分配、节点—社区对比三目标，K与代码梯度/评价边界需注意 |
 | [CGC](CGC.md) | B-S3.2主题三；WWW2023论文全文已核；生成结构扰动/特征mask图级负样本，非节点级负样本 |
 | [CCGC](CCGC.md) | B-S3.2主题三；CAAI Transactions 2026全文已核；压缩后的counterfactual图级负样本，仍为图级InfoNCE |
 | [BalanceGCL](BalanceGCL.md) | B-S3.2主题三；AAAI-26论文全文已核；按伪类别生成K−1个图级负图，类别数/分类器依赖，不计节点级直接覆盖 |
@@ -128,3 +130,6 @@
 
 
 **S3.2主题四第一轮已形成[多个比较目标如何共同影响节点表示报告](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)**：恢复并比较GraphACL（NeurIPS2023）、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16已有SUGRL/C2F/NCLA。区分独立目标共享表示、多个负比较分区进入同一目标、多视图复用同一对比目标、同一负集合承担不同参照要求和替代目标。GraphACL以邻居预测和uniformity为核心，因项目不以预测任务为主而仅作邻近参照；gCooL的DeCA代码分支主要更新社区中心，社区对比和节点对比更新节点编码器；GraphECL是一个广义目标中的多负分区；LCN代码含层间与输入—浅层两个对比项。主题四继续开放。
+
+
+**S3.2主题四第一轮已形成[多个比较目标如何共同影响节点表示报告](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)**：恢复并比较GraphACL（NeurIPS2023）、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16已有SUGRL/C2F/NCLA。区分独立目标共享表示、多个负比较分区进入同一目标、多视图复用同一对比目标、同一负集合承担不同参照要求和替代目标。GraphACL以邻居预测和uniformity为核心，因项目不以预测任务为主而仅作邻近参照；gCooL的DeCA代码分支主要更新社区中心，社区对比和节点对比更新节点编码器；GraphECL在单一广义目标内整合不同负比较分区；LCN代码含层间与输入—浅层辅助对比；HCHSM的多层次BCE负对象不是传统真实节点负样本。主题四继续开放。
