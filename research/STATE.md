@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005 子工作 ACTIVE，已完成第21轮实质关联研究（R21完成节点—邻域/子图、异构跨视图及多图图级任务拓展）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
+> 2026-11-28，W005 子工作 ACTIVE，已完成第22轮实质关联研究（R22补强跨层节点身份对比、节点—子图多目标及多图graph-level局部/全局任务）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -187,6 +187,6 @@
 
 本轮明确区分单图节点级、多图graph-level、图级下游读出与真实节点负样本/腐化负样本/跨图summary负样本。R21完成本轮指定论文簇，C1/C2仍未判充分，C3–C6仍开放。未训练、未复现、未构思、未选题、未整体综合。
 
-## 下一项具体任务 — R22：继续扩展跨尺度节点任务与多图层次对比脉络
+## 下一项具体任务 — R23：继续扩展单图节点级跨尺度任务及真实负关系组织
 
-继续搜索2023–2026单图节点级 node-neighborhood/node-subgraph/local-global 多任务方法，优先寻找保留真实节点负样本的工作；不因G-Zoom/DCLN已出现而收敛。扩展GraphLoG及较新的multi-scale subgraph contrast graph-level方法，严格区分多图graph-level与单图node-level。若有可获取来源，补核DCLN、HeGCL完整正文和G-Zoom作者代码；同时回查C3–C6尚未充分覆盖的学习方式。仍处于论文拓展阶段，不进入整体综合、方法构思、选题或实验。
+继续开放搜索单图节点级跨层、节点—邻域、节点—子图和局部—全局学习方法，不因LCN或LS-GCL出现就收敛。优先补核AdaGCL+全文、MS-CIA完整机制/代码、DCLN与HeGCL正文及G-Zoom官方实现；新候选必须核实真实正负对象、负样本单位、完整训练目标、标签边界和冻结读出。继续回查C3–C6尚未充分覆盖的学习方式。仍处于论文拓展阶段，不进入整体综合、方法构思、选题或实验。
