@@ -13,3 +13,14 @@ GCA式双增强、共享图编码器与节点对比，保留同ID正和真实负
 
 ## 作者实验及发展空间
 作者TableII GCA→GCA+AUGCL：WikiCS 78.08→78.59，Computers87.80→88.94，Photo91.99→93.43。TableIV同协议ProGCL-weight 78.33/88.68/93.01。TableVI不确定性估计消融是图级，不能当节点组件独立证据。可继承相对边界困难性和固定估计器/学习反馈差别；与ProGCL可靠困难软权、NML联合学习比较。注意整体划分仍可能仅来自单一相似度，并不保证额外语义；区分困难估计与实际训练作用，不把两个分数乘积当研究贡献。
+
+## B10-F3 原文完整节点机制补核（2026-11-28）
+重新核arXiv v2 [正式全文](https://arxiv.org/abs/2301.13340) §III-C/D、Eq1–7、IV-A Table II；确认它是**直接节点级GCL论文**，此前仅写出框架轮廓不够。
+- 对每个anchor i，候选负为另视图所有节点j≠i。先根据anchor i与候选集合的pairwise affinity做**anchor-dependent二分**：K-means将围绕anchor的一组C1与其余C2划分。这里的0/1只是相对亲和伪标签，不是真实类别、也不直接把C1转正。随后一个全局共享的uncertainty function φ跨所有anchor训练，但输出依anchor而变。
+- 默认Deep Gambler估计器是三输出MLP：对C1/C2的伪二分类之外有一个uncertainty输出u_ij。损失−log(p_C*o+u)，对每个anchor/候选训练；边界样本对两组归属不确定，u大，被视为hard negative。低不确定候选被认为可能是假负，赋低权，但不从负池移除、不转正。w_ij=αu_ij，作者设α为平均uncertainty倒数。
+- 该权重直接乘InfoNCE分母中的真实负指数项；原始同ID正保留，未选/低权节点仍在负池。固定w的负logit梯度正比于w_ij exp(l_ij)/D，因此低u减弱、边界高u增强。作者Theorem1给出等价adaptive margin m_ij=τ/2 log(αu_ij)：αu>1时正margin更难满足，αu<1时负margin降低潜在假负影响。不能将uncertainty解释成同类概率或确定语义标签。
+- 节点任务以GCA为底座，Wiki-CS、Amazon Computers、Photo；每anchor只采M≪N负候选以控制成本，KMeans和估计器的节点任务复杂度分别O(2NMT)及O(KLNMd²)。估计器训练10 epoch且仅训练一次，之后将其权用于持续更新节点表示；原文不等同每轮重训估计器。
+- 作者Table II GCA→AUGCL：Wiki-CS 78.08→78.59，Computers87.80→88.94，Photo91.99→93.43，20次不同数据划分、DGI式冻结表示后L2正则LogReg。这里是作者节点级结果，不能误写成仅图级。
+- **代码版本差异**：官方仓库[固定8726f8f](https://github.com/mala-lab/AUGCL/tree/8726f8f3f5b13ee2608db059d2aad96b6007c2ce)当前可见main.py/uncertaintymodel.py仅实现GraphCL图级TU路径，未见论文的GCA节点级训练脚本；图级路径的batch/graph嵌入KMeans与uncertainty网络不能冒充节点GCA实现。作者论文明确节点实现但官方公开代码不完整。
+- Table VI uncertainty estimator对比属于图级消融，不能证明节点任务各组件单独贡献。节点权重在完整框架中与GCA共同训练，论文没有真实标签用于训练，K=2固定不依赖真实类别数。严格节点超参/检查点隔离需按作者脚本补证。
+
