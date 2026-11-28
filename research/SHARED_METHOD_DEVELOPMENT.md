@@ -168,3 +168,12 @@ Multiple-Diffusion 论文使用 PPR/Markov diffusion 构造视图，随后保留
 - 负关系不确定性不等于正成员可靠性。
 
 SPGCL补充了一个可复用完整GCL方法，但不自动重启图信号传播—对比协同路线；当前只复用其关系选择与表示学习职责分离的机制事实。E14-M8仍部分完成，下一轮继续寻找显式群体成员贡献/实例质量进入集合表示或多成员对比的成熟方法。
+
+## 2026-11-28 W005-E14-M8第二轮：实例重要性与实例可靠性（跨领域可复用机制）
+
+[E14-M8固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)补充ICLR2023 **Bayes-MIL**全文机制及2026年UAMIPL摘要：
+- Bayes-MIL将attention实例权重概率化，学习attention参数后验，并分解每个实例的model uncertainty与data uncertainty；通过bag标签条件的SDPR约束负bag所有实例低attention、正bag允许高/低attention的高置信选择，再以局部CRF利用实例空间关系。它明确区分“实例重要性”与“模型对重要性判断的可信程度”，但依赖bag级弱监督标签，不是无监督GCL。
+- UAMIPL（Neurocomputing 2026）摘要称global Bayesian scoring uncertainty与local evidential instance uncertainty共同校准base attention，形成uncertainty-aware aggregation coefficients；全文/代码未核，任务为multi-instance partial-label learning。
+- E2-MIL（Medical Image Analysis 2024）摘要/Highlights称instance-level uncertainty用于过滤attention产生的噪声伪标签，完整机制本轮未核。
+
+可复用的概念边界：成员/实例重要性、成员归属、pair相似度、pair可靠性和模型不确定性不是同一量。Bayes-MIL的bag标签规则不能直接迁移到无标签节点GCL；可借鉴的是将贡献大小与贡献可信度分开建模，而不是照搬其监督损失或空间CRF。
