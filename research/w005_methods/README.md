@@ -119,7 +119,7 @@
 
 **S3.2主题三第二轮已形成[非混合式图/特征扰动与生成视图比较报告](W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)**：新增ArieL、ACGA、DNGCL单篇文档，并补齐CGC、CCGC、BalanceGCL图级负样本文档。ArieL对抗视图作为第三个节点级视图，同节点为正、其他节点为负key，保留真实节点负样本；ACGA论文的负生成图中同一节点承担triplet负角色，intra-GCL按度辅助变量确定真实节点负，但公开节点分类代码使用真实标签且未直接实现论文Eq.(14)；DNGCL学习原始/增强节点差异并用特征行shuffle构造跨尺度MI负样本，不等于传统节点负池；CGC/CCGC/BalanceGCL均为图级负样本，不计节点级直接覆盖。主题三继续开放，下一轮定向补充真正改变节点级负对象/负样本表示而非仅改变正视图或图级负图的成熟方法。
 
-**主题三第三轮已形成[节点级负对象的身份与实际参与报告](W005_B_S3_2_THEME3_NODE_NEGATIVE_OBJECT_IDENTITY_AND_PARTICIPATION_2026-11-28.md)**：新增DAENS单篇方法文档，并更新LAD/AD-RGCL/DCGCL证据边界。DAENS官方代码只使用跨视图真实节点负样本，不使用同视图负项，也没有额外生成负key；其2D特征mask通过随机选择特征维度并对所选节点—特征位置逐元素mask实现。DAENS作者评价代码跨预训练epoch按test F1选最佳结果且评估划分变化，不符合项目测试隔离协议。LAD局部kNN/一阶邻居同时用于局部分布生成视图和潜在假负加权，但精确分母/权重形式未知；AD-RGCL联合对抗视图非对称处理和负分布去偏，但正负项/分母未核；DCGCL明确后期注入扰动生成困难负对象，但对象粒度与原真实负池关系仍未知。主题三下一步先做针对性覆盖检查，不立即泛搜。
+**主题三第三轮已形成[节点级负对象的身份与实际参与报告](W005_B_S3_2_THEME3_NODE_NEGATIVE_OBJECT_IDENTITY_AND_PARTICIPATION_2026-11-28.md)**：新增DAENS单篇方法文档，并更新LAD/AD-RGCL/DCGCL证据边界。DAENS官方代码只使用跨视图真实节点负样本，不使用同视图负项，也没有额外生成负key；其2D特征mask通过随机选择特征维度并对所选节点—特征位置逐元素mask实现。DAENS作者评价代码跨预训练epoch按test F1选最佳结果且评估划分变化，不符合项目测试隔离协议。LAD局部kNN/一阶邻居同时用于局部分布生成视图和潜在假负加权，但精确分母/权重形式未知；AD-RGCL联合对抗视图非对称处理和负分布去偏，但正负项/分母未核；DCGCL明确后期注入扰动生成困难负对象，但对象粒度与原真实负池关系仍未知。
 
 
 **主题三定向覆盖检查已完成**：[覆盖检查报告](W005_B_S3_2_THEME3_TARGETED_COVERAGE_CHECK_2026-11-28.md)。本轮补入GROC（2021）和SP-AGCL（KDD2023）两个此前未进入B方法目录的节点级对抗/辅助视图方法；明确它们都通过节点身份保持的视图对比改变正负节点表示，不生成独立负样本向量。NeurIPS2023 GraphACL（非增强式邻居预测+uniformity负项）转为主题四入口；TKDD2024 GraphACL和AFANS是图级方法，不计节点级覆盖。主题三达到阶段性收束条件，LAD/AD-RGCL/DCGCL等公式/代码缺口保留，不阻塞主题四。
