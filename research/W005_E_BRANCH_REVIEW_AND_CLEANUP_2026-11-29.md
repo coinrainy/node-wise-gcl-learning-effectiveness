@@ -155,3 +155,7 @@ S3.3第二轮报告和README链接原本已经存在，但STATE详细记录及LO
 E阶段3成果已纳入[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)。按总协调STATE，当前先完成B-S3.4，之后开展W005总体R3；E分支不重复进行总体R2，也不自动继续扩展论文或进入某个入口的训练/选题。
 
 本次未运行代码、未训练模型、未更改Suitable实验，也未修改main、B或F分支。
+
+## 后续术语复审接续（2026-11-29）
+
+在本次分支整理后，E分支进一步完成[E分支GCL术语与研究内容全面复审](W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。该报告对66份本地方法/项目主文档和高层研究报告进行了术语与机制表达核对，并修订节点实例对比、其他真实节点负样本、多粒度/多尺度/层次化、群体/社区/原型/成员集合及corruption negatives等表述。本报告中的旧术语仅保留为历史审查记录，后续引用以最新全面复审为准。
