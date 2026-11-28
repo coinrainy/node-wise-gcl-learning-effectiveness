@@ -170,3 +170,15 @@
 
 ## E14-M9第一轮记录更正（2026-11-28）
 恢复历史main分支[GL-GCL机制研究及LS-GCL发展脉络报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md)后，确认GL-GCL已在2026-11-26被深入研究：根据出版社预览核查原图/KNN全局结构图两层、PPR子图、三种表示及四种对比对象，并补读LS-GCL v1全文比较其三种表示和三项目标。E分支已有LS-GCL主文档。因此GL-GCL在E14-M9应复用历史报告，不应重复建档或计作新论文。本轮已删除重复的GL_GCL.md，索引改为指向历史报告。M9本轮实际新增CGKS、TKDE Injective Multi-Scale GCL两份部分核查主文档，累计58份（56图相关＋2跨域）。GL-GCL全文、准确负池、冻结读出仍未核；没有新来源时不重复访问旧受限链接。
+
+
+## E14-M9第二轮补充（2026-11-28）
+本轮进一步区分子图作为对比对象与子图作为节点关系评分依据；不改变原始六专题审查时点，也不宣布覆盖充分。
+
+- **SAMCL（IEEE TNNLS2025）**：新增[SAMCL主文档](w005_methods/SAMCL.md)。论文摘要确认inter-view subgraph-aligned contrastive（EMD考虑节点表示分布和拓扑）、intra-view node-subgraph contrast、masked target reconstruction，三项共同形成GAD异常分数。论文链接代码静态核查默认1-hop/2-hop两视图、target-conditioned Sinkhorn边缘、拓扑距离重标定、CoLa式节点—子图判别和重构。代码中transport plan no-grad、inter-view negative detach、升序取低相似负等是实现疑点，未运行。GAD任务、子图负对象、重构核心，不能作为项目直接节点GCL证据。
+- **GCLPS（Applied Soft Computing2026）**：新增[GCLPS主文档](w005_methods/GCLPS.md)。出版社摘要/方法片段确认原图一跳拓扑邻居构成positive set，k-hop子图特征聚合和subgraph-level graph kernels形成feature positive set，最终取交集，剩余节点对作为负样本。它是node-node正样本筛选，不是node-subgraph/subgraph-subgraph对比；全文/代码、精确负分母、类别数和冻结读出未核。
+- **ArieL（ACM TKDD2023/2024）边界**：全文确认graph-level任务将一个batch中多个独立图合并为block-diagonal graph，并将每个图实例视作super-node；图级正负对象是不同图实例，不等于单图内的局部子图或社区。其节点级目标则有传统真实节点负，但主要创新为对抗视图与信息正则，不作为本轮核心方法。
+- **独立判断**：SAMCL把子图当作分布匹配对象；GCLPS把子图核当作node-pair质量评分器；ArieL的graph-level是独立图实例对比。三个方法使用相近术语但学习对象不同。不能因出现subgraph/kernel/graph-level就把它们归为同一跨粒度任务。
+- **项目适配**：GCLPS比SAMCL更接近本项目的普通节点级GCL与真实节点负要求，但全文、类数、读出和代码证据仍不足；SAMCL仅作为非对齐子图与节点—子图机制的GAD邻近参考。
+- 当前E分支60份方法主文档（58图相关＋2跨域，含任务邻近/部分核查），不等于60个合规方法。下一轮E14-M9第三轮优先补核GCLPS全文/代码新来源及寻找更直接的普通属性图node-subgraph/subgraph-subgraph方法。
+详见[E14-M9第二轮固定报告](W005_E14_M9_SECOND_ROUND_SUBGRAPH_ALIGNMENT_AND_KERNEL_GUIDED_POSITIVES_2026-11-28.md)。
