@@ -426,3 +426,9 @@
 ## 2026-11-28 — W005-F R7：同一表示的特征学习与实际比较要求
 
 [关联报告](W005_F_R7_FEATURE_LEARNING_AND_COMPARISON_REQUIREMENTS_2026-11-28.md)、[固定72f57185](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/72f57185d2f1cefd2aba0c9ed42ddcbd753b28a3/research/W005_F_R7_FEATURE_LEARNING_AND_COMPARISON_REQUIREMENTS_2026-11-28.md)。恢复W005 R3特征抑制、旧A路线MUL、B SGCL/NeRS及H/Z证据；新增[IFM](w005_methods/IFM.md)（跨域原文/核心MoCo实现，统一margin精确等价为行梯度缩放，非逐特征移除；发布脚本边界）及[MUL](w005_methods/MUL.md)（原文属性图/图内跨图比较和消融；公式提取、实际读出/冻结和代码待核）。Xue等ICML2023仅理论/受控实验依据，不外推图效果。明确行权、真实比较要求、输入表示三种变化，结合历史简单辅助反例；MUL主题联系间接，无图特征抑制新验证。第七轮关联研究完成，整体综合暂缓；下一项同一表示的不同比较要求与实际学习目标，按价值研究，不新增训练/选题、不修改其他分支。
+
+---
+
+## 2026-11-28 — W005-F R8：有限相对判别与真实节点关系比较
+
+[关联报告](W005_F_R8_RELATIVE_AND_RELATIONAL_COMPARISON_TASKS_2026-11-28.md)、[固定354d0112](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/354d0112e6a1e3dca4e60a21c2d1d2e5f7b81bc5/research/W005_F_R8_RELATIVE_AND_RELATIONAL_COMPARISON_TASKS_2026-11-28.md)。恢复B/E/F索引和相关RELGCL/RGRL/IFM、SGCL/NeRS、H/Z历史证据；新增[SimGRL](w005_methods/SimGRL.md)正式原文完整核心及triplet/真实负边界、[C2F](w005_methods/C2F.md)正式题录/作者稿完整核心、同一候选矩阵粗细目标、Eq12交叉熵方向与代码缺口。两篇均未取得可核源码，C2F正式全文失败；作者消融不等同匹配预算因果证据。区分有限比较完成条件、集合比例、行权与真实节点关系参照；结合历史RGRL及W004反例，不声称分类新收益。第八轮关联研究完成，整体综合暂缓；下一项回到同一编码链不同学习位置的职责和协作，复用LCN/Str-GCL等证据，避免局部margin变体。无训练、选题、其他分支改动，待总协调吸收。
