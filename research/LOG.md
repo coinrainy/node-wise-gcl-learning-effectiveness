@@ -609,3 +609,14 @@
 ## 2026-11-28 — E阶段3 S3.2主题一第二轮：成员质量、稳定性与群体粒度
 
 新增[主题一第二轮固定报告](W005_E_S3_2_THEME1_GROUP_QUALITY_STABILITY_GRANULARITY_R2_2026-11-28.md)及部分核查方法资产[SR-SPG](w005_methods/SR_SPG.md)。本轮将成员归属程度、pair关系质量、群体结构强度、成员代表性、不确定性/置信度、跨视图一致性和时间稳定性分开；比较固定分区、在线重分配、跨视图/拓扑一致、周期medoid、交替优化和EMA时间平滑。补充SR-SPG（Neural Networks 2026）作为EMA原型与时间平滑自训练参照，证据仍为摘要/预览级；定向核查NS4GC原文及作者代码，确认其是pairwise node-similarity matrix学习而非group membership assignment，且其损失不包含传统node-node InfoNCE、最终K-means评估从Y读取簇数，仅作邻近参照。确认软成员不等于置信度、代表性不等于可靠性、跨视图一致不等于时间稳定、稳定不等于正确；群体粒度不只由K决定。主题一两轮达到进入主题二的知识整合质量，原文/代码缺口保留。无训练、无方法构思、无选题。
+
+
+## 2026-11-28 — IGCL-CS跨方向代码补充核查（由F-R27触发）
+
+F方向在比较节点身份与群体级判别对象时，重新检查E分支既有IGCL-CS主文档及作者代码快照。未重复建档，补充确认：
+- 作者公开代码的EMA更新方向与论文Algorithm 1相反：target encoder被冻结且未更新，EMA实际作用于online encoder，使online参数向固定target初始化参数移动。
+- 中型图分区数由partition ratio×节点数确定，METIS分区只使用图结构，不读取真实类别数；预训练forward不接收标签。
+- 社区负比较对象是群体centroid，而非其他真实节点embedding；它通过未知类数的分区比例换取群体级竞争，但不满足保留传统节点负样本的项目约束。
+- coarse_g来自带自环图，代码未显式清除群体邻接对角项；最终测试选择也存在validation合格轮次之间按test accuracy取最大值的问题。
+
+完整补充已写入IGCL_CS.md的R27跨方向补充核查小节。此项不改变E阶段3当前S3.2主题二任务，不新增E轮次、不进入E方向综合或方法构思。
