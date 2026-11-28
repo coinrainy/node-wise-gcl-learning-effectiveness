@@ -11,7 +11,7 @@ ECCV 2022, Han et al.; DOI 10.1007/978-3-031-20056-4_6. [正式原文](https://w
 ## 实际代码核查与边界
 静态读取[model.py](https://github.com/yh-han/GSC/blob/ecb41abebbfa0147c10d5731b5e2e3628e3152a0/model.py)、[train_gene_ot.py](https://github.com/yh-han/GSC/blob/ecb41abebbfa0147c10d5731b5e2e3628e3152a0/train_gene_ot.py)、[function.py](https://github.com/yh-han/GSC/blob/ecb41abebbfa0147c10d5731b5e2e3628e3152a0/function.py)。
 - 实际原图GCN含自环，GAT生成去自环。中心torch.randint有放回，按子图位置排除自身负索引而非按真实中心ID，重复中心可能被作为负。sub_sam中neighs别名与-=会原地修改adj_lists，采样不是严格固定原图BFS；扩邻域有迭代上限。未实测这些差异的影响。
-- 正负子图批次构造后对WD与GWD都用BCEWithLogitsLoss，输入为exp(-wd/.01)、exp(-gwd/.1)，与论文Eq7/11直接log(exp(...))及log(1-exp(...))不同。WD代价经全批min+0.1 range阈值截断；OT_batch迭代可微，无detach。GWD的原侧使用阈值后的真实邻接指数代价，另一侧无论是真实或生成负子图均使用表示余弦代价；内部GW_batch得到gamma与Cgamma，虽返回gamma.detach()，调用者最终计算trace(Cst^T T_wd)，Cst是Cgamma且仍在计算图内，最终结构项显式使用WD运输计划而非仅用独立GWD最优计划；这也表明不能简单声称作者代码属性/结构完全独立匹配。FOSSIL论文把原GSC描述为分开计算WD/GWD，是论文层比较；实际GSC实现已有耦合。
+- 正负子图批次构造后对WD与GWD都用BCEWithLogitsLoss，输入为exp(-wd/.01)、exp(-gwd/.1)，与论文Eq7/11直接log(exp(...))及log(1-exp(...))不同。WD代价经全批min+0.1 range阈值截断；OT_batch迭代可微，无detach。GWD的原侧使用阈值后的真实邻接指数代价，另一侧无论是真实或生成负子图均使用表示余弦代价；内部GW_batch得到gamma与Cgamma，虽返回gamma.detach()，调用者最终计算trace(Cst^T T_wd)，Cst是Cgamma且仍在计算图内，最终结构项显式使用WD运输计划而非仅用独立GWD最优计划；这也表明不能简单声称作者代码属性/结构完全独立匹配。GSC论文§4.2亦明确说WD和GWD共享参数T；因此FOSSIL对原方法分开计算的概括应理解为两种距离各自进入对比损失，而不是两种匹配完全独立。实际GSC实现已有耦合。
 - 类数只设置下游LogReg，不进入预训练loss/模型输出维度；训练图形状用data.y.shape[0]仅节点数。真实负子图并非传统节点负池，故不符合本项目严格最终方法约束。不能把它直接命名为合规节点GCL。
 - **评价的重要边界**：训练每10epoch用5次线性评估的测试平均accuracy决定bestacc并保存encoder checkpoint；val嵌入虽计算但未用于选择。结束加载best test checkpoint再评估50次。明确违反本项目测试隔离。不得将作者公开脚本结果当独立盲测。论文声称冻结线性评价，但无法由现有证据推定论文全部表格一定采用该脚本；若复用须锁定epoch或预定验证选择。代码未运行。
 
