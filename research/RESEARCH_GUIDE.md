@@ -6,3 +6,5 @@
 - [W001详细历史及机制入口](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/RESEARCH_GUIDE.md)：避免重复成员支持、组均值、局部难负、负集合等候选。
 
 - [R2竞争节点共同对比任务](W005_R2_SHARED_COMPETITOR_TASKS_2026-11-28.md)：历史H/Z真实代码及匹配正面结果；i-Mix软身份与M-Mix混合anchor的具体差别；H组合关系目标/Z份额身份的完整候选及退化边界。R1不默认续接，R2亦非已确认方向。
+
+- [R3负样本关系的可复用判别学习](W005_R3_REUSABLE_NEGATIVE_DISCRIMINATION_2026-11-28.md)：由真实负参考对组织另一批实际成员的共同相对判别任务；历史support/query的具体负学习发展，普通多正、单参考对分类及原型任务为强控制，保留原真实节点竞争及冻结H。附新核文献证据、目标等价和实际边界；未训练/定题。
