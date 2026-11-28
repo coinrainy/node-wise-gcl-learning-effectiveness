@@ -1,6 +1,6 @@
 # Current Research State — W005-E 群体与成员关系、多层次表示
 
-> 2026-11-28，W005 子工作，已完成二十八轮实质关联研究（28轮），已有五个关联入口的实质研究；R13后专项覆盖审查已完成，六项审查入口均不能判定覆盖充分，E14-M1及E14-M2部分完成，E14-M3部分完成，E14-M4完成本轮证据补强但目标论文正文仍受限，E14-M5完成社区引导节点对比与子图角色核查，E14-M6完成跨层级社区对比与多粒度节点学习核查，E14-M7完成重叠成员、层次群体与动态非对齐多成员学习核查，E14-M8完成两轮正样本关系质量与实例级可靠性机制研究（方向覆盖部分完成），E14-M9前三轮部分完成，已区分集合排序、node-subgraph多目标、子图对齐、子图核正样本筛选及node-subgraph驱动邻居分组；E14-M10第一轮、第二轮均部分完成：第二轮研究CEGCL v1/v2（CueGCL）medoid伪监督与AGC聚类空间对齐；E14-M11专题覆盖复查已完成；E14-M12第一轮新增MGDRL重叠成员集合与跨粒度学习研究，部分完成；下一项为E14-M12第二轮继续E2定向补强，之后再转E4；暂不进入正式方向内综合。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作的完成轮次。
+> 2026-11-28，W005 子工作，已完成二十九轮实质关联研究（29轮），已有五个关联入口的实质研究；R13后专项覆盖审查已完成，六项审查入口均不能判定覆盖充分，E14-M1及E14-M2部分完成，E14-M3部分完成，E14-M4完成本轮证据补强但目标论文正文仍受限，E14-M5完成社区引导节点对比与子图角色核查，E14-M6完成跨层级社区对比与多粒度节点学习核查，E14-M7完成重叠成员、层次群体与动态非对齐多成员学习核查，E14-M8完成两轮正样本关系质量与实例级可靠性机制研究（方向覆盖部分完成），E14-M9前三轮部分完成，已区分集合排序、node-subgraph多目标、子图对齐、子图核正样本筛选及node-subgraph驱动邻居分组；E14-M10第一轮、第二轮均部分完成：第二轮研究CEGCL v1/v2（CueGCL）medoid伪监督与AGC聚类空间对齐；E14-M11专题覆盖复查已完成；E14-M12第一、二轮已完成：新增MGDRL并完成Community-CL/FOSSIL/MGDRL/CueGCL/NCLA/N2N等多成员学习方式对照；E2机制地图已足以进入局部整合，严格项目适配仍有缺口。下一项转E14-M12第三轮E4多层次表示与读出定向补强；暂不进入E方向整体综合。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作的完成轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -18,9 +18,9 @@
 | 关联组 | 已有主要学习方式 | 当前覆盖判断与下一步 |
 |---|---|---|
 | E1 节点与群体学习协同 | gCooL/HomoGCL/CSGCL；DPCAC/DCMSL/MCGRL/AUAR；CAP/CAGCL；CueGCL群体伪监督 | 机制覆盖较广；不再无边界搜索社区对比变体。重点比较不同群体作用位置、真实负池、反馈与最终读出 |
-| E2 成员共同学习 | GSC/FOSSIL；N2N/NCLA；PASCAL/ROSEN；STAR/GSCL/RELGCL；SPGCL；MGDRL重叠ego-subgraph集合；node-subgraph及超图邻近资产 | 部分覆盖，当前最高优先补强。寻找普通静态属性图中多个真实成员作为共同判别对象、保留节点真实负的完整GCL |
+| E2 成员共同学习 | Community-CL成员分配列向量对比；GSC/FOSSIL子图运输；N2N/NCLA逐成员/邻域；MGDRL重叠ego-subgraph模糊聚合；CueGCL medoid伪监督；STAR集合表示；PASCAL/ROSEN高阶结构 | 机制覆盖已足以形成局部地图；严格项目适配仍弱。暂止无边界扩展，局部整合时比较K、负样本单位、成员对象和读出 |
 | E3 群体形成与利用 | 固定、在线硬分配、软成员、可学习中心、双视角群体、跨拓扑匹配、重叠/层次群体、medoid伪监督 | 形成方式较广；K独立性、错误反馈、群体间真实比较仍未充分。已有资产可先做局部整合 |
-| E4 多层次表示与读出 | S3-CL/DCMSL；LCN/Str-GCL/ASP；LS/GL-GCL；CGKS/M3SGCL/Injective Multi-Scale；SAMCL/GCLPS；MGDRL node-subgraph/subgraph-subgraph；复用F的MUSE/FB-GCL/MUL/ASPECT | 机制覆盖较广但证据不均。定向补足普通节点图上的node-subgraph、subgraph-subgraph和跨尺度目标及其负池/读出 |
+| E4 多层次表示与读出 | S3-CL/DCMSL；LCN/Str-GCL/ASP；LS/GL-GCL；CGKS/M3SGCL/Injective Multi-Scale；SAMCL/GCLPS；MGDRL node-subgraph/subgraph-subgraph；复用F的MUSE/FB-GCL/MUL/ASPECT | 当前下一项重点。定向核普通节点图上的不同粒度任务、负池/梯度及最终冻结表示读出 |
 | E5 高阶成员与结构模式 | TriCL/H²CL/PASCAL；CTAug/InfoMotif/ROSEN | 部分覆盖，保持开放；暂不单独扩大，随E2/E4自然关联补充 |
 
 横向问题仍保留：共同/个体语义及多来源表示分工（复用F）；结构角色与等价关系（复用B及PASCAL/InfoMotif/ROSEN）。它们不强制归入某一个E入口。E1/E3可开始局部知识整合，E2/E4需要定向补强后再形成完整方向内地图。不能把邻近任务、摘要级线索或不满足项目约束的方法计为直接合规证据。
@@ -408,3 +408,15 @@ E1节点—群体协同、E2成员共同任务、E4多层次表示已分别取�
 - **质量：** 新增一篇完整机制资产，显著补充E2/E4；但为审稿稿，未取得作者实现，且严格node-node负样本机制缺失，因此作为高价值近邻机制参照，不视为完全合规底座。无代码运行、复现或训练。
 - **当前64份方法主文档（62份图相关资产＋2份跨域资产，含邻近/部分核查，不等于64个合规方法）。**
 - **下一项 E14-M12第二轮：** 继续E2定向补强，寻找与MGDRL实质不同、同时保留传统node-node真实负的普通属性图节点级完整方法；重点核对成员集合/内部关系如何进入目标。完成后再进入E4的独立定向补强。
+
+
+## E14-M12 第二轮已完成工作及质量（第29轮，机制对照完成）
+
+[固定比较报告](W005_E14_M12_R2_E2_MEMBER_OBJECT_COMPARISON_2026-11-28.md)。本轮复用已有方法资产，不新增论文主文档。
+
+- **E2机制地图：** 已区分Community-CL的成员分配列向量群体对比、GSC/FOSSIL的子图成员运输、MGDRL的重叠ego-subgraph模糊聚合、CueGCL的medoid伪监督、NCLA/N2N逐成员/邻域任务，以及STAR集合表示和高阶结构方法。
+- **关键项目边界：** Community-CL保留node-level真实负及community-level对比，但M使用真实类别数；FOSSIL联合node InfoNCE与子图FGWD，但v2负池和测试选择有实现边界；MGDRL使用非成员真实节点负但无独立node-node InfoNCE；CueGCL保留基础节点对比但K/冻结读出未核。
+- **覆盖判断：** E2机制覆盖已足以形成方向内地图并停止无边界搜索；严格满足未知类别数、传统node-node真实负、群体共同判别和冻结线性评价的完整方法仍不足。不是“没有相关方法”，而是没有已核实同时满足全部约束并证明群体任务独立价值的方法。
+- **筛查边界：** 对generic hierarchical GCL under-review稿、GADREMC、CL-GCL、HAUL及M3SGCL现有摘要级证据进行定向筛选；不因标题含multi-scale/subgraph/group就新增资产或重复阅读。
+- **质量：** 本轮完成E2不同学习组织比较；未新增论文文档、未运行代码、未训练、未选题。
+- **下一项：** E14-M12第三轮转E4多层次表示与读出定向补强，之后再完成E方向整体知识整合。
