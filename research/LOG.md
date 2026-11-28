@@ -378,3 +378,10 @@
 ## 2026-11-28 — W005-B 独立工作准备（0轮）
 
 依据[W005整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md)，从W005共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立负样本学习子工作。STATE已记录首轮关联研究任务、质量判断和汇合入口。继承R1–R4历史成果供调用；本次只建立分工和接续入口，无新文献研究、候选、实验或正式选题。
+
+
+---
+
+## 2026-11-28 — W005-B R1：负关系适合性、困难程度及实际利用
+
+恢复main共同指导、W005总体路线和本分支0轮STATE，形成轻量地图并完成第一组关联研究。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md)。调用既有ProGCL/Node Similarity原文记录，新核AUGCL v2方法/节点实验与图级实现、GRAPE官方四个代码文件（原文403）、NML正式PDF/Alg1/消融；直接读取Suitable W001负集合与W003固定报告的有关反例。实质增量：区分负可靠性、困难性、真实负梯度/角色、学习反馈；更正GRAPE连续软mask及weight正项仍含原负竞争；AUGCL公开图级代码不认证节点实现；NML反馈不保证语义正确。作者实验与项目结果、推断、假设分别保留。本轮目标达到可接续程度，未穷尽近邻，GRAPE作者原文/消融、AUGCL节点实现、Node Similarity正式实现及NML源码等仍有缺口；未做新训练、定稿或正式选题。累计1轮。下一组研究多负对象竞争及负集合组织，以PNS、NegAmplify、AdNGCL等真实学习联系及W001反例为基础；保留本组深核及其他入口。仅更新B分支，报告固定提交4819ef29015c0f2407ccb4c31e794acf03d2b6d2，待总协调吸收共享成果。
