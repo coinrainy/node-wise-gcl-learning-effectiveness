@@ -301,7 +301,7 @@ R3确认R1七环节地图和R2的T1–T8/C1–C6索引可以描述现有主要�
 
 R1比较同一身份目标跨表示执行与真正不同对象任务，并区分群体关系改变负候选、pair贡献、独立目标、逐节点任务路由或负对象替代。R2进一步比较独立loss联合反传、共同分母、E/M交替、EMA/target、全局任务权重、共享encoder梯度协调、block级时间分配、独立任务训练后融合，以及这些机制如何进入最终冻结readout。
 
-主要复用LCN、MUX-GCL、gCooL、S3-CL、DCMSL、MERIT、CaliGCL、FOSSIL、MUSE、ASP、AutoSSL、PARETOGNN、ControlG、GraphTCM等已有主文档及B/E分支相关资产，不重复建档。下一项F-S3.2 R3：完整学习组织综合与作者/项目证据交叉判断；不扩展论文池、不立即构思方法、不选题或实验。
+主要复用LCN、MUX-GCL、gCooL、S3-CL、DCMSL、MERIT、CaliGCL、FOSSIL、MUSE、ASP、AutoSSL、PARETOGNN、ControlG、GraphTCM等已有主文档及B/E分支相关资产，不重复建档。该阶段R3已完成，见下方完整学习组织综合报告。
 
 
 ## F-S3.2 方向内完整学习组织综合（2026-11-29）
