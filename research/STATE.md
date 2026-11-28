@@ -24,7 +24,7 @@
 |---|---|---|
 | W005-B：负样本学习 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/STATE.md) | 已完成16轮；B-S3.1学习过程地图已完成，当前推进S3.2跨方法联系与差异比较；ConCur、CGDS、DCGCL、B2、GRAIL等仍有原文/实现缺口。 |
 | W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成22轮；已扩展社区/成员、跨层级、重叠群体、成员可靠性等研究；下一项E14-M9研究多个真实成员如何共同形成群体表示与判别任务。 |
-| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成22轮；已补强跨层节点身份、节点—邻域/子图、多图graph-level局部/全局任务；下一项R23继续单图节点级跨尺度任务与真实负关系组织。 |
+| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成23轮（R23部分完成）；已补强跨层/跨尺度节点任务、节点—邻域/子图、多图graph-level任务，以及逐节点样本选择、逐节点任务分配、时间课程和任务权重等动态组织；下一项R24继续扩展C3/C4与普通同配图上的逐节点任务机制。 |
 
 各入口持续独立维护本分支；每轮记录目标、实际成果、质量、遗留问题、下一步及待总体整合的证据。不固定阅读名单、轮次或论文数量。上述摘要是最近一次协调快照；实时进展必须读取各子分支最新STATE，不能从本表推断。子分支不是新的W或固定论文题目。
 
