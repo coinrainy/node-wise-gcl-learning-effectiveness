@@ -1,0 +1,16 @@
+# ProGCL — 负样本可靠性与困难负学习
+ICML 2022，ProGCL: Rethinking Hard Negative Mining in Graph Contrastive Learning。状态：完整核心机制已核，作者主非分块weight/mix代码既有静态核查；其他分块实现与全部选参协议待核。整理于2026-11-28，复用已有证据，不新增训练。
+来源：[论文](https://proceedings.mlr.press/v162/xia22b.html)、[PDF](https://proceedings.mlr.press/v162/xia22b/xia22b.pdf) §3.3–3.5、Table5；[固定代码3580f640](https://github.com/junxia97/ProGCL/tree/3580f640b3e0c73dde6757b9a4196d5dba008ebd)、[W003 R8 §4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/W003_R8_EVIDENCE_AND_COMPARISON_2026-11-27.md)、[B-R1](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md)、[W005 R1](../W005_R1_NEGATIVE_GROUP_MIXING_2026-11-28.md)。
+
+## 研究问题与学习思想
+GNN聚合使相似节点成为困难负对象，但高相似度也可能意味着潜在同类。直接挑最相似负不保证有用。作者将可靠性估计与当前困难度共同考虑，发展软权和额外困难负构造；目的仍是有效节点实例对比，不是识别真实类别。
+
+## 完整训练与表示
+原图A/X→两次增强→共享GNN得到H→投影得到Z→计算同/跨视图指数余弦分数；同ID跨视图为正，其他实际节点作为原有负对象，双向对比更新编码器和投影。估计器以当前相似度拟合二分量Beta mixture，将分量后验解释为候选为真负的代理可靠度；结合归一相似度构成困难权。预热后按训练日程更新估计及负权。weight将负权乘入分母，原身份正及真实负机制不改；mix在原实际负项之外加入由高可靠困难候选构造的额外负项。最终原图编码器H冻结用于线性分类。
+对固定w，负logit梯度为 w exp(s)/(exp(s_pos)+sum w exp(s))。可靠度、权和最终梯度不是一个量。mix也改变负项质量与总分母，不能把额外负项收益单独归为可靠性估计。
+
+## 论文和代码边界
+论文§3.5按候选可靠后验的比例混合跨视图负表示；W003 R8静态核实作者pGRACE主非分块代码先以B=后验×归一相似度排名选择，再用B加权两个余弦分数后取exp加入分母，不是显式构造再归一化的向量。分数凸组合不超过两端分数范围。预热、刷新、分块等具体入口按固定版本确认。二分量不是真实类别聚类；预训练不应使用标签或真实类数，线性评价及严格验证选参需按具体脚本复核。
+
+## 证据与可继承资产
+作者Table5 GCA→ProGCL-mix Photo 92.55→93.64，Computers +1.73pp、CS +1.27pp；作者协议，不能等同本项目复现。项目[W001负集合](https://github.com/coinrainy/Suitable/blob/90178214d6fd5531de994a5447bd0c04b26d1128/reports/w001_negative_set/report.md)将类似可靠估计转成硬top：强配方单seed开发验证随机83.9630、质量81.8148；已知训练/验证端点同类重复曝光18.50%→25.61%。这不是原weight/mix复现，也不是全图语义真值。说明学习方式依赖实际表示分布与软权/硬选择。可继承完整可靠性—困难—竞争组织，而非把BMM当语义认证；与AUGCL边界困难、NML度量反馈及后续多负集合研究比较。新分类收益仍未证。
