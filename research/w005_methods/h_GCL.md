@@ -3,7 +3,8 @@
 ## Bibliographic information
 
 - **Paper:** *Multi-level Graph Contrastive Learning Based on Homophily Assumption*.
-- **Venue/year:** International Journal of Machine Learning and Cybernetics, 2026.
+- **Authors:** Jianwei Su, Qi Li, Wenhui Wu.
+- **Venue/year:** International Journal of Machine Learning and Cybernetics, 17, article 233, 2026; published 30 March 2026.
 - **DOI:** https://doi.org/10.1007/s13042-026-03056-x
 - **Publisher page:** https://link.springer.com/article/10.1007/s13042-026-03056-x
 - **Author code repository:** https://github.com/S-su-code/h-GCL
@@ -33,11 +34,11 @@ The algorithm explicitly lists construction of:
 - local-level positive samples;
 - global-level positive samples.
 
-It then optimizes a multi-level contrastive term L_MCL, a global term L_GC, and two additional regularization terms L_OC and L_MI, with weights lambda_1 and lambda_2.
+It then optimizes a multi-level contrastive term L_MCL, a global term L_GC, and two additional regularization terms L_OC and L_MI, with weights lambda_1 and lambda_2. The publisher appendix exposes the regularizer definitions: L_OC = ||Z^T Z - I||_F^2, an orthonormal constraint on the embedding dimensions; L_MI = -I(Hbar^theta, X_s) - I(Hbar^xi, X_s), maximizing mutual information between the online/target representations and a filtered feature signal X_s. These are collapse/generalization regularizers, not additional node/local/global semantic tasks. The exact construction of X_s and the full core L_MCL/L_GC equations remain unavailable in the preview.
 
 The abstract and visible method overview describe the goal as jointly learning node-, local- and global-level information, while reducing local dimensional collapse.
 
-The available preview does not expose enough of the equations to reconstruct the exact positive sets, negative pools, normalization, or whether the three levels are independent losses or components of a shared contrastive objective. Those details remain unverified.
+The available preview does not expose enough of the core equations to reconstruct the exact positive sets, negative pools, normalization, or whether the three levels are independent losses or components of a shared contrastive objective. The two regularizer formulas are visible in the publisher appendix, but the core contrastive denominator remains unverified.
 
 ## 2. What this adds to the F map
 
