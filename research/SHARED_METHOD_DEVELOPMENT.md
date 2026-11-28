@@ -54,6 +54,17 @@
 
 **可复用的GCL检查原则：** 混合/生成后必须确认新表示在对比任务中是anchor、正样本还是负样本；原真实节点负样本是否仍在分母；正样本目标是否改变；生成系数/扰动是否可训练；梯度回到哪些来源节点表示；最终冻结读出是否包含混合后的表示。不能将“用了mixup/生成器”直接等同于“新增困难负样本”。
 
+### W005-B S3.2主题三第二轮：非混合式图扰动视图与节点级负样本角色
+
+来源：[B方向主题三第二轮比较报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)。本轮补充的关键GCL区分：
+
+- **ArieL（ACM TKDD2024）**：通过PGD改变图结构和节点特征，形成第三个对抗图视图。它不是把整张图作为负样本；对anchor节点 (i)，对抗视图中同节点表示是正样本，其他节点表示是负key。官方node代码保留普通节点级InfoNCE分母中的真实节点负样本，最终原图编码器表示冻结后用逻辑回归评价。它是非混合式扰动视图改变正/负节点表示的直接GCL先例。代码固定版本与论文的差别包括移除 ε 课程更新、部分数据集默认不启用信息正则、每轮子图训练。
+- **ACGA（AAAI2025）**：论文使用度辅助变量构造典型正/负图，并通过C-VGAE生成图视图；跨图triplet比较原图节点与生成正/负图中同一节点表示，另有按度关系确定真实节点正负的intra-GCL。作者公开节点代码则用度分组和特征距离构造关系图、BCE重建及triplet/组内紧致目标，并在节点分类路径额外使用真实标签交叉熵；代码不能作为项目纯无监督预训练实现。
+- **DNGCL（Fundamental Research2025）**：原始/增强节点判别与差异幅度约束配合节点—图级互信息目标，负样本通过特征矩阵行打乱构造。它是视图差异学习和跨尺度判别参考，不等于保留传统真实节点负样本池。
+- **CGC/CCGC/BalanceGCL**：均通过结构/特征扰动生成图级负图，再以图级embedding进行InfoNCE。BalanceGCL还按伪类别数 (K) 为每张图生成 (K-1) 个负图。这些工作属于图级邻近参考，不应计入节点级负样本覆盖。
+
+**可复用判断原则：** “生成负图”不等于“生成节点级负样本”。需要确认扰动后的图是否仍保留同一节点集合、同一节点在不同视图中是正还是负、其他节点如何进入分母，以及最终对比对象是节点embedding还是图embedding。ArieL的对抗视图对同节点为正、对其他anchor的节点为负；ACGA的负图对同一节点形成triplet负对应；CGC/CCGC/BalanceGCL则将整图embedding作为负key。这三种机制不能混称。
+
 ### W005 R3 补充：对比任务与判别特征的可复用性
 
 [Which Features are Learnt by Contrastive Learning? ICML2023](https://proceedings.mlr.press/v202/xue23d.html) 与[IFM NeurIPS2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9089441/) 的作者理论/受控任务显示简单解与比较难度可能影响类相关特征保留，非真实同配图普适结论。[gCooL WWW2022](https://par.nsf.gov/servlets/purl/10332505) §3.1–3.2/Eq6–17联合社区密度、真实节点实例对比、节点-社区对比；社区数量/代码任务边界未新核。[RELGCL IJCAI2025](https://ijcai.org/proceedings/2025/358) §3.1–3.3采用同一anchor相对不同hop集合的学习，不能等同多个节点共同承担判别。[PC-CLIP](https://arxiv.org/abs/2409.09721)对图像表示差与外部差异文本进行对比，作者报告属性排序/零样本分类收益，不可直接外推无标签图。前期[W001 support/query](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE5_DEEP_OPEN_EXPLORATION_SUPPORT_QUERY_CONTRAST_2026-11-26.md)已研究从部分节点形成可用于其他节点的判别方向，不应重新宣称发现该思想。[W005 R3](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_R3_REUSABLE_NEGATIVE_DISCRIMINATION_2026-11-28.md)发展实际负参考对与其他成员相对判别的具体任务组织，保留原节点真实负；未证独立贡献或分类增益。此次PDF部分截图403/502，以可读文本及历史报告为准，未运行作者代码或新训练。共同知识只保留成熟事实与前身入口，不将R3设为全局方向。
