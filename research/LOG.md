@@ -527,3 +527,8 @@
 ## 2026-11-28 — E14-M8第一轮：成员可靠性与正样本关系质量（第21轮，部分完成）
 
 新增[SPGCL](w005_methods/SPGCL.md)及[E14-M8第一轮固定报告](W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)。ICML2026全文确认pre-alignment effect、Dirichlet energy特征分工、低能量特征引导原图边Bernoulli正样本，其他真实节点为负，论文使用冻结线性评价；作者同配代码静态核查发现能量计算、逐epoch重采样/warm-up、额外feature mask、Cora numhop和probe协议差异，未运行。复用HEATS（W001）、GPS/ASFS（main摘要级）及B分支HiTCo-GCL/HSAN/UGCL/ProGCL/B²-Sampling，区分pair质量、成员归属、结构代表性、pair困难度和负关系不确定性。判断：正样本pair质量已有多种直接先例，但群体成员贡献/实例质量仍未被本轮已核方法完整解决。累计55份主文档；无代码运行、复现、训练、正式综合或选题。下一轮继续E14-M8第二轮，重点寻找显式成员贡献/实例质量用于集合表示或多成员对比的成熟方法，并争取获取ASFS/GPS全文或作者实现。
+
+
+## 2026-11-28 — E14-M8第二轮：跨领域实例贡献与可靠性校准（第22轮）
+
+新增跨域[Bayes-MIL](w005_methods/Bayes_MIL.md)主文档，并将其与第一轮SPGCL、HEATS/GPS/ASFS及B分支方法整合进[E14-M8固定报告](W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)。Bayes-MIL（ICLR2023）全文确认概率化attention参数后验、实例级model/data uncertainty、bag标签条件SDPR和局部CRF；其贡献是将实例重要性与贡献不确定性分开，但依赖bag级弱监督，不是GCL。UAMIPL（Neurocomputing2026）摘要确认global Bayesian与local evidential uncertainty校准attention；E2-MIL摘要确认uncertainty用于过滤伪标签。当前正样本pair质量已有多个GCL先例，实例级可靠性有跨域成熟机制，但本轮已核图GCL仍未满足静态同配图、无标签/类别数、真实节点负和冻结线性全部约束。E14-M8两轮完成但方向覆盖部分完成；两轮新增SPGCL/Bayes-MIL两份资产，累计56份；无训练、无正式综合、无选题。下一项E14-M9研究多个真实成员如何共同形成群体表示与判别任务。
