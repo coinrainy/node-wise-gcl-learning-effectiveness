@@ -50,7 +50,7 @@
 | [MS-CIA](MS_CIA.md) | F-R17/R19-C2；作者摘要/正式题录；子图/图/节点三粒度；二级survey同时列InfoNCE节点实例与JS节点—图判别线索，原文公式/负池/代码/冻结读出待核 |
 
 | [MUX-GCL](MUX_GCL.md) | F-R24；Electronics2025正式全文、实验/消融与作者代码静态核查；代码快照缺失依赖/配置，默认权重与test-selection存在复现边界 |
-| [h-GCL](h_GCL.md) | F-R24；2026正式摘要/引言与算法预览；node/local/global任务及online/target职责可见，负池/冻结读出/可执行代码待核 |
+| [h-GCL](h_GCL.md) | F-R24；2026正式摘要/引言与算法预览；node/local/global任务及online/target职责可见；L_OC/L_MI正则公式可见，核心损失/负池/冻结读出/可执行代码待核 |
 | [UGT-GCL](UGT_GCL.md) | F-R24；TKDE2024摘要级；augmentation-free、nearest-neighbor正样本、多尺度表示，负池/读出/标签协议待核；与UGCL(ICDM2022)区分 |
 | [USAF-GCL](USAF_GCL.md) | F-R24；Pattern Recognition2024摘要级；global/local语义视图与pseudo-homology，真实标签歧义、负池及读出待核 |
 
