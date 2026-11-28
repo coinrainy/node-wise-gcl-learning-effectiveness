@@ -190,11 +190,11 @@
 | [MLGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MLGCL.md) | T1节点身份真实负对比 + T3图级summary对比 | 图级负由corruption构造；最终仍读节点表示 |
 | [M3SGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/M3SGCL.md) | T3多结构视图、sampled subgraph及online/target多路径对比 | 真实负池、EMA/stop-gradient和最终读出仍有缺口 |
 | [LS-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/LS_GCL.md) | T2节点/子图/全图不同表示间的triplet关系 | 三组负对象均为其他真实节点对应表示；作者下游有少量标签微调，不等同冻结线性 |
-| [ASP2023 / AMPGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/ASP_2023.md) | 多种节点级任务/分支共同更新表示，含真实节点比较及辅助关系目标 | 具体每项任务、负池和最终读出按E主文档核验；不把模块数量直接算作独立任务数量 |
+| [ASP2023](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/ASP_2023.md) / [AMPGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/AMPGCL.md) | 多种节点级任务/分支共同更新表示，含真实节点比较及辅助关系目标 | 具体每项任务、负池和最终读出按E主文档核验；不把模块数量直接算作独立任务数量 |
 | [SPGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/SPGCL.md) | T1节点身份对比，Dirichlet energy指导低能量特征邻边正样本；其他真实节点为负 | 正样本质量选择与群体成员可靠性不同；代码评价与论文有差异 |
 | [CAP](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CAP.md) | C1社区代表子图筛选正样本，异社区真实节点为负 | 论文无标签预训练，但下游监督微调，不是严格冻结线性 |
-| [HCL / HPoolGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/HCL.md) | T3多尺度节点—图summary；池化层次中保留节点与原图目标/被舍弃节点的比较 | 负对象多为corruption或池化节点，不自动等于传统全量节点负 |
-| [MUSE / Community-CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MUSE.md) | 节点身份、社区分配或社区层次目标在不同方法中承担不同作用 | 需按各自主文档区分社区检测、聚类数和最终读出，不把同名“community task”统一处理 |
+| [HCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/HCL.md) / [HPoolGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/HPoolGCL.md) | T3多尺度节点—图summary；池化层次中保留节点与原图目标/被舍弃节点的比较 | 负对象多为corruption或池化节点，不自动等于传统全量节点负 |
+| [MUSE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MUSE.md) / [Community-CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/Community_CL.md) | 节点身份、社区分配或社区层次目标在不同方法中承担不同作用 | 需按各自主文档区分社区检测、聚类数和最终读出，不把同名“community task”统一处理 |
 
 ### 3.2 B分支：负样本集合和关系组织对F的补充
 
