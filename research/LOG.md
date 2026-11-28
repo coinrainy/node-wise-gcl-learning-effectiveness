@@ -487,3 +487,9 @@
 ## 2026-11-28 — W005-F R15：C1/C2专项补强第一组
 
 恢复共同规范、专项覆盖审查及B/E/F目录；补核PyGCL统一基准Table4a、目标与对象的比较（B资产复用，F报告记录补充），新增Architecture Matters（正式原文/固定612131e6核心代码）、UGCL ICDM2022（作者稿/406840a1训练读出）、GraphTCM（作者稿/e742bda7任务关系与融合代码）三个主文档。[关联报告](W005_F_R15_C1_C2_TASK_COVERAGE_2026-11-28.md)（[固定4b4c5f7b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4b4c5f7b075a563789a8a96360b7db19b6ea45e6/research/W005_F_R15_C1_C2_TASK_COVERAGE_2026-11-28.md)）。实际增量为架构隐式职责、真实范围参照及定向任务迁移能力/表示组合的区别；保留作者对照预算、代码实现与论文评价差异、真实类数初始化及最终IEEE全文缺口，未运行。均有历史/上轮入口，不称三篇首次发现。专项覆盖报告追加R15，C1/C2仍未充分；下一轮重点C2第二组，追GraphTCM/ControlG脉络补AutoSSL/ParetoGNN及直接GCL协作证据，C1待核及C3–C6保留。现36篇图相关论文（含邻近）、3篇跨域、1份H/Z。未训练、构思、选题、整体综合；仅F更新。
+
+---
+
+## 2026-11-28 — W005-F R16：C2任务协作第二组专项补强
+
+恢复R15与C1–C6覆盖审查、B/E/F最新目录；沿GraphTCM作者对照补深AutoSSL（ICLR2022正式全文+固定a136cfdd代码；五任务、伪同配代理、CMA-ES/元梯度）和PARETOGNN（ICLR2023正式全文+固定e6092b0a代码；五任务、共享encoder梯度MGDA、MI-NSG真实节点负）。[AutoSSL@2a9314be](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2a9314be7de3e6e68e4117bdc7bbe6f3e7146e19/research/w005_methods/AutoSSL.md)、[PARETOGNN@5ea1aa45](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5ea1aa45dfba809f797fe17109f7594597c972fe/research/w005_methods/PARETOGNN.md)；[关联报告](W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)（[固定23762907](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2376290723f63bf6ccceadfc0b0d77c68f001fcb/research/W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)）。区分GraphTCM跨任务探头与后融合、AutoSSL全局结构代理任务权重、PARETOGNN每步共享encoder梯度协调、CurGL逐节点任务切换、ControlG时间block分配；这些不等价。AutoSSL/PARETOGNN均为一般图SSL邻近方法，且任务池非纯传统节点负GCL；PARETO代码小图split与论文文字不一致，均未运行。复用直接GCL资产MERIT/Contrast-Reg/POT/Str-GCL/HAGCL/CurGL及E ASP/AMPGCL，C-AFGCL/EA-MGCL仍待完整证据。C2未判充分，下一轮回到直接GCL任务协作，核任务负池/标签类数/共享梯度/读出和作者匹配消融。当前38篇图相关文档（含邻近）、3篇跨域、1份H/Z。未训练、未选题、未构思、未整体综合；仅更新F。
