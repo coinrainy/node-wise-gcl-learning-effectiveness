@@ -591,3 +591,13 @@
 - 复用B分支SGCL和E分支NCLA主文档，不重复建档；复用C-AFGCL、h-GCL、GCL-GATH、MUX-GCL、LCN等F资产。
 - C3增加训练参照/最终读出不对称和节点/属性表示来源；C4区分priority/supporting、FT/FP/LLM及node-attribute对象；C5补充LLE正样本权重、pair uncertainty和NodeMoE节点级专家来源；C6补充同一不确定性跨视图构造与负样本损失的协同。
 - R26部分完成；未进行方法构思、整体综合、选题、实验或Suitable修改。下一项R27继续寻找真实节点负样本下的多对象节点级GCL，并查补项目约束。
+
+
+## 2026-11-28 — F-R27：节点身份任务与群体级判别任务的共同组织（部分完成）
+
+- 新增SCGAT（Chaos, Solitons & Fractals 2026）部分证据主文档：ICP/ICD同节点InfoNCE、ICD节点到ICP社区中心CE、hub正则；K-means簇数、真实节点负池、完整公式/作者代码与冻结线性读出待核。
+- 复用E分支IGCL-CS主文档并进行跨方向作者代码补核：METIS分区比例不依赖真实类数，但用群体centroid负样本替代传统节点负样本；新发现target EMA更新方向与论文相反，target encoder被冻结未更新，EMA实际更新online encoder；同时确认群体邻接对角、loss广播和test-selection边界。补充已写回E分支IGCL_CS.md、索引和LOG。
+- 复用E分支gCooL、DPCAC、GraphAD-CMCL、CCCL，不重复建档；重新核查cMLPs（F-R13筛查）完整论文，确认edge/feature/node-shuffle三粒度目标共享MLP，但总loss含真实标签CE，node shuffle使用类内/类间概念，不是无监督GCL。
+- 形成群体级学习角色区分：node-to-community成员对齐、community-community负竞争/邻接、node/community graph跨层视图、node-to-global对象判别不能混称。gCooL/DPCAC保留节点真实负但原配置依赖真实类别数；IGCL-CS不依赖真实类数但替代节点负；SCGAT可能保留node InfoNCE并加node-community CE，但负池/K待核。
+- C3/C4/C5获得实质补充，C6区分每epoch观察重采样、固定分区和训练课程。R27部分完成，C1–C6仍不宣布覆盖充分；下一项R28继续寻找未知真实类别数下保留节点负样本的群体任务GCL。
+- 未进行方法构思、整体综合、选题、Suitable实验或训练。
