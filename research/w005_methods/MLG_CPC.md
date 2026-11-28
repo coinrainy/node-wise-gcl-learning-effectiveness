@@ -8,6 +8,8 @@
 - **Official paper:** https://www.ijcai.org/proceedings/2023/0513.pdf
 - **Evidence status:** Full paper, method equations, algorithm, experimental setup and ablations checked. No author code repository was found in the current search. This is an adjacent graph-clustering method, not a confirmed node-classification GCL method.
 
+> **Name disambiguation:** MLG-CPC is distinct from the E-branch asset MLGCL (*Multi-level Graph Contrastive Learning*, Neurocomputing 2024). Their titles and learning organizations differ; do not merge the two documents.
+
 ## 1. Research motivation and framework
 
 MLG-CPC studies end-to-end graph clustering. Its motivation is that different representation granularities may conflict when several objectives are imposed in one latent space. It therefore builds three representation spaces and gives each a different objective:
