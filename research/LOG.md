@@ -384,3 +384,9 @@
 ## 2026-11-28 — W005-F R1：表示与学习职责（F1）
 
 [完整报告](W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)；[固定报告提交 e66c64ce](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。恢复main共同指导、总路线和F STATE，建立F1表示职责、F2关系比较、F3共同与个体、F4训练组织轻量地图。首轮完成GraphECL、Sp2GCL、FB-GCL、H/Z的实质关联研究；复用R4与W002完整代码记录，复核Sp2GCL原文/消融，新增FB-GCL原文图/式/表及固定作者代码2c172a7b、直接重读Suitable v3结果和H/Z损失。区分跨模型邻域学习、跨来源实例对比、分支与融合联合目标、共享编码链多层任务。FB-GCL有非邻居真实负但非传统身份负、结构重建联系；作者实际归一化余弦、温度未用于该全库路径、属性中心未detach、验证并列使用test；不能直接宣布合规。历史单seed/test-guided结果不排名。形成三个有依据的发展入口，不重开W002候选、不定方法、不训练。F1首轮目标完成，F方向A仍在进行，未穷尽近邻或运行代码。下一项F2从RGRL/RELGCL相关完整比较任务开展，保留F3/F4，RGRL当前仅核入口摘要。待总协调吸收原始证据；只更新F分支。
+
+
+---
+
+## 2026-11-28 — W005-F 单篇方法资产组织调整（不新增轮次）
+用户要求B/E/F均同步积累重要相关论文的完整方法文档。按[W005共同规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)，整理首轮GraphECL、Sp2GCL、FB-GCL（3篇），另H/Z项目内部资产（非论文），见[固定资产目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4bc67c2667d598f36366ad904b1e421793baf484/research/w005_methods/README.md)。复用既有报告/原文/代码证据，明确各文档完整机制与未核边界，不冒称新精读、复现、分类增益。关联报告加资产链接，STATE新增接续规则，既有研究轮次和下一项研究任务保持，未新训练、正式选题或修改全局任务。后续读取三个目录去重，主文档归属与共享证据由总协调按实际情况管理。
