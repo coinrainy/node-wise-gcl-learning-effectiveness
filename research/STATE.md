@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005 子工作 ACTIVE，已完成第10轮实质关联研究（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展两轮）；继续论文拓展，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
+> 2026-11-28，W005 子工作 ACTIVE，已完成第11轮实质关联研究（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展三轮）；继续论文拓展，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -9,7 +9,7 @@
 
 ## 单篇方法研究资产（2026-11-28，当前生效）
 用户确认三个子工作同步采用[W005共同方法资产规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。恢复任务时先读[本分支单篇方法目录](w005_methods/README.md)及总指南的其他子分支最新目录；重要相关论文维护一份主文档，已存在则复用，证据缺口按研究价值补核。开展下一项关联研究时同步积累/修订单篇文档，关联报告引用主文档并比较完整学习方式；每轮更新目录、STATE、LOG。其他分支资产的新证据按归属提交待整合，不并发改写对方文件。
-已整理首轮资产：[固定目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4bc67c2667d598f36366ad904b1e421793baf484/research/w005_methods/README.md)，GraphECL、Sp2GCL、FB-GCL（3篇），另H/Z项目内部资产（非论文）。本次复用首轮及既有原文/代码记录，保留未核部分，不新增文献研究轮次、训练或选题；此后F-R2新增RGRL、RELGCL主文档，F-R3新增STAR、DCMSL，F-R4新增CaliGCL、CurGL，F-R5新增WCL/TS两篇跨域资产，F-R6新增ASPECT/MHGCL-HA，F-R7新增MUL/IFM，F-R8新增SimGRL/C2F，F-R9新增LCN/Str-GCL/COIN三份历史论文主文档，F-R10新增E²GCL/GCL-LRR及SMHCL（半监督邻近方法），当前20篇图对比相关论文（不等同全部合规）及3篇跨域论文方法文档、1份H/Z项目资产（DCMSL与E并行重复记录待归并）；开放入口保持。不是要求先整理全库再开始研究。
+已整理首轮资产：[固定目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4bc67c2667d598f36366ad904b1e421793baf484/research/w005_methods/README.md)，GraphECL、Sp2GCL、FB-GCL（3篇），另H/Z项目内部资产（非论文）。本次复用首轮及既有原文/代码记录，保留未核部分，不新增文献研究轮次、训练或选题；此后F-R2新增RGRL、RELGCL主文档，F-R3新增STAR、DCMSL，F-R4新增CaliGCL、CurGL，F-R5新增WCL/TS两篇跨域资产，F-R6新增ASPECT/MHGCL-HA，F-R7新增MUL/IFM，F-R8新增SimGRL/C2F，F-R9新增LCN/Str-GCL/COIN三份历史论文主文档，F-R10新增E²GCL/GCL-LRR及SMHCL（半监督邻近方法），F-R11新增GradGCL/DNGCL/HAGCL/MASS四份主文档，当前24篇图学习/图对比相关论文（含邻近研究，不等同全部合规）及3篇跨域论文方法文档、1份H/Z项目资产（DCMSL、LCN、Str-GCL与E并行重复记录待归并）；开放入口保持。不是要求先整理全库再开始研究。
 
 ## 当前部分、轻量研究地图与进展
 总体路线 A：分方向深入理解相互关联的成熟方法。仍未达到F方向内综合完成，不预先收敛到第一组候选。
@@ -20,7 +20,7 @@
 | F3 共同与个体学习 | 首轮完成；STAR、DCMSL及E共享gCooL/HomoGCL/CSGCL/FOSSIL等，DCMSL原文消融待核。 |
 | F4 训练过程组织 | 两组完成；CaliGCL/CurGL、WCL/TS及既有GCL资产关联，代码缺口保留。 |
 | 互补能力、特征与比较要求 | 三组完成；ASPECT/MHGCL-HA、IFM/MUL、SimGRL/C2F，复用Xue、RELGCL/RGRL、SGCL/NeRS及历史H/Z。保留近邻拓展入口。 |
-| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；其余入口按各自证据等级保留，不固定下一轮范围。 |
+| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；F-R11补深GradGCL/DNGCL/HAGCL，新增MASS多标签邻近研究；其余入口按各自证据等级保留，不固定下一轮范围。 |
 组可调整、交叉、增加或先发展其中特定研究思想，不是固定论文列表与顺序。
 
 ## 已完成 F-R1 与质量
@@ -100,15 +100,25 @@
 - 七项其余入口：GradGCL、PiGCL、Feature-Universal Graph Contrastive Pre-training、multiple information fusion、structural entropy GCL、dual random walks contextual integration、adaptive degree bias，证据等级详见报告；不算七篇深读或全新发现。保留前轮HAGCL/MHVGCL/SLGGCL/MTGCL等入口，非必读列表。
 目标达成：继续扩展完整学习方式及文献关联；无新训练、方案构思、正式选题或整体综合。正式版/源码/协议缺口已记录，覆盖质量可按需检查，不以十轮作为收敛判据。
 
+## 已完成 F-R11 与质量（开放式论文拓展）
+[第十一轮报告](W005_F_R11_OPEN_LITERATURE_EXPANSION_2026-11-28.md)（[固定495d0a41](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/495d0a415cebc653d9113ee7c7507dac04436458/research/W005_F_R11_OPEN_LITERATURE_EXPANSION_2026-11-28.md)）。恢复B/E/F目录、共同指导与历史索引；三篇旧C1补深、一篇新增关联入口，四份新主文档。
+- [GradGCL](w005_methods/GradGCL.md)：ICDE2024正式全文，基础表示对比联合当前表示梯度对比。TableVII GRACE Cora82.86→83.08、CiteSeer71.53→71.92、PubMed86.70→86.21；Eq.6符号、Eq.19正项、梯度可微路径及官方实现待核。非历史梯度方向复启。
+- [DNGCL](w005_methods/DNGCL.md)：FR2025正文索引片段、Alg.1/Eq.13–15与消融；观察身份判别、输入—表示差异比例及节点—图目标；Cora85.5/CiteSeer77.4，腐化负非真实传统节点负；全文直开/代码/零分母与MI符号待核，邻近方法。
+- [HAGCL](w005_methods/HAGCL.md)：PR2026预览+固定403da187主代码；真实节点对比、方差、跨视图相关约束，辅助掩码分优化器；原图冻结读出。默认add_edges=None，高阶边不启用；重建不入主loss、边选择索引路径和作者正式全文/消融待核。不默认增强主线。
+- [MASS](w005_methods/MASS.md)：IJCAI2026全文+固定d109bc8a；多语义原型任务经共享GCN影响最终属性/结构拼接，真实异节点ReLU余弦负；预训练头数由真实类数决定、下游MLP、代码KL input非log-prob。多标签邻近，不计合规基线。
+- 关联认识：当前任务产物也可学习、观察差异与一致性有不同职责、梯度路径须和实际优化器更新对应、训练辅助语义空间未必直接读出。与已有F1/F2/F4及E共同学习资产关联，不设新候选。额外五项题录/摘要入口见报告；非固定后续范围。E最新目录另有LCN/Str-GCL，与DCMSL同列待总协调归并。
+目标达成：本轮四份主文档均有具体机制内容、证据等级分开；未全部核毕，非全新四篇或全部合规。无训练、正式选题、方法构思或方向整体综合。保持开放拓展。
+
 ## 当前阶段校正（2026-11-28，用户最新反馈）
 用户明确当前仍处于该方向的论文拓展阶段。F当前属于W005整体A部分，重点继续拓展相关成熟GCL论文及其完整学习方式，建立/完善可复用单篇资产和关联认识；不进入具体方法构思、优先级收敛或整体综合。F-R1–R8成果全部保留，但每轮的关联研究组和后续入口不是限定搜索范围、结束某类研究的依据或正式研究方向。已有论文充分理解后，仍可沿相关方法的发展脉络继续扩展，也可主动寻找尚未充分覆盖的独立学习方式。不要因本轮出现某个有价值认识，就默认下一轮必须围绕它发展；不把论文数量、轮次或暂时覆盖作为完成判据。优先真实GCL，必要时补跨域机制；不因源码暂缺或相关先例已有而过早排除整个方向。该安排为研究定位校正，不新增研究轮次。
 
 ## 下一项具体任务 — F方向开放式关联论文拓展
 **目的：** 继续扩大对学习任务组织方向的成熟方法覆盖和实际理解，兼顾既有组内发展与尚未充分覆盖的其他学习方式，不局限于前轮某个具体机制。
-**实施：** 恢复B/E/F目录及相关历史记录，定向搜索真实相关GCL论文（可补近年研究或重要前序工作），先理解完整学习框架、原有机制、具体改变、任务/表示协作、真实节点负、实际更新、最终读出和作者实证，再形成关联认识。F-R9/R10报告的未完成入口（HAGCL、MHVGCL、SLGGCL、MTGCL等）及此前各关联组的近邻均可作为探索入口，但不是固定范围或必读清单；可继续拓展已有表示、关系、共同学习、训练过程等组，也可发现实质不同的学习方式。合理分批推进，按关联程度与证据选择深读对象，不预设候选论文数量、方法优先级或技术路线。已核充分的论文直接复用，重要新论文完善单篇资产；题录线索与已核完整机制分开记录。
+**实施：** 恢复B/E/F目录及相关历史记录，定向搜索真实相关GCL论文（可补近年研究或重要前序工作），先理解完整学习框架、原有机制、具体改变、任务/表示协作、真实节点负、实际更新、最终读出和作者实证，再形成关联认识。F-R9–R11报告的未完成入口（MHVGCL、SLGGCL、MTGCL及其他题录/摘要入口等）及此前各关联组的近邻均可作为探索入口，但不是固定范围或必读清单；可继续拓展已有表示、关系、共同学习、训练过程等组，也可发现实质不同的学习方式。合理分批推进，按关联程度与证据选择深读对象，不预设候选论文数量、方法优先级或技术路线。已核充分的论文直接复用，重要新论文完善单篇资产；题录线索与已核完整机制分开记录。
 **预期成果：** 实际新增或补深的相关论文与关联认识、必要单篇文档、报告、STATE/LOG；明确覆盖增量、证据边界与下一轮仍可继续探索的入口。整体综合暂缓；不以生成具体新方法为每轮目标，不自行正式选题或启动训练。用户决定何时转换阶段。
 
 ## 待总体整合/共享成果
+- 未整合：[F-R11固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/495d0a415cebc653d9113ee7c7507dac04436458/research/W005_F_R11_OPEN_LITERATURE_EXPANSION_2026-11-28.md)及[GradGCL@df44276f](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/df44276fcec00f067a78767b38c892a44a09c331/research/w005_methods/GradGCL.md)、[DNGCL@d049aa4f](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/d049aa4ff309a3cecac911906d5b59666929e173/research/w005_methods/DNGCL.md)、[HAGCL@b10b5880](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b10b5880f97dff65ab8a915c4a8726d02326d9de/research/w005_methods/HAGCL.md)、[MASS@0bdc8f32](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0bdc8f32a3b0cb7912783daf5eda2e8f002b582a/research/w005_methods/MASS.md)。新增证据及边界待总协调按需吸收；E/F的LCN、Str-GCL、DCMSL重复资产待归并；不覆盖对方记录。整体综合暂缓。
 - 未整合：[F-R10固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/196c5c82ca1f11d336cfa5b359b2b79b6353447f/research/W005_F_R10_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；[E²GCL@539ef325](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/539ef3250e9ec6afbfd023d9004f223833c998d2/research/w005_methods/E2GCL.md)、[GCL-LRR@5e2d84a2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5e2d84a26b5f03480c108453053c7307636f82b1/research/w005_methods/GCL_LRR.md)、[SMHCL@a03047f6](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a03047f67c600a8a251a645af1992fb1d4e0e404/research/w005_methods/SMHCL.md)。代表覆盖、节点/原型/全局结构任务、观察对比安排及实际证据边界。继续论文拓展，不同步触发整体综合。
 - 未整合：[F-R9固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a0ad7dd09abd61ab7c6a0dc407d2f53958fec3e3/research/W005_F_R9_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；[LCN@d66c81ce](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/d66c81ce5278557b4722c3df793d337a9985b40b/research/w005_methods/LCN.md)、[Str-GCL@ab4c55e0](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ab4c55e045d041cb80f77e05b8fec66b73da86d2/research/w005_methods/Str_GCL.md)、[COIN@1a4d80d9](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1a4d80d995080515e7416c18f8399e29861e58fb/research/w005_methods/COIN.md)。层间真实对比、训练期规则辅助及原文/代码多模块职责差异；相关论文入口分证据层次保留。非同步触发；继续论文拓展、整体综合暂缓。
 - 未整合：[F-R8固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/354d0112e6a1e3dca4e60a21c2d1d2e5f7b81bc5/research/W005_F_R8_RELATIVE_AND_RELATIONAL_COMPARISON_TASKS_2026-11-28.md)；[SimGRL@a0a85e2e](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a0a85e2e7ef66b3b3e9e906699b51b5638a248b7/research/w005_methods/SimGRL.md)、[C2F@f17529ad](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/f17529ad6b4e6c6085405bbc7ec08da5481e8574/research/w005_methods/C2F.md)真实有限相对判别与统一候选关系目标、作者证据及CE/源码等缺口；整体综合暂缓，非同步触发。
