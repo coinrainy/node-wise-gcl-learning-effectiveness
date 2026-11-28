@@ -447,3 +447,10 @@
 ## 2026-11-28 — W005-E R8：高阶成员关系与跨粒度学习
 
 恢复共同指导、三分支目录及历史TriCL/H²CL记录。补核TriCL AAAI2023原文/截图及22ecbc2主代码、H²CL正式摘要/809bc0b关键实现（原文仍受限），新核普通图PASCAL正式HTML及实验（代码未得）；新增[TriCL](w005_methods/TriCL.md)、[H²CL](w005_methods/H2CL.md)、[PASCAL](w005_methods/PASCAL.md)三份主文档，累计21份（证据不同）。核实三类任务的实际成员负置换及原H正、群体存活；TriCL与H²CL投影/loss尾段完全相同，成员选择/贡献才是实际改动；PASCAL按motif类型聚合但仍仅真实节点身份对比，区分高阶表示来源与独立成员任务。扩展GCHL、DualCL、HyperDepth、HyperCFN（有标签CE）及HAGCL等线索；[R8报告](W005_E_R8_HIGH_ORDER_MEMBER_RELATIONS_2026-11-28.md)固定6292279。未运行代码、新训练或选题，普通图显式成员与集合比较仍有覆盖缺口；R9回普通图N2N含负版本及实质关联多对象，CGKS等保留。正式综合按用户反馈暂缓。仅本分支更新，待总协调吸收。累计8轮。
+
+
+---
+
+## 2026-11-28 — W005-E R9：普通图节点邻域与集合关系学习
+
+恢复共同指导、三分支目录与历史direction-2记录。核N2N会议/期刊含负及NF/JL/URL、正式正文与预印本表/固定d3df730旧URL代码；核NCLA AAAI2023原文、预印本关键表及f60de4b代码；核跨域QARe ECCV2022正式原文及8a679cd SimCLR/集合正则/冻结评估。新增[N2N](w005_methods/N2N.md)、[NCLA](w005_methods/NCLA.md)、[QARe](w005_methods/QARe.md)，累计24份（23图方法＋1跨域，非全合规）。核实N2N真实类数预训练依赖/聚合路径，NCLA逐成员exp组合与邻居原负关系改变，QARe集合项非逐成员对应、相似度符号有原文依据且公开baseline余弦处理不同。比较先聚合、先比较、集合内部关系与FOSSIL/STAR；扩展待核CGKS、LOCAL-GCL、CL-GCL等，非精读。详见[R9报告](W005_E_R9_NEIGHBOR_SET_RELATION_LEARNING_2026-11-28.md)固定9bcfb64。发现F的LCN/Str-GCL重复主文档，连同DCMSL待总协调处理。无新训练/选题；R10拓展群体层次/跨尺度学习，正式综合暂缓；仅更新E分支。累计9轮。
