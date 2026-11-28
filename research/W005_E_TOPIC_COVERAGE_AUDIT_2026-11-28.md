@@ -141,3 +141,15 @@
 - **覆盖判断**：正样本关系质量已有多种直接先例，不能将“可靠正样本选择”宽泛表述为未覆盖方向；但当前已核资产尚未提供一篇同时估计群体成员贡献/实例质量、用于多成员或集合学习，并满足静态同配属性图、无标签/类别数、真实节点负和冻结线性要求的完整方法。此判断是当前证据范围内的状态，不是方向不存在的证明。
 - 当前E分支55份方法主文档（54图相关＋1跨域视觉，含任务邻近/部分核查），不等于55个合规方法。E14-M8仍部分完成，下一轮继续寻找真正的群体成员贡献/实例质量学习，并补核ASFS/GPS新来源，不进入正式综合。
 详见[E14-M8第一轮报告](W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)。
+
+
+## E14-M8第二轮补充（2026-11-28）
+本轮在第一轮SPGCL及GCL正样本关系质量比较基础上，补充跨领域实例级可靠性方法；不改变原始六专题审查时点，也不宣布覆盖充分。
+
+- **Bayes-MIL（ICLR2023）**：新增跨域[Bayes-MIL主文档](w005_methods/Bayes_MIL.md)。正式全文确认概率化attention参数后验、每个patch的model/data uncertainty分解、bag标签条件SDPR和近似convolutional CRF。它将实例重要性（attention）与贡献不确定性分开，但依赖bag级弱监督标签，任务为WSI分类/定位，不是GCL或无监督节点学习。
+- **UAMIPL（Neurocomputing 2026）**：正式摘要确认global Bayesian scoring uncertainty与local evidential instance uncertainty共同校准attention，形成uncertainty-aware aggregation coefficients；任务为multi-instance partial-label learning。全文公式、代码和实验细节未取得，仍为摘要级线索。
+- **E2-MIL（Medical Image Analysis 2024）**：摘要/Highlights确认instance-level uncertainty用于过滤attention生成的噪声伪标签；任务为WSI监督分类，本轮未取得完整机制。
+- **与图方法的关系**：SPGCL/HEATS/GPS/ASFS主要估计节点对正关系质量或整体正样本组织；Bayes-MIL/UAMIPL关注实例对bag表示的贡献及其可信度。它们的监督来源不同，不能直接把MIL的bag标签正则迁移到无标签GCL。
+- **独立判断**：attention/成员重要性与成员可靠性是不同量。Bayes-MIL提供实例级不确定性机制；UAMIPL摘要进一步明确可靠性信号校准attention。当前已核图GCL仍未给出满足本项目所有硬约束的群体成员可靠性方法。此为证据状态，不是宣称没有其他研究。
+- E14-M8两轮共新增2份主文档（SPGCL、Bayes-MIL），累计56份（54图相关＋2跨域资产，含邻近/部分核查）。下一项E14-M9转向多个真实成员如何共同形成群体表示与判别任务，继续比较逐成员、聚合、加权和成员关系建模。
+详见[E14-M8固定报告](W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)。
