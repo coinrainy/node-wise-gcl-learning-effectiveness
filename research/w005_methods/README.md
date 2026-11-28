@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R24关联研究（R24补强跨层表示职责、节点/局部/全局任务及相关候选；R24部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R25关联研究（R25补充表示空间分工、群体原型任务及逐节点邻居正样本组织；R25部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -53,6 +53,9 @@
 | [h-GCL](h_GCL.md) | F-R24；2026正式摘要/引言与算法预览；node/local/global任务及online/target职责可见；L_OC/L_MI正则公式可见，核心损失/负池/冻结读出/可执行代码待核 |
 | [Unsupervised Graph Transformer](UGT_GCL.md) | F-R24；TKDE2024摘要级；augmentation-free、nearest-neighbor正样本、多尺度表示，负池/读出/标签协议待核；与UGCL(ICDM2022)区分 |
 | [USAF-GCL](USAF_GCL.md) | F-R24；Pattern Recognition2024摘要级；global/local语义视图与pseudo-homology，真实标签歧义、负池及读出待核 |
+
+| [MLG-CPC](MLG_CPC.md) | F-R25；IJCAI2023正式全文/公式/算法/消融已核，无作者代码；聚类邻近，K使用真实类别数，最终输出cluster assignment |
+| [GCL-GATH](GCL_GATH.md) | F-R25；Springer摘要、图示与算法预览；作者仓库仅有ZIP未检查；拓扑/属性联合选邻居正样本与边级自适应增强，负池/类数/冻结读出待核 |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
@@ -189,3 +192,17 @@
 - DAMR已在F-R13按部分证据登记，本轮不重复建档；其global指图结构动态重构，不是node-global representation task。
 
 [R24固定报告](../W005_F_R24_CROSS_SCALE_REPRESENTATION_AND_MULTILEVEL_TASKS_2026-11-28.md)：C3补充跨层训练参照与最终读出职责，C4补充隐式k-hop patch和node/local/global候选；C5/C6保持开放。R24部分完成，未进入方法构思或整体综合。
+
+
+## R25 新增单篇方法资产（2026-11-28）
+
+| 主文档 | 论文与证据状态 | 对 F 的定位 |
+|---|---|---|
+| [MLG-CPC](MLG_CPC.md) | IJCAI2023；完整论文、公式、算法、实验与消融已核；未找到作者代码 | feature/prototype/cluster三个表示空间分别优化；聚类邻近，真实类别数K、最终cluster assignment，不是直接合规节点GCL |
+| [GCL-GATH](GCL_GATH.md) | IJMLC2025；正式摘要、Figure1/2和Algorithm1预览；作者仓库仅见ZIP，源码未检查 | 拓扑与属性共同选择邻居正样本，边级自适应增强；负池、标签/类数和冻结读出待核 |
+
+**跨分支复用：**
+- [MCGRL（E分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MCGRL.md)复用E-R5完整研究，不重复建档。它以多拓扑、global/local节点表示、SIoU群体匹配及真实节点负样本共同学习；但K-means使用真实类别数，且作者下游为半监督评价。
+- LCN、MUX-GCL、h-GCL、C-AFGCL等F资产沿用原文档，不重复建档。
+
+[R25固定报告](../W005_F_R25_REPRESENTATION_SPACE_SEPARATION_AND_NODEWISE_POSITIVE_SELECTION_2026-11-28.md)：C3补充分空间的不同表示职责；C4比较prototype/cluster与global/local节点对象；C5/C6增加GCL-GATH邻居正样本选择和边级增强候选。R25部分完成，未进入方法构思或整体综合。
