@@ -1,6 +1,6 @@
 # W005-E 单篇方法资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1、E2/R2 已研究资产；每篇唯一主文档。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1、E2/R2、E4/R3 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -9,5 +9,7 @@
 | [CSGCL](CSGCL.md) | E1；历史原文/固定代码已核，本轮原文直开受限 |
 | [GSC](GSC.md) | E2；原文与转导主代码完整机制已核，真实节点负缺失/测试选encoder边界 |
 | [FOSSIL](FOSSIL.md) | E2；原文/主模型、损失、训练、评估代码已核，实际融合梯度/FGWD及测试评估边界 |
+| [S3-CL](S3_CL.md) | E4；正式原文核心机制/公开主代码已核，但主脚本不对应完整论文机制 |
+| [DCMSL](DCMSL.md) | E1/E3/E4；部分已核：出版社预览及公开端到端节点分类代码，全文/消融/预计算来源待核 |
 
-关联研究：[E-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/490b7a23ce5b8d7c249db54214ee350e0c05ae48/research/W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md)。与F的共同/个体学习共享gCooL主文档；其他B/F资产从总指南查找。[E-R2固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ee5f5ecf7e62405d048f26adf8c4a34811a243d3/research/W005_E_R2_SUBGRAPH_MEMBER_COLEARNING_2026-11-28.md)。历史N2N作为对照直接调用[旧机制比较§2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/MECHANISM_COMPARISON.md)与[群体关系报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/GROUP_RELATION_REVIEW.md)，预训练类数与实际版本待补核，不重复建档。后续S3-CL/EA-MGCL等按实际证据与关联性选择或复用主文档。
+关联研究：[E-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/490b7a23ce5b8d7c249db54214ee350e0c05ae48/research/W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md)。与F的共同/个体学习共享gCooL主文档；其他B/F资产从总指南查找。[E-R2固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ee5f5ecf7e62405d048f26adf8c4a34811a243d3/research/W005_E_R2_SUBGRAPH_MEMBER_COLEARNING_2026-11-28.md)。历史N2N作为对照直接调用[旧机制比较§2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/MECHANISM_COMPARISON.md)与[群体关系报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/GROUP_RELATION_REVIEW.md)，预训练类数与实际版本待补核，不重复建档。[E-R3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1b29333358475c2c722184c2b57bcc385ef34c3f/research/W005_E_R3_MULTILEVEL_REPRESENTATION_2026-11-28.md)。跨分支复用[F的FB-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/FB_GCL.md)及[H/Z项目资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/HZ_project_asset.md)，不重复建档。EA-MGCL、MGRD/GL-GCL原文缺口沿用历史，LS-GCL v1符号与读出待核，未据摘要建空档。下一项E3按实际研究选择DPCAC、IGCL-CS或证据充分的相关方法。
