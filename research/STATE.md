@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-29，W005子工作ACTIVE，已完成F-R1–R29关联研究及F-S3.1 R1–R3、F-S3.2 R1–R3；F方向内部知识整合达到可汇合质量。W005总体整合R2已完成B/E/F阶段性交叉综合；下一项由B完成S3.3作者证据与Suitable历史实验整合，再由W005总协调开展总体R3。F当前没有新的独立论文扩展任务，后续是否深入四个发展入口由用户决定。B/E共享资产按唯一主文档复用。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的W005 R1–R4为历史成果，不计入本子工作轮次。
+> 2026-11-29，W005-F当前阶段内部工作已完成：F-R1–R29、F-S3.1 R1–R3、F-S3.2 R1–R3及F-S3.3分支内部质量/发展入口成熟度审查均已完成。F方向内部研究基础达到可暂停、等待用户选择的质量。用户明确要求暂不进行B/E/F交叉综合；当前不扩展论文池、不进入具体方法构思或实验。84份本地方法/项目资产已映射；C5/C6直接满足项目全部约束的证据仍较少。无训练授权、未选题。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -11,17 +11,22 @@
 用户确认三个子工作同步采用[W005共同方法资产规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。恢复任务时先读[本分支单篇方法目录](w005_methods/README.md)及总指南的其他子分支最新目录；重要相关论文维护一份主文档，已存在则复用，证据缺口按研究价值补核。开展下一项关联研究时同步积累/修订单篇文档，关联报告引用主文档并比较完整学习方式；每轮更新目录、STATE、LOG。其他分支资产的新证据按归属提交待整合，不并发改写对方文件。
 已整理首轮资产：[固定目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4bc67c2667d598f36366ad904b1e421793baf484/research/w005_methods/README.md)，GraphECL、Sp2GCL、FB-GCL（3篇），另H/Z项目内部资产（非论文）。本次复用首轮及既有原文/代码记录，保留未核部分，不新增文献研究轮次、训练或选题；此后F-R2新增RGRL、RELGCL主文档，F-R3新增STAR、DCMSL，F-R4新增CaliGCL、CurGL，F-R5新增WCL/TS两篇跨域资产，F-R6新增ASPECT/MHGCL-HA，F-R7新增MUL/IFM，F-R8新增SimGRL/C2F，F-R9新增LCN/Str-GCL/COIN三份历史论文主文档，F-R10新增E²GCL/GCL-LRR及SMHCL（半监督邻近方法），F-R11新增GradGCL/DNGCL/HAGCL/MASS四份主文档，F-R12新增CDLG/GTCA/Local-GCL三份主文档，F-R13新增MERIT/SSD/IDEAL三份主文档，F-R14新增Contrast-Reg/POT/ControlG三份主文档，F-R15新增Architecture Matters/UGCL(ICDM2022)/GraphTCM三份主文档，补充共享PyGCL目标实验（不重复计数）；F-R16新增AutoSSL/PARETOGNN两份邻近图SSL主文档，F-R16以后继续新增多粒度、局部/全局、跨层与动态任务相关资产；当前论文证据数量和适配边界以最新方法索引为准，不以文档数量代表合规方法数量（DCMSL、LCN、Str-GCL、CDLG与E并行重复记录待归并）；开放入口保持。不是要求先整理全库再开始研究。
 
-## 当前部分、轻量研究地图与进展
-总体路线 A：分方向深入理解相互关联的成熟方法。仍未达到F方向内综合完成，不预先收敛到第一组候选。
-| 关联研究组 | 入口与实际状态 |
-|---|---|
-| F1 表示与学习职责 | GraphECL、Sp2GCL、FB-GCL、H/Z已完成首组关联研究，CoMM等历史资产可按需复用。未穷尽近邻，保留必要补核。 |
-| F2 关系与学习目标 | RGRL、RELGCL完整原文及关联研究完成首轮；RGRL代码/项目反例已核，RELGCL代码待核；GraphECL/H/Z复用。 |
-| F3 共同与个体学习 | 首轮完成；STAR、DCMSL及E共享gCooL/HomoGCL/CSGCL/FOSSIL等，DCMSL原文消融待核。 |
-| F4 训练过程组织 | 两组完成；CaliGCL/CurGL、WCL/TS及既有GCL资产关联，代码缺口保留。 |
-| 互补能力、特征与比较要求 | 三组完成；ASPECT/MHGCL-HA、IFM/MUL、SimGRL/C2F，复用Xue、RELGCL/RGRL、SGCL/NeRS及历史H/Z。保留近邻拓展入口。 |
-| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；F-R11补深GradGCL/DNGCL/HAGCL，新增MASS多标签邻近研究；F-R12拓展CDLG/GTCA/Local-GCL；F-R13补深MERIT/SSD/IDEAL，完成轻量覆盖检查；F-R14补深Contrast-Reg/POT及邻近ControlG；F-R15补强C1/C2基础任务比较与任务迁移；F-R16补深AutoSSL/PARETOGNN的全局任务权重和共享梯度协调；F-R17补强C-AFGCL/MS-CIA/EA-MGCL多粒度任务证据；F-R18补充HyperGCL、MDGCL-Multiple Diffusion、MHVGCL、UniGCL及同组多跳研究线，并纠正SMHCL标签使用矛盾；F-R19补充SLGGCL、M3SGCL、MS-CIA、EA-MGCL多粒度任务证据和SDCL题录，关键负池/梯度/读出仍待核；F-R20补强DGI、MVGRL、DIMP、DGSI、SPAN、MVMI-FT、GMI/GMI++、SubG-Con节点—全局/邻域/子图任务，复用B的HCHSM；其余入口按各自证据等级保留，不固定下一轮范围。 |
-组可调整、交叉、增加或先发展其中特定研究思想，不是固定论文列表与顺序。
+## 当前阶段与研究进展（2026-11-29更新）
+
+**当前状态：F方向内部研究已完成当前阶段，等待用户选择后续具体入口。**
+
+- **F-R1–R29关联成熟方法研究：** 已完成。覆盖表示职责、节点关系比较、共同/个体学习、多粒度对象、群体任务、逐节点参与和训练动态等关联研究。
+- **F-S3.1 R1–R3：** 已完成统一学习任务地图、84份本地资产映射及反向压力审查。
+- **F-S3.2 R1–R3：** 已完成学习对象/关系作用位置比较、训练协调/梯度/readout比较，以及完整学习组织与作者/项目证据综合。
+- **F-S3.3：** 已完成分支内部质量收尾和四个发展入口成熟度审查，见[固定报告](W005_F_S3_3_INTERNAL_QUALITY_AND_ENTRYPOINT_READINESS_AUDIT_2026-11-29.md)。
+- **资产情况：** 方法目录含84份本地Markdown方法/项目资产；F-S3.1 R2映射表也覆盖84项。数量不代表全部论文已完整核验或全部满足项目约束。
+- **证据边界：** C1–C6的主要学习组织已有可追溯证据，但C5/C6直接满足项目全部约束的实例仍较少；部分方法保留全文、代码、负池、K或冻结读出缺口。
+
+### 历史研究分组说明
+
+早期F1–F4及C1–C6用于组织R1–R29的关联研究，不是当前待办清单，也不代表四个并列研究方向。具体论文、历史证据和每轮判断保留在下方R1–R29记录、专项覆盖报告及单篇方法文档中。当前统一任务地图和完整学习组织判断以F-S3.1、F-S3.2报告为准。
+
+**当前不需要继续宽泛扩展论文。** 后续仅在用户选择具体发展入口，或某个关键判断依赖未核公式/代码/负池/梯度/readout时，开展定向补核。用户明确暂停跨方向综合；本分支保持独立，不自动进入方法构思或实验。
 
 ## 已完成 F-R1 与质量
 [第一轮报告](W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)（固定证据[e66c64ce](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)）。恢复main和总路线、W005 R4及W002证据；复核Sp2GCL原文/消融，新增FB-GCL完整原文图/式/消融与作者固定代码2c172a7b，重读Suitable H/Z关键损失及FB-GCL历史结果，继承已核GraphECL、Sp2GCL代码及CoMM证据。
@@ -324,7 +329,7 @@ R3使用MUL/COIN、DGI/MVGRL/G-Zoom、NHGMI/ML²-GCL/HALO、S3-CL/DCMSL/CGWD、A
 
 **质量判断：** R2达到目标；训练协调类别、梯度路径与最终读出已能进行机制级比较，但作者/代码证据强度不均，若干邻近方法不符合项目任务边界。没有新增论文池、方法构思、正式选题、Suitable实验或训练。
 
-## 下一项：F-S3.2 R3——完整学习组织综合与作者/项目证据交叉判断
+## F-S3.2 R3完成前的历史任务交接记录（已完成）
 
 - 将R1的学习对象/关系作用位置与R2的训练协调/梯度/readout放在一起，比较几种真正不同的完整学习组织：同一身份目标跨表示执行；身份目标与独立群体/上下文任务联合训练；关系估计反馈并改变后续节点比较；多任务梯度协调或时间调度；独立任务训练后融合。
 - 判断这些方式在比较对象、真实节点负样本保留、候选/分母、参数更新、训练参照及最终读出上的实质差别。
@@ -348,6 +353,18 @@ R3使用MUL/COIN、DGI/MVGRL/G-Zoom、NHGMI/ML²-GCL/HALO、S3-CL/DCMSL/CGWD、A
 
 **质量判断：** F方向内部知识整合达到可汇合质量；四个发展入口均有成熟方法和历史证据，但不是互斥候选或正式选题。C5/C6直接满足项目全部约束的证据仍偏弱。无新增论文池、具体方法构思、选题、Suitable修改或训练。
 
-### 下一步与跨方向交接（2026-11-29更新）
+### 下一步：F分支保持独立，等待用户选择（2026-11-29更新）
 
-F-S3.1与F-S3.2完成。W005总体整合R2已将F成果与B当前S3.2、E阶段3综合交叉整合，固定报告：[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)。当前B-S3.3作者证据与Suitable历史实验整合仍待完成；其完成后由W005总协调开展总体R3。F分支不再默认扩展论文池；若用户选择继续F内部研究，应围绕四个发展入口中的具体完整学习关系开展，不回到无边界搜索。
+F-S3.3分支内部质量收尾与发展入口成熟度审查已完成，固定报告：[F-S3.3内部质量与入口成熟度审查](W005_F_S3_3_INTERNAL_QUALITY_AND_ENTRYPOINT_READINESS_AUDIT_2026-11-29.md)。
+
+用户明确要求暂时不开展B/E/F交叉综合。F分支接下来按以下状态维护：
+
+1. 不再默认扩大论文池；84份本地资产已完成映射，主要组织方式已有代表证据。
+2. 不自动开始方法构思、正式选题或训练。
+3. 四个发展入口保留为研究观察角度，不视为四个互斥候选或已确定路线。
+4. 若用户选择某个入口，再围绕该入口的完整GCL学习方式开展具体方法发展；只对影响关键判断的论文/代码证据缺口定向补核。
+5. DCMSL、LCN、Str-GCL、CDLG等跨分支重复资产继续保留归属标记；当前不单方面删除或改写E分支文件。
+
+**F分支当前质量判断：** 方向内部研究基础达到可暂停、等待用户选择的质量；尚未证明任何一个入口能稳定改善项目冻结节点线性分类，也没有确定唯一研究方向。用户未选择具体入口前，分支可以保持暂停，不需要为维持活跃而继续搜索论文。
+
+本分支本轮未开展B/E/F交叉综合，未提出具体新方法、未修改Suitable、未启动训练。
