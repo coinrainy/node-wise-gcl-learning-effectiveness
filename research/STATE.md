@@ -164,6 +164,10 @@
 
 报告：[W005_F_R18_LOCAL_GLOBAL_MULTISCALE_TASKS_2026-11-28.md](W005_F_R18_LOCAL_GLOBAL_MULTISCALE_TASKS_2026-11-28.md)。新增HyperGCL、MDGCL（Multiple Graph Diffusion）、MHVGCL、Topology-Preserving Hypergraph GCL四份单篇文档；修订SMHCL标签使用矛盾；更新方法目录与C2覆盖地图。明确区分“多种视图+单一节点身份任务”与“多个跨视图节点级任务”。HyperGCL三项跨视图节点目标明确但总训练目标含真实标签CE；MDGCL扩散视图仍使用单一local-local节点InfoNCE；MHVGCL与UniGCL/SMHCL同组多跳研究的完整负池/训练约束仍有缺口。无训练、方法构思、选题或整体综合。
 
+## R19 已完成（部分）— 直接多粒度 GCL 任务对象与负池补证（2026-11-28）
+
+报告：[W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md](W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)。补充SLGGCL的local-local/local-global MI任务主张；M3SGCL的多结构/采样子图视图、online/target和多路径subgraph-level loss；MS-CIA的InfoNCE节点实例与JS node-graph二级分类线索；EA-MGCL的community center matrix、density-based与pooling任务片段；SDCL正式题录。更新MS-CIA文档、方法目录和C2覆盖地图。未取得完整损失/作者代码或关键负池证据，不补写anchor/positive/negative、共享梯度或冻结读出。R19部分完成，C2未判充分。未训练、未构思、未选题或整体综合。
+
 ## R20 已完成 — 节点—全局、节点—邻域与节点—子图任务拓展（2026-11-28）
 
 报告：[W005_F_R20_NODE_GLOBAL_SUBGRAPH_TASKS_2026-11-28.md](W005_F_R20_NODE_GLOBAL_SUBGRAPH_TASKS_2026-11-28.md)。
