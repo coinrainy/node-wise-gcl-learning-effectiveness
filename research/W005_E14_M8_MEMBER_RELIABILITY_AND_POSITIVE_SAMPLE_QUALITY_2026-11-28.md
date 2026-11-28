@@ -121,3 +121,50 @@ main既有[关系组织比较报告§3.2–3.4](https://github.com/coinrainy/nod
 - 暂不构思新方法、不启动训练、不进入方向综合。
 
 本轮新增1份方法主文档（SPGCL），复用HEATS/GPS/ASFS及B分支资产；无代码运行、无复现、无训练、无正式选题。
+
+## 7. E14-M8第二轮：跨领域成员贡献与可靠性校准
+
+在GCL直接方法之外，本轮补充完整核查Bayes-MIL，并核对2026年UAMIPL摘要，目的是寻找真正将“成员重要性”和“成员可靠性”区分开的成熟机制。
+
+### 7.1 Bayes-MIL（ICLR 2023）：实例重要性与实例不确定性分开
+
+新增跨领域主文档[Bayes-MIL](w005_methods/Bayes_MIL.md)。作者在WSI多实例学习中发现，确定性attention权重并不可靠地对应真实阳性patch。Bayes-MIL将attention参数概率化，学习参数后验，并为每个patch的attention建立随机分布；将不确定性拆为model uncertainty和data uncertainty。
+
+它还通过slide-dependent patch regularizer（SDPR）把bag标签和MIL逻辑写入训练：
+- 负bag中的所有patch都应为负，attention分布被约束在接近0的一侧；
+- 正bag中允许部分patch获得高attention、其余保持低attention，并要求这些选择具有较高置信度；
+- 通过logit-normal先验和KL正则约束每个patch的attention后验；
+- 近似convolutional CRF进一步利用patch空间邻接关系平滑attention后验。
+
+作者在CAMELYON16/17做bag分类和patch定位；CAMELYON16 Bayes-MIL-APCRF报告patch precision0.8107、FROC0.4919、AUROC0.9129及slide accuracy0.9000±0.04、AUC0.9479±0.05、ECE0.122±0.04。它是完整的实例级不确定性机制参照，但依赖bag级弱监督标签，且没有GCL节点负样本。
+
+### 7.2 UAMIPL（Neurocomputing 2026）：可靠性校准attention
+
+*Uncertainty-aware Multi-Instance Partial-Label Learning via Evidential Deep Model*, Gaowen Jie et al., Neurocomputing 701 (2026), Article 134578。
+
+正式摘要确认：
+- global uncertainty：对instance-scoring参数进行Bayesian建模；
+- local uncertainty：通过evidential机制估计每个instance的局部不确定性；
+- 组合形成可靠性信号，用来校准原始attention score，得到uncertainty-aware aggregation coefficients。
+
+这比Bayes-MIL的“输出attention不确定性并用于解释/定位”更直接地把可靠性信号用于成员聚合权重。但当前只能核正式摘要/引言片段，完整方法公式、监督目标、代码和作者消融未取得。其任务是multi-instance partial-label learning，仍属于弱监督bag学习，不是无监督GCL。
+
+### 7.3 E2-MIL（Medical Image Analysis 2024）补充线索
+
+正式摘要/Highlights称其使用attention distillation与structure-aware attention refinement产生patch伪标签，再以uncertainty-aware instance classifier估计实例预测不确定性，并过滤带噪伪标签。它提供“实例可靠性用于筛选训练监督”的另一种作用位置；但任务是WSI监督分类，本轮未取得完整全文/代码，不升级为完整主文档。
+
+## 8. 两轮研究后的独立判断
+
+1. GCL中的SPGCL、HEATS、GPS、ASFS主要提供pair级正关系质量或整体正样本组织；它们不能直接证明一个节点作为某个群体成员的贡献有多可靠。
+2. Bayes-MIL和UAMIPL提供更直接的实例级贡献不确定性：attention表示贡献/重要性，uncertainty表示模型对该贡献的信任程度。它们都依赖bag级弱监督或partial-label任务，不能直接满足本项目无标签预训练要求。
+3. 因此“成员可靠性”至少需要明确两个层次：成员对当前群体/anchor的贡献大小，以及对该贡献估计的可信程度。节点全局置信度、模糊成员归属、节点相似度和pair困难度都不能自动代替这两者。
+4. 当前已核的GCL文献中，仍未找到完整满足静态同配属性图、无真实标签/类别数、保留真实节点负、冻结线性评价，同时显式估计群体成员贡献可靠性的完整方法。此结论仅限当前已核资产，不宣布研究空白或否定其他实现可能。
+
+## 9. E14-M8阶段状态与下一步
+
+E14-M8两轮研究已形成有用的证据边界，**方向覆盖仍然部分完成**：
+- 正样本pair质量：已有SPGCL、HEATS、GPS、ASFS等直接或摘要级先例；
+- 群体成员贡献可靠性：Bayes-MIL/UAMIPL提供跨领域实例级不确定性机制，但监督任务不同；图GCL中尚未找到满足项目全部约束的完整方法；
+- 成员归属、结构代表性、pair hardness、负不确定性与成员可靠性已明确区分。
+
+下一项E14-M9：继续研究“多个真实成员怎样共同形成群体表示/判别任务”，比较逐成员独立比较、加权聚合、集合函数、可靠性校准和成员间关系建模。优先从静态普通图节点级GCL与已研究的NCLA/N2N/STAR/FOSSIL/DCMSL等完整资产出发，必要时调用Bayes-MIL/UAMIPL的跨领域思想；不把注意力权重直接称为可靠性，也不预设要增加一个attention模块。本轮无训练、无方法选题、无正式方向综合。
