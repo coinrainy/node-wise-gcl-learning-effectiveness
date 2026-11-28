@@ -1,4 +1,6 @@
-# W005 Research Guide
+# W005-F Research Guide
+
+- [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md)、[总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)、[本子工作 STATE](STATE.md)。本分支仅维护学习任务组织独立工作，下面 R1–R4 为可调用的历史资产，当前下一步以本子工作 STATE 为准。
 
 - [main共同研究基础（始终读最新）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)：成熟完整GCL、有效机制、历史正面实验、反例及各W导航。
 - [W005当前状态与下一项任务](STATE.md#当前研究安排与任务接续2026-11-28当前生效)、[最新共同执行指导](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md#持续研究按实际任务推进并保留共同判断) 与 [日志](LOG.md)。STATE是动态接续入口；历史报告的下一步仅代表当时建议。
