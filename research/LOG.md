@@ -462,3 +462,9 @@
 ## 2026-11-28 — W005-B 第10轮（B10-H1）：困难负渐进屏蔽与统一基准
 
 接续专项复核，实际核PHASES正式题录及作者预印本可读核心目标/日程/实验、NeurIPS D&B2021正文及补充负挖掘对照、PyGCL早期6a5c6dde与当前aa238b34固定源码、SIGNA历史C1-192作者稿和3436157静态主实现。新增3资产（1直接方法/1基准/1历史近邻），47入口（37本分支/10共享），不是专项充分覆盖数。PHASES预印本Eq17–18的正梯度比率在固定mask/logit时小于1，剩余负大于1；不外推共享参数/正式版。公开PyGCL部分负目标维度/计数/符号/掩码疑点不等于论文实验错误，确切实验实现未确认。SIGNA随机邻居转负不等于渐进难负屏蔽，保持原任务边界。联系ProGCL/AdaS作者对照及W001项目反例。ConCur/B2/GRAIL/LocWGCL/PUGCL等未核核心仍优先H2，B10-F假负专题后续，原综合暂缓。不新增训练/选题；仅B分支，待总协调吸收。[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1ff3cfa0df6a0deeb4a1037abf0d96c50f59adb5/research/W005_B10_H1_HARD_NEGATIVE_PROGRESSIVE_MASKING_AND_BENCHMARK_2026-11-28.md)。
+
+---
+
+## 2026-11-28 — W005-B 第11轮（B10-H2）：困难负关系发现与动态选择
+
+恢复共同指导、B/E/F最新索引和H1任务。取得GRAPE作者WWW2024全文（OpenReview正文/表可读，截图验证页阻塞），核Eq8–14/Table1/2/Algorithm1并复核相同blob公开代码，区分跨层自表达与最后层detach实现、Bernoulli与软mask、pos分母差异；oracle标签实验仅诊断。LocWGCL原始全文未得，复核同作者GA-GCC 2026 §3.3与截图，区分后续聚类K先验；ConCur出版社摘要/引言明确课程记忆库，原目标未得。新增2部分主文档，更新GRAPE/B2；49入口（39本分支/10共享）。B2作者PDF入口超时，GRAIL/PUGCL等核心仍未核；图级/异构不充作同配节点证据。H2实质补深、目标部分完成，不宣布专项充分。下一项F1假负研究，H未完成项继续开放；仅B更新，无训练、正式选题或项目新效果。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/248b805b88e7eba58a7049f29459203f507f02fc/research/W005_B10_H2_HARD_NEGATIVE_RELATION_AND_DYNAMIC_SELECTION_2026-11-28.md)。
