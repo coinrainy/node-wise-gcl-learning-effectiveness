@@ -537,3 +537,8 @@
 ## 2026-11-28 — E14-M9第一轮：跨粒度节点—子图—图对象学习（第23轮，部分完成）
 
 新增[GL-GCL](w005_methods/GL_GCL.md)、[CGKS](w005_methods/CGKS.md)、[Injective Multi-Scale GCL](w005_methods/Injective_MultiScale_GCL.md)三份部分核查主文档及[E14-M9第一轮固定报告](W005_E14_M9_CROSS_GRANULARITY_NODE_SUBGRAPH_GRAPH_LEARNING_2026-11-28.md)。GL-GCL（Physica A2025）摘要/预览确认原图与KNN增强图两层、PPR局部子图、共享GNN、平均池化子图表示和四种global/local node-node、node-subgraph、subgraph-subgraph目标；全文/负池/冻结读出未核。CGKS（KDD2023）官方会议/作者摘要确认graph pyramid、扩展Laplacian Eigenmaps的topology-aware coarsening与粗图视图pairwise synergy；ACM全文/代码、任务单位和节点负池未核。TKDE Injective Multi-Scale GCL（2024）IEEE摘要确认injective node augmentation及subgraph/node/graph三粒度目标；全文、负池、读出未核。复用GSC/FOSSIL/STAR/N2N/NCLA/M3SGCL/HPoolGCL等，区分运输匹配、集合函数、node-subgraph任务和coarse-view-to-coarse-view对比。纠正重复安排：GSCL/RELGCL已在E14-M1研究，本轮不重复。当前59份方法主文档（57图相关＋2跨域）；无代码运行、复现、训练、正式综合或选题。下一项E14-M9第二轮补全文/代码和更直接普通图节点级证据。
+
+
+## 2026-11-28 — E14-M9第一轮记录更正：复用历史GL-GCL报告，不重复建档
+
+恢复历史main分支的[PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md)后，确认GL-GCL已在2026-11-26依据出版社预览进行过机制研究，并补读LS-GCL v1原文、比较三种表示/三项目标与GL-GCL公开可见的两图层级/四视角变化。E分支也已有LS-GCL主文档。本轮应复用历史报告，不另建GL-GCL副本。已删除新建的GL_GCL.md，将E方法索引改为指向历史报告；M9报告补充LS-GCL与GL-GCL的机制联系及证据边界。当前M9本轮实际新增CGKS、TKDE Injective Multi-Scale GCL两份主文档，累计58份（56图相关＋2跨域）。两篇论文仍为摘要级，GL-GCL全文/负池/读出缺口不因重复阅读而升级。
