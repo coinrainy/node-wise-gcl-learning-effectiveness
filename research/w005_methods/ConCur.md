@@ -4,10 +4,12 @@ Rong Yan, Peng Bao. *ConCur: Self-supervised graph representation based on contr
 
 ## 已核框架轮廓
 
-作者把ConCur分成Graph Augmentations与Curriculum Contrastive Training两部分：
-- 第一部分通过不同图增强策略构造正负样本；第二部分把原始图和不同增强视图输入三路网络（作者称triplet network），同时保留原图信息。
-- 对负样本计算难度分数并从易到难排序，将候选组织进negative memory bank，按课程顺序逐步提供给对比训练。
-- 最后用统一对比损失，优化同一节点在不同增强视图中的表示一致性。作者在五个真实数据集上报告节点分类结果。
+本轮读取出版社可见摘要与引言预览，确认了此前文档中的核心框架描述，但未取得完整方法公式和实现：
+- 作者把ConCur分成Graph Augmentations与Curriculum Contrastive Training两部分。第一部分通过不同图增强策略构造正负样本；第二部分使用triplet network接收原始图与不同增强视图作为输入，作者将其动机表述为保留原图信息，避免只依赖扰动视图造成的信息缺失。
+- 课程阶段评估负样本难度、从easy到hard排序，并将候选组织进negative memory bank，按课程顺序枚举/提供给对比训练。
+- 作者称最后使用统一对比损失，优化同一节点在不同增强视图中的表示一致性；在五个真实数据集上报告节点分类结果。
+
+这使ConCur不仅是“负样本难度分组”，还包含原图与增强视图共同输入的三路表示学习，以及一个有序负样本记忆库。但triplet network三路参数是否共享、memory bank存的是节点ID还是表示、何时更新/重排、每阶段预算及精确分母仍未核。
 
 这里可确认的是**节点级GCL中的课程式负样本组织**，不是CuCo那种图级负图课程的直接搬用。ConCur作者明确指出CuCo面向图级表示，不能直接用于节点级场景；ConCur的记忆库和排序策略是其节点级适配主张。
 
