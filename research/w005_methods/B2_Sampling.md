@@ -7,3 +7,6 @@ Mengyue Liu, Yun Lin, Jun Liu, Bohao Liu, Qinghua Zheng, Jin Song Dong. KDD 2023
 
 ## 与本阶段研究的关系
 与PNS负间集合多样性、NegAmplify难度覆盖、AdNGCL时间刷新、E2Neg代表性实际节点参加、GRAIL分簇均衡均有直接联系，但这里还将负对的代表性与错误关系纠正迭代结合。值得在取得全文后研究覆盖方式是否真正改变判别职责及反馈而非仅组合两个采样器；现有W001同预算质量/简单多样性/facility反例要求同条件比较，不直接反驳作者框架。与R4不确定关系利用自然关联，不当作新颖性证明，也不因访问受限而关闭方向。
+
+## B10-H2 访问补核
+定位到[作者高校个人主页PDF入口](https://linyun.info/publications/kdd23a.pdf)，主页确列论文，但当前PDF连接超时；ACM DOI及PDF仍403；DDST入口超时，项目HeCo代码数据入口仍未取到可验证的完整实现。已核正式摘要、作者项目主页和现有说明，不重复增计新论文或全文精读；保持上述机制与任务缺口。未用HeCo异构任务推断GCA同质节点负目标。
