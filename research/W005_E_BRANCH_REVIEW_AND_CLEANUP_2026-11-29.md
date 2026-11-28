@@ -152,6 +152,6 @@ S3.3第二轮报告和README链接原本已经存在，但STATE详细记录及LO
 4. `W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md`：阶段3工作安排与质量门槛；
 5. 本报告：本次质量审查、仓库修订及尚未解决事项。
 
-下一项工作归属 `phase2/w005-open-gcl`：结合B、E、F最新状态，开展总体知识整合。E分支不自动继续扩展论文，也不自动进入某个入口的训练或选题。
+E阶段3成果已纳入[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)。按总协调STATE，当前先完成B-S3.4，之后开展W005总体R3；E分支不重复进行总体R2，也不自动继续扩展论文或进入某个入口的训练/选题。
 
 本次未运行代码、未训练模型、未更改Suitable实验，也未修改main、B或F分支。
