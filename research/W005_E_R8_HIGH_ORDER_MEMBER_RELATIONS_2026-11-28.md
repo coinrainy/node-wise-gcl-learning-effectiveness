@@ -1,6 +1,8 @@
 # W005-E R8 — 高阶成员关系与跨粒度交互
 2026-11-28。W005路线A，遵循R4后用户反馈继续关联研究，暂不正式E方向内综合。恢复main共同指导/共享研究基础、W005路线和方法资产规范、本分支STATE、B/E/F最新目录及[历史H²CL/TriCL对照](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_H2CL_MECHANISM_REVIEW_2026-11-26.md)。按R7记录选择有实际继承关系的TriCL与H²CL，并补普通属性图PASCAL作为不同学习方式对照。PASCAL虽2022较早，但正式全文明确保留GRACE真实节点对比，高阶结构组织有具体证据；不是已证TriCL方法谱系前身。不是把普通图重构为超图的提案。无新训练或选题授权。
 
+> **当前GCL术语说明（2026-11-29）：** 本报告保留当轮研究记录。涉及节点级跨视图同一实例匹配时，当前统一称“节点实例对比”；“其他真实节点负样本”不表示已知语义异类。多视图、多尺度、多粒度和层次化按具体对象与结构分别理解，统一规则见[GCL术语与研究内容全面复审](W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。
+
 ## 1. 本轮研究资产与实际证据
 - [TriCL](w005_methods/TriCL.md)（[固定9e972d7](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9e972d7347db6bf94fc26c6a852fdf1c53c289db/research/w005_methods/TriCL.md)）：[AAAI2023正式全文](https://ojs.aaai.org/index.php/AAAI/article/download/26019/25791) §3–4、Eq1–7、Fig1、Table2/3；截图索引2/3/6成功、5受阻（Table2正文可读）。固定[22ecbc2代码](https://github.com/wooner49/TriCL/tree/22ecbc2d9df59fd39cbc09d0f6dfa7d7f134a4c5) train/models/layers/evaluation/config主路径；复用历史核查，补作者各任务消融、成员负置换的条件性分析。
 - [H²CL](w005_methods/H2CL.md)（[固定1e4cc9b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1e4cc9b84ef04bef70dda15203a06ca17717cdb5/research/w005_methods/H2CL.md)）：[PMLR2026](https://proceedings.mlr.press/v306/yao26e.html)正式摘要；原文PDF raw仍返回unsupported content-type，OpenReview浏览器验证，不能核原文表格/理论/消融。复用历史完整代码，重新核[809bc0b](https://github.com/sxu-yaokx/HHCL/tree/809bc0b7019a9c1f23ebba60a8fa8c3c14e336f5)关键训练及增强/编码机制。两仓库models.py从def f到末尾去首尾空白后5075字符完全相同，实际投影和三类loss继承，不把H²CL说成改了对比目标。
@@ -12,10 +14,10 @@
 |---|---|---|---|
 | TriCL | 原生可重叠超边（输入已有），双视图mask成员 | 节点-节点、群体-群体、节点-群体成员，三类目标共享encoder、分别投影 | 原始超图未投影节点P |
 | H²CL | 原生超边，原属性决定选择性mask；在线当前隐藏表示决定具体关联贡献 | 保留TriCL全部目标，改变群体/节点表示形成，成员原正例未改 | 原始超图节点P |
-| PASCAL | 普通图预统计每中心所属不同类型motif并汇集，固定计数 | 成员与类型聚合参与节点编码，只有真实节点身份对比 | 最终原图编码H，作者线性评价，实际实现待核 |
+| PASCAL | 普通图预统计每中心所属不同类型motif并汇集，固定计数 | 成员与类型聚合参与节点编码，只有真实节点实例对比 | 最终原图编码H，作者线性评价，实际实现待核 |
 TriCL与gCooL直接关联（原文§2明确比较）：互斥社区原型匹配与原生重叠成员目标不等价。DCMSL社区均值对比保留个体任务但没有独立成员任务；FOSSIL比较整个保留成员关系的集合，STAR用同源不同成员集合并实际学习集合读出（F已有资产，少样本评价边界），均不同于把成员关系作为单独类型的比较对象。PASCAL真正与普通图适配在主目标，但其结构模式不是独立训练对象。不能因同称group或higher-order就直接认为机制相同。
 
-例如A属于两个群体G1/G2，B仅属G1：TriCL既区分A/B，又匹配G1的两观察，另分别学习A与G1/G2、B与G1的成员关系；H²CL允许A对G1/G2的贡献不同而保持这三类任务。PASCAL在普通图将包含A的多个结构实例按类型聚合，再用节点身份任务共同训练。共同学习不等于简单拉近所有成员，也不要求群体等于真实类别。
+例如A属于两个群体G1/G2，B仅属G1：TriCL既区分A/B，又匹配G1的两观察，另分别学习A与G1/G2、B与G1的成员关系；H²CL允许A对G1/G2的贡献不同而保持这三类任务。PASCAL在普通图将包含A的多个结构实例按类型聚合，再用节点实例对比任务共同训练。共同学习不等于简单拉近所有成员，也不要求群体等于真实类别。
 
 ## 3. 原文与实际代码关键认识
 ### TriCL
