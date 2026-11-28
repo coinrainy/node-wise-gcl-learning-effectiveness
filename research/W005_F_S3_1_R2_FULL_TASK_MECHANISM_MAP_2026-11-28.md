@@ -231,3 +231,24 @@
 - C-AFGCL、MS-CIA、h-GCL、UGT、USAF、GCL-GATH、MSCH等摘要/预览级证据不因进入地图而升级。
 - F分支存在与E分支重复或共享归属的DCMSL、LCN、Str-GCL等资产，仍待W005总协调确认唯一主文档和合并策略；本轮不修改E/B分支。
 - 这份矩阵覆盖F本地84份资产及F实际复用的一组B/E资产，不等于整个B/E方法库全量映射。
+
+
+---
+
+## R3反向压力审查补充：任务角色、目标梯度与负对象细分（2026-11-28）
+
+R3反向检查了本矩阵T1–T8、C1–C6、R-shared/R-independent/R-target/R-intermediate/R-readout及N-real/N-group/N-context/N-corrupt/N-mismatch标记。原索引能够表达现有84份本地资产的主要学习方式，不需要新增互斥任务类别或改变T/C代码定义。
+
+后续使用矩阵时，显式补充以下字段：
+
+1. **节点角色与参与范围：** 当前任务的anchor集合、positive/negative key集合、子图/群体上下文成员、仅通过消息传播影响表示的节点，以及代表anchor子集。C1候选选择、C3逐节点任务分配、代表anchor选择和key池筛选不可混为一谈。
+2. **目标来源与梯度路径：** 目标来自固定图关系、online表示、EMA/teacher、伪原型、assignment、corruption或其他任务输出；是否stop-gradient、哪些参数接收梯度、是否交替更新。R-target需与具体目标来源和更新方向一起记录。
+3. **任务耦合方式：** 多个anchor—negative项共享同一分母、独立loss联合反传、共享候选但使用不同目标分布、pair权重调节、逐节点路由、时间/阶段调度、独立预训练后融合。
+
+### 负对象标记补充
+
+现有N-context继续细分node-subgraph、node-global和graph-summary等对象。新增两个描述子类：
+- **N-edge：** 非边节点对在edge existence/reconstruction等边级目标中的负关系；不是传统节点身份InfoNCE负。
+- **N-feature：** 特征边缘分布样本或feature-dimension竞争对象；不是其他真实节点embedding负。
+
+以上是矩阵字段的精化，不改变R2已完成的84份资产映射，也不表示C1–C6文献穷尽。
