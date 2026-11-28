@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R29关联研究；F-S3.1 R1地图骨架与代表方法压力测试、R2全量84份本地资产映射及反向审查均已完成，R3反向压力审查已完成，下一步进入F-S3.2不同学习组织方式的实质比较；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；R29完成C1–C6阶段复核；F-S3.1 R1已完成统一学习任务地图骨架和代表方法压力测试，C5/C6及部分方法证据缺口保留在地图中，不再默认开放式扩展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R29关联研究及F-S3.1 R1–R3（统一学习任务地图、84份本地资产映射与反向压力审查）；F-S3.2 R1已完成，当前下一步为不同学习组织方式的训练协调、梯度路径与最终读出比较。F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；R29完成C1–C6阶段复核。C5/C6及部分方法证据缺口仍保留，不宣称覆盖穷尽。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -292,3 +292,12 @@
 - [R3反向压力审查报告](../W005_F_S3_1_R3_REVERSE_PRESSURE_AUDIT_2026-11-28.md)
 
 R3确认R1七环节地图和R2的T1–T8/C1–C6索引可以描述现有主要资产。后续比较时显式区分anchor/key/context参与、目标来源与梯度路径、任务间耦合方式；负对象继续区分N-real、N-group、N-context、N-corrupt、N-mismatch，并补充N-edge/N-feature子类。R1–R3完成，下一项F-S3.2。
+
+
+## F-S3.2 方向内部实质比较（2026-11-29）
+
+- [R1：学习对象与关系信息作用位置比较](../W005_F_S3_2_R1_TASK_OBJECTS_AND_RELATION_CONTROL_COMPARISON_2026-11-29.md)
+
+R1比较同一身份目标在不同表示来源上的组织，与node-neighborhood/node-subgraph/node-global/node-prototype等真正不同的比较对象；并区分群体关系过滤负候选、改变pair贡献、增加独立群体任务、逐节点任务路由及替代真实节点负对象。重点复用LCN、MHGCL-HA、MUX-GCL、MDGCL、Sp2GCL、G-Zoom、DGI/MVGRL、S3-CL、gCooL、DCMSL、HALO、CurGL、CGWD、RCLG等既有主文档，不新增论文或重复建档。
+
+下一项F-S3.2 R2：比较多任务联合反传、交替更新、EMA/target参照、共享encoder梯度协调、block级分时执行、独立任务预训练后融合，以及训练参照与最终冻结readout之间的关系。未进入方法构思、选题或实验。
