@@ -115,6 +115,19 @@
 
 **可复用原则：** 必须区分共同分母中的logit竞争与独立loss在共享参数处的梯度累加；检查每项目标是否经stop-gradient/EMA/离散分配直接更新最终节点编码器；确认最终冻结读出是否就是各目标实际影响的分支。不能仅因论文写了多个loss，就断言这些目标共同改善同一节点表示。
 
+### W005-B S3.2主题四第三轮：作者消融、训练日程与冻结读出证据
+
+来源：[B方向主题四第三轮报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)。
+
+- **gCooL**：作者WikiCS Table7 node+community优于node-only/community-only；固定代码DeCA对节点表示detach，主要更新社区中心，node/community contrast才直接更新GCN。K接近真实类别数的建议不适用于本项目。
+- **GraphECL**：Flickr Table4移除GNN内部或跨模型负分区均下降，完整目标最好；两个负分区共同进入一个广义分母，不是两个独立loss。最终读MLP。
+- **LCN**：完整目标在四个数据集中的三个优于单项版本，PubMed例外；辅助输入—浅层目标固定系数0.01，最终读深层GCN。
+- **SUGRL/C2F/NCLA**：作者消融分别支持多距离约束、粗细关系目标、多头邻居正关系在其协议下有贡献；C2F目标方向/代码仍有歧义，NCLA改变邻居正负角色。
+- **ArieL**：信息正则作用依赖数据集，当前代码移除论文课程更新且多数默认数据集不启用信息正则。
+- **DNGCL/HCHSM**：作者消融支持多组件/多层次判别，但DNGCL代码未得、HCHSM负对象为corrupted views，不能直接推断为传统节点负样本机制。
+
+**可复用原则：** 作者消融支持的是具体配方和评价协议，不自动证明所有目标普遍互补；训练日程必须按固定代码判断；只有直接更新最终冻结读出分支的目标，才可称为直接塑造最终节点表示。潜在梯度冲突需要共享表示/参数上的梯度证据，不从loss形式单独推断。
+
 ### W005 R3 补充：对比任务与判别特征的可复用性
 
 [Which Features are Learnt by Contrastive Learning? ICML2023](https://proceedings.mlr.press/v202/xue23d.html) 与[IFM NeurIPS2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9089441/) 的作者理论/受控任务显示简单解与比较难度可能影响类相关特征保留，非真实同配图普适结论。[gCooL WWW2022](https://par.nsf.gov/servlets/purl/10332505) §3.1–3.2/Eq6–17联合社区密度、真实节点实例对比、节点-社区对比；社区数量/代码任务边界未新核。[RELGCL IJCAI2025](https://ijcai.org/proceedings/2025/358) §3.1–3.3采用同一anchor相对不同hop集合的学习，不能等同多个节点共同承担判别。[PC-CLIP](https://arxiv.org/abs/2409.09721)对图像表示差与外部差异文本进行对比，作者报告属性排序/零样本分类收益，不可直接外推无标签图。前期[W001 support/query](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE5_DEEP_OPEN_EXPLORATION_SUPPORT_QUERY_CONTRAST_2026-11-26.md)已研究从部分节点形成可用于其他节点的判别方向，不应重新宣称发现该思想。[W005 R3](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_R3_REUSABLE_NEGATIVE_DISCRIMINATION_2026-11-28.md)发展实际负参考对与其他成员相对判别的具体任务组织，保留原节点真实负；未证独立贡献或分类增益。此次PDF部分截图403/502，以可读文本及历史报告为准，未运行作者代码或新训练。共同知识只保留成熟事实与前身入口，不将R3设为全局方向。
