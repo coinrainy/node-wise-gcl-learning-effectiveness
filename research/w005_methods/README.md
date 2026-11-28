@@ -149,7 +149,7 @@
 - [MSSGCL（E分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MSSGCL.md)：多图graph-level global-global、global-local与local-local对抗目标；同图两个local view不被一律拉近。
 - [InfoMotif（E分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/InfoMotif.md)：复用，不重复建档。
 
-[R22 固定报告](../W005_F_R22_CROSS_SCALE_NODE_AND_MULTIGRAPH_TASKS_2026-11-28.md)：新增GraphLoG主文档，补强LCN，复用LS-GCL/MSSGCL等；区分单图节点任务与多图graph-level任务、真实节点负样本与图/子图/原型错配负样本。R22完成本轮拓展，但C1/C2仍未判充分；下一轮R23继续开放扩展。
+[R22 固定报告](../W005_F_R22_CROSS_SCALE_NODE_AND_MULTIGRAPH_TASKS_2026-11-28.md)：新增GraphLoG主文档，补强LCN，复用LS-GCL/MSSGCL等；区分单图节点任务与多图graph-level任务、真实节点负样本与图/子图/原型错配负样本。R22完成本轮拓展但C1/C2仍未判充分；R23已在下方继续补充C5/C6逐节点任务组织与训练动态证据。
 
 
 ## R23 新增单篇方法资产（2026-11-28）
