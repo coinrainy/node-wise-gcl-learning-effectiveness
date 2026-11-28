@@ -420,3 +420,9 @@
 ## 2026-11-28 — W005-F R6：不同任务的互补判别能力
 
 [关联报告](W005_F_R6_COMPLEMENTARY_LEARNING_TASKS_2026-11-28.md)、[固定99bf5efe](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/99bf5efe0a18fd100e6bc2f26fa9f3114d01bbda/research/W005_F_R6_COMPLEMENTARY_LEARNING_TASKS_2026-11-28.md)。新增[ASPECT](w005_methods/ASPECT.md)（v2原文/消融，普通融合NCE和detach通道成本门控辅助；v1/可选ASPECT-S分开，源码/PDF未取得）及[MHGCL-HA](w005_methods/MHGCL_HA.md)（正式预览、固定bb86fc6c主代码；默认2V首尾、真实负与星形身份NCE、冻结拼接；全文/作者消融待核）。复用CoMM、GraphECL、FB-GCL、H/Z、W004反例；区分不同表示共享任务、表现指导融合及直接训练最终表示，不将多头/低loss当互补语义证据。首组完成、整体综合暂缓；下一项拓宽同一表示中特征选择与比较要求。未训练、选题、修改其他分支，待总协调吸收。
+
+---
+
+## 2026-11-28 — W005-F R7：同一表示的特征学习与实际比较要求
+
+[关联报告](W005_F_R7_FEATURE_LEARNING_AND_COMPARISON_REQUIREMENTS_2026-11-28.md)、[固定72f57185](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/72f57185d2f1cefd2aba0c9ed42ddcbd753b28a3/research/W005_F_R7_FEATURE_LEARNING_AND_COMPARISON_REQUIREMENTS_2026-11-28.md)。恢复W005 R3特征抑制、旧A路线MUL、B SGCL/NeRS及H/Z证据；新增[IFM](w005_methods/IFM.md)（跨域原文/核心MoCo实现，统一margin精确等价为行梯度缩放，非逐特征移除；发布脚本边界）及[MUL](w005_methods/MUL.md)（原文属性图/图内跨图比较和消融；公式提取、实际读出/冻结和代码待核）。Xue等ICML2023仅理论/受控实验依据，不外推图效果。明确行权、真实比较要求、输入表示三种变化，结合历史简单辅助反例；MUL主题联系间接，无图特征抑制新验证。第七轮关联研究完成，整体综合暂缓；下一项同一表示的不同比较要求与实际学习目标，按价值研究，不新增训练/选题、不修改其他分支。
