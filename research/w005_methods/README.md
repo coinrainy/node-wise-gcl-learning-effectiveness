@@ -93,7 +93,7 @@
 [E14-M2固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0b25b78f4eed7a35c22ed47cc8644d797a281479/research/W005_E14_M2_GROUP_DISCRIMINATION_AND_MEMBER_SET_LEARNING_2026-11-28.md)：第15轮，新增GGD完整及DGD部分两份主文档，累计40份（含邻近及部分核查，非全部合规）。GA-GGD摘要/引言作为GGD后续；M3SGCL摘要/引言及部分章节、GCL-CCSE题录和页码补核，完整方法未得。明确区分来源组判别与真实语义成员群体比较。下一项E14-M3继续核多尺度子图成员任务和community-subgraph联合方法，E14专项未完成。
 
 
-[E14-M3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3e712637e809d674dce83a005034248ca0cd0796/research/W005_E14_M3_MULTISCALE_SUBGRAPH_AND_COMMUNITY_METHODS_2026-11-28.md)：新增MLGCL、MSSGCL、M3SGCL、GCL-CCSE、MEDC、SLGGCL六份主文档；复用F分支MERIT，不重复建档。MLGCL为直接节点方法且保留真实节点负；MSSGCL图级；其余四篇为部分证据。累计46份本地方法主文档，非全部合规。下一项E14-M4补齐MEDC/GCL-CCSE/M3SGCL全文机制。
+[E14-M3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3e712637e809d674dce83a005034248ca0cd0796/research/W005_E14_M3_MULTISCALE_SUBGRAPH_AND_COMMUNITY_METHODS_2026-11-28.md)：新增MLGCL、MSSGCL、M3SGCL、GCL-CCSE、MEDC、SLGGCL六份主文档；复用F分支MERIT。累计46份方法主文档，非全部合规。E14-M4已对MEDC/GCL-CCSE/M3SGCL进行证据补强，详见下方固定报告。
 
 
 [E14-M4固定报告](W005_E14_M4_COMMUNITY_GUIDED_NODE_SELECTION_AND_SUBGRAPH_CONTRAST_2026-11-28.md)：第17轮，更新MEDC/GCL-CCSE/M3SGCL及复用GSC，交叉核查MERIT/MPGCL/GDCL。三篇目标论文仍未取得完整正文/代码；GSC为子图级对比但不保留传统节点负。46份方法文档不变，E14-M5继续沿子图引用链拓展，不进入正式综合。
