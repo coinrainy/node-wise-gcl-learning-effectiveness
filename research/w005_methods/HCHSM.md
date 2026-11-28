@@ -42,3 +42,28 @@ HCHSM采用多层次互信息判别任务，并逐级筛选困难节点。它不
 - **局限**：其负样本类型与本项目核心节点级实例竞争不同；公开实现与论文/实验协议尚未完成逐项复现核查；不能据此声称对冻结线性分类有可直接迁移的增益。
 
 本轮仅静态核查论文与公开代码，不运行训练、不使用Suitable结果、不正式选题。
+
+
+## 5. 作者层次任务消融的具体结果（主题四第三轮补核）
+
+正式论文Table IV比较三种配置：
+- Algorithm 1：仅节点—图级 \(L_{Graph}\)；
+- Algorithm 2：\(L_{Graph}+L_{Subgraph}\)，并启用困难节点选择；
+- Algorithm 3：在Algorithm 2上再加入节点—节点级 \(L_{Node}\)。
+
+| 数据集 | Algorithm 1 | Algorithm 2 | Algorithm 3 |
+|---|---:|---:|---:|
+| Cora | 83.3±0.5 | 83.8±0.8 | 84.0±0.3 |
+| CiteSeer | 72.8±0.8 | 73.0±0.6 | 73.5±0.4 |
+| PubMed | 78.9±0.7 | 80.0±0.9 | 80.4±0.5 |
+| Amazon-Computers | 91.2±0.3 | 92.3±0.3 | 92.6±0.2 |
+| Amazon-Photo | 87.1±0.1 | 87.4±0.3 | 87.8±0.1 |
+| CoraFull | 54.6±0.8 | 55.6±0.5 | 56.0±0.5 |
+
+作者报告Algorithm 2相对Algorithm 1提高约0.1–1.1个百分点；Algorithm 3相对Algorithm 2再提高约0.2–0.5个百分点。注意Algorithm 1→2同时引入困难样本选择和节点—子图目标，不能将该差值只归因于新增一个loss；Algorithm 2→3才更接近加入节点级判别的边际比较。
+
+作者Table II还比较不同困难节点选择准则：完整HCHSM结合正、负MI agreement score，在PubMed上分别比HCHSM(spos)和HCHSM(sneg)高1.2和1.1个百分点。Fig.4显示选择比例过小会遗漏样本多样性、过大则难以聚焦困难节点；不同数据集的较优比例不同。
+
+**项目边界仍然不变：** 上述结果支持作者的层次判别与困难节点选择配方，但HCHSM负对象主要是特征行打乱形成的corrupted views，损失为BCE而非传统真实节点InfoNCE。它是多粒度任务组织的邻近参考，不是保留传统节点负样本的直接候选。
+
+来源：[作者正式论文PDF](https://lab-ant.github.io/Papers/2024/Hierarchically_Contrastive_Hard_Sample_Mining_for_Graph_Self-Supervised_Pretraining.pdf)，Table II、Table IV、Fig.4。公开代码仍不是完整复现包；本轮未运行。
