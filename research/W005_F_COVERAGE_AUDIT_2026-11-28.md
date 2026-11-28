@@ -113,3 +113,38 @@ C-AFGCL与MS-CIA的单篇文档均显式标记部分证据，不计完整合规�
 ### C2 当前判断
 
 R19 进一步增加了局部/全局、子图/图/节点、节点—社区—社区任务的作者设计证据，但没有解决最关键的任务适配问题：真实节点负样本是否保留、各任务对象和分母如何定义、不同任务怎样共同更新节点表示，以及最终冻结线性读出是什么。R19部分完成，C2仍不能判充分，也不能因这些论文已有先例而关闭整个任务组织方向。后续继续开放扩展可完整核实的节点—图/子图判别方法，避免仅按 local/global/multi-scale 关键词堆积文献。
+
+
+---
+
+## R20 补充：节点—全局、节点—邻域与节点—子图任务覆盖（2026-11-28）
+
+### 新增研究簇
+
+| 方法 | 实际学习对象与目标 | 负关系实际来源 | 任务/适配边界 |
+|---|---|---|---|
+| DGI | 节点patch—全图summary | 单图特征行打乱后的patch | 单一node-global；无传统其他真实节点负 |
+| MVGRL | 两个拓扑视图之间对称node-global MI | 单图feature corruption | 双视图、同一类任务两个方向；无node-node负 |
+| DIMP | DGI式node-global MI，编码器改为互动式通道消息传递 | 打乱节点属性后的patch | 社区结构在encoder中形成，不是community-level任务 |
+| DGSI | node-global、node-neighborhood、structural MI | RMI用corruption；SMI用边/非边结构目标 | 含重要edge prediction/reconstruction，无传统节点负 |
+| SPAN | 谱增强双视图的对称node-global MI | 代码使用feature corruption | 主要贡献是视图增强，不是新任务类型 |
+| MVMI-FT | 两项跨视图local-global MI、common local-global MI、邻接重构、disagreement | MI用corruption；重构用非边节点对 | 多任务共同训练，但结构重构是重要组成；公开代码test-selection问题 |
+| GMI/GMI++ | 节点—support graph的加权局部MI；GMI++用PPMI加入全局共现 | 特征边缘分布采样；另有边重构 | 不依赖全图summary；global信息进入节点对权重，不是独立global任务 |
+| SubG-Con | 中心节点—其context subgraph summary | batch内错配node-subgraph pair | margin ranking；不等于传统node-node负样本 |
+| HCHSM（B资产复用） | node-graph、node-subgraph、node-node层次任务 | corrupted views | 不重复建档；层次任务与真实节点负样本仍须区分 |
+
+### 负样本证据分类
+
+R20进一步确认，论文中的“negative”至少有四种不同含义：
+1. **corruption/product-of-marginals**：DGI、MVGRL、DIMP、DGSI、SPAN、MVMI-FT的MI项、HCHSM；负样本来自打乱属性/腐化图，不是其他真实节点干净embedding。
+2. **错配node-subgraph**：SubG-Con使用其他中心节点的子图摘要与当前中心节点错配；是node-subgraph负关系，不是node-node InfoNCE。
+3. **特征边缘分布样本**：GMI的局部MI估计负样本从经验特征分布抽样，不是节点embedding负池。
+4. **非边节点对**：DGSI、MVMI-FT、GMI的结构重构/预测项使用非边关系；这是edge reconstruction负样本，不能冒充传统节点实例负样本。
+
+### 当前覆盖判断
+
+本轮补齐了node-global、node-neighborhood、node-subgraph的基础研究脉络，并明确多种方法在最终节点表示、目标任务、负样本单位和重构组成上的差异。该文献簇中没有一篇能据当前核查同时确认保留传统真实节点级负样本、无标签/未知类数预训练和严格冻结线性评价。此结论只限本轮覆盖的方法簇，不代表整个GCL文献不存在合规跨尺度方法，也不能宣布C2完成。
+
+### 后续入口
+
+R21继续核查G-Zoom、InfoMotif、HDMI、DCLN、HeGCL及其他节点—子图/图级方法；区分图级任务与单图节点任务，并主动寻找保留传统节点级负样本的跨尺度/局部—全局GCL。C1、C3–C6仍开放。
