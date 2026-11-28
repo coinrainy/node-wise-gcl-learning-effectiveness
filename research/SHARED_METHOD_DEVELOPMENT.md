@@ -220,3 +220,23 @@ SPGCL补充了一个可复用完整GCL方法，但不自动重启图信号传播
 5. **论文—代码边界**：LCN代码多一个原始属性辅助目标；DCLN代码排序与正关系屏蔽需谨慎；GraphLoG代码有定义但未调用的gl_NCE helper；没有作者实现时不推断优化方向或实现细节。
 
 R22进一步扩展了F对跨层节点身份比较、跨尺度节点任务及多图graph-level局部/全局任务的覆盖，但不能据此宣布C1/C2充分，也不能把图级方法转成项目直接基线。C3–C6仍需独立补充。
+
+
+## W005-F R23：逐节点样本/任务分配与训练动态的不同控制层次（2026-11-28）
+
+[R23固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_R23_NODEWISE_TASK_ROUTING_AND_TRAINING_DYNAMICS_2026-11-28.md)补充了几种不能混为一谈的成熟组织方式：
+
+- **NHGMI（2024，异构图）**：逐节点按相似度选择正/负候选集合，仍在同一多视图对比目标内；这是node-wise sample selection，不是task routing。作者代码schema分支只参与训练，最终只读meta-path聚合表示；外部相似度函数缺失且验证使用test指标选checkpoint。
+- **CurGL（IJCAI2025，F已有资产）**：按节点聚类熵把节点分配给实例判别或簇中心判别；这是node-wise task assignment。聚类任务的负对象是簇中心，真实节点负只在实例判别子集出现，后期可能退出。
+- **DiGCL（NeurIPS2021）**：按Laplacian perturbation强度在epoch时间轴顺序切换同一节点InfoNCE任务；这是global temporal curriculum，不是不同语义目标同时联合训练。论文与默认作者代码的负样本视图不一致。
+- **AutoSSL（ICLR2022，F已有资产）**：全局任务权重由伪同配性代理/元梯度优化；不是逐节点任务分配或时间课程。
+- **GraphTCM（ICML2024，F已有资产）**：先独立训练任务，再估计任务迁移关系并后融合；不是共享encoder的联合多任务训练。
+- **AdaGCL+（TPAMI2025）**：根据监督训练loss调整edge-drop rate，是动态增强参数，不是任务调度；作者公开代码用真实标签构造正负mask并优化分类CE，不是无监督预训练。
+
+比较任务动态机制时，至少要区分：样本候选集合、节点任务类型、训练阶段任务、全局任务权重、任务表示关系、图增强参数。不能仅因都“随训练变化”就合并成动态多任务学习。
+
+本轮还进一步明确：
+- C5中“逐节点样本选择”与“逐节点任务分配”是两个不同研究问题；
+- C6中“epoch级课程”与“增强率反馈”改变的对象不同；
+- C3中训练参照分支不一定进入最终节点读出，NHGMI是一个实现案例；
+- 上述方法多数为异构图、有向图、聚类目标或监督任务邻近，不能计为满足真实同配属性图、无标签预训练、传统真实节点负样本和冻结线性分类全部约束的直接方法。
