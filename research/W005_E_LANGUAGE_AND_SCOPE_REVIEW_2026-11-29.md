@@ -68,7 +68,7 @@ D不是多任务权重分配或训练调度的总称。它关注的是比较对�
 
 ### 四个入口不是穷尽分类
 
-这里的A–D只指E分支内部的研究观察入口，不等于W005总协调R2中形成的四个跨方向发展入口；跨方向编号和内容以[W005总体整合R2报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)为准。
+这里的编号有三套，不能混用：E1–E5是前期论文覆盖地图的五个关联组；本报告A–D是E分支内部的发展观察入口；W005总协调R2的A–D是B/E/F交叉后的四个跨方向发展入口。E内部A–D不等于总体R2的A–D；跨方向编号和内容以[W005总体整合R2报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)为准。
 
 如果群体/成员关系改变消息传递、邻居信息聚合或图观察构造，应按其实际改变的输入和节点表示形成过程继续研究，不必强行归入A–D。E5中的motif、超边、ego结构和凝聚子图也保持开放，按具体学习对象和作用位置与E2/E4关联，必要时单独研究。
 
