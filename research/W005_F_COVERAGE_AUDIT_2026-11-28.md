@@ -417,3 +417,49 @@ ML²-GCL是R26最接近项目约束的直接方法；UGCL也是直接候选，�
 ### 下一项 R27
 
 继续寻找普通同配属性图中，节点与局部/群体/全局表示真正承担不同判别对象、同时保留传统真实节点embedding负样本的完整GCL。继续关注多任务如何共享编码器和形成最终节点表示；复用本轮ML²-GCL/UGCL及B分支SGCL、E分支NCLA，不重复建档。仅在出现新可读来源时补核h-GCL、GCL-GATH、C-AFGCL。仍不进入方法构思、整体综合或实验。
+
+
+---
+
+## R27补充：节点身份任务与群体级判别任务的共同组织（2026-11-28）
+
+[R27固定报告](W005_F_R27_NODE_AND_COMMUNITY_TASK_ORGANIZATION_2026-11-28.md)。
+
+### C3/C4：节点与群体对象承担的不同职责
+
+- **gCooL（E复用）**：节点身份对比保留真实其他节点负样本，另有node-to-community目标；群体分配通过K个中心形成，原始配置的K依赖真实类别数附近的设定。
+- **DPCAC（E复用）**：节点级跨视图真实节点竞争与双分区node-to-community目标共同训练；公开配置K与真实类别数一致，群体直接损失随训练进程衰减。
+- **IGCL-CS（E复用，R27补代码）**：METIS分区中心作为主要对比单位，成员节点与所属群体中心形成正向关系，群体中心之间承担负向竞争和相邻群体联系；没有传统真实节点embedding负样本。群体数由partition ratio×节点数决定，不依赖真实类数。
+- **SCGAT（新F部分证据）**：ICP/ICD同节点InfoNCE、ICD节点到ICP社区中心的cross-entropy及hub正则。节点和群体中心承担不同职责，但InfoNCE负池与K-means簇数均未核实，最终是community detection。
+- **GraphAD-CMCL（E复用）**：node-community与node-graph双层对比，但负样本明确含synthetic anomalies，任务为异常检测。
+- **CCCL（E复用）**：node-level graph view与community-level coarsened graph view跨层对比，最终社区价值回归；属于预测任务。
+- **cMLPs（F-R13筛查复用）**：edge-level、feature-level、node-shuffle三类目标共享MLP，但整体含真实标签CE，shuffle还区分类内/类间；不属于无监督GCL预训练。
+
+### C5：群体任务与节点负样本的取舍
+
+| 方法 | 节点身份真实负 | 群体/跨层目标 | 类别数边界 | 项目判断 |
+|---|---|---|---|---|
+| gCooL | 保留 | node-community对比、社区形成 | 原配方K近真实类数 | 有直接任务组织价值，原配置不满足无类数 |
+| DPCAC | 保留 | 双分区node-community中心目标 | 公开配置K等于真实类数 | 有直接机制价值，原配置不合规 |
+| IGCL-CS | 不保留，改为群体centroid竞争 | node-community成员对齐、community-community竞争/邻接 | METIS分区比例×N | 不依赖真实类数，但替代节点负样本 |
+| SCGAT | InfoNCE存在，精确负池未知 | node-community中心CE、hub正则 | K-means K未说明 | 部分证据，不能认证项目适配 |
+| GraphAD-CMCL | 传统真实负池未证实 | node-community、node-graph | 社区数未核 | 异常检测邻近 |
+| CCCL | 跨层负池未核 | node-graph/community-graph跨层视图 | 预定义社区 | 社区价值预测，不直接适配 |
+| cMLPs | shuffle真实节点，但非标准全库InfoNCE | edge/feature/node-shuffle三粒度 | 监督类别信息参与 | 监督节点分类邻近 |
+
+### C6：训练过程组织边界
+
+- IGCL-CS使用固定METIS分区，不是在线群体重分配；target EMA在作者公开代码中反向更新online参数，详见E分支IGCL_CS.md。
+- SCGAT每epoch重新采样ICP/ICD特征视图，是观察重采样，不是任务课程或群体重分配。
+- DPCAC的群体目标权重随训练时间衰减；这是已有E资产，R27复用，不重复研究。
+- cMLPs三个目标联合更新共享MLP，但没有训练时间调度。
+
+### R27覆盖判断
+
+本轮对C3/C4/C5取得实质增量，尤其把“节点身份+群体目标共同训练”与“以群体目标替代节点负样本”区分开。已知最直接保留真实节点负样本的群体任务实例仍是gCooL/DPCAC，但原始K设置依赖真实类别数；IGCL-CS避免真实K却放弃传统节点负；SCGAT可能同时具有node InfoNCE与node-community CE，但其负池/K/冻结读出尚不清楚。
+
+**目前没有新增已确认满足全部项目硬约束的完整方法。** 这不是方向终止结论，仍需继续搜索是否存在无标签确定群体粒度且保留节点实例负样本的完整GCL。
+
+### 下一项R28
+
+继续寻找普通同配属性图中，群体数量不依赖真实类别数、同时保留传统节点级负样本并有独立node-community/community-community目标的GCL。优先查找无标签分区比例、非参数原型、自组织聚类及层次群体方法；继续补核SCGAT的负池和K规则，若无新来源则保留部分证据。仍不进入方法构思、整体综合或实验。
