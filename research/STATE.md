@@ -23,10 +23,10 @@
 | 工作 | 分支与独立状态入口 | 当前任务与质量 |
 |---|---|---|
 | W005-B：负样本学习 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/STATE.md) | 已完成16轮及S3.1–S3.4；S3.4为纯文献整体知识综合，不含项目实验或发展入口。B方向阶段3完成，等待用户决定后续安排。 |
-| W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成30轮；S3.1–S3.4全部完成并形成四个发展入口；R2已将其成果与B/F最新研究交叉整合。 |
-| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成R1–R29关联研究；F-S3.1与F-S3.2全部完成，形成四个有依据的发展入口与作者/项目证据综合；R2已将其成果与B/E交叉整合。 |
+| W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成30轮；S3.1–S3.4全部完成，形成E内部四个观察角度（保留为方向内分析，不是W005总体候选）。 |
+| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成R1–R29关联研究；F-S3.1与F-S3.2全部完成，形成若干层级不同的内部观察角度及作者/项目证据综合；不将其直接转化为W005总体候选。 |
 
-各入口持续独立维护本分支；每轮记录目标、实际成果、质量、遗留问题、下一步及待总体整合的证据。不固定阅读名单、轮次或论文数量。上述摘要是最近一次协调快照；实时进展必须读取各子分支最新STATE，不能从本表推断。子分支不是新的W或固定论文题目。
+各方向持续独立维护本分支；每轮记录目标、实际成果、质量、遗留问题、下一步及待总体整合的证据。不固定阅读名单、轮次或论文数量。上述摘要是最近一次协调快照；实时进展必须读取各子分支最新STATE，不能从本表推断。子分支不是新的W或固定论文题目。
 
 ### 当前共同资产组织（2026-11-28，用户确认）
 [单篇方法研究资产规范与导航](W005_METHOD_ASSET_GUIDE.md) 为W005三个并行入口的共同要求。首轮整理已完成11篇论文主文档及1份项目内部H/Z资产（复用既有证据，不代表全部机制均已核全），各方向下一项任务保持。固定资产目录：[B@fd372e59](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)、[E@3c49f4a9](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)、[F@dd64fdfc](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/dd64fdfc75ab1657d6e0166ad0a23d58daacae45/research/w005_methods/README.md)。上述B@2299cb4f、E@7130af8f、F@3f182655是W005整体整合第一轮报告形成时的历史状态快照，不代表当前分支HEAD；当前B/E/F进度以各自最新STATE及本节上方的状态摘要为准。以后按源索引与固定证据去重，关联研究同步完善单篇文档，方法发展充分利用完整资产，不以建档数计研究进展。此为W005组织调整而非总体实质整合、全局规则变化、选题或训练授权。
@@ -53,7 +53,7 @@ W005历史R1–R4候选仍未建立独立贡献或分类收益，不默认续接
 
 #### W005-E阶段3完成成果（2026-11-28）
 
-[E方向阶段3整体综合报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_STAGE3_SYNTHESIS_2026-11-28.md)。E完成S3.1统一学习过程地图、S3.2四主题各两轮、S3.3作者实验与Suitable历史证据两轮及S3.4整体综合，形成四个发展入口：群体关系参与节点真实负样本竞争、节点身份与群体共同信息共同学习、成员集合内部关系与节点表示共同学习、多粒度任务共同塑造冻结节点表示。该成果尚未构成正式方法选择或训练授权，需与B/F最新成果在总协调中比较。
+[E方向阶段3整体综合报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_STAGE3_SYNTHESIS_2026-11-28.md)。E完成S3.1统一学习过程地图、S3.2四主题各两轮、S3.3作者实验与Suitable历史证据两轮及S3.4整体综合，形成E内部四个观察角度：群体关系参与节点真实负样本竞争、节点与群体共同信息学习、多成员关系与节点表示共同学习、多粒度任务参与节点表示形成。它们保留为E方向内部综合结果，不是W005总体方法候选，也不预设后续优先级。
 
 #### W005-B S3.3完成：作者证据与Suitable历史实验交叉整合（2026-11-29）
 
@@ -72,7 +72,7 @@ B-S3.3目标完成；下一项B-S3.4为纯文献整体知识综合，不使用�
 
 新报告只使用B-S3.1统一学习过程地图、S3.2四主题比较、B R1–R16和单篇方法文档。它将关系证据、候选与实际参与、负对象表示、多目标组织放回完整节点级GCL过程，解释四主题之间的依赖、梯度路径、动态变化和最终读出。
 
-**范围边界：** 不使用项目历史实验或事后标签诊断；不输出发展入口、候选方法、优先级或实验安排。B方向阶段3完成后不自动启动W005总体R3，等待用户决定。
+**范围边界：** 不使用项目历史实验或事后标签诊断；不输出发展入口、候选方法、优先级或实验安排。该报告形成时B方向阶段3完成后不自动启动W005总体R3；用户已于2026-11-29随后认可开展多轮开放式R3，具体接续以当前STATE顶部为准。
 
 
 #### W005总体整合第二轮：B/E/F交叉学习组织与发展入口（2026-11-29）
