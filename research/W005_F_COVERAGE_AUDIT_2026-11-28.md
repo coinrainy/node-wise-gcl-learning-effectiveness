@@ -42,7 +42,7 @@
 | C2 | GraphTCM任务之间定向可迁移性与固定表示融合、单任务/多loss/拼接/AutoSSL/ParetoGNN作者对照，联系已有直接GCL任务组合 | 任务关系测量有重要先例，实际联合GCL协作与任务组合研究脉络仍不足；AutoSSL/ParetoGNN原文和直接GCL匹配对照是下一组重点 |
 | C3 | 架构隐式作用、UGCL主辅训练及最终主读出关联 | 仅增量关联，保留专项复核 |
 | C4/C5/C6 | 保留原图谱及E/B新共享入口 | 本轮未全面复核；C5/C6仍须独立研究 |
-PyGCL不重复建文档。Architecture Matters与UGCL2022为历史入口，GraphTCM为R14登记入口，新增3份主文档（共36篇图相关含邻近、3篇跨域、H/Z），不称三篇首次发现。实现及评价静态缺口见各主文档，未运行。GraphTCM属邻近图SSL；不能用其替代直接节点真实负GCL任务协作证据。R16已完成C2第二组；下一轮转向C2直接节点级GCL任务协作第三组，保留C1回查及其余专项；顺序可根据证据修订，未穷尽前向引用/全部相关论文，未进入整体综合、选题或构思。
+PyGCL不重复建文档。Architecture Matters与UGCL2022为历史入口，GraphTCM为R14登记入口，新增3份主文档（共36篇图相关含邻近、3篇跨域、H/Z），不称三篇首次发现。实现及评价静态缺口见各主文档，未运行。GraphTCM属邻近图SSL；不能用其替代直接节点真实负GCL任务协作证据。R16完成C2第二组，R17完成C2直接GCL多粒度任务第三组；下一轮转向R18局部/全局/多尺度任务的引用脉络与完整负池补强，保留C1回查及其余专项；顺序可根据证据修订，未穷尽前向引用/全部相关论文，未进入整体综合、选题或构思。
 
 ## 6. R16专项进展（2026-11-28）
 [第十六轮关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2376290723f63bf6ccceadfc0b0d77c68f001fcb/research/W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)。补深AutoSSL（ICLR2022正式全文+固定a136cfdd代码）与PARETOGNN（ICLR2023正式全文+固定e6092b0a代码），均为历史入口的邻近图SSL主文档，不计首次发现。
@@ -52,3 +52,14 @@ PyGCL不重复建文档。Architecture Matters与UGCL2022为历史入口，Graph
 | C2 | AutoSSL全局伪同配代理任务权重搜索；PARETOGNN每step共享encoder梯度MGDA；复用GraphTCM跨任务探头与后融合、ControlG分时、CurGL逐节点切换、MERIT/Contrast-Reg/POT等直接GCL | 任务协作控制层级已显著拓宽，但AutoSSL/PARETOGNN为一般图SSL；直接GCL中EA-MGCL/C-AFGCL等重要入口仍缺完整负池/代码/任务协议证据，不能宣布充分 |
 | C3–C6 | 任务共享表示、逐节点分配、时间调度的关联更明确 | 本轮未全面复核；保留独立专项 |
 AutoSSL只有DGI是MI对比且为corrupted-feature负；PARETOGNN五任务仅MI-NSG保留传统真实节点负，其他包括重建/预测。C2后续应回到直接节点GCL，核实多任务协作在本项目约束下的真实证据。共38份图学习/图对比相关文档（含邻近）、3份跨域、1项H/Z，不代表38个合规基线。
+
+
+## 7. R17专项进展（2026-11-28）
+[第十七轮关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ab4fe16b813e2ca3ae621e711c6c2a59b2d0aecb/research/W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)；[C-AFGCL@34f119cc](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/34f119cc6054aef442a7a03f0904bddf60f6bf82/research/w005_methods/C_AFGCL.md)、[MS-CIA@a7ffcbcd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a7ffcbcd9714c5a128bb06561b79e31d5c7d6b91/research/w005_methods/MS_CIA.md)。新增两份部分证据方法主文档，补充EA-MGCL出版页面可读的正式摘要/引言/框架信息（复用E旧审查，不建重复文档）。
+| 专项 | 补充证据 | 当前判断 |
+|---|---|---|
+| C1 | 本轮无直接新增 | InfoGCL、AUAR、OS-GCL等仍待核 |
+| C2 | C-AFGCL三分支：邻居正/真实节点负、全局传播补全、属性重建；MS-CIA子图/图/节点三粒度目标；EA-MGCL node/node-community/community三任务的出版页增量；复用MUSE、ASP、AMPGCL、MERIT、Str-GCL、Contrast-Reg、POT、CurGL、MHGCL-HA | 任务组织方式已更清晰，但三篇多粒度方法的正负池/共享梯度/类数/冻结读出均有缺口。C-AFGCL保留真实负但正关系不是同ID；MS-CIA三粒度仅摘要已核；EA-MGCL仍无完整公式/源码。C2不充分，不能宣布方向无空间或宣称已适配 |
+| C3 | 多表示与任务对象区别得到补充 | 本轮只复用既有资产，不视为完成C3 |
+| C4–C6 | 未全面复核 | 保持独立开放 |
+C-AFGCL与MS-CIA的单篇文档均显式标记部分证据，不计完整合规基线。当前40篇图相关主文档（含邻近/部分核查）、3篇跨域及H/Z，不按数量判断覆盖充分。下一项R18追局部/全局/多尺度任务引用链与完整负池，不重复访问已确认受限入口。无训练、选题、构思或整体综合。
