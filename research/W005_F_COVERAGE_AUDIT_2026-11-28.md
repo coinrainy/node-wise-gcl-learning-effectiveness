@@ -1,0 +1,35 @@
+# W005-F R14后：学习任务组织方向专项覆盖初步复核
+2026-11-28。用户询问是否仿照假负/困难负专项检查当前F方向覆盖。本次为论文研究阶段的覆盖审查与接续调整，不增加实质精读轮次，不进行方向整体综合、方法构思、选题或训练。
+
+## 1. 实际恢复、检索及判断
+恢复F STATE（ddd916db）、F方法目录（eaef1b55）、B最新STATE（ef94ef77）、E最新目录（e1d7d581）、共同指导/整体路线；参照B的[困难负与假负专项复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)（bf52433c）。核整合历史literature/INDEX.csv（095b9757）及B统一基准、E ASP-adaptive文档，按不同目标、联合任务、任务选择/分配、任务协作/训练过程等进行多组外部定向检索。以下为现有知识的初步审查与可追溯遗漏，不是数据库全量检索或全面原文精读，不给覆盖率/自评分数。
+
+**独立判断：不能确认F覆盖充分。** R1–R14的33份图相关方法文档、3份跨领域及H/Z内部资产都保留，代表真实进展，但存在三项组织问题：
+- 沿已读论文拓展不等于从整个方向各核心问题出发查漏；R9–R14增加资产后没有按学习任务本身重新审查覆盖。
+- 多视图/多分支表示、组合损失已有较广证据；任务之间的实际互补与干扰、任务选择与节点分配、不同训练阶段的协作研究尚不成体系，不能被邻近方法数量代替。
+- 历史索引中的核心论文、统一基准的任务/对比模式结果、B/E新资产与F记录没有系统连起来。正式全文/实现/冻结评价的缺口必须与文献遗漏分开；邻近任务不算直接合规证据。
+
+## 2. 专项核查地图（临时索引，不替代原F1–F4关联组）
+各专题可重叠，按实际学习行为而非结构、论文数量、年份划分；不是六个固定论文题目，也不是限制搜索范围。
+| 专项 | 实际需要回答的问题 | 现有代表资产（包括共享） | 初步覆盖判断、核查缺口 |
+|---|---|---|---|
+| C1 学习任务本身与不同比较要求 | 普通实例判别之外，模型究竟学习何种节点关系、怎样评价学习效果？ | RELGCL、RGRL、C2F、SimGRL、Local-GCL、GradGCL、POT、B SGCL/NeRS/SUGRL/GALE | 有实质不同的pair/list/相对/分布/有限约束，但基础任务与损失/对比模式的统一比较、完整框架的演进未系统检查。InfoGCL、OS-GCL、UGCL(2022)、AUAR等历史入口按适配核查；不能将概率、重理论、几何或去负强制设为研究路线。 |
+| C2 多任务之间的联系与协作 | 哪些任务互补、重复、干扰？怎样使原任务和辅助任务共同改善最终分类？ | MERIT、Contrast-Reg、POT、Str-GCL、FB-GCL、MUL、HAGCL、COIN、DNGCL、IDEAL、GCL-LRR；E ASP2023/2025；H/Z与W004简单辅助反例 | 多种联合学习框架已有，系统理解任务关系及有效的任务组合证据明显不足。直接GCL方法的单任务/联合/简单替代及实际更新要串联；GraphTCM、AutoSSL、PARETOGNN等重要图SSL脉络未系统纳入。邻近任务含预测/重建，不把它们当直接路线。 |
+| C3 不同表示的学习职责与最终表示 | 同一表示、不同层、子空间、分支和教师如何承担任务？训练时获得的能力如何进入最终冻结表示？ | GraphECL、Sp2GCL、FB-GCL、LCN、CDLG、GTCA、ASPECT、MHGCL-HA、MUL、MERIT、SSD、SMHCL、MASS、H/Z；E ASP、Str-GCL | 相对广泛，但多种表示的组合形式与实际互补判别能力不可混同；Architecture Matters的隐式架构学习与显式任务、WGCL历史信息保留任务、FDAGCL等关键入口未系统接入。共享E已建资产，不重复精读建档；不重启几何方向。 |
+| C4 个体、共同及多粒度学习 | 节点自身的区别、成员共同学习及不同尺度比较怎样相互支持？ | STAR、DCMSL、GCL-LRR、RELGCL、MASS；E gCooL/HomoGCL/CSGCL/LS-GCL/MTGCL/NCLA/TriCL/S3-CL等 | 跨F/E已有较广证据；应优先审查E实际覆盖及F所需任务协作证据，避免把群体构造重复作为F课题。不能因节点—群体方法存在就宣称共同/个体语义已经充分理解，需区分群体关系与学习目标、冻结读出；UGCL(2022)等直接尺度研究仍待核。 |
+| C5 不同节点承担的任务与参与组织 | 是否所有节点都需要执行同样的任务？任务选择、节点权重、代表性参与、不同任务职责怎样区分？ | CurGL（聚类目标切换）、E²GCL（代表覆盖）、ASPECT（融合门控非任务切换）、POT（自然行差异）、B E2Neg/ImGCL/PHASES/AdNGCL、WCL（跨域） | 较薄弱；已有研究主要是采样、权重或聚类切换，并非多项真实GCL任务的逐节点组合。FDAGCL强弱节点行机制、CGDS等历史入口需按实际用途补核；WAS、AGSSL为微调邻近，不能算无标签预训练直接先例。GraphSculptor明确是多图样本预训练子集，不计单图节点任务覆盖。 |
+| C6 学习过程与任务动态组织 | 怎样安排任务先后、交替、同期、时间份额及真实反馈？不同学习阶段的作用是否变化？ | CaliGCL、CurGL、COIN、MERIT、SSD、ControlG；E gCooL/FOSSIL；B NegAmplify/AdNGCL/PHASES；TS/WCL历史跨域与DoCL/DIHCL | 有实例但链条较散，任务级真实调度证据以ControlG邻近为主，须区分采样/温度日程、任务权重、模型交替及不同任务执行。AutoSSL、PARETOGNN、ControlG相关工作、ConCur/CGDS等依证据补核。不能因已存在课程或梯度调节就否定方向，也不恢复已暂停的历史梯度路线。 |
+
+证据标记沿资产规范：直接任务完整核心已核、直接/相关部分已核、邻近/跨域、题录线索；单列真实节点负/标签和类数/冻结线性/验证测试边界。判断覆盖是否足以发展须同时考察主要学习方式、研究发展脉络、代表工作和比较证据，而非一篇代表就完成、也非全部论文都深读。
+
+## 3. 本次外部复核发现的实际遗漏及边界
+- **[GraphTCM，Exploring Correlations of Self-Supervised Tasks for Graphs，ICML2024](https://proceedings.mlr.press/v235/fang24b.html)**：作者正式摘要明确研究用一个自监督任务得到的表示完成其他任务的能力，以此分析任务间关系并组织训练。与F的核心学习任务协作高度相关；在本次检查的F/B/E方法目录及历史C1索引未见系统条目。非纯传统节点级GCL已证方法；任务池、机制、监督、评价和实际代码待全文核查。不能把摘要推断成已验证的同配GCL互补关系。
+- [AutoSSL，ICLR2022](https://arxiv.org/abs/2106.05470) 与 [PARETOGNN，ICLR2023](https://arxiv.org/abs/2210.02016)：前者学习组合图自监督任务、以同配原则指导；后者协调多种预训练任务的联合更新。正式作者机构摘要 https://research.snap.com/publications/automated-self-supervised-learning-for-graphs.html 与 https://research.snap.com/publications/multi-task-self-supervised-graph-neural-networks-enable-stronger-task-generalization.html 。本次未见系统F资产；和ControlG的任务时间调度构成可比较发展脉络。都是图SSL邻近方法，不能默认真实负和无重构/预测核心满足项目。
+- [WAS，Decoupling Weighing and Selecting for Integrating Multiple Graph Pre-training Tasks，ICLR2024](https://proceedings.iclr.cc/paper_files/paper/2024/file/5c54e016197805946481d786d80a662e-Abstract-Conference.html)：任务选择与重要性加权不同，逐实例组织。核正式PDF第2页截图/Table1确认WAS、AGSSL、AUX-TS是在fine-tuning阶段协调任务；AutoSSL/ParetoGNN是pre-training阶段。本次只核这一边界和摘要，不能声称WAS为无标签节点预训练直接先例。其相关工作作为后续引用入口，不强行把MGSSL匿名稿与正式WAS视为同一论文或独立正式工作。
+- **直接GCL的历史遗漏/未充分纳入**：[Architecture Matters，NeurIPS2023](https://arxiv.org/abs/2311.02687)（C1-111历史原文/代码已核，F-R14仅线索，需纳入架构隐式学习与显式任务分工）；[InfoGCL，NeurIPS2021](https://proceedings.neurips.cc/paper/2021/hash/ff1e68e74c6b16a1a7b5d958b95e120c-Abstract.html)（C1-092未读状态）；[Unifying Graph Contrastive Learning with Flexible Contextual Scopes，ICDM2022](https://doi.org/10.1109/ICDM54844.2022.00090)（C1-087，作者代码 https://github.com/zyzisastudyreallyhardguy/UGCL，**与B的IJCAI2025 Uncertainty-guided UGCL不是同一论文**）；[AUAR，WSDM2024](https://doi.org/10.1145/3616855.3635789)（C1-068历史核心原文，跨通道全节点候选、作者称无需负采样，实际候选/类数需按旧记录补核）；[OS-GCL，IJCAI2025](https://ijcai.org/proceedings/2025/330)（C1-057题录/摘要，概率表示的实例区别学习，非默认重概率路线）；[WGCL，Information Sciences2024](https://doi.org/10.1016/j.ins.2023.119952)（C1-148历史原文、真实负与输入—表示辅助目标；只纳入任务协作证据，不重启几何正则）。
+- **共享基准证据未充分利用**：[An Empirical Study of Graph Contrastive Learning，NeurIPS D&B2021](https://arxiv.org/abs/2109.01116)统一比较对比模式、目标和负采样，B已有[负学习基准主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/PyGCL_Negative_Benchmark.md)。F应按其目标/对比粒度的实验另补研究，复用B负章节而不重复建档。E的ASP2023/ASP-adaptive已形成主文档，后续复用前后版本任务组织的变化。
+- 其他已确认线索：CGDS/C1-110 [正式题录](https://doi.org/10.1016/j.knosys.2024.112163)为课程样本划分，非必然多任务调度，先复用B资产；[GraphSculptor，IJCAI2026](https://www.ijcai.org/proceedings/2026/316)正式摘要明确选择整个图实例，纠正R14未核粒度的入口，属于多图预训练数据选择邻近。FDAGCL/C1-125复用历史逐节点行重要性原文核查，不解释为每节点逐维权。原文/代码/任务协议尚未核实的具体项继续保留。无新增完整单篇主文档、不调整原33篇计数。
+
+## 4. 接续安排与验收
+当前仍是A部分分方向成熟方法研究。将泛化“继续开放拓展”调整为**开放式专项覆盖复核与补强**：每轮明确核查主题、恢复已有证据、找关键遗漏、沿原文引用/后续引用/实验比较对象补足，建立或复用主文档和关联报告，并更新此地图证据状态。允许专题并行理解及交叉、依据实际证据调整地图，不强制固定论文数量、专题顺序或机械穷尽。优先直接无监督节点级GCL与冻结分类证据。先启动C1/C2关联的**对比任务本身及任务协作核心覆盖补强**：先利用已有RELGCL/C2F/SimGRL、MERIT/Contrast-Reg/POT、B/E共享原文和历史实验；定向补核统一基准的对比模式/学习目标、Architecture Matters及历史核心遗漏；并追踪GraphTCM、AutoSSL、PARETOGNN等任务关系与组合的实际证据，邻近文献按与真实GCL的相关价值分轮，不默认把多任务调度或重构作为主线。C3–C6保留，C5/C6确有较薄弱证据应有独立复核，C4复用E。下一轮按核心缺口选择实际可读代表，不要求一轮全部读完。
+完成条件是主要方式及重要先例/发展联系清楚、直接作者证据与邻近边界可追溯、仍未覆盖内容和重要补核记录清楚；不是穷尽全球论文、数量达标、强行把所有论文判合规。此后由用户判断继续拓展或转入整体综合。仅F分支更新；不修改main、B/E、总协调或Suitable，不新增研究轮次、实验、选题。
