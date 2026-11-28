@@ -235,3 +235,7 @@ E方向当前保留四种有证据的研究观察入口，但它们不是互斥�
 **下一项工作归属W005总协调：** E阶段3成果已纳入[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)。按总协调STATE，当前先完成B-S3.4方向整体综合，之后开展W005总体R3，更新跨方向入口的证据强弱、重叠/互补关系和关键分岔。E分支不重复进行B/E/F交叉整合，也不自动开展新的论文拓展、方法构思或训练。
 
 本分支阶段3不再自动开展后续研究。用户决定后续方法构思、实验投入和正式选题；无新训练授权。
+
+## 术语与内容复审接续（2026-11-29）
+
+阶段3计划中保留的历史任务描述可用于追溯研究过程；当前高层术语以[E分支GCL术语与研究内容全面复审](W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)为准。后续不得将“多成员参与学习”理解为所有成员都成为正样本，也不得把多粒度、多尺度、多视图和层次化混为一谈。InfoNCE应写“对比损失分母中的负样本项”，而非“负样本分母”。
