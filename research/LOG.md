@@ -468,3 +468,9 @@
 ## 2026-11-28 — W005-B 第11轮（B10-H2）：困难负关系发现与动态选择
 
 恢复共同指导、B/E/F最新索引和H1任务。取得GRAPE作者WWW2024全文（OpenReview正文/表可读，截图验证页阻塞），核Eq8–14/Table1/2/Algorithm1并复核相同blob公开代码，区分跨层自表达与最后层detach实现、Bernoulli与软mask、pos分母差异；oracle标签实验仅诊断。LocWGCL原始全文未得，复核同作者GA-GCC 2026 §3.3与截图，区分后续聚类K先验；ConCur出版社摘要/引言明确课程记忆库，原目标未得。新增2部分主文档，更新GRAPE/B2；49入口（39本分支/10共享）。B2作者PDF入口超时，GRAIL/PUGCL等核心仍未核；图级/异构不充作同配节点证据。H2实质补深、目标部分完成，不宣布专项充分。下一项F1假负研究，H未完成项继续开放；仅B更新，无训练、正式选题或项目新效果。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/248b805b88e7eba58a7049f29459203f507f02fc/research/W005_B10_H2_HARD_NEGATIVE_RELATION_AND_DYNAMIC_SELECTION_2026-11-28.md)。
+
+---
+
+## 2026-11-28 — W005-B 第12轮（B10-F1）：假负角色与有限比较
+
+按F1恢复共同指导、B/E/F索引、H2及专项审查。核GraphRank 2024 v2原文/图表、有限排序及零margin退化边界（正式发表与源码未核，稿首页DOI错误）；补Node Similarity KDD2024身份、2022预印本公式/消融、作者官方SimEnhancedGCL固定38bc4549的GRACE+/GCA+实际训练/读出，原图身份PPR及属性独立双权、先聚合logit再exp与早期稿差异，batched目标及测试隔离边界。PMGCL正式算法图与同名匿名稿Eq1–12/Alg1正文证据分开，未认证最终公式/表/实际刷新。新增2主文档（1预印本、1部分），更新Node Similarity；51资产入口（41本分支/10共享）。AGCL/CGDS/AD-RGCL/LAD/PUGCL等仍缺完整原文/实现，F1部分达成。下一项F2继续假负专项，H缺口开放，不宣称整体充分，无训练或正式选题。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/360ca68757792082368fb7b215f16f0cb355380b/research/W005_B10_F1_FALSE_NEGATIVE_ROLE_AND_FINITE_COMPARISON_2026-11-28.md)。
