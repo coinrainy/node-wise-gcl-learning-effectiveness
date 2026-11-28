@@ -43,6 +43,17 @@
 
 [i-Mix ICLR2021](https://arxiv.org/pdf/2010.08887) §3.2/4.3 将输入混合与实例虚拟身份软目标按同份额配合，保留真实候选竞争；不同于M-Mix的单原节点身份目标和ProGCL-mix的额外负key。**R2后证据补正：** [ID-MixGCL](https://arxiv.org/abs/2304.10045) §III-D–F/Eq14–19已在GCL中混合节点H后投影并按比例混合身份目标，且LocalMixup直接选择近邻，作者§IV-D3报告LocalMixup在Cora较好、RandomMixup在CiteSeer较好。W004 R7已有该直接近邻记录，W005 R2遗漏；后续混合任务比较应直接调用ID-MixGCL，不仅以跨域i-Mix为参照，不把局部混合/软身份当新增贡献。此次核原文可读正文，未重审作者代码或训练。作者MoCo v2 ImageNet100 84.1→87.0，Higgs1M 74.9→74.5，不能外推节点分类。[DACL ICML2021](https://proceedings.mlr.press/v139/verma21a.html) 图实验为图级分类；[ICML2026图mixup评估](https://proceedings.mlr.press/v306/forbat26a.html) 图级统一协议未获显著增益，非本项目任务反证。混合既可改变负对象也可改变学习query与其目标，不能仅凭混合/困难度认定分类价值。另直接复核[Suitable@ca613f1d损失](https://github.com/coinrainy/Suitable/blob/ca613f1dac5f64cc6b2bb1960faa6a73cc517ac5/scripts/predictive_gcl.py#L117-L154)：历史H positive-only以固定无标签关系算子组合在线归一化H形成c（c可微，算子固定），只替换跨视图对角正分数，非对角真实负不变，target仍是身份i；不是多正样本/软目标分布。历史匹配正面证据见§2；不同图配方不可直接归因。可复用实际代码机制发展不同层次任务，混合的共同query梯度本身不证明群体特异性。详见[W005 R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_R2_SHARED_COMPETITOR_TASKS_2026-11-28.md)，未新增训练、候选不升级为全局决定。
 
+### W005-B S3.2主题三第一轮：混合/生成表示在GCL中的不同角色
+
+来源：[B方向主题三第一轮报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)。跨W比较时需区分：
+- **额外负样本key**：ProGCL-mix按可靠性/困难度混合真实负样本表示，HNGCL由ADNet系数与在线节点表示构造共享生成负样本集合，WLGCL由关系不一致的困难负样本插值构造额外负样本表示；这些方法的目标是把新负样本表示加入对比损失，需分别核对原真实节点负样本是否保留及梯度回传路径。
+- **混合anchor**：M-Mix论文将多节点混合表示作为anchor；其固定node代码将混合融入局部节点表示，实际跨视图身份目标与论文Eq.9的负项分区不同。不能只称作“额外负样本生成”。
+- **混合anchor与身份目标同时变化**：ID-MixGCL将节点表示与无监督节点身份向量按相同系数混合，两个来源节点成为加权正样本，其他节点仍为负；身份向量不是节点类别标签。
+- **扰动输入后重新编码**：HiTCo-GCL通过打乱/二值化特征输入及共享GNN得到额外负样本表示；代码保留真实节点负，但随机扰动不自动构成语义反事实。
+- **任务边界**：DropMix固定公开代码实际为节点—图摘要BCE，而非论文方法段描述的标准节点—节点InfoNCE；它不能作为同一负样本分母机制的直接证据。DCGCL摘要确认双通道图/特征扰动和后期注入，但生成对象粒度与损失接入未核，不补写为节点负样本key。
+
+**可复用的GCL检查原则：** 混合/生成后必须确认新表示在对比任务中是anchor、正样本还是负样本；原真实节点负样本是否仍在分母；正样本目标是否改变；生成系数/扰动是否可训练；梯度回到哪些来源节点表示；最终冻结读出是否包含混合后的表示。不能将“用了mixup/生成器”直接等同于“新增困难负样本”。
+
 ### W005 R3 补充：对比任务与判别特征的可复用性
 
 [Which Features are Learnt by Contrastive Learning? ICML2023](https://proceedings.mlr.press/v202/xue23d.html) 与[IFM NeurIPS2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9089441/) 的作者理论/受控任务显示简单解与比较难度可能影响类相关特征保留，非真实同配图普适结论。[gCooL WWW2022](https://par.nsf.gov/servlets/purl/10332505) §3.1–3.2/Eq6–17联合社区密度、真实节点实例对比、节点-社区对比；社区数量/代码任务边界未新核。[RELGCL IJCAI2025](https://ijcai.org/proceedings/2025/358) §3.1–3.3采用同一anchor相对不同hop集合的学习，不能等同多个节点共同承担判别。[PC-CLIP](https://arxiv.org/abs/2409.09721)对图像表示差与外部差异文本进行对比，作者报告属性排序/零样本分类收益，不可直接外推无标签图。前期[W001 support/query](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE5_DEEP_OPEN_EXPLORATION_SUPPORT_QUERY_CONTRAST_2026-11-26.md)已研究从部分节点形成可用于其他节点的判别方向，不应重新宣称发现该思想。[W005 R3](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_R3_REUSABLE_NEGATIVE_DISCRIMINATION_2026-11-28.md)发展实际负参考对与其他成员相对判别的具体任务组织，保留原节点真实负；未证独立贡献或分类增益。此次PDF部分截图403/502，以可读文本及历史报告为准，未运行作者代码或新训练。共同知识只保留成熟事实与前身入口，不将R3设为全局方向。
