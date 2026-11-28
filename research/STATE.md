@@ -29,7 +29,7 @@
 各入口持续独立维护本分支；每轮记录目标、实际成果、质量、遗留问题、下一步及待总体整合的证据。不固定阅读名单、轮次或论文数量。上述摘要是最近一次协调快照；实时进展必须读取各子分支最新STATE，不能从本表推断。子分支不是新的W或固定论文题目。
 
 ### 当前共同资产组织（2026-11-28，用户确认）
-[单篇方法研究资产规范与导航](W005_METHOD_ASSET_GUIDE.md) 为W005三个并行入口的共同要求。首轮整理已完成11篇论文主文档及1份项目内部H/Z资产（复用既有证据，不代表全部机制均已核全），各方向下一项任务保持。固定资产目录：[B@3dee571b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3dee571bfea6cb308522f54b7bd98530529a0aa1/research/w005_methods/README.md)、[E@69b501d7](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/69b501d77eae20fed3d8e2ba87a76f19a6a47a8d/research/w005_methods/README.md)、[F@4bc67c26](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4bc67c2667d598f36366ad904b1e421793baf484/research/w005_methods/README.md)。本次读取并更新后各子分支提交B 502dceaf、E 8f4ef4a8、F 8b6f7c07。以后按源索引与固定证据去重，关联研究同步完善单篇文档，方法发展充分利用完整资产，不以建档数计研究进展。此为W005组织调整而非总体实质整合、全局规则变化、选题或训练授权。
+[单篇方法研究资产规范与导航](W005_METHOD_ASSET_GUIDE.md) 为W005三个并行入口的共同要求。首轮整理已完成11篇论文主文档及1份项目内部H/Z资产（复用既有证据，不代表全部机制均已核全），各方向下一项任务保持。固定资产目录：[B@3dee571b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3dee571bfea6cb308522f54b7bd98530529a0aa1/research/w005_methods/README.md)、[E@69b501d7](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/69b501d77eae20fed3d8e2ba87a76f19a6a47a8d/research/w005_methods/README.md)、[F@R24](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/README.md)。本次读取并更新后各子分支提交B 502dceaf、E 8f4ef4a8、F 8b6f7c07。以后按源索引与固定证据去重，关联研究同步完善单篇文档，方法发展充分利用完整资产，不以建档数计研究进展。此为W005组织调整而非总体实质整合、全局规则变化、选题或训练授权。
 
 ### 最近研究质量及当前未解决工作
 
