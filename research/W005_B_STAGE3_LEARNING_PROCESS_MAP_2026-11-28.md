@@ -56,7 +56,7 @@ S3.1的共同坐标是观察完整学习过程；它不意味着后续只能按�
 
 四个主题不是互斥论文分类。一篇论文可跨主题出现；三个贯穿维度不另建论文类别。比如PNS同时涉及关系角色和集合选择，ProGCL-mix同时涉及可靠性估计和负对象构造，UGCL同时影响观察关系和负权，CaliGCL同时涉及关系判断与任务反馈。应根据具体比较问题调用单篇文档，而不是强迫每篇论文只归入一个主题。
 
-当前先开展主题一。主题一第一轮已确认：Node Similarity的独立正负软关系、FD4GCL的阈值式角色重分配主张、ProGCL/AUGCL的可靠性/不确定性加权、AdaS的非单调难度采样与PoR反馈、GRAPE的mask/pos两种关系利用、IFL的额外匹配但保留分母、CaliGCL的交替关系判别、NML-GCL的可学习负度量，以及UGCL/PNS的多环节作用。详细比较见[主题一第一轮报告](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)。这些方式不是同一种“负样本质量估计”。
+当前先开展主题一。主题一第一轮已确认：Node Similarity的独立正负软关系、FD4GCL的阈值式角色重分配主张、ProGCL/AUGCL的可靠性/不确定性加权、AdaS的非单调难度采样与PoR反馈、GRAPE的mask/pos两种关系利用、IFL的额外匹配但保留分母、CaliGCL的交替关系判别、NML-GCL的可学习负度量，以及UGCL/PNS的多环节作用。详细比较见[主题一第一轮报告](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)。这些方式不是同一种“负样本质量估计”。第二轮进一步比较五种处置方式及其分母/梯度差异，见[主题一第二轮报告](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)。
 
 ## 2. 关系证据如何形成，以及关系如何改变实际角色
 
