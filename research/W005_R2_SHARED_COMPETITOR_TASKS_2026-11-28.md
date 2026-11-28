@@ -2,6 +2,8 @@
 
 2026-11-28。第2轮实质方法研究。没有新增训练、作者代码运行或正式选题。本轮独立选择发展学习任务而不是继续R1负对象构造；R1保留探索记录，不默认迭代。
 
+> **R2后复核（2026-11-28）**：用户指出方法构思距成熟论文思想仍有差距。补核[ID-MixGCL](https://arxiv.org/abs/2304.10045) §III-D–F/Eq14–19及§IV-D3：已实现近邻表示混合、原节点软身份对比，R2遗漏W004 R7已核的直接近邻；R2 Z项与其学习机制一致（原完整H/Z任务保留、附加H关系目标仍有区别），不能把近邻混合身份本身作为新贡献。作者报告LocalMixup在Cora较好、RandomMixup在CiteSeer较好，不支持近邻组织普遍有效。未运行作者代码或穷尽原创新颖性。撤回R2优先实验建议，保留历史原型，当前状态见STATE。
+
 ## 1. 本轮实际恢复的证据
 
 读取main最新AGENTS、RESEARCH_TOPIC、SHARED_METHOD_DEVELOPMENT和W005 STATE/R1；定向查W001 R12、R14、R18以避免重复群体均值、共同参照、残差分工、局部任务。直接读取Suitable@ca613f1d的[runs/context_roles/comparison.json](https://github.com/coinrainy/Suitable/blob/ca613f1dac5f64cc6b2bb1960faa6a73cc517ac5/runs/context_roles/comparison.json)及[scripts/predictive_gcl.py](https://github.com/coinrainy/Suitable/blob/ca613f1dac5f64cc6b2bb1960faa6a73cc517ac5/scripts/predictive_gcl.py)第25–154行等。前者十独立编码器种子、旧test-guided开发：
