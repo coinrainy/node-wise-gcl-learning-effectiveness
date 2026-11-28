@@ -457,3 +457,9 @@
 ## 2026-11-28 — W005-F R11 开放式关联论文拓展
 
 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/495d0a415cebc653d9113ee7c7507dac04436458/research/W005_F_R11_OPEN_LITERATURE_EXPANSION_2026-11-28.md)。恢复共同规范及B/E/F最新目录、历史C1；补深GradGCL C1-027、DNGCL C1-117、HAGCL C1-098，新增MASS多标签关联研究。四份单篇主文档及固定证据见报告和STATE；GradGCL全文/无代码、DNGCL可检索正文/全文入口受限、HAGCL预览与主代码/全文403、MASS全文+主代码/真类数与非线性probe。实际学习职责、目标梯度和最终读出区分；不计四篇全新发现或全部合规。新增其他五项题录/摘要入口但非深读；不限制下轮范围。当前24篇图学习/图对比相关论文（含邻近）及3篇跨域和1份内部资产，数量非收敛判据。E的LCN/Str-GCL与F独立记录及此前DCMSL待总协调归并。未训练、未具体构思、未选题、未整体综合。继续开放式论文拓展，由用户决定阶段转换。
+
+---
+
+## 2026-11-28 — W005-F R12 开放式关联论文拓展
+
+[关联报告](W005_F_R12_OPEN_LITERATURE_EXPANSION_2026-11-28.md)、[F-R12固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9bd66acaa9720f36390077a39cbba6bbefc9697b/research/W005_F_R12_OPEN_LITERATURE_EXPANSION_2026-11-28.md)。恢复共同规范、B/E/F最新目录及相关历史证据；新增CDLG（预印本+固定32b1c1f7主代码，真实节点/通道两负任务、实际BCE、置换自身与冻结评价边界）、GTCA（AAAI2025正式全文+固定635898be主代码，两编码器共同构造关系/训练、分块索引及空集合差异）、Local-GCL（arXiv v1全文，局部邻居正与全体真实节点核近似竞争，源码/正式发表/核参数待核）。[CDLG@0aba0703](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0aba07036e37fe3821cde9d3980a29bad891ae4c/research/w005_methods/CDLG.md)、[GTCA@31d9e474](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/31d9e474b7052ebc620aba87837f87a60e85dbed/research/w005_methods/GTCA.md)、[Local-GCL@9fa912bd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9fa912bd4342a3c945e1d2c47d42ef6688fede8d/research/w005_methods/Local_GCL.md)。作者结果非项目结果，三份主文档非三篇全新发现或全部合规基线。C-AFGCL/GLPACO/SLGGCL/SSD按预览/摘要保留；MTGCL/MDGCL复用E/B已有资产。当前27篇图相关论文（含邻近）、3篇跨域及H/Z内部资产，非全局去重计数。仅更新F，不训练、不构思、不选题、不做整体综合；下一轮保持开放式拓展，由用户决定阶段转换。
