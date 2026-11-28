@@ -47,7 +47,7 @@
 | [AutoSSL](AutoSSL.md) | F-R16/C2；ICLR2022正式全文与固定a136cfdd代码；全局伪同配代理任务权重搜索，非传统节点身份负GCL |
 | [PARETOGNN](PARETOGNN.md) | F-R16/C2；ICLR2023正式全文与固定e6092b0a代码；每步共享encoder梯度MGDA，五任务中仅MI-NSG有真实节点负，含重建/预测 |
 | [C-AFGCL](C_AFGCL.md) | F-R17/C2；正式出版页摘要/引言/框架片段；局部邻居正/真实节点负、全局传播补全、属性重建；全文公式/代码/冻结读出待核 |
-| [MS-CIA](MS_CIA.md) | F-R17/C2；作者摘要/正式题录；子图/图/节点三粒度目标及injective node augmentation；全文公式/负池/代码/冻结读出待核 |
+| [MS-CIA](MS_CIA.md) | F-R17/R19-C2；作者摘要/正式题录；子图/图/节点三粒度；二级survey同时列InfoNCE节点实例与JS节点—图判别线索，原文公式/负池/代码/冻结读出待核 |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
@@ -96,3 +96,6 @@
 - 本目录的 MDGCL-Multiple Diffusion 与 B 分支的 MDGCL-Model Discrepancy 是两篇不同论文，不能因缩写相同而复用同一方法文档。
 - 本目录的拓扑保持图/超图 GCL 与不确定性引导 GCL 等其他同名缩写工作必须按完整标题区分。
 - SMHCL 原文训练标签使用的内部矛盾已补入 [SMHCL.md](SMHCL.md)；当前不将其计作严格无监督合规方法。
+
+
+[R19固定报告](../W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)：补充SLGGCL的local-local/local-global MI任务主张、M3SGCL的online/target多路径子图对比、MS-CIA的InfoNCE+JS二级分类线索、EA-MGCL社区中心与density/pooling任务片段，以及SDCL正式题录。均按证据等级区分，未核实的anchor/positive/negative、真实节点负池、共享梯度和冻结读出不补写。R19部分完成，C2仍未判充分。下一轮R20开放扩展节点—图/子图判别及多粒度任务脉络，不进入整体综合。
