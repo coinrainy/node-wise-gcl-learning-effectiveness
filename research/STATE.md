@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005子工作ACTIVE，已完成R1–R29关联研究；F-S3.1 R1/R2/R3均已完成（统一学习任务地图、84份本地资产映射、反向压力审查）；B/E共享资产按唯一主文档复用；当前下一步为F-S3.2不同学习组织方式的实质比较。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的R1–R4为W005历史成果，不计入本子工作轮次。
+> 2026-11-29，W005子工作ACTIVE，已完成F-R1–R29关联研究及F-S3.1 R1–R3（统一学习任务地图、84份本地资产映射、反向压力审查）；F-S3.2 R1已完成，当前进行不同学习组织方式的实质比较，下一项为R2训练协调、梯度路径与最终读出。B/E共享资产按唯一主文档复用。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的W005 R1–R4为历史成果，不计入本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -280,26 +280,39 @@ R29部分完成。未进行方法构思、整体选题、Suitable实验或训练
 ## F-S3.1 R2 已完成——全量已有资产映射（2026-11-28）
 
 正式成果：
-- [R2全量学习任务—机制对应矩阵](W005_F_S3_1_R2_FULL_TASK_MECHANISM_MAP_2026-11-28.md)：映射F本地84份方法/项目资产，并纳入F研究实际调用的B/E跨W共享资产。
-- [R2映射复核报告](W005_F_S3_1_R2_MAPPING_REVIEW_2026-11-28.md)：记录映射口径、C1–C6覆盖判断、资产归属问题及下一步。
+- [R2全量资产映射报告](W005_F_S3_1_R2_FULL_ASSET_MAPPING_2026-11-28.md)
+- [R2全量任务—机制矩阵](W005_F_S3_1_R2_FULL_TASK_MECHANISM_MATRIX_2026-11-28.md)
 
-本轮按任务、任务条件、控制机制和表示来源四类单位整理；对每个资产分别记录实际比较对象、候选/实际负对象、任务组合、节点参与、训练组织、梯度/参数职责、最终读出及证据边界。84份本地文档中包括H/Z项目配方、跨领域和邻近方法；不能把84份都称为完整合规GCL论文。F方法目录105条入口包含跨W共享引用；literature索引157条记录包含历史候选和待核线索，三种数字不等同于已完整研究论文数。
+完成F本地84份方法/项目资产映射，并按唯一主文档复用B/E相关资产。84份包括H/Z项目内部配方、直接GCL、邻近图SSL、跨领域和部分证据方法，不等于84篇完整核验且符合项目约束的论文。R2明确区分T1–T8学习任务、C1–C6控制机制、表示来源/读出及不同负对象单位。
 
-R2形成的关键认识：
-- 节点身份、节点关系、node-context、node-group/prototype、node-attribute、分配一致性和任务关系估计需要分别描述。
-- 多视图/多头/多hop可能仍是同一个节点身份任务，不自动等于多任务。
-- 候选筛选、pair权重、逐节点任务路由、全局时间课程、任务权重/梯度协调是不同控制位置。
-- corruption negatives、真实节点embedding negatives、prototype/centroid negatives、subgraph mismatch negatives和graph-summary negatives不能合并。
-- 训练中参与的表示与最终冻结读出不一定相同；共享encoder也不意味着所有目标都有有效梯度。
-- C1–C4已有较广的学习方式证据；C5/C6有实质机制覆盖，但符合项目全部约束的直接证据仍偏弱。
-- 发现F/E之间DCMSL、LCN、Str-GCL、SubG-Con等文档存在重复或共享归属，需要总协调确认唯一主文档；本轮不修改其他分支。
+## F-S3.1 R3 已完成——统一学习任务地图反向压力审查（2026-11-28）
 
-目标达成：**R2映射任务完成**。质量判断：矩阵已覆盖全部F本地资产，足以进入R3反向压力审查；但资产映射不等于所有论文机制已完整核验，也不等于C1–C6文献穷尽。未新增论文、未重新精读全部84份文档、未提出方法、未选题、未实验。
+正式报告：[R3反向压力审查](W005_F_S3_1_R3_REVERSE_PRESSURE_AUDIT_2026-11-28.md)。
 
-## 下一项具体任务 — F-S3.1 R3：统一地图反向压力审查
+R3使用MUL/COIN、DGI/MVGRL/G-Zoom、NHGMI/ML²-GCL/HALO、S3-CL/DCMSL/CGWD、AutoSSL/PARETOGNN/ControlG、GraphTCM/MHGCL-HA/MUX-GCL等机制差异明显的资产，反向检查地图。结论：
+- R1七环节骨架可保留，不需要增加顺序阶段；应作为带反馈边的多维过程图理解。
+- 任务、任务条件、控制机制和表示来源必须分开；多视图/多层不自动构成多任务。
+- 候选筛选、pair贡献、逐节点任务路由、全局时间课程、梯度协调及独立预训练后融合是不同机制。
+- 负对象需区分N-real、N-group、N-context、N-corrupt、N-mismatch，并补充N-edge（非边/边存在性目标）与N-feature（特征边缘或特征维度对象）；N-context还需注明node-subgraph、node-global、graph-summary等具体单位。
+- 共享encoder不足以说明任务耦合；需记录共享分母、独立loss联合反传、共享候选但不同目标、pair权重、stop-gradient、EMA/teacher、交替、分时和后融合。
+- C1–C6均有多种组织方式，但C5/C6直接满足项目全部约束的实例仍较少；部分方法仍为摘要/预览或代码未核。
 
-- 选取R1压力测试之外、机制差异明显的资产，反向检查地图能否准确描述其学习任务、候选/分母、控制机制、梯度路径和最终读出。
-- 重点检查：多视图与多任务的区分；node-global/node-neighborhood/node-subgraph的对象边界；逐节点样本选择与逐节点任务路由；群体关系筛选负、改变pair贡献、形成独立原型任务及替代节点负的区别；共享编码器梯度协调与时间调度的区别。
-- 建议压力样本：MUL/COIN、DGI/MVGRL/G-Zoom、NHGMI/ML²-GCL/HALO、S3-CL/DCMSL/CGWD、AutoSSL/PARETOGNN/ControlG、GraphTCM/MHGCL-HA/MUX-GCL。
-- 检查C1–C6是否有真实遗漏或错误归类；只对影响地图判断的具体公式、代码、梯度或读出缺口定向补核。
-- 不扩展论文池，不提出方法，不选题，不启动实验。R3通过后再进入F-S3.2实质比较。
+## F-S3.2 R1 已完成——学习对象与关系信息作用位置比较（2026-11-29）
+
+正式报告：[R1任务对象与关系控制比较](W005_F_S3_2_R1_TASK_OBJECTS_AND_RELATION_CONTROL_COMPARISON_2026-11-29.md)。
+
+本轮比较两类问题：同一身份目标在不同表示来源上执行，与真正增加node-neighborhood/node-subgraph/node-global/node-prototype等不同比较对象；群体关系分别作用于负候选、pair贡献、独立群体目标、逐节点任务路由或负对象替代。主要结论：
+- LCN、MHGCL-HA、MUX-GCL、MDGCL、Sp2GCL的表示来源不同，但核心仍可为同一节点身份比较；各自的候选、梯度和最终readout仍有实质差别。
+- G-Zoom的micro、meso、macro是真正不同的比较对象，但只有micro明确保留传统真实节点负，其他任务使用corruption negatives；DGI/MVGRL的node-global也不能与采样子图任务混同。
+- S3-CL过滤真实节点负候选并增加node-to-prototype目标；gCooL保留身份负并增加群体任务；DCMSL同时改变pair贡献和增加社区均值任务；HALO改变pair贡献并训练assignment consistency；CurGL逐节点切换任务；CGWD以centroid替代传统节点负。
+- 具体节点例子与作者实验、代码/论文差异和项目适配边界见报告。没有形成正式方法候选或选题。
+
+**目标达成：F-S3.2第一轮完成。** 本轮不扩展论文池、不进行方法构思、不选题、不运行Suitable或训练。
+
+## 下一项：F-S3.2 R2——训练协调、梯度路径与最终读出比较
+
+- 比较多任务同一步联合反传、交替更新、EMA/target参照、共享encoder梯度协调、分时block任务执行及独立任务预训练后融合。
+- 重点调用gCooL、S3-CL、DCMSL、MERIT、AutoSSL、PARETOGNN、ControlG、GraphTCM、LCN、MUX-GCL等已有主文档。
+- 分清loss权重、共享参数梯度协调、停止梯度参照和任务执行时间分配，不将它们统一称为动态多任务。
+- 检查辅助分支、中间层、teacher、群体中心是否进入最终冻结表示，以及作者消融是否支持其独立贡献。
+- 只对影响判断的梯度、optimizer、detach或readout缺口定向补核；不扩展论文池、不提出方法、不选题、不实验。
