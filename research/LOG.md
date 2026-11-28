@@ -391,3 +391,10 @@
 
 ## 2026-11-28 — W005-E 单篇方法资产组织调整（不新增轮次）
 用户要求B/E/F均同步积累重要相关论文的完整方法文档。按[W005共同规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)，整理首轮gCooL、HomoGCL、CSGCL（3篇），见[固定资产目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/69b501d77eae20fed3d8e2ba87a76f19a6a47a8d/research/w005_methods/README.md)。复用既有报告/原文/代码证据，明确各文档完整机制与未核边界，不冒称新精读、复现、分类增益。关联报告加资产链接，STATE新增接续规则，既有研究轮次和下一项研究任务保持，未新训练、正式选题或修改全局任务。后续读取三个目录去重，主文档归属与共享证据由总协调按实际情况管理。
+
+
+---
+
+## 2026-11-28 — W005-E R2：成员集合共同学习（GSC→FOSSIL）
+
+恢复main指导、W005路线/资产规范、三分支目录及旧direction-2有关记录；未找到旧FOSSIL专篇。选择FOSSIL原文明确前身GSC开展关联研究，补核两篇原文、固定作者代码与实验表格。新增[GSC](w005_methods/GSC.md)、[FOSSIL](w005_methods/FOSSIL.md)主文档及目录，形成[关联报告](W005_E_R2_SUBGRAPH_MEMBER_COLEARNING_2026-11-28.md)（固定ee5f5ec）。核实GSC共享T及实际GWD用WD计划、缺传统节点负/测试选encoder；FOSSIL保留子图比较并加入真实节点对比、融合gate两步独立更新、代码cost/邻接差异、LRE取最高test；Table3缺同架构node-only、pooling在部分图不弱。关联E1与历史反例，保留重叠群体成员任务及多层读出发展空间，不定新方法。E2首组基本完成，未覆盖其他全部成员组织；部分PDF截图验证受限，用arXiv补核，未运行代码或训练。下一项横向进入E4多层表示形成与读出，E3保留；R3后轻量检查方向覆盖。仅改本分支，待总体整合写STATE，不改main/W005总分支/Suitable。累计2轮。
