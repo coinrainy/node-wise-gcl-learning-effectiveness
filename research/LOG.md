@@ -604,3 +604,8 @@
 新增[阶段3工作安排](W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md)和[主题一第一轮固定报告](W005_E_S3_2_THEME1_GROUP_FORMATION_AND_MEMBERSHIP_R1_2026-11-28.md)。用户要求E方向也按B方向阶段3标准进行系统知识整合。此前E内部整合R1/R2保留为S3.1地图及初步端到端材料，不再视为完整阶段3已完成。
 
 本轮复用gCooL、HomoGCL、CSGCL、DPCAC、MCGRL、AUAR、CueGCL、CAP、Community-CL、FCGL、Mazi、IGCL-CS、CAGCL、CL-OND等既有主文档，比较群体关系来源、成员表达、更新方式、梯度反馈和K/粒度边界。主要认识：固定群体可以改变观察、正样本集合或形成粗粒度对象；在线聚类可通过detach重分配、可微软成员、双分配交集等不同路径反馈；medoid、成员分配向量、模糊重叠和层次parent是不同成员表达。明确真实类别数依赖边界。第一轮部分完成；下一轮围绕成员关系质量/不确定性、稳定性和群体粒度继续比较。无新论文主文档、无方法构思、无训练、无选题。
+
+
+## 2026-11-28 — E阶段3 S3.2主题一第二轮：成员质量、稳定性与群体粒度
+
+新增[主题一第二轮固定报告](W005_E_S3_2_THEME1_GROUP_QUALITY_STABILITY_GRANULARITY_R2_2026-11-28.md)及部分核查方法资产[SR-SPG](w005_methods/SR_SPG.md)。本轮将成员归属程度、pair关系质量、群体结构强度、成员代表性、不确定性/置信度、跨视图一致性和时间稳定性分开；比较固定分区、在线重分配、跨视图/拓扑一致、周期medoid、交替优化和EMA时间平滑。补充SR-SPG（Neural Networks 2026）作为EMA原型与时间平滑自训练参照，证据仍为摘要/预览级；定向核查NS4GC原文及作者代码，确认其是pairwise node-similarity matrix学习而非group membership assignment，且其损失不包含传统node-node InfoNCE、最终K-means评估从Y读取簇数，仅作邻近参照。确认软成员不等于置信度、代表性不等于可靠性、跨视图一致不等于时间稳定、稳定不等于正确；群体粒度不只由K决定。主题一两轮达到进入主题二的知识整合质量，原文/代码缺口保留。无训练、无方法构思、无选题。
