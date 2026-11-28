@@ -6,7 +6,7 @@ W005-E R9。**期刊/会议核心框架、实际旧版URL训练和TAPS已核，�
 - 输入普通属性图X,A；节点编码MLP，不要求在每层做图传播。TAPS用两个邻接指示行的二元联合概率/互信息估计结构依赖，仅在已有相邻节点对中排序，离线确定邻居；TAPS-1选择一个，TAPS-k选多个，N2N使用全邻域。k是邻居数不是类别数。
 - 原文§III surrogate InfoNCE：同层节点h_i与所选邻域表示a_i比较，分子exp(sim(h_i,a_i)/τ)，分母Σ_j exp(sim(h_i,h_j)/τ)，包括自身。其他真实节点负样本竞争保留，但不是常规双视图同一节点跨视图正样本项；聚合a_i甚至不一定作为独立key进入分母。TAPS-1时选中的正邻居也进入分母。与NCLA先比较每个成员再求和不同，N2N在表示层形成一个组合对象。
 - 期刊§V/Fig1说明先构造输入层邻域均值、共享MLP编码两套输入；§III的目标以隐藏节点/邻域均值表述。非线性下MLP(mean X)≠mean MLP(X)，不武断把两种路径认作完全相同。公开旧URL采用后一种聚合编码向量的路径。原文讨论图平滑及表征学习，但实际关系对比与图传播应分开，不重启D001。
-- JL是联合监督路径：分类CE与对比加权，不能作为无监督预训练证据。URL独立无监督学习后冻结表示分类。期刊另新增NF-N2N，通过节点邻域对齐及图信号去相关（whitening/auto/cross-correlation等）避免坍塌，缺传统真实节点负，不纳入本项目直接框架。README中明确区分CVPR路径和NF路径。
+- JL是联合监督路径：分类CE与对比加权，不能作为无监督预训练证据。URL独立无监督学习后冻结表示分类。期刊另新增NF-N2N，通过节点邻域对齐及图信号去相关（whitening/auto/cross-correlation等）避免坍塌，缺少传统节点实例对比中的其他真实节点负样本机制，不纳入本项目直接框架。README中明确区分CVPR路径和NF路径。
 ## 实际公开URL实现
 [unsupervised_representation_learning_main.py](https://github.com/dongwei156/n2n/blob/d3df730eb060b569a71758baf17caf1d30eeec25/unsupervised_representation_learning_main.py)、[mut_sampling.py](https://github.com/dongwei156/n2n/blob/d3df730eb060b569a71758baf17caf1d30eeec25/mut_sampling.py)、[tools.py](https://github.com/dongwei156/n2n/blob/d3df730eb060b569a71758baf17caf1d30eeec25/tools.py)、README。
 - Dense/ReLU隐藏层默认512，训练dropout，末层Dense(num_classes)。返回末层y及末层前隐藏H；TAPS-1由预存index gather对应H/y，多成员分支用预存稀疏邻接矩阵乘H/y；mut_sampling先估计邻接行MI、选择top-k并对A mask，再由get_L_DA构造稀疏矩阵；k=None使用全邻域。没有每轮在线聚类。
