@@ -248,7 +248,7 @@ R24新增MUX-GCL完整方法核查及h-GCL、UGT-GCL、USAF-GCL的证据受限�
 
 - **MUX-GCL（Electronics 2025）**：最终层节点表示与另一视图的第0至L层表示逐尺度对比；中间层是训练参照而非最终读出。负样本仍是其他真实节点，但按拓扑effective-patch affinity降低可能结构重叠节点的负贡献。它是跨层节点身份目标，不是独立node-to-graph或community任务。作者代码当前快照存在缺失依赖/配置、默认权重只启用部分尺度、test-selection问题，不能视为已复现。
 - **h-GCL（2026，部分证据）**：node/local/global正样本层次、online/target编码器和target更新可见；算法最终返回online表示。出版社附录公开L_OC正交约束和L_MI互信息正则公式，但核心多层损失分母、真实节点负池和冻结读出尚未确认，不能计为项目合规方法。
-- **UGT-GCL（TKDE 2024，摘要级）**：augmentation-free Graph Transformer、nearest-neighbor正样本、多尺度表示及不同正负相似度；精确负样本单位、类数与读出待核。
+- **Unsupervised Graph Transformer（TKDE 2024，摘要级；索引简称UGT）**：augmentation-free Graph Transformer、nearest-neighbor正样本、多尺度表示及不同正负相似度；精确负样本单位、类数与读出待核。
 - **USAF-GCL（Pattern Recognition 2024，摘要级）**：使用global/local语义视图和pseudo-homology；作者称无外部标签，但摘要中“predicted and true labels”目标的确切含义仍需原文核查。
 
 跨分支边界：
