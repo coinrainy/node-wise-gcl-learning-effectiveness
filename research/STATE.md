@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005 子工作 ACTIVE，已完成第25轮实质关联研究（R25补充表示空间分工、群体原型任务及逐节点邻居正样本组织；R25部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
+> 2026-11-28，W005 子工作 ACTIVE，已完成第26轮实质关联研究（R26补充真实节点负样本下的逐节点关系组织、跨阶段表示与替代比较对象；R26部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -193,26 +193,29 @@
 
 新增NHGMI、DiGCL、AdaGCL+三份单篇文档；复用CurGL、AutoSSL、GraphTCM既有主文档。明确区分逐节点样本选择（NHGMI）、逐节点任务分配（CurGL）、epoch级课程调度（DiGCL）、全局任务权重（AutoSSL）、训练后任务相关性/表示组合（GraphTCM）和动态增强参数（AdaGCL+）。NHGMI为异构图且相似度依赖缺失，代码验证存在test-selection泄漏；DiGCL为有向图且论文/默认代码负池不一致；CurGL后期可能不再保留真实节点负任务；AdaGCL+作者代码明确使用标签监督，不能计无监督方法。更新F方法目录、C1–C6覆盖审查、literature索引及main共享研究基础。MS-CIA、DCLN、HeGCL完整正文仍未取得，AdaGCL+完整正文也未取得。R23部分完成，C1–C6均未宣布覆盖充分。未进入整体综合、方法构思、选题或实验。
 
-## R25 已完成（部分）——表示空间分工与逐节点邻居正样本组织（2026-11-28）
+## R26 已完成（部分）——真实节点负样本下的逐节点关系组织与阶段表示（2026-11-28）
 
-固定报告：[W005_F_R25_REPRESENTATION_SPACE_SEPARATION_AND_NODEWISE_POSITIVE_SELECTION_2026-11-28.md](W005_F_R25_REPRESENTATION_SPACE_SEPARATION_AND_NODEWISE_POSITIVE_SELECTION_2026-11-28.md)。
+固定报告：[W005_F_R26_NODEWISE_RELATION_ORGANIZATION_AND_STAGE_AWARE_LEARNING_2026-11-28.md](W005_F_R26_NODEWISE_RELATION_ORGANIZATION_AND_STAGE_AWARE_LEARNING_2026-11-28.md)。
 
-新增单篇文档：
-- [MLG-CPC](w005_methods/MLG_CPC.md)：IJCAI2023完整论文/公式/算法/消融已核；feature、prototype、cluster assignment分别在不同表示空间优化；但K使用真实类别数、最终输出聚类assignment，且没有传统节点embedding负池，只作为C3/C4邻近参考。
-- [GCL-GATH](w005_methods/GCL_GATH.md)：IJMLC2025正式摘要、图示与算法预览；拓扑/属性联合选择邻居正样本，边级自适应增强；作者仓库仅见ZIP，源码未检查，真实负池/类数/冻结读出待核。
+新增5篇单篇方法文档：
+- [ML²-GCL](w005_methods/ML2_GCL.md)：ICML2025正式全文及作者代码静态核查；单视图、LLE闭式正样本权重、其他真实节点负、冻结LR，是本轮最接近项目约束的直接C5方法。代码存在负对角线/零权重补集及checkpoint实现边界。
+- [UGCL IJCAI2025](w005_methods/UGCL_IJCAI2025.md)：正式全文与公式核查；同一pair uncertainty共同影响多尺度增强边与真实节点负权重；K-means簇数选择、U_ij公式/文字不一致及增强邻接对称化待核。
+- [M3P-GCL](w005_methods/M3P_GCL.md)：AAAI2025正式全文与公开代码静态核查；priority/supporting表示和真实节点负，但真实标签派生edge homophily决定view role，不符合无标签预训练。
+- [SAGCL](w005_methods/SAGCL_AAAI2026.md)：AAAI2026正式全文及不完整作者代码静态核查；TAG的NodeMoE逐节点专家融合与FT/FP/LLM阶段对齐，使用shuffle真实节点负；文本图专用且代码不完整。
+- [GRASS](w005_methods/GRASS.md)：IJCAI2025正式全文、理论、实验及作者代码静态核查；node-attribute包含/不包含对比，不是传统node-node负；公开代码训练/读出存在严重差异。
 
 跨分支复用：
-- E分支[MCGRL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MCGRL.md)完整资产，不重复建档。它以多拓扑global/local节点表示、SIoU群体匹配和真实节点负样本共同学习，但K-means使用真实类别数，且作者下游为半监督评价。
-- 复用F已有LCN、MUX-GCL、h-GCL、C-AFGCL等资产，不重复建档。
+- B分支SGCL主文档用于比较连续正负关系要求，不重复建档；UGCL IJCAI2025与B负样本学习也有直接联系，保留本F主文档供B后续复用。
+- E分支NCLA主文档用于比较学习式多头邻居正样本权重，不重复建档。
+- 复用F已有C-AFGCL、h-GCL、GCL-GATH、MUX-GCL、LCN等资产，保留各自证据边界。
 
-C3新增“不同表示空间分别承担目标”的完整邻近证据；C4进一步区分prototype、cluster assignment、global/local node representation；C5增加拓扑—属性联合邻居正样本候选；C6增加边级自适应增强候选。R25部分完成，C1–C6仍不宣布覆盖充分。
+C3增加训练参照/最终读出不对称及节点/属性表示来源；C4进一步区分priority/supporting节点表示、FT/FP/LLM阶段表示与node-attribute比较对象；C5补充LLE逐节点正样本权重、UGCL pair uncertainty和NodeMoE逐节点专家来源；C6补充同一不确定性跨视图构造与负样本损失的协同。R26部分完成，C1–C6仍不宣布覆盖充分。
 
-本轮未开展方法构思、整体综合、选题、实验或Suitable修改。
+## 下一项具体任务 — R27：继续补足项目约束下的多对象节点级GCL
 
-## 下一项具体任务 — R26：继续寻找项目约束下的多对象节点级GCL
-
-- 优先寻找在普通同配属性图上同时保留传统真实节点embedding负样本、并让节点与局部/群体/全局表示承担不同学习职责的完整GCL。
-- 对GCL-GATH仅在能取得可读源码或完整公式时继续补核；对h-GCL、Unsupervised Graph Transformer、USAF-GCL继续寻找新可读原文/代码来源，不重复访问已确认不可读页面。
-- 继续比较不同表示空间、群体原型和节点身份任务的共同优化方式；不把聚类K、cluster assignment或图级summary直接当成符合项目的冻结节点表示。
-- C5/C6继续保持开放，区分邻居样本选择、逐节点任务类型、训练时间调度与图增强参数。
+- 继续寻找普通同配属性图上同时保留传统真实节点embedding负样本、并让节点与局部/群体/全局表示承担不同判别职责的完整GCL。
+- 重点查找不同任务如何共享编码器、相互约束并共同形成最终节点表示；不要把单一InfoNCE中的多个负样本或多视图误称为多任务。
+- 真实类别数未知时仍能运行的群体/原型目标保持开放；复用MCGRL、MLG-CPC等已研究资产，不重复建档。
+- 若能取得新来源，补核UGCL的K-means簇数选择及增强邻接对称化；仅在取得完整公式/源码时补核h-GCL、GCL-GATH、C-AFGCL。
+- 复用ML²-GCL与B分支SGCL、E分支NCLA比较正样本组织，不重复建档。
 - 仍以论文拓展为主，不进入方法构思、整体综合或实验，除非用户另行决定。
