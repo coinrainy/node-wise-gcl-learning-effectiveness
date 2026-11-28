@@ -45,7 +45,9 @@
 | [UGCL(ICDM2022)](UGCL_2022.md) | F-R15/C1；正式题录及作者稿v1、固定训练/读出代码，IEEE最终全文与测试隔离未认证；区别B的UGCL |
 | [GraphTCM](GraphTCM.md) | F-R15/C2；正式题录及作者稿、代码静态核查，邻近图SSL，组合目标与默认评价差异 |
 | [AutoSSL](AutoSSL.md) | F-R16/C2；ICLR2022正式全文与固定a136cfdd代码；全局伪同配代理任务权重搜索，非传统节点身份负GCL |
-| [PARETOGNN](PARETOGNN.md) | F-R16/C2；ICLR2023正式全文与固定e6092b0a代码；每步共享encoder梯度MGDA，五任务中仅MI-NSG有真实节点负，含重建/预测 |\n| [C-AFGCL](C_AFGCL.md) | F-R17/C2；正式出版页摘要/引言/框架片段；局部邻居正/真实节点负、全局传播补全、属性重建；全文公式/代码/冻结读出待核 |\n| [MS-CIA](MS_CIA.md) | F-R17/C2；作者摘要/正式题录；子图/图/节点三粒度目标及injective node augmentation；全文公式/负池/代码/冻结读出待核 |
+| [PARETOGNN](PARETOGNN.md) | F-R16/C2；ICLR2023正式全文与固定e6092b0a代码；每步共享encoder梯度MGDA，五任务中仅MI-NSG有真实节点负，含重建/预测 |
+| [C-AFGCL](C_AFGCL.md) | F-R17/C2；正式出版页摘要/引言/框架片段；局部邻居正/真实节点负、全局传播补全、属性重建；全文公式/代码/冻结读出待核 |
+| [MS-CIA](MS_CIA.md) | F-R17/C2；作者摘要/正式题录；子图/图/节点三粒度目标及injective node augmentation；全文公式/负池/代码/冻结读出待核 |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
