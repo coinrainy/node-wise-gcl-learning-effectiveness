@@ -1,11 +1,15 @@
 # Current Research State — W005
 
-> 2026-11-28；分支 `phase2/w005-open-gcl`，从整合后的main独立建立。W005 ACTIVE，已完成第3轮实质方法研究，检查后3轮。非正式选题，无训练授权。用户最新要求优先。
+> 2026-11-28；分支 `phase2/w005-open-gcl`，从整合后的main独立建立。W005 ACTIVE，已完成第4轮实质方法研究，检查后4轮。非正式选题，无训练授权。用户最新要求优先。
 
 ## 当前目标
 依据[main任务](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)、[共同指导](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)及[共同证据](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)，发展真实同配属性图上完整无监督节点级GCL，保留真实节点负样本，预训练不使用真实标签或真实类别数，冻结线性分类；测试不参与选择。负学习、群体成员、多层次表示、不同学习任务等兴趣可独立或交叉发展，不预设底座，不默认续接W001—W004原候选。
 
 ## 最新进展
+
+[第4轮：从gCooL与GraphECL完整框架发展方法](W005_R4_MATURE_FRAMEWORK_DEVELOPMENT_2026-11-28.md)。按用户要求先读两篇完整原文的机制/消融/读出及作者公开代码，再构思。gCooL原论文节点/DeCA/社区三项及WikiCS消融支持联合学习；代码存在detach分配、实际成员均值、单方向重复、社区项早期退场、真实类数附近设K和test最大值评价边界。GraphECL原跨模型邻域正与两类负及MLP读出，代码实际负分区索引/方向不同，两个编码器共同训练；Suitable固定结果每图一encoder seed，不可排名。具体发展A：保留gCooL节点对比与DeCA，替换社区对比为软群体参照组织实际节点的两级竞争；由群体间概率与组内真实节点条件概率共同识别实际节点，最终仍读GCN。无标签粒度定K、保留普通真实节点负，说明普通softmax退化及历史条件任务近邻。B：GraphECL从其实际负职责出发，将原GNN内负作用发展为完整GNN实例对比、保留跨模型邻居学习，联合读出但与历史多来源接近；不强行组合。A优先深化，未确认独立论文贡献或分类收益。未训练/运行作者代码/穷尽近邻。当前4轮，不另开方式复盘。
+
+### 历史 R3
 
 [第3轮：负样本关系的可复用判别学习](W005_R3_REUSABLE_NEGATIVE_DISCRIMINATION_2026-11-28.md)。暂离混合学习，围绕多个实际负关系共享判别依据开展方法发展。选定可具体判断的完整原型：真实负参考对(i,j)提供同一比较依据h_i-h_j，利用原图属性/结构相关成员U/V（排除端点/重叠/明显歧义）对多个其他实际成员对作相对判别；原完整节点对比和真实负库保留，训练后只冻结同一H。不是新的负权、几何方向对齐或固定伪类学习；公式等价于正确/交换对应总分的二项对比，核心在负关系组织与共享判别任务。历史W001 support/query是直接思想前身，原型/同关系普通多正等是必要强替代；不能主张首创可复用判别、语义保证或已证分类增量。定向核ProGCL、RELGCL、gCooL、对比特征抑制、WCL、PC-CLIP及DNGCL可见原文/摘要等（详细边界见报告），部分PDF截图失败，未重审作者代码/穷尽查重。未训练或正式选题。当前研究价值：比R1/R2更直接围绕共享线性判别能力，仍需判断用户兴趣及实际独立增量。
 
@@ -19,4 +23,4 @@
 [第1轮：群体构造困难负对象](W005_R1_NEGATIVE_GROUP_MIXING_2026-11-28.md)。恢复main共同证据及定向历史记录，补核ProGCL-mix与M-Mix作者论文方法/实验，后者已多成员混合与邻接先验，不把混合或利用图结构本身当首创。优先研究先以相关负节点构造额外合成对手、后根据当前anchor判断竞争价值，与原ProGCL-mix先按个体可靠困难度筛选后混合、M-Mix混合anchor目标区分。完整原型保留原GCA/ProGCL-mix真实节点任务与H读出，以同预算比较原mix、无结构混合及简单组均值。重点风险是成员同质退化、假负放大和额外负质量解释；未训练、未验证分类效果或发表级独立贡献。用户尚未选择该具体方向。未更改Suitable。
 
 ## 接续
-按用户判断开放发展R3或其他实质不同的成熟完整学习方式；R1/R2不默认续接。R3优先关注负关系如何形成可复用的判别能力、与历史support/query的实际推进、完整分类价值；若有兴趣可深入发展或在授权下做有限有区分力的比较，不立即启动大Goal。当前3轮，进入3–5轮阶段检查区间，结合实际研究进展检查而非另开完整方式复盘。共同指导读main最新，详见[LOG](LOG.md)和[RESEARCH_GUIDE](RESEARCH_GUIDE.md)。
+按用户判断优先发展真正从完整gCooL学习组织出发的R4 A，或独立深化GraphECL B及其他成熟方法；不自动选题或续接R1–R3。若有实验授权，先做无真实类数的gCooL完整适配及同预算原社区项/真实节点任务比较，不能把公开代码修正、不同日程、容量或历史测试开发当新贡献。研究兴趣开放。当前4轮已结合方法研究进行阶段检查，不重复方式复盘；共同指导读main最新，详见[LOG](LOG.md)和[RESEARCH_GUIDE](RESEARCH_GUIDE.md)。
