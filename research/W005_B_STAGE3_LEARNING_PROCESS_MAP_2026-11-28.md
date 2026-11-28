@@ -118,6 +118,31 @@ S3.1的共同坐标是观察完整学习过程；它不意味着后续只能按�
 
 完整机制与证据边界见第二轮报告。PHASES机制依据作者预印本，K_max参数解释存在平均类规模启发的标签独立性边界；CGDS/ConCur来自出版社可见预览；GraphTP/GRAIL来自作者预印本/出版社预览；B²来自KDD官方摘要及作者项目主页。不得将部分证据升级为完整实现。
 
+## 1.5 主题二第三轮：负样本集合选择与对比损失的区别
+
+第三轮比较报告：[多个负样本在对比损失中的组织与梯度作用](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)。
+
+**术语边界：** 常见节点级InfoNCE中，每个负样本分别与anchor计算相似度并进入同一个分母。不同负样本的梯度通过共同分母归一化而耦合，但这不等于损失中存在负样本—负样本相似度项。必须区分负集合选择与对比损失本身。
+
+| 方法 | 负样本集合层面 | 对比损失层面 | 证据结论 |
+|---|---|---|---|
+| **PNS** | 关系筛选后用DPP选择负集合，作者意图控制共同入选的相似负样本 | 被选负样本各自作为anchor–negative项进入加权InfoNCE | DPP在选择阶段；公开稿DPP距离索引有anchor/key疑点，不能确认实际负样本间核 |
+| **NegAmplify** | 每个anchor按E/M/H分池并按同一比例采样 | 同/跨视图负样本共同进入一个InfoNCE分母 | 没有E/M/H独立损失或组权 |
+| **AdNGCL v2** | 固定候选池按E/I/H分组，调度active数量与身份 | 所有active负样本共同进入一个InfoNCE分母 | HANS是参与数量调度，不是额外损失；没有组别独立目标 |
+| **GRAIL** | 每个非anchor伪簇等量选择hard negatives | 作者另提出balanced contrastive loss | 作者声称平衡不同负伪簇的梯度贡献；公式/核心实现缺失，具体分母与归一方式未知 |
+| **B²-Sampling** | 拓扑/表示多样性选择代表性负样本对，并迭代修订高风险pair关系 | 作为既有GCL框架的sampling方法；GCA具体损失衔接未核 | 没有证据表明增加负样本—负样本比较项或独立分组分母 |
+| **ConCur** | 按难度顺序通过negative memory bank提供负样本 | 作者预览称使用统一对比损失 | 未见分组独立损失证据 |
+| **CGDS** | 正负集合按课程扩展，模糊区域缩小 | 完整目标与模糊区分母规则未取得 | 不推断组别损失或梯度 |
+
+**关键认识：**
+1. 负样本数量相同不等于各组梯度贡献相同；共同分母中的实际贡献取决于各anchor–negative相似度及归一化概率。
+2. PNS的DPP是负集合选择机制，不是负样本之间的GCL损失；且公开稿核构造存在索引疑点。
+3. NegAmplify与AdNGCL v2虽然分组，但不同组的active负样本仍以相同形式进入一个InfoNCE分母。
+4. GRAIL是目前最明确提出损失层面负伪簇梯度平衡的案例，但不能在缺少公式时补写其balanced loss。
+5. B²-Sampling的pair关系修订与代表性负样本选择，不应描述成负样本之间直接对比；pair labels指正/负样本对关系标记，不等同节点类别标签。
+
+主题二阶段性收束：前三轮已覆盖候选池/active集合/anchor-key角色、动态参与/区域组织、多个负样本在对比损失中的使用方式。未核公式和实现保留为证据边界，不再为增加论文数量而无限扩展。主题三负样本对象构造与组合、主题四多种比较目标共同形成节点表示仍独立保留。
+
 ## 2. 关系证据如何形成，以及关系如何改变实际角色
 
 ### 2.1 关系证据的来源
@@ -291,4 +316,4 @@ FD4GCL、DGCL-PU、GDCL、GRAIL、B²-Sampling、CGDS、MDGCL、GCL-GT、LocWGCL
 
 **质量判断：** B-S3.1达到“可核对的第一版底图”目标，未达到阶段3整体综合完成。主要增量是把过去分散的专题放回完整学习链条，并明确候选池、实际参与、比较任务、动态变化和最终读出的区别。下一步不应继续扩大文献名单，也不应直接提出新方法。
 
-**S3.2主题一已阶段性收束；主题二两轮比较已完成，仍未收束。** 主题一报告见[关系证据与节点学习角色](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)、[关系处置方式与梯度作用](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)及[关系证据覆盖检查](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)。主题二第一轮[候选集合、active集合与Anchor/Key角色比较](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)区分PNS集合级选择、NegAmplify难度分层、AdNGCL候选池/全局预算/跨epoch刷新、E2Neg全局中心anchor/key缩减；第二轮[动态参与日程、候选刷新与区域/代表性组织](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)进一步比较PHASES动态屏蔽hard负、CGDS正负边界扩展、ConCur有序提供负样本、GraphTP原型条件过滤、GRAIL伪簇区域配额及B²代表性覆盖/关系纠正。下一步开展主题二第三轮：围绕多个负样本如何共同形成有区别的竞争要求，重点回到GRAIL balanced loss、B² balanced/biased迭代、PNS集合内部关系、AdNGCL/NegAmplify多难度组共同分母，并判断是否有分组独立目标或跨任务组织。只在关键机制影响判断时补核，不把候选选择、对象构造和多任务目标混为一谈；不启动实验、不提前收束主题二。
+**S3.2主题一已阶段性收束；主题二三轮比较已完成并阶段性收束。** 主题一报告见[关系证据与节点学习角色](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)、[关系处置方式与梯度作用](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)及[关系证据覆盖检查](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)。主题二三轮报告分别为：[候选集合、active集合与Anchor/Key角色](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)、[动态参与日程、候选刷新与区域/代表性组织](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)、[多个负样本在对比损失中的组织与梯度作用](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)。核心认识：大多数方法改变的是负样本集合、参与日程或anchor–negative项的选择；NegAmplify/AdNGCL分组后仍共同进入一个InfoNCE分母；PNS的DPP发生在集合选择阶段且核索引有疑点；GRAIL明确提出balanced contrastive loss但公式/实现缺失；B²迭代选择并修订正负pair关系，不等于负样本之间直接对比。主题二达到阶段性收束条件，未核细节保留边界。下一步转入主题三“负样本对象如何构造与组合”，恢复R3及ProGCL-mix、M-Mix、ID-MixGCL、HNGCL、WLGCL、DCGCL单篇文档，比较混合/生成后负样本对象的身份、正负目标、与原真实节点负样本的共同分母关系及最终读出。主题四及三个贯穿维度继续保留；不在本阶段定稿方法或启动训练。
