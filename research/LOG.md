@@ -601,3 +601,14 @@
 - 形成群体级学习角色区分：node-to-community成员对齐、community-community负竞争/邻接、node/community graph跨层视图、node-to-global对象判别不能混称。gCooL/DPCAC保留节点真实负但原配置依赖真实类别数；IGCL-CS不依赖真实类数但替代节点负；SCGAT可能保留node InfoNCE并加node-community CE，但负池/K待核。
 - C3/C4/C5获得实质补充，C6区分每epoch观察重采样、固定分区和训练课程。R27部分完成，C1–C6仍不宣布覆盖充分；下一项R28继续寻找未知真实类别数下保留节点负样本的群体任务GCL。
 - 未进行方法构思、整体综合、选题、Suitable实验或训练。
+
+
+## 2026-11-28 — F-R28：未知K、真实节点负样本与多层次对象任务（部分完成）
+
+- **跨分支关键复用：S3-CL（E分支）**。重新核对AAAI正式PDF §3.2–3.3、§4.1–4.2，确认DPMM推断未知原型数量；结构对比的负样本从分配到不同伪原型的真实节点中选择；语义项以所属原型为正、所有原型进入softmax分母，直接更新共享encoder；论文报告独立Logistic Regression linear evaluation。E分支已有作者代码审计表明公开main脚本不执行论文完整DPMM/跨尺度路径。本轮补充已写回E分支S3_CL.md及E索引。
+- **新增RGC（ACM MM2023）**：正式论文及作者代码静态核查。节点InfoNCE保留其他真实节点负；RL在2–10候选范围选择K，cluster KL更新encoder，node/cluster state与reward训练K策略。代码每轮用NMI选择best K，最终仅聚类评价。
+- **新增MHGC（IPM2025）**：出版社摘要及作者代码静态核查。node-node、node-subgraph、subgraph-subgraph三种对象级对比任务共享模型，BMM调节pair权重；cluster_num从真实标签唯一值取得，聚类评价每epoch按ACC选优。
+- **新增RCLG（IJCAI2026）**：正式全文与作者链接代码静态核查。多尺度local attention与global cluster prototype attention共同塑造节点表示；InfoNCE保留真实节点负，但代码K取真实类别数且含邻接BCE，原型是注意力上下文而非独立prototype contrastive loss。
+- **补充MSCH/HALO/CGEN**：仅有2025–2026出版页摘要/章节片段，负池、K规则、冻结读出待核，保留检索线索，不计完整资产。
+- **修正R27判断：** R27未将E分支S3-CL重新放入“未知K+真实节点负”交叉问题，导致“尚无已核方法”的表述过宽。S3-CL论文已经提供DPMM未知K、伪原型筛选真实节点负、node-to-prototype语义目标及linear evaluation；RGC提供RL动态K与node InfoNCE并存的另一种机制。后续不再把这一宽泛组合称为研究空白。
+- R28新增3份单篇方法文档，更新F索引、覆盖审查、STATE；更新E分支S3-CL主文档/索引。未进行方法构思、整体综合、选题、Suitable实验或训练。R28部分完成；下一项R29沿不同群体作用路径继续拓展。
