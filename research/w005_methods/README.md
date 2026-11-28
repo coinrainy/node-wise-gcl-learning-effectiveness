@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R28关联研究（R28复用S3-CL未知K与真实节点负样本交叉机制，新增RGC、MHGC、RCLG并补充2025–2026多粒度聚类线索；R28部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R29关联研究（R29补强cluster-aware节点pair weighting、node/cluster双层对比及graph-to-node/node-to-node阶段组织；并重新判断F进入方向内部整合准备阶段；R29部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -64,6 +64,9 @@
 | [GRASS](GRASS.md) | F-R26；IJCAI2025正式全文、理论、实验及作者代码静态核查；node-attribute包含/不包含对比，无传统node-node负；公开代码训练/读出存在严重差异 |
 | [SCGAT（2026）](SCGAT_2026.md) | F-R27；出版社摘要/Highlights/引言与框架片段；节点跨视图InfoNCE、节点—社区中心CE和hub正则；K-means簇数、真实节点负池、完整公式/代码及冻结线性读出待核 |
 | [RCLG（IJCAI2026）](RCLG_IJCAI2026.md) | F-R28；正式全文与作者代码静态核查；node InfoNCE保留真实节点负，多尺度局部融合、cluster prototype attention；代码K取真实类别数并含邻接BCE，不是合规基线 |
+| [MSCH（ASOC2026）](MSCH_ASOC2026.md) | F-R29；出版社摘要/Highlights/Introduction及方法概述片段；graph-to-node与node-to-node目标、伪簇hard mining、先单任务后联合任务；负池/K/冻结读出和完整公式待核 |
+| [CGWD（KBS2026）](CGWD_KBS2026.md) | F-R29；出版社方法片段及作者代码静态核查；node-level以其他pseudo-cluster centroids为负，cluster-level centroid contrast共同训练；K按真实类别数预设，公开代码高置信节点索引存在严重静态问题 |
+| [HALO（IJAR2026）](HALO_IJAR2026.md) | F-R29；出版社摘要/Highlights及作者代码静态核查；cluster assignment关系调节node-level pair logits，真实节点负样本保留，另有Sinkhorn swapped-assignment consistency；K按数据集类别数预设，聚类读出 |
 | [MHGC（IPM2025）](MHGC_IPM2025.md) | F-R28；出版社摘要/Highlights及作者代码静态核查；node-node、node-subgraph、subgraph-subgraph三任务共享模型，BMM调节pair权重；K直接取真实类别数，聚类评价有test-selection |
 | [RGC（MM2023）](RGC_MM2023.md) | F-R28；正式论文与作者代码静态核查；RL在2–10范围选择K，node InfoNCE保留真实节点负，另有cluster KL与群体状态/奖励；仅聚类评价，代码用NMI选择best K |
 
@@ -267,3 +270,16 @@
 | MSCH/HALO/CGEN | 2026出版社摘要/章节片段；未取得完整损失与代码核验 | 继续跟踪cluster-aware hard mining、graph-to-node/node-to-node与bilevel cluster uncertainty；负池/K/冻结读出待核 |
 
 **R28重要判断：** S3-CL已在E分支，R28将其重新调用到F的交叉问题中；不能再把“未知K+真实节点负样本”作为未被研究的空白。RGC提供另一种动态K+node InfoNCE机制；MHGC提供不同节点/子图对象任务；RCLG区分原型注意力上下文与独立原型对比。详见[R28固定报告](../W005_F_R28_UNKNOWN_K_AND_MULTILEVEL_NODE_CONTRAST_2026-11-28.md)。R28部分完成，未进入方法构思或整体综合。
+
+
+## R29 新增资产与阶段复核（2026-11-28）
+
+| 主文档 | 论文与证据状态 | 对F的定位 |
+|---|---|---|
+| [HALO](HALO_IJAR2026.md) | IJAR2026；出版社摘要/Highlights和作者代码静态核查 | assignment差异与instance similarity共同调节节点pair logits；真实节点负仍保留；另有Sinkhorn swapped-assignment consistency；K预设、聚类评价 |
+| [CGWD](CGWD_KBS2026.md) | KBS2026；出版社方法片段和作者代码静态核查 | node-level same-node positive/other-cluster centroid negatives + cluster-level centroid contrast；无传统节点负；K预设；代码high-confidence index疑似只选一个节点 |
+| [MSCH](MSCH_ASOC2026.md) | ASOC2026；摘要、Highlights、Introduction及框架概述，完整公式/代码未取得 | graph-to-node与node-to-node任务，伪簇hard mining，先graph-to-node后加入node-to-node与clustering；负池/K/读出待核 |
+
+**R29阶段判断：** F已完成R1–R29，当前不再适合无限期维持开放式论文拓展。C1–C6均有可追溯的多种学习组织证据，足以进入F方向内部知识整合；但这不代表覆盖充分，也不代表方法已确定。C5/C6的直接合规方法仍较少，MSCH细节待核，HALO/CGWD均有真实类别数或负对象边界。下一步建议进入F-S3.1统一学习任务地图，不再默认做泛化搜索；整合中若出现真实关键证据缺口，再定向补核。
+
+[R29固定报告](../W005_F_R29_TARGETED_COVERAGE_AND_STAGE_REASSESSMENT_2026-11-28.md)。R29部分完成，未进入方法构思、选题或实验。
