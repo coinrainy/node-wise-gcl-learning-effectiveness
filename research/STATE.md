@@ -20,7 +20,7 @@
 | F3 共同与个体学习 | 首轮完成；STAR、DCMSL及E共享gCooL/HomoGCL/CSGCL/FOSSIL等，DCMSL原文消融待核。 |
 | F4 训练过程组织 | 两组完成；CaliGCL/CurGL、WCL/TS及既有GCL资产关联，代码缺口保留。 |
 | 互补能力、特征与比较要求 | 三组完成；ASPECT/MHGCL-HA、IFM/MUL、SimGRL/C2F，复用Xue、RELGCL/RGRL、SGCL/NeRS及历史H/Z。保留近邻拓展入口。 |
-| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；F-R11补深GradGCL/DNGCL/HAGCL，新增MASS多标签邻近研究；F-R12拓展CDLG/GTCA/Local-GCL；F-R13补深MERIT/SSD/IDEAL，完成轻量覆盖检查；F-R14补深Contrast-Reg/POT及邻近ControlG；F-R15补强C1/C2基础任务比较与任务迁移；F-R16补深AutoSSL/PARETOGNN的全局任务权重和共享梯度协调；F-R17补强C-AFGCL/MS-CIA/EA-MGCL多粒度任务证据；其余入口按各自证据等级保留，不固定下一轮范围。 |
+| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；F-R11补深GradGCL/DNGCL/HAGCL，新增MASS多标签邻近研究；F-R12拓展CDLG/GTCA/Local-GCL；F-R13补深MERIT/SSD/IDEAL，完成轻量覆盖检查；F-R14补深Contrast-Reg/POT及邻近ControlG；F-R15补强C1/C2基础任务比较与任务迁移；F-R16补深AutoSSL/PARETOGNN的全局任务权重和共享梯度协调；F-R17补强C-AFGCL/MS-CIA/EA-MGCL多粒度任务证据；F-R18补充HyperGCL、MDGCL-Multiple Diffusion、MHVGCL、UniGCL及同组多跳研究线，并纠正SMHCL标签使用矛盾；其余入口按各自证据等级保留，不固定下一轮范围。 |
 组可调整、交叉、增加或先发展其中特定研究思想，不是固定论文列表与顺序。
 
 ## 已完成 F-R1 与质量
