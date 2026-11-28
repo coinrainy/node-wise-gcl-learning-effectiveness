@@ -1,4 +1,4 @@
-# W005-E 单篇方法研究目录（E14-M12第三轮部分完成；65份方法文档，含邻近/部分核查）
+# W005-E 单篇方法研究目录（E方向内部整合第一轮进行中；65份方法文档，含邻近/部分核查）
 
 统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9前三轮/M10第一轮 已研究资产；每篇唯一主文档。
 
