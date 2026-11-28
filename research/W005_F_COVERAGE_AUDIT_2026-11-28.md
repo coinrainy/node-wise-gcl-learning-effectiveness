@@ -43,3 +43,12 @@
 | C3 | 架构隐式作用、UGCL主辅训练及最终主读出关联 | 仅增量关联，保留专项复核 |
 | C4/C5/C6 | 保留原图谱及E/B新共享入口 | 本轮未全面复核；C5/C6仍须独立研究 |
 PyGCL不重复建文档。Architecture Matters与UGCL2022为历史入口，GraphTCM为R14登记入口，新增3份主文档（共36篇图相关含邻近、3篇跨域、H/Z），不称三篇首次发现。实现及评价静态缺口见各主文档，未运行。GraphTCM属邻近图SSL；不能用其替代直接节点真实负GCL任务协作证据。下一轮重点C2第二组，保留C1回查及其余专项；顺序可根据证据修订，未穷尽前向引用/全部相关论文，未进入整体综合、选题或构思。
+
+## 6. R16专项进展（2026-11-28）
+[第十六轮关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2376290723f63bf6ccceadfc0b0d77c68f001fcb/research/W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)。补深AutoSSL（ICLR2022正式全文+固定a136cfdd代码）与PARETOGNN（ICLR2023正式全文+固定e6092b0a代码），均为历史入口的邻近图SSL主文档，不计首次发现。
+| 专项 | 补充证据 | 当前判断 |
+|---|---|---|
+| C1 | 本轮无直接新增 | InfoGCL、AUAR、OS-GCL等待核 |
+| C2 | AutoSSL全局伪同配代理任务权重搜索；PARETOGNN每step共享encoder梯度MGDA；复用GraphTCM跨任务探头与后融合、ControlG分时、CurGL逐节点切换、MERIT/Contrast-Reg/POT等直接GCL | 任务协作控制层级已显著拓宽，但AutoSSL/PARETOGNN为一般图SSL；直接GCL中EA-MGCL/C-AFGCL等重要入口仍缺完整负池/代码/任务协议证据，不能宣布充分 |
+| C3–C6 | 任务共享表示、逐节点分配、时间调度的关联更明确 | 本轮未全面复核；保留独立专项 |
+AutoSSL只有DGI是MI对比且为corrupted-feature负；PARETOGNN五任务仅MI-NSG保留传统真实节点负，其他包括重建/预测。C2后续应回到直接节点GCL，核实多任务协作在本项目约束下的真实证据。共38份图学习/图对比相关文档（含邻近）、3份跨域、1项H/Z，不代表38个合规基线。
