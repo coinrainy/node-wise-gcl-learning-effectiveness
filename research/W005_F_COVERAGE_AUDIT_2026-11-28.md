@@ -42,7 +42,7 @@
 | C2 | GraphTCM任务之间定向可迁移性与固定表示融合、单任务/多loss/拼接/AutoSSL/ParetoGNN作者对照，联系已有直接GCL任务组合 | 任务关系测量有重要先例，实际联合GCL协作与任务组合研究脉络仍不足；AutoSSL/ParetoGNN原文和直接GCL匹配对照是下一组重点 |
 | C3 | 架构隐式作用、UGCL主辅训练及最终主读出关联 | 仅增量关联，保留专项复核 |
 | C4/C5/C6 | 保留原图谱及E/B新共享入口 | 本轮未全面复核；C5/C6仍须独立研究 |
-PyGCL不重复建文档。Architecture Matters与UGCL2022为历史入口，GraphTCM为R14登记入口，新增3份主文档（共36篇图相关含邻近、3篇跨域、H/Z），不称三篇首次发现。实现及评价静态缺口见各主文档，未运行。GraphTCM属邻近图SSL；不能用其替代直接节点真实负GCL任务协作证据。下一轮重点C2第二组，保留C1回查及其余专项；顺序可根据证据修订，未穷尽前向引用/全部相关论文，未进入整体综合、选题或构思。
+PyGCL不重复建文档。Architecture Matters与UGCL2022为历史入口，GraphTCM为R14登记入口，新增3份主文档（共36篇图相关含邻近、3篇跨域、H/Z），不称三篇首次发现。实现及评价静态缺口见各主文档，未运行。GraphTCM属邻近图SSL；不能用其替代直接节点真实负GCL任务协作证据。R16已完成C2第二组；下一轮转向C2直接节点级GCL任务协作第三组，保留C1回查及其余专项；顺序可根据证据修订，未穷尽前向引用/全部相关论文，未进入整体综合、选题或构思。
 
 ## 6. R16专项进展（2026-11-28）
 [第十六轮关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2376290723f63bf6ccceadfc0b0d77c68f001fcb/research/W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)。补深AutoSSL（ICLR2022正式全文+固定a136cfdd代码）与PARETOGNN（ICLR2023正式全文+固定e6092b0a代码），均为历史入口的邻近图SSL主文档，不计首次发现。
