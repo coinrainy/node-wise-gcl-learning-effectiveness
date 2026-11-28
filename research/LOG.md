@@ -450,3 +450,10 @@
 ## 2026-11-28 — W005-F R10：开放式关联论文拓展
 
 [关联报告](W005_F_R10_OPEN_LITERATURE_EXPANSION_2026-11-28.md)、[固定196c5c82](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/196c5c82ca1f11d336cfa5b359b2b79b6353447f/research/W005_F_R10_OPEN_LITERATURE_EXPANSION_2026-11-28.md)。E²GCL旧C1-070原文机制/作者代表选择消融补深，理论忽略负项、实际负池/权重实现待核，区分B E2Neg；GCL-LRR旧C1-042补F资产，核UAI题录/arXiv v2和固定公开代码3d92b5c5，整体低秩约束与分类前读出分开，正式全文及一致训练实现未取得；SMHCL原文随机中心比较与全对期望等价条件、联合真实标签半监督边界。新增三份独立方法文档，其他七项入口按证据层次保留（含旧GradGCL/PiGCL），不计全新论文或深读数量。当前20篇图对比相关（含半监督邻近、不等同全部合规）及3篇跨域论文、1份H/Z资产。保持论文拓展，不限定下一轮范围，不做整体综合、具体方法构思、选题或实验，只更新F分支，待总协调按需吸收。
+
+
+---
+
+## 2026-11-28 — W005-F R11 开放式关联论文拓展
+
+[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/495d0a415cebc653d9113ee7c7507dac04436458/research/W005_F_R11_OPEN_LITERATURE_EXPANSION_2026-11-28.md)。恢复共同规范及B/E/F最新目录、历史C1；补深GradGCL C1-027、DNGCL C1-117、HAGCL C1-098，新增MASS多标签关联研究。四份单篇主文档及固定证据见报告和STATE；GradGCL全文/无代码、DNGCL可检索正文/全文入口受限、HAGCL预览与主代码/全文403、MASS全文+主代码/真类数与非线性probe。实际学习职责、目标梯度和最终读出区分；不计四篇全新发现或全部合规。新增其他五项题录/摘要入口但非深读；不限制下轮范围。当前24篇图学习/图对比相关论文（含邻近）及3篇跨域和1份内部资产，数量非收敛判据。E的LCN/Str-GCL与F独立记录及此前DCMSL待总协调归并。未训练、未具体构思、未选题、未整体综合。继续开放式论文拓展，由用户决定阶段转换。
