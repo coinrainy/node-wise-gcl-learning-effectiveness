@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R27关联研究（R27补充节点身份与群体级目标的共同组织、群体负样本替代节点负样本的取舍及SCGAT部分证据；R27部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R28关联研究（R28复用S3-CL未知K与真实节点负样本交叉机制，新增RGC、MHGC、RCLG并补充2025–2026多粒度聚类线索；R28部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -63,6 +63,9 @@
 | [SAGCL（AAAI2026）](SAGCL_AAAI2026.md) | F-R26；AAAI2026正式全文及作者代码静态核查；TAG的NodeMoE逐节点专家融合和FT/FP/LLM阶段对齐、shuffle真实节点负；代码不完整且projection层实现有问题 |
 | [GRASS](GRASS.md) | F-R26；IJCAI2025正式全文、理论、实验及作者代码静态核查；node-attribute包含/不包含对比，无传统node-node负；公开代码训练/读出存在严重差异 |
 | [SCGAT（2026）](SCGAT_2026.md) | F-R27；出版社摘要/Highlights/引言与框架片段；节点跨视图InfoNCE、节点—社区中心CE和hub正则；K-means簇数、真实节点负池、完整公式/代码及冻结线性读出待核 |
+| [RCLG（IJCAI2026）](RCLG_IJCAI2026.md) | F-R28；正式全文与作者代码静态核查；node InfoNCE保留真实节点负，多尺度局部融合、cluster prototype attention；代码K取真实类别数并含邻接BCE，不是合规基线 |
+| [MHGC（IPM2025）](MHGC_IPM2025.md) | F-R28；出版社摘要/Highlights及作者代码静态核查；node-node、node-subgraph、subgraph-subgraph三任务共享模型，BMM调节pair权重；K直接取真实类别数，聚类评价有test-selection |
+| [RGC（MM2023）](RGC_MM2023.md) | F-R28；正式论文与作者代码静态核查；RL在2–10范围选择K，node InfoNCE保留真实节点负，另有cluster KL与群体状态/奖励；仅聚类评价，代码用NMI选择best K |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
@@ -251,3 +254,16 @@
 - cMLPs已在F-R13筛查，本轮补充精确任务语义，仍不新建合规方法主文档。
 - gCooL、DPCAC、GraphAD-CMCL、CCCL等均复用E分支原文档；不把群体任务统一叫作community contrastive。
 - [R27固定报告](../W005_F_R27_NODE_AND_COMMUNITY_TASK_ORGANIZATION_2026-11-28.md)：SCGAT为新部分证据资产；IGCL-CS跨方向补核；cMLPs复核。R27部分完成，未进入方法构思或整体综合。
+
+
+## R28 跨分支复用与新增资产（2026-11-28）
+
+| 主文档/来源 | 论文与证据状态 | 对F的定位 |
+|---|---|---|
+| [S3-CL（E分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/S3_CL.md) | AAAI2023正式原文及作者主代码既有核查；R28补核§4.1：真实节点负样本从不同DPMM伪原型节点中采样 | 论文层面DPMM未知K + 真实节点负 + node-to-prototype语义softmax + linear evaluation；公开main代码不对应论文完整机制 |
+| [RGC](RGC_MM2023.md) | ACM MM2023正式论文与作者代码静态核查 | RL选择有界K，真实node InfoNCE + cluster KL + cluster-state/reward；聚类评价，代码NMI选择best K |
+| [MHGC](MHGC_IPM2025.md) | IPM2025出版社摘要/Highlights及作者代码静态核查 | node-node、node-subgraph、subgraph-subgraph三对象任务联合训练；真实类别数K，聚类评价 |
+| [RCLG](RCLG_IJCAI2026.md) | IJCAI2026正式全文与作者链接代码静态核查；代码快照早于正式版 | 多尺度local attention与cluster prototype global attention；真实节点InfoNCE，但代码用真类数K并含邻接BCE |
+| MSCH/HALO/CGEN | 2026出版社摘要/章节片段；未取得完整损失与代码核验 | 继续跟踪cluster-aware hard mining、graph-to-node/node-to-node与bilevel cluster uncertainty；负池/K/冻结读出待核 |
+
+**R28重要判断：** S3-CL已在E分支，R28将其重新调用到F的交叉问题中；不能再把“未知K+真实节点负样本”作为未被研究的空白。RGC提供另一种动态K+node InfoNCE机制；MHGC提供不同节点/子图对象任务；RCLG区分原型注意力上下文与独立原型对比。详见[R28固定报告](../W005_F_R28_UNKNOWN_K_AND_MULTILEVEL_NODE_CONTRAST_2026-11-28.md)。R28部分完成，未进入方法构思或整体综合。
