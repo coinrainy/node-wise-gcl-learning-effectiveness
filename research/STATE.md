@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005 子工作 ACTIVE，已完成第19轮实质关联研究（R19部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
+> 2026-11-28，W005 子工作 ACTIVE，已完成第20轮实质关联研究（R20完成本轮节点—全局/子图文献簇补强）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -9,7 +9,7 @@
 
 ## 单篇方法研究资产（2026-11-28，当前生效）
 用户确认三个子工作同步采用[W005共同方法资产规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。恢复任务时先读[本分支单篇方法目录](w005_methods/README.md)及总指南的其他子分支最新目录；重要相关论文维护一份主文档，已存在则复用，证据缺口按研究价值补核。开展下一项关联研究时同步积累/修订单篇文档，关联报告引用主文档并比较完整学习方式；每轮更新目录、STATE、LOG。其他分支资产的新证据按归属提交待整合，不并发改写对方文件。
-已整理首轮资产：[固定目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4bc67c2667d598f36366ad904b1e421793baf484/research/w005_methods/README.md)，GraphECL、Sp2GCL、FB-GCL（3篇），另H/Z项目内部资产（非论文）。本次复用首轮及既有原文/代码记录，保留未核部分，不新增文献研究轮次、训练或选题；此后F-R2新增RGRL、RELGCL主文档，F-R3新增STAR、DCMSL，F-R4新增CaliGCL、CurGL，F-R5新增WCL/TS两篇跨域资产，F-R6新增ASPECT/MHGCL-HA，F-R7新增MUL/IFM，F-R8新增SimGRL/C2F，F-R9新增LCN/Str-GCL/COIN三份历史论文主文档，F-R10新增E²GCL/GCL-LRR及SMHCL（半监督邻近方法），F-R11新增GradGCL/DNGCL/HAGCL/MASS四份主文档，F-R12新增CDLG/GTCA/Local-GCL三份主文档，F-R13新增MERIT/SSD/IDEAL三份主文档，F-R14新增Contrast-Reg/POT/ControlG三份主文档，F-R15新增Architecture Matters/UGCL(ICDM2022)/GraphTCM三份主文档，补充共享PyGCL目标实验（不重复计数）；F-R16新增AutoSSL/PARETOGNN两份邻近图SSL主文档，当前44篇图学习/图对比相关论文（含邻近研究，不等同全部合规）及3篇跨域论文方法文档、1份H/Z项目资产（DCMSL、LCN、Str-GCL、CDLG与E并行重复记录待归并）；开放入口保持。不是要求先整理全库再开始研究。
+已整理首轮资产：[固定目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4bc67c2667d598f36366ad904b1e421793baf484/research/w005_methods/README.md)，GraphECL、Sp2GCL、FB-GCL（3篇），另H/Z项目内部资产（非论文）。本次复用首轮及既有原文/代码记录，保留未核部分，不新增文献研究轮次、训练或选题；此后F-R2新增RGRL、RELGCL主文档，F-R3新增STAR、DCMSL，F-R4新增CaliGCL、CurGL，F-R5新增WCL/TS两篇跨域资产，F-R6新增ASPECT/MHGCL-HA，F-R7新增MUL/IFM，F-R8新增SimGRL/C2F，F-R9新增LCN/Str-GCL/COIN三份历史论文主文档，F-R10新增E²GCL/GCL-LRR及SMHCL（半监督邻近方法），F-R11新增GradGCL/DNGCL/HAGCL/MASS四份主文档，F-R12新增CDLG/GTCA/Local-GCL三份主文档，F-R13新增MERIT/SSD/IDEAL三份主文档，F-R14新增Contrast-Reg/POT/ControlG三份主文档，F-R15新增Architecture Matters/UGCL(ICDM2022)/GraphTCM三份主文档，补充共享PyGCL目标实验（不重复计数）；F-R16新增AutoSSL/PARETOGNN两份邻近图SSL主文档，当前52篇图学习/图对比相关论文（含邻近研究，不等同全部合规）及3篇跨域论文方法文档、1份H/Z项目资产（DCMSL、LCN、Str-GCL、CDLG与E并行重复记录待归并）；开放入口保持。不是要求先整理全库再开始研究。
 
 ## 当前部分、轻量研究地图与进展
 总体路线 A：分方向深入理解相互关联的成熟方法。仍未达到F方向内综合完成，不预先收敛到第一组候选。
@@ -20,7 +20,7 @@
 | F3 共同与个体学习 | 首轮完成；STAR、DCMSL及E共享gCooL/HomoGCL/CSGCL/FOSSIL等，DCMSL原文消融待核。 |
 | F4 训练过程组织 | 两组完成；CaliGCL/CurGL、WCL/TS及既有GCL资产关联，代码缺口保留。 |
 | 互补能力、特征与比较要求 | 三组完成；ASPECT/MHGCL-HA、IFM/MUL、SimGRL/C2F，复用Xue、RELGCL/RGRL、SGCL/NeRS及历史H/Z。保留近邻拓展入口。 |
-| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；F-R11补深GradGCL/DNGCL/HAGCL，新增MASS多标签邻近研究；F-R12拓展CDLG/GTCA/Local-GCL；F-R13补深MERIT/SSD/IDEAL，完成轻量覆盖检查；F-R14补深Contrast-Reg/POT及邻近ControlG；F-R15补强C1/C2基础任务比较与任务迁移；F-R16补深AutoSSL/PARETOGNN的全局任务权重和共享梯度协调；F-R17补强C-AFGCL/MS-CIA/EA-MGCL多粒度任务证据；F-R18补充HyperGCL、MDGCL-Multiple Diffusion、MHVGCL、UniGCL及同组多跳研究线，并纠正SMHCL标签使用矛盾；F-R19补充SLGGCL、M3SGCL、MS-CIA、EA-MGCL多粒度任务证据和SDCL题录，关键负池/梯度/读出仍待核；其余入口按各自证据等级保留，不固定下一轮范围。 |
+| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；F-R11补深GradGCL/DNGCL/HAGCL，新增MASS多标签邻近研究；F-R12拓展CDLG/GTCA/Local-GCL；F-R13补深MERIT/SSD/IDEAL，完成轻量覆盖检查；F-R14补深Contrast-Reg/POT及邻近ControlG；F-R15补强C1/C2基础任务比较与任务迁移；F-R16补深AutoSSL/PARETOGNN的全局任务权重和共享梯度协调；F-R17补强C-AFGCL/MS-CIA/EA-MGCL多粒度任务证据；F-R18补充HyperGCL、MDGCL-Multiple Diffusion、MHVGCL、UniGCL及同组多跳研究线，并纠正SMHCL标签使用矛盾；F-R19补充SLGGCL、M3SGCL、MS-CIA、EA-MGCL多粒度任务证据和SDCL题录，关键负池/梯度/读出仍待核；F-R20补强DGI、MVGRL、DIMP、DGSI、SPAN、MVMI-FT、GMI/GMI++、SubG-Con节点—全局/邻域/子图任务，复用B的HCHSM；其余入口按各自证据等级保留，不固定下一轮范围。 |
 组可调整、交叉、增加或先发展其中特定研究思想，不是固定论文列表与顺序。
 
 ## 已完成 F-R1 与质量
@@ -164,12 +164,12 @@
 
 报告：[W005_F_R18_LOCAL_GLOBAL_MULTISCALE_TASKS_2026-11-28.md](W005_F_R18_LOCAL_GLOBAL_MULTISCALE_TASKS_2026-11-28.md)。新增HyperGCL、MDGCL（Multiple Graph Diffusion）、MHVGCL、Topology-Preserving Hypergraph GCL四份单篇文档；修订SMHCL标签使用矛盾；更新方法目录与C2覆盖地图。明确区分“多种视图+单一节点身份任务”与“多个跨视图节点级任务”。HyperGCL三项跨视图节点目标明确但总训练目标含真实标签CE；MDGCL扩散视图仍使用单一local-local节点InfoNCE；MHVGCL与UniGCL/SMHCL同组多跳研究的完整负池/训练约束仍有缺口。无训练、方法构思、选题或整体综合。
 
-## R19 已完成（部分）— 直接多粒度 GCL 任务对象与负池补证（2026-11-28）
+## R20 已完成 — 节点—全局、节点—邻域与节点—子图任务拓展（2026-11-28）
 
-报告：[W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md](W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)。
+报告：[W005_F_R20_NODE_GLOBAL_SUBGRAPH_TASKS_2026-11-28.md](W005_F_R20_NODE_GLOBAL_SUBGRAPH_TASKS_2026-11-28.md)。
 
-本轮补充 SLGGCL 出版页的 local-local/local-global MI 任务主张；M3SGCL 的多结构/采样子图视图、online/target、multi-path subgraph-level loss；MS-CIA 的 InfoNCE 节点实例与 JS node-graph 双类型二级分类线索；EA-MGCL 的 community center matrix、density-based 与 pooling community contrastive tasks；SDCL 的正式题录。更新 MS-CIA 主文档、方法目录和 C2 覆盖地图。未取得上述方法的完整损失/作者代码或关键负池证据，不补写 anchor/positive/negative、共享梯度或冻结读出。R19部分完成，C2仍未判充分。未进入整体综合、方法构思、选题或实验。
+新增8份单篇方法文档：DGI、MVGRL、DIMP、DGSI、SPAN、MVMI-FT、GMI/GMI++、SubG-Con；HCHSM复用B分支主文档。补足 node-global、node-neighborhood、node-subgraph 三类对象及其不同训练组织。确认本批方法的负关系主要为 corruption/product-of-marginals、错配 node-subgraph pairs，或服务于 edge reconstruction 的非边节点对；不能把它们混称为传统节点级真实负样本。DGSI、MVMI-FT、GMI含重要结构重构项；GMI与MVMI-FT公开代码存在test-selection边界。R20完成本轮选定文献簇的补强，但F整体覆盖及C2仍未完成。未训练、未构思、未选题、未整体综合。
 
-## 下一项具体任务 — R20：继续拓展节点—图/子图判别及多粒度任务脉络
+## 下一项具体任务 — R21：继续扩展子图、全局与层次关系学习的文献覆盖
 
-不把 R20 限定为重复追索本轮五篇论文。优先复用并补充 DGI、MVGRL、DIMP、DGSI、SPAN、MVMI-FT、HCHSM 等节点—图/节点—子图判别入口，选择可取得完整原文/代码的直接 GCL 代表，核对其学习对象、正负样本池、标签/类别数边界、共享梯度和冻结节点读出；同时保持对其他新成熟 GCL 学习组织方式的开放搜索。对 SLGGCL、M3SGCL、MS-CIA、EA-MGCL、SDCL 的缺口，若出现可获取的新来源再定向补核。仍处于论文拓展阶段，不进入整体综合、方法构思、选题或实验。
+不重复深读R20已核实的方法。沿SubG-Con、InfoGraph、SUGAR等引用和后续研究脉络，核查G-Zoom、InfoMotif、HDMI、DCLN、HeGCL及其他重要节点—子图/图级对比方法；区分图级任务、单图节点任务和多图节点任务。同步寻找真正保留传统节点级负样本的跨尺度/局部—全局GCL，不因本轮方法多采用corruption就缩小方向。对每篇重要论文核对完整框架、实际anchor/positive/negative、损失与梯度、标签/类别数边界、最终节点读出和作者实验。C1、C3–C6仍开放，专题可随新证据调整。继续论文拓展，不进入整体综合、方法构思、选题或实验。
