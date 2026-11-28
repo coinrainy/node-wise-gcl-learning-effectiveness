@@ -612,3 +612,13 @@
 - **补充MSCH/HALO/CGEN**：仅有2025–2026出版页摘要/章节片段，负池、K规则、冻结读出待核，保留检索线索，不计完整资产。
 - **修正R27判断：** R27未将E分支S3-CL重新放入“未知K+真实节点负”交叉问题，导致“尚无已核方法”的表述过宽。S3-CL论文已经提供DPMM未知K、伪原型筛选真实节点负、node-to-prototype语义目标及linear evaluation；RGC提供RL动态K与node InfoNCE并存的另一种机制。后续不再把这一宽泛组合称为研究空白。
 - R28新增3份单篇方法文档，更新F索引、覆盖审查、STATE；更新E分支S3-CL主文档/索引。未进行方法构思、整体综合、选题、Suitable实验或训练。R28部分完成；下一项R29沿不同群体作用路径继续拓展。
+
+
+## 2026-11-28 — F-R29：定向覆盖补强与阶段重新评估（部分完成）
+
+- 新增**HALO（IJAR2026）**单篇方法文档：作者代码静态核查确认cluster assignment关系与instance similarity共同调节node-level pair logits；同一节点跨视图为正，其他真实节点仍在负样本分母；另有Sinkhorn swapped-assignment consistency。K按数据集类别数预设，最终聚类评价。
+- 新增**CGWD（KBS2026）**单篇方法文档：node-level以同节点跨视图为正、其他pseudo-cluster centroids为负；cluster-level比较跨视图同中心与不同中心。没有传统其他真实节点embedding负。代码K按数据集类别数预设；high-confidence索引静态疑似只取首个节点，导致后续多群体更新可能跳过。
+- 新增**MSCH（ASOC2026）**部分证据单篇文档：graph-to-node与node-to-node任务；高置信伪簇指导正负样本及难度权重；先graph-to-node，后加入node-to-node与self-supervised clustering。精确分母、K、冻结读出和作者代码未核。
+- 重新审视F阶段：R1–R29已形成C1–C6覆盖地图和多种学习方式，F仍属于W005整体路线A部分，尚未完成F方向内部整合；但已不适合继续无边界开放搜索。C1–C6均有足够证据启动方向内整合，同时保留C5/C6直接合规实例不足、若干论文实现/评价不完整等缺口。
+- **阶段调整：** F下一项不再是R30泛化论文拓展，而是F-S3.1统一学习任务地图。按anchor、positive、negative、denominator、共享encoder、梯度路径、最终readout组织不同学习方式；将C1–C6映射到地图并标注证据等级。整合中发现真实关键缺口再定向补核。
+- R29固定报告：[W005_F_R29_TARGETED_COVERAGE_AND_STAGE_REASSESSMENT_2026-11-28.md](W005_F_R29_TARGETED_COVERAGE_AND_STAGE_REASSESSMENT_2026-11-28.md)。更新F索引、覆盖审查、STATE。未进行方法构思、选题、Suitable实验或训练。
