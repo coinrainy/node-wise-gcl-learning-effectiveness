@@ -8,6 +8,18 @@
 
 本轮恢复main共同指导、RESEARCH_TOPIC、SHARED_METHOD_DEVELOPMENT、W005整体路线及B/E/F最新STATE，并复用各分支已有的统一地图、完整方法报告和历史实验，不重新建立文献库、不重复精读已核论文。
 
+
+**本轮源分支快照（用于复查）：**
+
+| 来源 | 固定提交 |
+|---|---|
+| main共同指导/共同知识 | [main @ db5fceb](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/commit/db5fceb1ff75601cd9e628dfcf58af9f8c03ddee) |
+| W005总协调 | [phase2/w005-open-gcl @ 7a9906d](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/commit/7a9906d1307980de34e0429342a1184193434274) |
+| B负样本学习 | [phase2/w005-b-negative-learning @ fed7cec](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/commit/fed7cec41f5900f74b285843ba92fe4ea92869be) |
+| E群体/成员 | [phase2/w005-e-group-learning @ 4613a11](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/commit/4613a11fc4406d3518f9b20b661cbee312a50786) |
+| F学习任务组织 | [phase2/w005-f-task-organization @ 8800adb](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/commit/8800adb23b61dbceba07d84c40b7eb30f7f33bb3) |
+| Suitable项目历史 | W001群体 [ec862dd](https://github.com/coinrainy/Suitable/commit/ec862dd43e48c83c28a44675c6e1a1db9b529c0a)；W001负集合 [9017821](https://github.com/coinrainy/Suitable/commit/90178214d6fd5531de994a5447bd0c04b26d1128)；W003 [4341270](https://github.com/coinrainy/Suitable/commit/43412707d857c4328324db61f33876c07b9ea095)；W004 [e1b7b89](https://github.com/coinrainy/Suitable/commit/e1b7b897eb7bd853796f253a6d930eb7edebb620)；实验现象总览 [2c519a1](https://github.com/coinrainy/Suitable/commit/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8)。
+
 - **B负样本学习：** [B统一学习过程地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)、主题一关系证据/作用位置、主题二候选与实际参与、主题三负对象表示构造、主题四多目标组织及定向覆盖检查。主题一至四已阶段性收束，当前下一项是B-S3.3作者证据与项目历史实验整合。
 - **E群体/成员与多粒度对象：** [E统一过程地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_INTEGRATION_R1_UNIFIED_LEARNING_PROCESS_MAP_2026-11-28.md)、[完整框架端到端比较](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_INTEGRATION_R2_END_TO_END_FRAMEWORK_COMPARISON_2026-11-28.md)及[E阶段3综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_STAGE3_SYNTHESIS_2026-11-28.md)。E-S3.1–S3.4已完成。
 - **F学习任务组织：** [F统一任务地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R2_FULL_TASK_MECHANISM_MAP_2026-11-28.md)、[F-S3.2 R1](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R1_TASK_OBJECTS_AND_RELATION_CONTROL_COMPARISON_2026-11-29.md)、[F-S3.2 R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R2_TRAINING_COORDINATION_GRADIENT_PATH_AND_READOUT_2026-11-29.md)及[F-S3.2 R3综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R3_INTEGRATED_LEARNING_ORGANIZATION_AND_EVIDENCE_2026-11-29.md)。F-S3.1和F-S3.2均已完成。
