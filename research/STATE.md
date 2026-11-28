@@ -2,6 +2,8 @@
 
 > 2026-11-29，W005子工作，已完成16轮实质关联研究；S3.1统一学习过程地图、S3.2四主题比较与覆盖检查、S3.3作者证据与Suitable历史实验整合、S3.4纯文献整体知识综合均已完成。**本次分支内部质量、术语与研究连续性终审也已完成。** B方向基础研究达到可暂停、可供W005总协调调用的质量；当前不进入方法发展、不启动实验、不自动开展B/E/F交叉综合，后续安排由用户决定。S3.4仍严格保持纯文献综合，不含项目实验、发展入口或方法候选。
 
+终审报告：[W005-B分支内部质量、术语与研究连续性终审](W005_B_FINAL_QUALITY_AUDIT_2026-11-29.md)。
+
 ## 研究定位及恢复入口
 - [W005整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断及其他子工作。
 - [main共同指导](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)、[共同研究基础](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)、[任务定义](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md) 始终读最新。
@@ -139,6 +141,8 @@
 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)。复用GraphECL、SUGRL、NCLA、C2F、RELGCL、SimGRL完整共享方法资产；新增LCN（Neurocomputing2026）论文核心目标、作者消融及官方主要训练代码核查。LCN以浅/深层表示为视图，层内与跨层真实节点负进入同一分母；作者消融在Cora/CiteSeer/DBLP支持完整双来源版本，在PubMed有反例。新增HCHSM邻近主文档，说明其节点—图/子图/节点三层BCE任务与动态嵌套选择，但corrupted负并非真实节点负。建立共同分母的多负来源、同一负集合的多比较要求、不同关系角色切换、多粒度任务四类组织方式；明确多loss不自动等于互补，需看负身份重叠、归一化、实际梯度及最终读出。协同方式地图达到可接续方法研究的质量，不代表文献穷尽或项目分类收益；未训练、未正式选题。
 
 ## B-S3.1 已完成：统一学习过程地图（2026-11-28）
+
+> 以下S3.1、S3.3和S3.4小节按阶段发生顺序保留当时的完成判断；其中“尚未完成”只描述该阶段结束时的状态，不代表当前待办。
 [第一版工作底图](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。恢复main共同指导、任务定义、SHARED_METHOD_DEVELOPMENT、W005总路线/STATE、B STATE/阶段3计划、B单篇方法目录及R1–R16报告。以单篇方法文档核具体机制，以关联报告恢复方法间联系；对关键共享资产（GraphECL、SUGRL、NCLA、C2F、RELGCL、CaliGCL、DPCAC、DCMSL、AdNGCL等）按原归属读取，未修改其他分支。
 
 地图把方法放回完整GCL过程，当前覆盖：关系证据与负角色、候选池/anchor参与、负对象构造、比较目标与任务协同、动态更新、共享参数优化及最终冻结读出；同时区分直接节点级机制、部分证据、邻近/跨域/不合规方法与基准资产。特别明确候选容量、active负集合、直接学习anchor集合和消息提供者不是同一个集合；可靠性、困难程度、权重和实际梯度不是同一量；多个loss不自动构成互补任务。地图还记录了DPCAC/GRAIL/SAGCL的真实K独立性缺口、DPCAC/DCMSL公开评价路径的测试驱动停止/选择风险及其他论文代码/读出边界。
