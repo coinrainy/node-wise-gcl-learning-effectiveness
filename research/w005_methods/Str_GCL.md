@@ -1,0 +1,15 @@
+# Str-GCL — Structural Commonsense Driven Graph Contrastive Learning
+Dongxiao He, Yongqi Huang, Jitao Zhao, Xiaobao Wang, Zhen Wang. WWW 2025, pp.1129–1141, DOI [10.1145/3696410.3714900](https://doi.org/10.1145/3696410.3714900), [作者稿全文arXiv:2507.07141v1](https://arxiv.org/html/2507.07141v1), [固定代码ff89406d](https://github.com/yqhuang722/Str-GCL/tree/ff89406d9e87ff4f405fdaaa19439cfaa2d75141)。W005-F R9，2026-11-28。**完整作者稿核心机制、公开GRACE路径及历史评价代码已核；正式版完整正文与所有plugin实现未重新核。** 旧C1-050，复用[历史A综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_SYNTHESIS_2026-11-26.md)；本轮补读作者稿§4 Eq3–11/Fig3、Table1/2/3、附录A.4–6，并复核rules.py、mlpgcn.py、loss.py、train.py、README。未运行。
+## 完整学习方式
+作者从重复误分类诊断提出结构规则辅助训练；真实标签用于研究动机和下游，不能将误分类标签直接用作无标签训练权重。
+- NTSC：原图邻居度数之和，经log(1+sum degree)再由全局最大减去自身。LGTC：PCA属性下，局部邻居平均余弦与全局平均余弦之差，变换(差+1)/2，再由全局最大减自身。两个无标签规则分数→MLP/sigmoid生成每节点正尺度q_i；不是直接决定正负候选身份。作者式5用q_i乘辅助MLP表示，称rule表示。原图两增强经共享GCN产生U/V，另规则MLP产生辅助表示，普通双向真实节点InfoNCE保留。
+- L_rule：辅助表示各自同一视图内，自身余弦为正、其他实际节点为负，指数余弦归一；不是跨视图同身份一致性，不保证规则向量单独分类更好。
+- L_cross：分别在两视图比较主/辅表示的均值、协方差矩阵MSE，两个分支均接受更新。共同Adam优化三项，辅助分支不用在最终分类。不是用规则对节点逐个硬配对，也不是额外类别伪监督。最终原图未投影GCN。
+## 实际代码与作用位置
+[rules.py](https://github.com/yqhuang722/Str-GCL/blob/ff89406d9e87ff4f405fdaaa19439cfaa2d75141/rules.py) LGTC的PCA维数硬编码8，global相似均值实际包含自身，neighbor平均去零相似项（含非邻居零，真邻居恰零也被排除）；孤立、节点编号尾部、双向边度统计依代码，未运行。度数计入两端，NTSC依据稠密矩阵。不能宣称规则得分已认证真实困难。
+[model/gcn/mlpgcn.py](https://github.com/yqhuang722/Str-GCL/blob/ff89406d9e87ff4f405fdaaa19439cfaa2d75141/model/gcn/mlpgcn.py) alpha/beta初始化为规则向量，但实际torch.nn.Parameter并被Adam更新；权重MLP含BatchNorm/Sigmoid。辅助MLP吃当前增强view.feature（非论文PCA规则特征），权重q_i乘表示。对于正q且正常非零范数，normalize(q_i r_i)=normalize(r_i)，所以规则自对比损失中的正标量权重数学相消；不是节点loss加权。主/辅共同projector后的非归一表示进入均值和协方差MSE，q_i仍可经该路径影响主表示、辅助MLP与自身更新。此为静态数学分析，不证明整个规则分支无效。与上一轮IFM行权等价不同：此处尺度是在特定归一化路径中相消，另一损失仍使用尺度。全局矩匹配不保证每个对应节点关系得到传递。
+[loss.py](https://github.com/yqhuang722/Str-GCL/blob/ff89406d9e87ff4f405fdaaa19439cfaa2d75141/loss.py)、[train.py](https://github.com/yqhuang722/Str-GCL/blob/ff89406d9e87ff4f405fdaaa19439cfaa2d75141/train.py)：原主投影身份对比+两辅助自对比平均+两投影分布匹配平均，均有独立权重，无detach teacher；test eval原图ori_z,丢辅助。旧核查utils.py评价为10%标签logreg、冻结detach，训练子集选正则；本轮沿用该证据，不重审所有评价入口。README纠正论文附录Table6/7超参错误，具体scripts为准。没有使用真实类别数/标签形成上述预训练规则。任务适配需锁定实际验证/测试流程。
+## 作者实验及边界
+Table1 GRACE→Str-GCL：Cora83.96→84.89、CiteSeer71.97→73.58、PubMed86.09→86.81、CS92.19→93.89、Photo91.92→93.90、Computers88.19→90.19。Table2完整/去rule/去cross/去二者：Cora84.89/84.76/83.73/83.96；CiteSeer73.58/73.07/72.19/71.97；Photo93.90/93.49/93.16/91.92；Computers90.19/89.88/89.23/88.19。对该配方，匹配路径贡献较明显，但Cora仅rule反低于基础，不称所有单项均有效。Table3其他CCA-SSG/DGI插件有作者正结果，不把那些基础框架等同本项目普通真实节点负。没有匹配普通无规则辅助MLP的强对照，不能将全部收益归于结构规则本身或认定某种具体语义被学习。附录10/90分类协议，实际encoder种子及完整开发选择未审；原文误分类分析不作训练真值。无新项目实验。
+## 关联价值
+与GraphECL跨模型真实节点比较、FB-GCL直接训练融合、ASPECT按比较代价选择融合不同，Str-GCL有不进入最终读出的辅助任务；学习产物通过主/辅共享投影及关系分布作用于主GCN。与W004自身属性辅助强参照有联系：即使复杂规则辅助有作者消融，也需要区分普通辅助表示/容量/归一化/矩匹配和规则特异价值。仅作为现有成熟完整机制，不预设以分布统计、规则或额外分支作为新研究路线。
