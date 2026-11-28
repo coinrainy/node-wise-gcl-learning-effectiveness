@@ -475,3 +475,9 @@
 ## 2026-11-28 — W005-F R14：开放式关联论文拓展
 
 [关联报告](W005_F_R14_OPEN_LITERATURE_EXPANSION_2026-11-28.md)、[F-R14固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b76d31c6329c8076cb43ec026ccb7e9e08f00a43/research/W005_F_R14_OPEN_LITERATURE_EXPANSION_2026-11-28.md)。恢复共同规范及B/E/F最新目录、复用历史C1及POT完整机制记录。补深Contrast-Reg（TMLR正式全文、原NCE+随机参照方向辅助原始/腐化判别、简单正则对照，官方实现未核）、POT（NeurIPS正式全文与固定ad4910b9 GRACE代码，Z真实身份对比/H平均负差辅助稳定BCE；历史理论索引疑点保留，新增实际边界传播及公开引文图val/test解包次序证据，未复现）、ControlG（ICML2026正式题录及作者稿完整核心、消融；任务状态—计划份额—实际block反馈，原任务池含预测重建、无传统真实身份负，邻近方式）。[Contrast-Reg@9d8cecdd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9d8cecddf2526ea821c412171e1981be3aec6cdc/research/w005_methods/Contrast_Reg.md)、[POT@023edae6](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/023edae6e89c5ee96ca84b1fe1c67f9376b8229d/research/w005_methods/POT.md)、[ControlG@8b5f6ca5](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/8b5f6ca563c77aa40e5e0a3d4977bf95983d5afc/research/w005_methods/ControlG.md)。额外GraphSculptor/CAMEL/SNGCL/HAUL/Architecture Matters按证据等级保留，不计深读。三份主文档均有历史关联入口；当前33篇图相关论文（含邻近）、3篇跨域、1份H/Z内部资产。只更新F，不训练、不构思、不选题、不整体综合；下一轮保持开放拓展，提高直接节点GCL与作者实证比重，阶段转换仍由用户决定。
+
+---
+
+## 2026-11-28 — W005-F R14后专项覆盖初步复核（非新精读轮次）
+
+根据用户询问是否仿照困难负/假负专项复核，恢复B专项报告、F/B/E最新目录及历史索引，进行定向外部检索。[覆盖审查](W005_F_COVERAGE_AUDIT_2026-11-28.md)（[固定ea4a7ec2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ea4a7ec211294640288edc4b4b1d4593a3cdae1b/research/W005_F_COVERAGE_AUDIT_2026-11-28.md)）。独立判断33份图相关资产不能证明核心主题充分覆盖，建立C1–C6可交叉专项地图，发现任务关系、节点任务分配及训练组织的真实证据缺口；记录GraphTCM/AutoSSL/PARETOGNN/WAS等相关脉络及其任务边界，WAS为fine-tuning邻近；补接Architecture Matters/InfoGCL/UGCL2022等历史入口及B统一基准、E ASP2023/2025共享证据，纠正GraphSculptor粒度。未新增单篇文档或精读轮次，不宣布穷尽。将下一项从泛化开放拓展改为按核心主题专项覆盖补强（先C1/C2，其他专题保留可调整），仍在论文研究阶段。不进入综合、构思、正式选题或训练；仅F更新，待总协调按需吸收。
