@@ -454,3 +454,10 @@
 ## 2026-11-28 — W005-E R9：普通图节点邻域与集合关系学习
 
 恢复共同指导、三分支目录与历史direction-2记录。核N2N会议/期刊含负及NF/JL/URL、正式正文与预印本表/固定d3df730旧URL代码；核NCLA AAAI2023原文、预印本关键表及f60de4b代码；核跨域QARe ECCV2022正式原文及8a679cd SimCLR/集合正则/冻结评估。新增[N2N](w005_methods/N2N.md)、[NCLA](w005_methods/NCLA.md)、[QARe](w005_methods/QARe.md)，累计24份（23图方法＋1跨域，非全合规）。核实N2N真实类数预训练依赖/聚合路径，NCLA逐成员exp组合与邻居原负关系改变，QARe集合项非逐成员对应、相似度符号有原文依据且公开baseline余弦处理不同。比较先聚合、先比较、集合内部关系与FOSSIL/STAR；扩展待核CGKS、LOCAL-GCL、CL-GCL等，非精读。详见[R9报告](W005_E_R9_NEIGHBOR_SET_RELATION_LEARNING_2026-11-28.md)固定9bcfb64。发现F的LCN/Str-GCL重复主文档，连同DCMSL待总协调处理。无新训练/选题；R10拓展群体层次/跨尺度学习，正式综合暂缓；仅更新E分支。累计9轮。
+
+
+---
+
+## 2026-11-28 — W005-E R10：群体与个体双粒度共同学习
+
+恢复main指导、共享经验、总体路线及B/E/F目录。CGKS、结构熵编码树GCL、TKDE多尺度注入只核题录/摘要，全文访问受限，按实际证据选择StructComp、DKGCCL及CL-GCL。新增[StructComp](w005_methods/StructComp.md)（ICLR2024全文/fa5d0954 GRACE主代码）、[DKGCCL](w005_methods/DKGCCL.md)（AAAI2026原文/附录/992ba40a同配主代码）、[CL-GCL](w005_methods/CL_GCL.md)（ICML2026正式摘要/4d5ccef5同名公开实现，全文与官方最终对应待核）。区分社区替代实例、真实成员核与群体核共同作用、社区锚点对多个成员；更正DKGCCL简单社区负概括，真实成员贡献并非传统实例任务；实际类数选参、蒸馏与test-max边界。CL-GCL成员标量自归一化恒1、社区正和/负均值，非全部作者实验证明。详见[R10关联报告](W005_E_R10_NODE_GROUP_GRANULARITY_LEARNING_2026-11-28.md)固定26324d1。累计27份（26图相关＋1视觉），未运行、无训练/选题。嵌套跨尺度入口保留，R11拓宽潜在语义因素与多表示分工；不提前正式综合，不恢复D001。仅更新E分支，跨方向认识待总协调。累计10轮。
