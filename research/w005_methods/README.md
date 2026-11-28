@@ -1,6 +1,6 @@
-# W005-E 单篇方法研究目录（E14-M6已完成；51份方法文档，含邻近/部分核查）
+# W005-E 单篇方法研究目录（E14-M7已完成；54份方法文档，含邻近/部分核查）
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6 已研究资产；每篇唯一主文档。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -54,6 +54,9 @@
 | [CCCL](CCCL.md) | E14-M6；Neural Networks 2026正式预览；edge-dropped节点图与coarsened社区图跨视图对比；预定义社区、社区价值回归；配对/负池/代码未核 |
 | [GraphAD-CMCL](GraphAD_CMCL.md) | E14-M6；ESWA 2026摘要/引言；node-community与node-graph双层目标，synthetic anomalies为负；异常检测，真实节点负池/公式/代码未核 |
 | [CAGCL](CAGCL.md) | E14-M6；CIKM2025正式摘要＋作者代码静态核查；同社区真实节点正、异社区真实节点负及社区消息增强；监督bot检测、K=2类别数依赖、test-max seed边界 |
+| [FCGL](FCGL.md) | E14-M7；Chaos, Solitons & Fractals 2026正式摘要/引言/框架片段；模糊成员矩阵、fuzzy Jaccard加权对比、成员感知增强和多任务；负池/K/代码/冻结读出未核，重叠社区检测任务 |
+| [Mazi](Mazi.md) | E14-M7；ECML-PKDD 2022全文核心目标/算法/实验；跨层parent表示、模块度与Skip-gram联合，细到粗/粗到细交替更新；非GCL、无属性输入、同层硬划分 |
+| [CL-OND](CL_OND.md) | E14-M7；Neurocomputing 2025正式全文Eq1–13及消融；相邻快照多正样本邻居对比、非邻居真实节点负；动态非重叠社区、类别数依赖、非冻结线性 |
 | [CAP](CAP.md) | E14-M5；Pattern Recognition 2026作者预印本核心机制/算法/消融已核；社区代表子图筛选节点正样本、异社区真实节点负；无标签预训练，但下游监督微调、非冻结线性；Eq8/anchor记号及代码待核 |
 | [MLGCL](MLGCL.md) | E14-M3；Neurocomputing2024正式题录/2021预印本全文，节点真实负＋图级腐化负联合；Eq4公式疑点/代码待核 |
 | [MSSGCL](MSSGCL.md) | E14-M3；IJCAI2023正式全文，图级local/global子图三种不同关系任务，非节点级直接方法 |
@@ -108,3 +111,6 @@
 
 
 [E14-M6固定报告](W005_E14_M6_CROSS_LEVEL_COMMUNITY_CONTRAST_AND_COMMUNITY_AWARE_GCL_2026-11-28.md)：第19轮，新增CAG、CCCL、GraphAD-CMCL、CAGCL四份方法主文档。区分MCTS代表子图、跨层社区图视图、节点—社区/全图双目标及社区引导真实节点正负组织；所有任务边界和证据等级见报告。当前51份文档，不进入正式综合；下一项E14-M7拓展成员可靠性、重叠/层次群体及多群体共同学习。
+
+
+[E14-M7固定报告](W005_E14_M7_OVERLAPPING_HIERARCHICAL_AND_NONALIGNED_GROUP_LEARNING_2026-11-28.md)：第20轮，新增FCGL、Mazi、CL-OND三份主文档，分别覆盖同层模糊重叠成员、跨层嵌套硬社区、动态快照非对齐多正样本。成员可靠性不等于模糊归属度；当前仍缺少直接估计成员质量并用于静态节点级GCL的完整合规方法。当前54份文档，不进入正式综合；下一项E14-M8聚焦成员可靠性。
