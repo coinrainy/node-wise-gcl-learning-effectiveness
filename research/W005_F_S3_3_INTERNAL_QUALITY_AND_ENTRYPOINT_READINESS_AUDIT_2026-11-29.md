@@ -1,7 +1,7 @@
 # W005-F S3.3：分支内部质量收尾与发展入口成熟度审查
 
 日期：2026-11-29  
-分支：\`phase2/w005-f-task-organization\`  
+分支：`phase2/w005-f-task-organization`  
 状态：**本轮审查完成；F分支内部研究基础达到可暂停、等待用户选择的质量。**  
 范围：只审查F分支自身的研究完整性、证据组织、文档一致性和四个发展入口的成熟度。按用户要求，**本轮不开展B/E/F交叉综合**；不新增论文池、不提出具体方法、不启动实验、不替用户选题。
 
@@ -16,6 +16,15 @@ F-R1–R29、F-S3.1 R1–R3和F-S3.2 R1–R3均已完成。现在需要判断：
 5. 如果暂时不进入方法构思，F分支还需要完成什么，才能成为可靠的长期研究基础？
 
 本轮只使用F分支已有资产、F-S3.1/S3.2报告和已经记录的Suitable历史结果，不重复逐篇阅读84份方法文档。
+
+### 主要依据
+
+- [F当前STATE](STATE.md)及[方法资产目录](w005_methods/README.md)；
+- [F专项覆盖审查](W005_F_COVERAGE_AUDIT_2026-11-28.md)；
+- [S3.1 R1统一学习任务地图与压力测试](W005_F_S3_1_R1_MAP_SKELETON_AND_PRESSURE_TEST_2026-11-28.md)、[R2全量任务—机制映射](W005_F_S3_1_R2_FULL_TASK_MECHANISM_MAP_2026-11-28.md)、[R2映射复核](W005_F_S3_1_R2_MAPPING_REVIEW_2026-11-28.md)、[R3反向压力审查](W005_F_S3_1_R3_REVERSE_PRESSURE_AUDIT_2026-11-28.md)；
+- [S3.2 R1学习对象与关系作用位置比较](W005_F_S3_2_R1_TASK_OBJECTS_AND_RELATION_CONTROL_COMPARISON_2026-11-29.md)、[R2训练协调/梯度/readout比较](W005_F_S3_2_R2_TRAINING_COORDINATION_GRADIENT_PATH_AND_READOUT_2026-11-29.md)、[R3完整学习组织综合](W005_F_S3_2_R3_INTEGRATED_LEARNING_ORGANIZATION_AND_EVIDENCE_2026-11-29.md)；
+- F-R1–R29关联研究报告及其引用的单篇方法主文档；Suitable历史结果沿用各自固定报告，不在本轮重新解释或重新排名。
+
 
 ## 2. 分支资产与文档一致性审查
 
