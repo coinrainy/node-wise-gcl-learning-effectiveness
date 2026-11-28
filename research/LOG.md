@@ -454,3 +454,22 @@ F-S3.1 R1后分支头记录：phase2/w005-f-task-organization@3c7b30fec21739e615
 ## 2026-11-28 — W005-F F-S3.1 R3反向压力审查汇合
 
 F分支已完成R1–R3：R1统一地图和压力测试、R2本地84份资产映射、R3反向压力审查。R3确认七环节骨架有效，并补强anchor/key/context角色、目标来源与梯度路径、任务耦合形式及N-edge/N-feature负对象子类。下一项进入F-S3.2实质比较；未新增论文、方法构思、选题或训练。
+
+
+## 2026-11-29 — W005-F F-S3.2 R1/R2阶段成果汇合
+
+F方向内部实质比较已完成R1和R2两轮，固定报告：
+- [R1：学习对象与关系信息作用位置比较](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R1_TASK_OBJECTS_AND_RELATION_CONTROL_COMPARISON_2026-11-29.md)
+- [R2：训练协调、梯度路径与最终读出比较](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R2_TRAINING_COORDINATION_GRADIENT_PATH_AND_READOUT_2026-11-29.md)
+
+R1区分同一身份任务跨表示执行与真正不同对象任务，并区分群体关系改变候选、pair贡献、独立目标、逐节点任务路由或负对象替代。R2进一步区分同一步独立loss联合反传、共同分母、E/M交替、EMA/target、全局任务权重、共享encoder梯度协调、block级时间分配和独立任务训练后融合，并逐项核对最终readout。
+
+重要跨方向认识：
+- 共享encoder不意味着每个loss都直接更新encoder；gCooL DeCA、EMA target、融合控制器等存在stop-gradient或独立更新路径。
+- 群体均值可微回传（DCMSL）与群体key detach（gCooL）不同；S3-CL的E/M交替不等于结构/语义任务轮流训练。
+- AutoSSL、PARETOGNN、ControlG分别控制全局任务权重、共享encoder梯度合成、block执行时间，不能统一称为动态多任务。
+- GraphTCM是独立任务训练后测量表示迁移并融合，不存在共享encoder联合梯度。
+- 训练参照、中间层、辅助分支和最终冻结读出必须分别判断，不能只凭模型结构或loss数量推断。
+- Suitable历史W004成员辅助与自身属性辅助差距仅0.0864pp且CiteSeer低于GRACE H；W003关系条件目标虽改变梯度但未建立独立分类收益。H/Z及上下文正目标的正面证据仍保留，不将整套配方提升归因于单一目标。
+
+F下一项F-S3.2 R3：综合R1/R2完整学习组织，交叉作者消融与项目历史证据，判断哪些组织方式真正不同、哪些具有可发展空间及哪些证据仍不足。无新论文、正式方法候选、选题或训练授权。
