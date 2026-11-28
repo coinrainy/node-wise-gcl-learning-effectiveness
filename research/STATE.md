@@ -13,7 +13,7 @@
 
 | 研究部分 | 当前状态 |
 |---|---|
-| 第一部分：各方向关联成熟方法研究 | B已完成16轮，进入S3.2主题三第二轮；E已完成30轮，E1–E5方向内部整合第一、二轮完成，已达到可汇合质量；F已完成28轮（R28部分完成），已确认S3-CL论文层面的未知K、真实节点负样本与node-to-prototype语义目标交叉机制，新增RGC/MHGC/RCLG并补充多层次对象任务，尚未完成方向内部综合。三个入口独立维护单篇方法资产、覆盖审查和下一轮任务，原W005 R1–R4不计入各入口轮次。 |
+| 第一部分：各方向关联成熟方法研究 | B已完成16轮，进入S3.2主题三第二轮；E已完成30轮，E1–E5方向内部整合第一、二轮完成，已达到可汇合质量；F已完成29轮（R29部分完成），新增HALO、CGWD、MSCH，完成C1–C6覆盖与阶段复核；结束无边界论文拓展，准备进入F方向内部知识整合。三个入口独立维护单篇方法资产、覆盖审查和下一轮任务，原W005 R1–R4不计入各入口轮次。 |
 | 第二部分：方向内综合后的总体知识整合、共同判断 | 已启动部分总体整合：完成W005总体整合第一轮，交叉E完整地图、B-S3.1/S3.2当前成果与F-R25当前任务地图；尚非最终综合，需随B主题三、F方向内研究继续更新。可先整合成熟部分，不等待所有入口同步完成。 |
 | 第三部分：基于研究积累的具体方法发展 | 保留历史候选，不默认续接；待有足够可靠认识且用户选择有价值的思想后，可开独立方法研究对话并深入发展。 |
 | 第四部分：共同评价及GPT/Codex实验协同 | 无新增训练授权、实验或正式选题。由实际研究价值决定何时进行有限实验，不强制阶段顺序。 |
@@ -24,7 +24,7 @@
 |---|---|---|
 | W005-B：负样本学习 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/STATE.md) | 已完成16轮；S3.1地图完成，S3.2主题一/二阶段性收束，主题三第一轮完成；下一项主题三第二轮，补充非混合式负表示、图/特征扰动和反事实负样本。 |
 | W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成30轮；E1–E5方向内部整合第一、二轮完成，形成统一过程地图和代表性框架端到端比较；当前待W005总协调吸收，不自动进入方法构思或训练。 |
-| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成28轮（R28部分完成）；新增RGC、MHGC、RCLG资产，复用E分支S3-CL并补核其不同伪原型筛选真实节点负样本；修正R27关于未知K+真实节点负样本缺少先例的过宽结论；整体综合暂缓，下一项R29沿不同群体作用路径继续拓展。 |
+| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成29轮（R29部分完成）；新增HALO、CGWD、MSCH资产，补强pair-level群体关系调节、node/cluster双层对比及graph-to-node/node-to-node阶段任务加入。F仍属于W005路线A部分，但不再默认开放式搜索；下一项F-S3.1建立统一学习任务地图，启动F方向内部知识整合。 |
 
 各入口持续独立维护本分支；每轮记录目标、实际成果、质量、遗留问题、下一步及待总体整合的证据。不固定阅读名单、轮次或论文数量。上述摘要是最近一次协调快照；实时进展必须读取各子分支最新STATE，不能从本表推断。子分支不是新的W或固定论文题目。
 
@@ -51,7 +51,7 @@ W005历史R1–R4候选仍未建立独立贡献或分类收益，不默认续接
 - E提供群体/成员对象、多层次表示及其在节点任务中的作用；
 - F提供任务组织、表示职责、共享梯度、权重/调度和最终读出。
 - 建立了完整GCL过程中的交叉位置：输入/关系来源、节点表示、群体/成员对象、候选与实际参与、对比任务、梯度反馈和最终读出。
-- 当前为部分整合：E已达到方向内部整合质量；B主题三第二轮、F-R28仍未完成。不能把部分地图写成W005最终综合。
+- 当前为部分整合：E已达到方向内部整合质量；B主题三第二轮进行中；F完成R29覆盖复核，准备进行方向内部整合。B/E/F阶段可以不同步，不能把F方向内部整合等同W005跨方向最终综合。
 
 B/E/F持续积累了单篇方法资产和专题报告；main的SHARED_METHOD_DEVELOPMENT已同步吸收至W005-F R28。尚未进行新的W005整体实质综合或正式方向选择。总协调后续记录读取的子分支版本、吸收的关键认识、遗漏与补充任务；原始证据保留在源分支。W001–W004和历史Suitable结果仍为共同知识，不重置其工作状态。
 
@@ -101,3 +101,8 @@ F分支R27部分完成，固定报告：[R27节点身份与群体级判别任务
 ### W005-F R28最新进展（2026-11-28）
 
 F分支R28部分完成，固定报告：[R28未知K、真实节点负样本与多层次对象任务](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_R28_UNKNOWN_K_AND_MULTILEVEL_NODE_CONTRAST_2026-11-28.md)。新增RGC（ACM MM2023）、MHGC（IPM2025）、RCLG（IJCAI2026）三份单篇方法文档；复用E分支S3-CL，补核其真实节点负样本从不同DPMM伪原型节点中采样、node-to-prototype语义目标和linear evaluation。修正R27“未知K+真实节点负样本没有已核先例”的过宽结论：S3-CL论文已提供该组合，RGC提供RL动态K与node InfoNCE的另一机制。RCLG区分prototype attention上下文与独立prototype contrast，MHGC补充node/node-subgraph/subgraph-subgraph对象级任务。F下一项R29；未进入方法构思、整体综合或实验。
+
+
+### W005-F R29最新进展（2026-11-28）
+
+F分支R29部分完成，固定报告：[R29定向覆盖补强与阶段重新评估](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_R29_TARGETED_COVERAGE_AND_STAGE_REASSESSMENT_2026-11-28.md)。新增HALO（IJAR2026）、CGWD（KBS2026）、MSCH（ASOC2026）三份单篇方法文档。HALO展示cluster assignment关系调节node-level pair logits并保留真实节点负；CGWD展示node/cluster双层对比但以centroid替代传统节点负；MSCH展示graph-to-node与node-to-node任务分阶段加入，但负池/K/冻结读出仍待核。R29重新判断F已具备进入方向内部整合的知识基础，但C1–C6并不宣称覆盖充分。F下一项F-S3.1：建立统一学习任务地图；不再默认宽泛论文搜索，不进入方法构思、选题或实验。
