@@ -577,3 +577,45 @@ R28为F方向论文拓展，新增RGC/MHGC/RCLG主文档，S3-CL补充留在E唯
 5. 每种机制都要区分论文公式、作者代码、作者消融和本项目适配，不把静态代码核查称为复现。
 
 主题三第二轮达到进入主题四的知识整合质量。下一项主题四第一轮，比较不同粒度表示、比较对象、真实负样本及最终节点读出；本轮没有提出正式方法或启动训练。
+
+
+## W005-F R29：群体关系调节节点比较、双层对比与阶段任务加入（2026-11-28）
+
+[R29固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_R29_TARGETED_COVERAGE_AND_STAGE_REASSESSMENT_2026-11-28.md)。
+
+### 1. HALO（IJAR2026）：群体关系调节节点pair contribution
+
+[HALO主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/HALO_IJAR2026.md)。
+
+作者代码静态检查确认：跨视图同节点为正，其他真实节点仍在node-level contrastive denominator中；cluster assignment向量差异与node similarity共同形成pair weight，作用于节点相似度logits；另有Sinkhorn swapped-assignment consistency objective。因此群体关系可以改变节点负样本pair contribution，而不需要替换负对象或构造独立centroid contrastive loss。K按数据集类别数预设，评价为聚类，不是项目合规方法。
+
+### 2. CGWD（KBS2026）：node/cluster双层对比，但centroid替代节点负
+
+[CGWD主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/CGWD_KBS2026.md)。
+
+- node-level：同节点跨视图为正，其他伪簇centroids为负；
+- cluster-level：同一centroid跨视图为正，不同centroids为负；
+- 两任务共享编码器，并增加weight decorrelation。
+公开代码按数据集类别数预设K，最终聚类指标按ACC选择；静态检查发现high-confidence索引疑似只取第一个节点，后续多群体更新可能跳过。它是明确的双对象任务实例，但不保留传统其他真实节点embedding负样本，且代码快照早于期刊发表。
+
+### 3. MSCH（ASOC2026）：graph-to-node/node-to-node阶段任务组织
+
+[MSCH主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MSCH_ASOC2026.md)。
+
+出版社摘要/引言确认：graph-to-node与node-to-node两个对比目标；高置信伪簇指导样本选择与hard-pair weighting；先只训练graph-to-node，随后加入node-to-node与self-supervised clustering。它补充了不同粒度任务按训练阶段逐步加入的例子，但精确负池、K和冻结线性读出尚未核，保持部分证据。
+
+### 4. 与既有方法的机制区别
+
+| 机制 | 代表 | 真实节点负样本 | 群体的实际作用 |
+|---|---|---|---|
+| 群体关系调节节点pair权重 | HALO | 保留 | 改变每个node pair的logit贡献 |
+| 群体中心成为node/cluster双层对比对象 | CGWD | 不保留，centroids替代 | 节点与群体中心各自形成对比任务 |
+| 群体伪标签指导正负样本并分阶段加入多粒度任务 | MSCH | 负池待核 | 样本选择、hardness与任务阶段共同变化 |
+| 伪原型过滤节点负并增加node-to-prototype语义目标 | S3-CL（E） | 保留，按不同伪原型筛选 | 节点身份与群体原型独立判别 |
+| 多对象节点/子图任务 | MHGC | node-node任务保留 | node/node-subgraph/subgraph-subgraph三目标 |
+
+这些机制分别改变pair贡献、负对象单位、样本选择和训练任务时间组织，不能统一称为“加入群体信息”。
+
+### 5. F阶段判断（用于跨W恢复）
+
+F已完成R1–R29关联研究和C1–C6多轮覆盖补强，但尚未完成F方向内部整合。R29判断现有证据足以启动F-S3.1统一学习任务地图；C5/C6直接合规实例较少、部分论文公式/代码/读出不完整，应在整合地图中保留证据缺口，不再无限期宽泛搜索。F仍属于W005整体路线A部分，尚未进入W005跨方向整合、方法选题或实验。
