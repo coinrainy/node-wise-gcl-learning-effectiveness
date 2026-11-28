@@ -499,3 +499,49 @@ ML²-GCL是R26最接近项目约束的直接方法；UGCL也是直接候选，�
 - 当前仍没有完成项目级实现/评价审查：S3-CL作者代码与论文不一致；RGC缺冻结线性评价且test-NMI参与K选择；其他新增方法有真类数或预测/聚类任务边界。
 
 下一轮继续沿S3-CL、RGC、MSCH、HALO等引用链补足“不同群体关系如何改变真实节点负池、不同对象任务如何直接更新最终节点表示”的研究证据；不再把未知K+真实节点负这一宽泛组合当作研究空白。仍不进入方法构思、整体综合或实验。
+
+
+---
+
+## R29补充：pair-level群体关系、双层对比与阶段任务加入（2026-11-28）
+
+[R29固定报告](W005_F_R29_TARGETED_COVERAGE_AND_STAGE_REASSESSMENT_2026-11-28.md)。
+
+### C2/C3/C4/C5/C6新增证据
+
+- **HALO（IJAR2026）**：cluster assignment向量差异与node similarity共同形成pair weight，再作用于跨视图node InfoNCE-like logits；对角同节点为正，其他真实节点仍在分母中。另有Sinkhorn swapped-assignment consistency。群体关系改变节点pair contribution，而不是mask同群负样本或替换为centroid negatives。K按数据集类别数预设，最终聚类评价。
+- **CGWD（KBS2026）**：node-level same-node cross-view positives、other pseudo-cluster centroid negatives；cluster-level same-centroid cross-view positives、other centroids negatives；共享编码器联合训练。它有独立双层对比任务，但不保留传统其他真实节点embedding负。K按数据集类别数预设，最终聚类评价。公开代码高置信索引静态疑似只选择首个节点，后续多簇筛选路径可能跳过更新；未运行，且代码快照早于期刊正式发表。
+- **MSCH（ASOC2026，部分证据）**：graph-to-node与node-to-node对比；高置信伪簇指导正负样本选择及难度加权；先只执行graph-to-node，后加入node-to-node与self-supervised clustering。精确anchor/positive/negative分母、K和最终读出未核。
+
+### 重要边界
+
+| 组织方式 | 代表 | 实际作用 |
+|---|---|---|
+| 群体关系改变节点pair贡献 | HALO | 真实节点负保留，assignment关系改变pair logit权重 |
+| 群体中心替代节点负并形成独立群体任务 | CGWD | node/cluster双层目标，但不满足传统节点负约束 |
+| 不同粒度任务按阶段加入 | MSCH | graph-to-node先行，后加入node-to-node和聚类；负池待核 |
+
+### R29后对C1–C6覆盖的判断
+
+| 专题 | 覆盖状态 | 是否适合进入方向内整合 |
+|---|---|---|
+| C1 学习任务及比较要求 | 多种节点比较目标、实例/集合/分布/相对任务已有多轮证据；仍有未核文献 | 是 |
+| C2 多任务协作 | 共享encoder、独立目标、辅助任务、pair weighting、assignment consistency等多种协作已有实例；作者消融/代码证据不均衡 | 是 |
+| C3 表示职责与最终读出 | 多表示空间、训练参照、原型、最终readout不对称已有广泛证据 | 是 |
+| C4 多粒度对象 | node、neighbor、subgraph、community、prototype、graph-level对象有多种实例；部分只到摘要/方法预览 | 是 |
+| C5 逐节点组织 | 样本集合选择、逐节点任务分配、pair-level关系调节、群体参照等已形成可区分地图；直接满足所有项目约束的实例仍少 | 是，但保留适配缺口 |
+| C6 训练动态 | 任务课程、阶段加入、任务权重、关系反馈、视图参数变化已能区分；若干代码/阶段细节待核 | 是，但保留适配缺口 |
+
+**关键区分：覆盖未充分 ≠ 不能进入整合。** F已经积累足够多实质不同的完整学习方式和重要反例，能够建立方向内部知识地图，并把未知/不完整证据明确标注。方向内整合不要求先穷尽所有论文；整合中若发现关键学习机制缺口，再做定向补核。
+
+### 阶段重新判断
+
+F从R14开始的C1–C6专项拓展已持续多轮。R29之后，默认研究方式应从“开放式论文拓展”切换为“F方向内部知识整合”。这仍属于W005整体路线A部分的最后环节，不是W005跨方向整合，也不是方法构思、选题或实验。
+
+下一项建议：
+1. F-S3.1：建立统一学习任务地图，按真实anchor、positive、negative、denominator、作用表示、梯度路径和最终readout组织。
+2. F-S3.2：比较任务之间如何共享、互补、重复、干扰，以及群体关系如何改变节点比较。
+3. F-S3.3：区分已有直接证据、邻近证据、未核线索与真实未覆盖问题，形成多个可发展的学习入口，不选唯一候选。
+4. F-S3.4：判断F方向是否达到W005总协调汇合质量；若未达到，只针对整合中暴露的具体缺口补核。
+
+这不是宣布C1–C6充分，也不是将其全部锁定；而是停止无目标的搜索，开始让已有研究积累产生结构化认识。
