@@ -1,6 +1,8 @@
 # W005-E R9 — 普通图节点—邻域与集合关系学习
 2026-11-28。W005路线A，按用户反馈继续扩大相互关联的成熟方法研究，不进入正式综合、选题或训练。恢复main共同研究指导、本分支STATE/方法目录、总协调规范、B/F最新方法目录及[历史direction-2机制比较](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/MECHANISM_COMPARISON.md)、[群体关系记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/GROUP_RELATION_REVIEW.md)。按R8后任务选择N2N的含负版本、直接普通图对照NCLA及跨域集合学习QARe；不声称三者直接继承或全新发现。F的STAR/RELGCL为已有共享资产，不重复建档。
 
+> **当前GCL术语说明（2026-11-29）：** 本报告保留当轮研究记录。涉及节点级跨视图同一实例匹配时，当前统一称“节点实例对比”；“其他真实节点负样本”不表示已知语义异类。多视图、多尺度、多粒度和层次化按具体对象与结构分别理解，统一规则见[GCL术语与研究内容全面复审](W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。
+
 ## 1. 实际证据与单篇资产
 - [N2N主文档](w005_methods/N2N.md)（[固定8f93d45](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/8f93d45199fead7fd4136abd377c434a902f8118/research/w005_methods/N2N.md)）：补核CVPR2022、[TPAMI2024正式公开PDF](https://openreview.net/pdf/05663bc21779a3b5f80fb53d0368c86a81bf0bfe.pdf)正文及[期刊预印本](https://arxiv.org/pdf/2302.04626)关键截图，正式PDF截图验证受阻，精确URL表值来自预印本；[实际代码d3df730](https://github.com/dongwei156/n2n/tree/d3df730eb060b569a71758baf17caf1d30eeec25) README/旧版URL、TAPS及loss。会议/期刊、含负/negative-free、JL/URL分别记证，不混用。
 - [NCLA主文档](w005_methods/NCLA.md)（[固定2453226](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2453226f44784dda2a4bfae42bc090ff9afd7eab/research/w005_methods/NCLA.md)）：[AAAI2023正式PDF](https://ojs.aaai.org/index.php/AAAI/article/download/26168/25940)及[预印本](https://arxiv.org/pdf/2301.01404)公式/关键实验截图；[实际代码f60de4b](https://github.com/shenxiaocam/NCLA/tree/f60de4b5bced9b05636a691285dee1514f573720) train/loss/gat/run。真实成员比较及真实非邻接负，但不保持原完整实例负池。
