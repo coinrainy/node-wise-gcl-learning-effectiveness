@@ -1,5 +1,7 @@
 # Research Decisions
 
+> **共同研究组织更新（2026-11-28，用户授权 W001—W004 整体整合）**：按 [main 共同研究基础](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md) 和更新后的 AGENTS 执行。D010 中默认 GRACE 优先的安排不再作为全局默认（W001 D011 已先行调整），GRACE/H/Z/其他完整成熟框架按学习目的选择。原正式决策的任务边界、具体排除与暂停、用户选题和实验授权权力不变。D008、D009 的当前组织认识可从 [W001 正式记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/DECISIONS.md) 恢复；旧阶段、具体候选建议仅按其历史范围解释。本次共同调整不确定新选题、不关闭宽泛方向、不启动训练。
+
 本文件记录已经形成依据的研究决策。临时想法和未讨论清楚的选项不登记为正式决策。
 
 ## 决策模板
