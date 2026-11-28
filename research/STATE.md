@@ -13,7 +13,7 @@
 
 | 研究部分 | 当前状态 |
 |---|---|
-| 第一部分：各方向关联成熟方法研究 | B已完成16轮，进入S3.2主题三第二轮；E已完成30轮，S3.1统一地图、S3.2四主题各两轮、S3.3作者实验与Suitable证据两轮、S3.4整体综合均已完成，形成四个有证据的发展入口；F已完成R1–R29关联研究；F-S3.1 R1已建立统一学习任务地图骨架并用8种主要方法及gCooL完成压力测试，任务—机制矩阵已建立；下一项F-S3.1 R2全量映射F已有资产。C1–C6不宣称覆盖充分。三个入口独立维护单篇方法资产、覆盖审查和下一轮任务，原W005 R1–R4不计入各入口轮次。 |
+| 第一部分：各方向关联成熟方法研究 | B已完成16轮，进入S3.2主题三第二轮；E已完成30轮，S3.1统一地图、S3.2四主题各两轮、S3.3作者实验与Suitable证据两轮、S3.4整体综合均已完成，形成四个有证据的发展入口；F已完成R1–R29关联研究；F-S3.1 R1地图骨架与压力测试、R2本地84份资产全量映射及反向审查均已完成，任务—机制矩阵已扩展；下一项F-S3.2比较不同学习组织方式。C1–C6仍不宣称覆盖充分。C1–C6不宣称覆盖充分。三个入口独立维护单篇方法资产、覆盖审查和下一轮任务，原W005 R1–R4不计入各入口轮次。 |
 | 第二部分：方向内综合后的总体知识整合、共同判断 | 已启动部分总体整合：完成W005总体整合第一轮，交叉E完整地图、B-S3.1/S3.2当前成果与F-R25当前任务地图；尚非最终综合，需随B主题三、F方向内研究继续更新。可先整合成熟部分，不等待所有入口同步完成。 |
 | 第三部分：基于研究积累的具体方法发展 | 保留历史候选，不默认续接；待有足够可靠认识且用户选择有价值的思想后，可开独立方法研究对话并深入发展。 |
 | 第四部分：共同评价及GPT/Codex实验协同 | 无新增训练授权、实验或正式选题。由实际研究价值决定何时进行有限实验，不强制阶段顺序。 |
@@ -24,7 +24,7 @@
 |---|---|---|
 | W005-B：负样本学习 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/STATE.md) | 已完成16轮；S3.1地图完成，S3.2主题一/二阶段性收束，主题三第一轮完成；下一项主题三第二轮，补充非混合式负表示、图/特征扰动和反事实负样本。 |
 | W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成30轮；S3.1统一地图、S3.2四主题各两轮、S3.3作者实验与Suitable证据两轮、S3.4整体综合全部完成，形成四个发展入口；待W005总协调与B/F最新成果汇合，不自动进入方法构思、正式选题或训练。 |
-| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成R1–R29关联研究；F方向内部知识整合F-S3.1 R1完成，建立七环节统一学习任务地图骨架及任务—机制矩阵，并通过FB-GCL、RELGCL、S3-CL、MHGC、HALO、CurGL、DiGCL、GraphTCM和gCooL压力测试。F下一项F-S3.1 R2全量映射已有资产。 |
+| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成R1–R29关联研究；F-S3.1 R1/R2完成，建立七环节统一学习任务地图、完成本地84份方法/项目资产映射及反向审查；下一项F-S3.2比较不同学习组织方式。 |
 
 各入口持续独立维护本分支；每轮记录目标、实际成果、质量、遗留问题、下一步及待总体整合的证据。不固定阅读名单、轮次或论文数量。上述摘要是最近一次协调快照；实时进展必须读取各子分支最新STATE，不能从本表推断。子分支不是新的W或固定论文题目。
 
@@ -115,3 +115,12 @@ F分支R29部分完成，固定报告：[R29定向覆盖补强与阶段重新评
 ### W005-F F-S3.1 R1最新进展（2026-11-28）
 
 F方向内部知识整合第一轮已完成。固定报告：[统一学习任务地图骨架与代表方法压力测试](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R1_MAP_SKELETON_AND_PRESSURE_TEST_2026-11-28.md)；配套矩阵：[任务—机制对应矩阵](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R1_TASK_MECHANISM_MATRIX_2026-11-28.md)。R1测试8种主要方法并调用E分支gCooL补充，确认比较对象、候选/实际分母、pair权重、独立任务、节点参与、时间课程、参数更新和最终readout必须分别记录。地图骨架初步通过压力测试，但尚未映射F全部资产。下一项F-S3.1 R2全量映射，不进入F-S3.2、方法构思、选题或实验。
+
+
+### W005-F F-S3.1 R2最新进展（2026-11-28）
+
+F方向已完成R2全量资产映射与反向审查。固定报告：[R2全量已有资产映射与反向审查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R2_FULL_ASSET_MAPPING_2026-11-28.md)；配套矩阵：[R2全量任务—机制矩阵](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R2_FULL_TASK_MECHANISM_MATRIX_2026-11-28.md)。本地84份方法/项目资产已逐项映射；B/E共享资产按唯一主文档复用。反向审查保留R1七环节骨架，并补强anchor/key/context参与、目标来源与梯度路径、任务间耦合形式三个维度。
+
+R2不等于84份完整合规论文，也未重新映射历史题录池。C1–C6均有多种学习方式证据，但C5/C6直接满足项目全部约束的实例仍较少。无新论文、方法构思、选题、Suitable实验或训练。
+
+下一项：F-S3.2不同学习组织方式的实质比较。
