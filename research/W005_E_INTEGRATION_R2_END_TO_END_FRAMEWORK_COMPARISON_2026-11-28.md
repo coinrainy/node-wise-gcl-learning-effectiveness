@@ -126,7 +126,7 @@ Suitable的W001/W004历史结果进一步提醒：局部困难负集中可能不
 当前可以确认的方向内知识：
 1. 群体形成方式与群体在节点任务中的作用位置是正交维度；
 2. 成员共同学习存在分配向量、成员运输、模糊聚合、集合摘要和伪监督等不同组织；
-3. 多粒度任务可以是node-neighborhood、node-subgraph、node-global summary、subgraph-subgraph、多跳node views或node-prototype，不能合并为“多尺度融合”；
+3. 多粒度任务可以是node-neighborhood、node-subgraph、node–graph-level summary、subgraph-subgraph、多跳node views或node-prototype，不能合并为“多尺度融合”；
 4. 负样本单位、梯度反馈和最终读出决定了这些机制对节点表示的真实作用；
 5. 高阶结构提供额外关系来源，但结构角色/成员关系不等同真实语义类别。
 
