@@ -487,3 +487,16 @@
 ## 2026-11-28 — W005-B 第14轮（B10-F3）：假负/困难负专项覆盖复查
 
 恢复main共同指导、W005路线、B/E/F目录、B前13轮报告及历史文献索引。确认PNS已在main C1-209/W001 R25完整研究，不是新发现；补归档B并与假负方法比较。完整补核AUGCL原文节点机制（anchor-dependent KMeans二分+Deep Gambler不确定性、权重乘真实负InfoNCE，估计器仅训练一次；官方代码只图级）、GCNSS固定作者代码确认半监督标签CE+top-k预测选负、NDSCL历史摘要扩展为正式全文确认半监督伪标签。补NegAmplify作者反对过度清除假负的立场；FD4GCL中文原文明确两套独立编码器、属性阈值公式/文字冲突及InfoNCE多正目标未核。新建PNS B归档、GCNSS/NDSCL边界资产、LAD/AD-RGCL部分主文档和AGCL/PUGCL/ECLA/DAENS四份线索文档；更新AUGCL/NegAmplify/FD4GCL。累计63资产入口（53本分支/10共享）。[F3专项覆盖复核报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4824a14f295766a1e57799dd2a0ba5f22ccc9241/research/W005_B10_F3_FALSE_NEGATIVE_COVERAGE_REASSESSMENT_2026-11-28.md)。结论：两专题主要学习方式已足以进入开放方法发展，但不是文献穷尽；ConCur/B2/GRAIL/LocWGCL及近期AGCL/AD-RGCL/LAD/PUGCL/ECLA仍有部分原文/实现缺口，按候选价值补证。未训练/正式选题；F3完成，等待用户决定继续补证或进入W005总体整合/方法发展，仅B更新。
+
+
+---
+
+## 2026-11-28 — W005-B 第15轮（R15）：训练过程中的动态负样本调整
+
+用户要求补充“训练过程中的动态负样本调整”覆盖缺口。恢复B STATE、H1/H2/F1/F2/F3报告及相关单篇方法文档，按动态变化对象和触发来源重组已有证据：PHASES动态重排/渐进屏蔽、AdNGCL v2难度组active数量与刷新、ConCur课程记忆库、CGDS预排序后的边界扩展、AdaS分数驱动非单调采样、GRAPE周期关系重估、IFL warm-up后周期角色调整，并纠正ProGCL关键BMM后验在指定轮次拟合一次而非每epoch重拟合。补核ConCur出版社可见完整引言/章节摘要，更新ConCur主文档但保留部分证据等级；补DCGCL（Neural Networks 2026 online）正式题录、摘要和方法章节预览，新增部分主文档；核HCHSM论文与WxTu/HCHSM公开训练/模型/判别器代码，新增邻近方法文档，明确其动态选择的是困难节点参与多粒度BCE任务、负样本是corrupted views而非真实节点负。跨领域curricular weighting与temporal CurNM只作边界参考。形成[固定R15报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/8503b5dd007e2a1b06bec1489ca37c74bdddf264/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)。动态机制地图达到可支持方法研究质量，但ConCur/CGDS/DCGCL仍有全文/实现缺口；无训练/新候选/正式选题。当前累计15轮实质研究，仅更新B分支。
+
+---
+
+## 2026-11-28 — W005-B 第16轮（R16）：不同负样本比较任务的协同
+
+用户要求补充“不同负样本比较任务的协同”。复用B/F/E已核的GraphECL、SUGRL、NCLA、C2F、RELGCL、SimGRL完整方法文档，补充并核实LCN（Neurocomputing2026）原文核心公式、层内/跨层真实节点负的共同分母、Table6消融及XiangluZhu/LCN主要训练代码；新增LCN完整主文档。进一步核HCHSM论文及作者代码，确认节点—图、节点—子图、节点—节点三层判别任务和动态嵌套困难节点选择，但负样本来自corrupted views，作为邻近参考并非传统真实节点负池。形成不同负来源共同分母、同一负集合承担不同比较要求、关系角色变化和多粒度任务四种协同方式；明确多个loss不自动意味着互补，必须分析负身份重叠、分母/目标归一、共享梯度及最终读出。形成[固定R16报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)。协同方式地图达到可接续方法研究质量，不代表穷尽或项目分类增益；无训练/正式选题。累计16轮实质研究，仅更新B分支；R15/R16待W005总协调吸收。
