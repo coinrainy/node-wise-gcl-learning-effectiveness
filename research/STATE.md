@@ -5,7 +5,7 @@
 ## 当前目标
 依据[main任务](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)、[共同指导](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)及[共同证据](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)，发展真实同配属性图上完整无监督节点级GCL，保留真实节点负样本，预训练不使用真实标签或真实类别数，冻结线性分类；测试不参与选择。负学习、群体成员、多层次表示、不同学习任务等兴趣可独立或交叉发展，不预设底座，不默认续接W001—W004原候选。
 
-## 当前总体研究安排与多对话接续（2026-11-28，当前生效）
+## 当前总体研究安排与多对话接续（2026-11-29，当前生效）
 
 **总协调入口：** 本分支 `phase2/w005-open-gcl`。完整项目级研究过程、各部分的研究任务、并行分工、汇合条件及用户参与节点见 [W005 整体研究路线](W005_RESEARCH_ROADMAP.md)。本节替代此前仅安排一个R5任务的接续方式。共同单轮执行及质量要求仍遵循 [main AGENTS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)。W005不再由一个对话依次完成B/E/F的全部工作。
 
