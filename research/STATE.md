@@ -15,9 +15,9 @@
 总体路线 A：分方向深入理解相互关联的成熟方法。W005 R4 已研究 gCooL 完整机制及代码边界；W001/W004 有成员学习、群体竞争、多粒度表示的实际成果及重要反例。
 | 关联组 | 内容和研究入口 | 当前进度 |
 |---|---|---|
-| E1 节点与群体学习协同 | gCooL/HomoGCL/CSGCL；R5 SUBG-CON/LS-GCL/MCGRL；CAP社区引导节点正负采样；DCMSL等交叉 | 两组实质进展，仍开放 |
+| E1 节点与群体学习协同 | gCooL/HomoGCL/CSGCL；R5 SUBG-CON/LS-GCL/MCGRL；CAP代表子图筛选节点正样本；CAGCL社区同/异组节点对比及输入/消息增强；CAG的MCTS稠密代表子图 | 两组实质进展，仍开放 |
 | E2 成员共同学习 | GSC→FOSSIL；R9 N2N/NCLA/QARe；GraphAD-CMCL节点—社区原型与节点—全图判别邻近，F共享STAR/RELGCL | 两组实质进展，仍开放 |
-| E3 群体形成与利用 | 固定/在线/重叠群体；R4 DPCAC/IGCL-CS，R6 HCL/HPoolGCL，R10 StructComp/DKGCCL/CL-GCL；CAP的LPA/Louvain社区与MCTS代表子图 | 三组有实质进展，嵌套层次与潜在语义等仍开放 |
+| E3 群体形成与利用 | 固定/在线/重叠群体；R4 DPCAC/IGCL-CS，R6 HCL/HPoolGCL，R10 StructComp/DKGCCL/CL-GCL；CAP/CAG代表子图，CAGCL固定DANMF社区，CCCL预定义社区图粗化 | 三组有实质进展，嵌套层次与潜在语义等仍开放 |
 | E4 多层次表示与读出 | R3 S3-CL/DCMSL，R7 LCN/Str-GCL/ASP-adaptive；R11 CDLG/SMDGCL/DGCL；CCCL节点图—社区图跨层对比，GraphAD-CMCL节点—社区/全图双层判别 | 三组实质进展，仍开放 |
 | E5 高阶成员与跨粒度关系 | R8 TriCL/H²CL/PASCAL；R12 CTAug/InfoMotif/ROSEN结构模式与实际任务 | 两组实质进展，仍开放 |
 组为按学习目的的轻量入口，不是互斥类别或固定任务名单；按证据调整。不能将E缩成社区对比或负分组。
