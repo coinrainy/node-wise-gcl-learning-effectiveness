@@ -2,7 +2,7 @@
 
 日期：2026-11-29  
 总协调分支：phase2/w005-open-gcl  
-状态：**本轮交叉整合完成；W005总体综合仍为阶段性成果，不宣布最终完成。** 本轮把B负样本学习、E群体/成员及多粒度对象、F学习任务组织放进同一完整GCL过程，并当时归纳了三者的交叉接口和四个发展入口（后续已按用户反馈撤回为当前研究框架）。B-S3.3作者证据与Suitable历史实验整合尚待开展；不因此推迟对已成熟E/F成果的吸收。
+状态：**本轮交叉整合完成；W005总体综合仍为阶段性成果，不宣布最终完成。** 本轮把B负样本学习、E群体/成员及多粒度对象、F学习任务组织放进同一完整GCL过程，并当时归纳了三者的交叉接口和四个发展入口（后续已按用户反馈撤回为当前研究框架）。R2形成时B-S3.3作者证据与Suitable历史实验整合尚待开展；该项随后已在B分支完成。本报告因此保留为当时的阶段性快照。
 
 **后续状态说明（2026-11-29，用户最新决定）：** 本报告第5节提出的四个跨方向发展入口，现暂时全部撤回为当前研究框架、方法候选和下一步研究范围。它们保留为R2当时的分析记录，其中的论文事实、机制比较和项目证据仍可按需调用；但不得据此限定后续研究、要求四者排序/补强，或将R3变成对四个入口的再次评估。用户认为此前跨方向判断形成过快，因此R3应从B/E/F的完整研究积累重新恢复和理解，允许发现原先没有列出的联系或完全不同的研究空间。R3按多轮开放研究推进，不预设入口数量，不急于形成优先级、方法候选或最终结论。
 
@@ -22,7 +22,7 @@
 | F学习任务组织 | [phase2/w005-f-task-organization @ 8800adb](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/commit/8800adb23b61dbceba07d84c40b7eb30f7f33bb3) |
 | Suitable项目历史 | W001群体 [ec862dd](https://github.com/coinrainy/Suitable/commit/ec862dd43e48c83c28a44675c6e1a1db9b529c0a)；W001负集合 [9017821](https://github.com/coinrainy/Suitable/commit/90178214d6fd5531de994a5447bd0c04b26d1128)；W003 [4341270](https://github.com/coinrainy/Suitable/commit/43412707d857c4328324db61f33876c07b9ea095)；W004 [e1b7b89](https://github.com/coinrainy/Suitable/commit/e1b7b897eb7bd853796f253a6d930eb7edebb620)；实验现象总览 [2c519a1](https://github.com/coinrainy/Suitable/commit/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8)。
 
-- **B负样本学习：** [B统一学习过程地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)、主题一关系证据/作用位置、主题二候选与实际参与、主题三负对象表示构造、主题四多目标组织及定向覆盖检查。主题一至四已阶段性收束，当前下一项是B-S3.3作者证据与项目历史实验整合。
+- **B负样本学习：** [B统一学习过程地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)、主题一关系证据/作用位置、主题二候选与实际参与、主题三负对象表示构造、主题四多目标组织及定向覆盖检查。R2形成时主题一至四已阶段性收束，当时下一项是B-S3.3作者证据与项目历史实验整合；该项随后已完成。
 - **E群体/成员与多粒度对象：** [E统一过程地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_INTEGRATION_R1_UNIFIED_LEARNING_PROCESS_MAP_2026-11-28.md)、[完整框架端到端比较](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_INTEGRATION_R2_END_TO_END_FRAMEWORK_COMPARISON_2026-11-28.md)及[E阶段3综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_STAGE3_SYNTHESIS_2026-11-28.md)。E-S3.1–S3.4已完成。
 - **F学习任务组织：** [F统一任务地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R2_FULL_TASK_MECHANISM_MAP_2026-11-28.md)、[F-S3.2 R1](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R1_TASK_OBJECTS_AND_RELATION_CONTROL_COMPARISON_2026-11-29.md)、[F-S3.2 R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R2_TRAINING_COORDINATION_GRADIENT_PATH_AND_READOUT_2026-11-29.md)及[F-S3.2 R3综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R3_INTEGRATED_LEARNING_ORGANIZATION_AND_EVIDENCE_2026-11-29.md)。F-S3.1和F-S3.2均已完成。
 - **项目历史证据：** Suitable固定报告中的上下文正目标、群体关系、负集合、条件关系及成员辅助结果；详见[实验现象总览](https://github.com/coinrainy/Suitable/blob/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8/reports/experiment_phenomena/README.md)、[W001群体竞争](https://github.com/coinrainy/Suitable/blob/ec862dd43e48c83c28a44675c6e1a1db9b529c0a/reports/w001/report.md)、[W001负集合](https://github.com/coinrainy/Suitable/blob/90178214d6fd5531de994a5447bd0c04b26d1128/reports/w001_negative_set/report.md)、[W003](https://github.com/coinrainy/Suitable/blob/43412707d857c4328324db61f33876c07b9ea095/reports/w003/REPORT.md)和[W004](https://github.com/coinrainy/Suitable/blob/e1b7b897eb7bd853796f253a6d930eb7edebb620/reports/w004/README.md)。
@@ -176,7 +176,7 @@ E进一步提供子图、成员集合、群体中心等不同对象来源；F则
 7. R2提出的四个跨方向入口没有被证明具有分类收益，也不再作为当前研究的预设范围。
 
 仍需保留的工作：
-- **B-S3.3尚未完成：** 将B四主题及R1–R16作者证据与Suitable历史实验系统交叉映射。该工作会影响W005最终综合的证据强度。
+- **R2形成时B-S3.3尚未完成：** 当时作者证据与Suitable历史实验尚未系统交叉映射；该工作随后已在B分支完成，当前状态见B-S3.3固定报告。
 - **E已完成方向内综合：** E的证据缺口如GLPACO、GL-GCL、CGKS、M3SGCL等保持原等级；不为总协调而重复搜索。
 - **F已完成方向内综合：** F的内部观察角度及证据边界已达到可汇合质量；C5/C6直接满足全部项目约束的实例仍较少。
 - **跨分支资产归属：** DCMSL、LCN、Str-GCL、CDLG等存在重复或共享文档，后续需要按共同资产规范确认唯一主文档并吸收互补证据，不重复建档。
