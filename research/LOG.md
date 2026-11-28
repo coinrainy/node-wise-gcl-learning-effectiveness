@@ -438,3 +438,9 @@
 ## 2026-11-28 — 用户明确当前仍处于F方向论文拓展阶段（非新研究轮次）
 
 根据用户反馈校正STATE的当前任务：保持W005 A部分的开放式关联论文拓展，已有八轮研究组不是固定边界，不急于收敛、方法构思或整体综合。LCN/Str-GCL/ASP仅为下一轮可能入口，同时允许拓宽其他相关成熟GCL学习方式、沿既有研究脉络继续扩展。单篇完整机制核查与关联研究照常开展；不以提出候选或固定论文数量为目标。无新增论文核查、实验、选题或其他分支改动。
+
+---
+
+## 2026-11-28 — W005-F R9：开放式关联论文拓展
+
+[关联报告](W005_F_R9_OPEN_LITERATURE_EXPANSION_2026-11-28.md)、[固定a0ad7dd0](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a0ad7dd09abd61ab7c6a0dc407d2f53958fec3e3/research/W005_F_R9_OPEN_LITERATURE_EXPANSION_2026-11-28.md)。遵循用户阶段校正，九项重点相关论文入口中三篇历史论文补深并建独立资产：[LCN@d66c81ce](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/d66c81ce5278557b4722c3df793d337a9985b40b/research/w005_methods/LCN.md)、[Str-GCL@ab4c55e0](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ab4c55e045d041cb80f77e05b8fec66b73da86d2/research/w005_methods/Str_GCL.md)、[COIN@1a4d80d9](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1a4d80d995080515e7416c18f8399e29861e58fb/research/w005_methods/COIN.md)；LCN Wide实际恒真条件走单向half_CL，Str-GCL归一化规则权重相消而分布匹配仍有路径，COIN原文不同模块职责与固定公开代码detach、缺失生成类、真实类数输入/最大test选参边界分开记录。其余六项按题录/历史/局部机制证据保留，不算完整深读。当前17篇GCL、3篇跨域方法文档、1份内部H/Z资产；论文拓展继续，不固定下一轮范围，不进行整体综合、方法构思、选题、训练或其他分支写入。待总协调吸收。
