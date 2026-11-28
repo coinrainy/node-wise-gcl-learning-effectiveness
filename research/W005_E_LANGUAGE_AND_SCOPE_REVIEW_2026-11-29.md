@@ -142,12 +142,11 @@ D不是多任务权重分配或训练调度的总称。它关注的是比较对�
 本次修订已同步到：
 
 - `STATE.md`：更新E/B/F边界、E4描述及S3.4接续总结；
-- `W005_E_INTEGRATION_R1_UNIFIED_LEARNING_PROCESS_MAP_2026-11-28.md`：统一比较对象、负样本和E×F描述；
+- `W005_E_INTEGRATION_R1_UNIFIED_LEARNING_PROCESS_MAP_2026-11-28.md`：统一比较对象、负样本和E×F描述，并区分节点—群体中心/原型比较与群体—群体成员分配向量比较；
 - `W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md`：修订主题二、主题三和主题四的问题表述及阶段总结；
-- `W005_E_S3_2_THEME1_GROUP_QUALITY_STABILITY_GRANULARITY_R2_2026-11-28.md`：说明分析维度不是统一GCL标准术语；
-- `W005_E_S3_2_THEME4_MULTIGRANULAR_TASKS_AND_NODE_READOUT_R1_2026-11-28.md`、`...R2...`：明确E4关注比较对象及其梯度/读出影响，任务协调与F交叉；
+- `W005_E_S3_2_THEME1_GROUP_QUALITY_STABILITY_GRANULARITY_R2_2026-11-28.md`：说明成员归属、贡献、关系质量和稳定性是分析维度，不是统一GCL标准术语；
+- `W005_E_S3_2_THEME4_MULTIGRANULAR_TASKS_AND_NODE_READOUT_R1_2026-11-28.md`、`W005_E_S3_2_THEME4_GRADIENT_READOUT_ABLATION_R2_2026-11-28.md`：明确E4关注比较对象及其梯度/读出影响，任务协调与F交叉；
 - `W005_E_STAGE3_SYNTHESIS_2026-11-28.md`：修订四主题、四入口、E×F边界和开放范围；
-- `W005_E_INTEGRATION_R1_UNIFIED_LEARNING_PROCESS_MAP_2026-11-28.md`：区分节点—群体中心/原型比较与群体—群体成员分配向量比较；
 - `W005_E_BRANCH_REVIEW_AND_CLEANUP_2026-11-29.md`：同步修订E内部A–D入口、B/C边界及与W005总体R2入口的区别；
 - `w005_methods/README.md`：增加本报告导航及E/F范围说明；
 - `LOG.md`：记录语言范围复审及与W005总体R2接续状态的同步。
