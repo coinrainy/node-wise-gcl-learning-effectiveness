@@ -735,7 +735,7 @@ S3.3第一轮形成四主题证据地图；第二轮继续逐项复核消融归�
 4. E阶段3完成后，四个入口应交W005总协调与B/F最新成果共同比较；不由E分支单独决定正式选题或训练。
 
 
-## W005-F S3.1 R2：可跨方向复用的任务组织分析维度（2026-11-28）
+## W005-F S3.1 R3：可跨方向复用的任务组织分析维度（2026-11-28）
 
 来源：[R2全量任务—机制映射](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R2_FULL_TASK_MECHANISM_MAP_2026-11-28.md)；[R3统一地图反向压力审查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R3_REVERSE_PRESSURE_AUDIT_2026-11-28.md)。
 
