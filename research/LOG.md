@@ -513,3 +513,10 @@
 ## 2026-11-28 — W005-F R19：直接多粒度 GCL 任务对象与负池补证（部分完成）
 
 [关联报告](W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)。补查SLGGCL（E主文档复用）：出版页明确local-local与local-global两项MI关系，但精确对象/估计器/真实节点负池未核；M3SGCL（E主文档复用）：确认multiple structure views、sampled subgraph sets、high-order/global views、online/target、multi-path subgraph-level loss，作者既称减少negative pairs依赖又称构造positive/negative pairs，不能视为negative-free，具体负池和EMA/读出未知；MS-CIA（F文档更新）：作者摘要三粒度任务，二级survey同时列InfoNCE node-instance和JS node-graph判别，提示混合目标可能性但不作为原文公式证据；EA-MGCL（E旧审查复用）：出版社页面增量确认community center matrix、density-based与pooling community contrastive tasks，社区数/算法/真实节点负池/梯度仍未知；SDCL补正式IJCNN2025题录/DOI，全文代码未得。更新MS-CIA文档、F方法目录和C2覆盖地图。R19部分完成，未把任何摘要或二级分类当作完整机制，不训练、不构思、不选题、不整体综合。下一轮R20继续拓展节点—图/子图判别及多粒度任务脉络，保持其他任务入口开放。
+
+
+---
+
+## 2026-11-28 — W005-F R20：节点—全局、节点—邻域与节点—子图任务拓展
+
+[关联报告](W005_F_R20_NODE_GLOBAL_SUBGRAPH_TASKS_2026-11-28.md)。新增DGI、MVGRL、DIMP、DGSI、SPAN、MVMI-FT、GMI/GMI++、SubG-Con八份F主文档；HCHSM复用B分支既有主文档，不重复建档。核查DGI单图corruption负patch、MVGRL双视图对称node-global MI、DIMP沿用DGI目标但改message passing、DGSI的global/local-neighborhood/structural三组目标、SPAN的谱增强node-global目标、MVMI-FT多视图/common local-global与结构重构、GMI/GMI++的node-support-graph细粒度MI及PPMI扩展、SubG-Con中心节点—context-subgraph错配比较。明确区分corruption/product-of-marginals负样本、错配node-subgraph负对、非边重构负对与传统真实节点InfoNCE负样本。本批大多数方法不保留传统节点级干净负样本；DGSI/MVMI-FT/GMI含重要结构重构项；GMI和MVMI-FT公开代码存在test-selection边界。R20完成本轮选定文献簇的补强，但F整体覆盖和C2仍未完成。更新方法索引、C2覆盖地图、STATE及main共享研究基础。未训练、未构思、未选题、未整体综合。下一轮R21继续扩展子图、全局与层次关系学习，并寻找保留真实节点负样本的跨尺度GCL。
