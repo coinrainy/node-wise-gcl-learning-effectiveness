@@ -411,3 +411,10 @@
 
 ## 2026-11-28 — W005-B R3后覆盖复核（不新增实质研究轮次）
 用户指出相关论文覆盖仍不足。实际核对本分支阶段综合、历史文献索引/研究报告及E/F最新资产目录，定向复核2024–2026正式题录、摘要及可见片段；发现重要完整学习方式尚未纳入，尤其假负/模糊关系角色、损失与困难响应、不同负对象参与及状态反馈。详见[固定复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/713b9e7d55e21f969fc52de0696326dd1a710903/research/W005_B_COVERAGE_REASSESSMENT_2026-11-28.md)。撤回默认收束建议，保留前三组实际成果与开放发展入口，STATE将B-R4设为假负及不确定负关系实际学习角色，保留后续其它关联组。未重新精读所有候选、不升级原证据、不新训练或正式选题；仅B分支更新，共享范围修正待总协调吸收。
+
+
+---
+
+## 2026-11-28 — W005-B R4：潜在假负关系实际学习角色及反馈
+
+恢复B覆盖复核、共同任务、总路线、资产规范及三个目录。核FD4GCL既有英文记录与同作者中文正文（截图失败/英文访问受限）、IFL-GCL原文及4ebb358c源码、DGCL-PU正式PDF算法/目标/实验、GDCL正式原文及公开train.py。四份新增单篇主文档，16个入口（14本分支、2共享，含不同证据级别/不完全合规/邻近）。[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/59846150f0899c419c15b9b4802118753b93ee99/research/W005_B_R4_FALSE_NEGATIVE_ROLE_AND_RELATION_FEEDBACK_2026-11-28.md)。IFL完整真实候选分母中的加权匹配不同于硬移除，发现全局计数归一及方向缓存差异、下游全标签class_weight；DGCL-PU保留真实负并融合预计算倾向和在线难度，K/标记/梯度待核；GDCL公开代码真实类数、标签checkpoint与测试选epoch不合规；FD4GCL阈值方向矛盾，精确分母待补。LocWGCL、CGDS、PMGCL/LAD部分/访问受限证据保留，不新增空壳文档，不宣布B4穷尽。未运行、未正式定题、未确认项目增益。累计4轮。B5下一轮先研究不同负学习目标及困难响应（AdaS、SGCL、CaliGCL等及实际关联近邻），保留B4剩余及B6/B7。仅B分支修改，待总体吸收。
