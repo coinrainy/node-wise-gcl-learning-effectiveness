@@ -1,4 +1,4 @@
-# WLGCL — Graph Contrastive Learning with Weisfeiler-Lehman Guided Contrastive Sampling
+# WLGCL — Graph Contrastive Learning via Weisfeiler-Leman Dual-View Sampling
 
 ## 证据范围
 W005-B R7，2026-11-28。作者[OpenReview可读稿](https://openreview.net/attachment?id=uuk14WVKyj&name=pdf)，[官方仓库固定7cd958dc](https://github.com/172698691/WLGCL/tree/7cd958dce5251927c7b38e31df1d5287920cef1a)，作者主页/仓库标注 TMLR 2026，匿名可读稿不等于确认最新正式版。已阅读稿件§3.2–3.5、Eq1–10、Alg1、Tables3–5；PDF截图服务验证受阻，以可见正文为证，正式最终版本待确认。本轮实际重查 train.py、custom_loss.py、模型及数据相关入口，未运行。
