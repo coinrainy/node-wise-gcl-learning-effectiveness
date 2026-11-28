@@ -410,3 +410,6 @@ R25分支头记录：F分支phase2/w005-f-task-organization当前HEAD为05522c86
 ## 2026-11-28 — W005-F R26状态汇合
 
 F分支R26部分完成并更新单篇方法资产、覆盖审查、STATE和LOG。新增ML²-GCL、UGCL IJCAI2025、M3P-GCL、SAGCL AAAI2026、GRASS五份单篇文档；复用B分支SGCL和E分支NCLA，不重复建档。main共同研究基础已吸收逐节点正样本权重、不确定性跨增强/负损失协同、priority/supporting阶段表示、NodeMoE节点级来源路由及node-attribute替代比较对象的证据边界。F下一项R27；未开展方法构思、整体综合、实验或Suitable修改。
+
+
+R26分支头记录：F分支phase2/w005-f-task-organization当前HEAD为a000aac906a86184e678b216b6e9d8a6fefeae04（2026-11-28）；方法索引已更新至R26。
