@@ -391,3 +391,10 @@
 
 ## 2026-11-28 — W005-B 单篇方法资产组织调整（不新增轮次）
 用户要求B/E/F均同步积累重要相关论文的完整方法文档。按[W005共同规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)，整理首轮ProGCL、Node Similarity、AUGCL、GRAPE、NML-GCL（5篇），见[固定资产目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3dee571bfea6cb308522f54b7bd98530529a0aa1/research/w005_methods/README.md)。复用既有报告/原文/代码证据，明确各文档完整机制与未核边界，不冒称新精读、复现、分类增益。关联报告加资产链接，STATE新增接续规则，既有研究轮次和下一项研究任务保持，未新训练、正式选题或修改全局任务。后续读取三个目录去重，主文档归属与共享证据由总协调按实际情况管理。
+
+
+---
+
+## 2026-11-28 — W005-B R2：多负样本竞争与集合组织
+
+恢复main、W005路线与资产规范、三个子分支方法目录、B R1 STATE。核PNS正式出版身份/公开稿框架与消融（代码和精确DPP核未得），复核NegAmplify v1原文及固定公开主代码，复核AdNGCL v2 PDF正文并复用已有独立完整专篇（部分截图错返v1，未用作v2证据，源码/S1未得）。新增PNS、NegAmplify主文档、登记共享AdNGCL，形成[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/d149f697879e6ed2cd7cbbf927ff2174d6fc5b2d/research/W005_B_R2_NEGATIVE_SET_ORGANIZATION_2026-11-28.md)。与Suitable W001 R25实际同预算反例联系，区别同轮负间多样性、难度覆盖、跨轮身份刷新、候选与实际参与、节点不同角色和实际梯度/计数混杂。第二组达到可接续质量，仍未穷尽近邻或证实新效果；未训练、未选题。累计2轮。下一组研究负对象构造及不同学习作用（不恢复旧混合候选），之后阶段检查。只写B分支，待总协调吸收共享认识。
