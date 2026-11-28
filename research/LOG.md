@@ -584,6 +584,6 @@
 新增[GLPACO主文档](w005_methods/GLPACO.md)，补充[MTGCL主文档](w005_methods/MTGCL.md)，并形成[E4固定研究报告](W005_E14_M12_R3_E4_MULTIGRANULAR_TASKS_2026-11-28.md)。比较MTGCL全局node-node＋局部结构判别、G-Zoom micro/meso/macro、MGDRL node-subgraph/subgraph-subgraph、LS/GL-GCL多视角目标及GLPACO local/global adaptive calibration。MTGCL保留真实node-node负，但局部非邻居负可能在同配图上形成假负；G-Zoom只有micro使用真实节点负；MGDRL没有独立node-node InfoNCE；GLPACO仅摘要级。判断E4机制覆盖已足以整合，不再无边界搜索多尺度论文；保留负池/读出缺口。当前65份方法文档；无训练/选题。下一项进入E方向内部知识整合，之后返回W005总协调。
 
 
-## 2026-11-28 — E14-M12第三轮：E4多层次表示与学习对象比较（第30轮，部分完成）
+## 2026-11-28 — E14-M12第三轮补充：E4多层次任务单位与负样本比较（非新增轮次）
 
-新增[固定比较报告](W005_E14_M12_R3_MULTILEVEL_TASKS_AND_READOUT_2026-11-28.md)，复用F分支G-Zoom，并对照E分支MLGCL、LS-GCL、S3-CL、tree-guided MTGCL、MGDRL、GSC/FOSSIL、HCL/HPoolGCL、CGKS、M3SGCL、Injective、SLGGCL等资产。明确区分node-node、node-neighborhood、node-subgraph、node-graph summary、subgraph-subgraph、多跳node views、node-prototype和层次池化任务。G-Zoom只有micro保留真实节点负；S3-CL保留其他节点负并按伪簇过滤；MLGCL节点InfoNCE+腐化图摘要；tree-guided MTGCL全局/局部两条节点真实负路径，但局部树边定义与正负范围存在原文歧义。E4第一版任务对象地图形成，下一轮继续比较层次表示形成、跨层梯度和最终读出。未新增方法主文档、未运行代码或训练。
+新增[第三轮补充报告](W005_E14_M12_R3_MULTILEVEL_TASKS_AND_READOUT_2026-11-28.md)，并回填原[E14-M12第三轮报告](W005_E14_M12_R3_E4_MULTIGRANULAR_TASKS_2026-11-28.md)；复用F分支G-Zoom，并对照E分支MLGCL、LS-GCL、S3-CL、tree-guided MTGCL、MGDRL、GSC/FOSSIL、HCL/HPoolGCL、CGKS、M3SGCL、Injective、SLGGCL等资产。明确区分node-node、node-neighborhood、node-subgraph、node-graph summary、subgraph-subgraph、多跳node views、node-prototype和层次池化任务。G-Zoom只有micro保留真实节点负；S3-CL保留其他节点负并按伪簇过滤；MLGCL节点InfoNCE+腐化图摘要；tree-guided MTGCL全局/局部两条节点真实负路径，但局部树边定义与正负范围存在原文歧义。E4第一版任务对象地图形成；层次表示形成、跨层梯度和最终读出作为整合时的证据缺口保留，不再另开第四轮。此为原第三轮补充，不新增研究轮次、方法主文档或训练。当前按STATE进入E方向内部知识整合。
