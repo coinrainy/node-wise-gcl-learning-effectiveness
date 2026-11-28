@@ -166,3 +166,7 @@
 - **覆盖判断**：E2的多成员对象学习与E4的跨粒度表示均获得新的研究入口，但三篇新论文均未核完整负池/真实类别数/冻结线性/作者代码。不能把它们计为项目合规方法或已验证收益。E2/E4仍未充分覆盖，E方向不进入正式综合。
 - 当前E分支59份方法主文档（57图相关＋2跨域，含邻近/部分核查），不等于59个合规方法。下一轮E14-M9第二轮继续寻找全文/作者实现及更直接的普通属性图节点级证据。
 详见[E14-M9第一轮固定报告](W005_E14_M9_CROSS_GRANULARITY_NODE_SUBGRAPH_GRAPH_LEARNING_2026-11-28.md)。
+
+
+## E14-M9第一轮记录更正（2026-11-28）
+恢复历史main分支[GL-GCL机制研究及LS-GCL发展脉络报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md)后，确认GL-GCL已在2026-11-26被深入研究：根据出版社预览核查原图/KNN全局结构图两层、PPR子图、三种表示及四种对比对象，并补读LS-GCL v1全文比较其三种表示和三项目标。E分支已有LS-GCL主文档。因此GL-GCL在E14-M9应复用历史报告，不应重复建档或计作新论文。本轮已删除重复的GL_GCL.md，索引改为指向历史报告。M9本轮实际新增CGKS、TKDE Injective Multi-Scale GCL两份部分核查主文档，累计58份（56图相关＋2跨域）。GL-GCL全文、准确负池、冻结读出仍未核；没有新来源时不重复访问旧受限链接。
