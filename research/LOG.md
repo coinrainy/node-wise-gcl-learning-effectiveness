@@ -444,3 +444,9 @@
 ## 2026-11-28 — W005-B R8：不确定关系的保留、暂缓与重新组织
 
 恢复main、总路线/STATE、B/E/F最新目录、历史B4/B5/R7证据。CGDS可见预览（预排序/动态边界）部分核；MDGCL匿名审稿稿Eq6–10/Alg1及表，正式发表和源码未证；AGE KDD2020原文与f5ee4195主代码，FNC WACV2022原文与adf5da5d objective实现，IFND ICLR2022原文及Table6（代码入口404）。新增5份主文档，累计38入口（32本分支/6共享，含部分/审稿稿/邻近/视觉SSL）。[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/f31c989a53a8517c24928657b565bbe91d77cb8f/research/W005_B_R8_UNCERTAIN_NEGATIVE_ROLE_AND_REASSESSMENT_2026-11-28.md)。区别直接pair暂缓与保留普通负职责/延迟采用伪关系、消除负与额外匹配；MDGCL按Eq10选中比例代入Eq9条件下化简为删除选中负及缩放剩余；AGE在线重排缩两端、独立BCE logits及聚类K边界；FNC公开attraction+multi-crop与原文消融不同；IFND作者视觉渐进消除74.0/吸引70.2/原71.5，K100，不当图增益。联系IFL/GRAPE等及F C2F/CurGL/RGRL和历史项目反例。R8部分达成，CGDS/LocWGCL/PMGCL/LAD/PUGCL/AGCL仍缺直接完整目标/实现；保留后续按需补核。B9转回多真实负的互补判别学习，优先SUGRL及关联NCLA等（仅核题录/原文/源码入口，未精读），复用成熟不同任务和W001反例，不预设底座/机械扩论文。仅B分支更新，待总协调吸收，无训练、选题或新效果。
+
+---
+
+## 2026-11-28 — W005-B R9：多真实负对象的比较要求
+
+恢复main共同指导/主题/历史证据、总路线/STATE、B/E/F最新目录及B9任务。核SUGRL正式原文及固定367271f7小图训练/模型/参数/读出，GCL-GT 2026在线全文部分；复用E NCLA及F GraphECL/SimGRL/C2F/RELGCL完整已有记录。新增2主文档、登记4共享入口（RELGCL已登记），44入口（34本分支/10共享，含部分/邻近/跨域/不完全合规）。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0c5d7f1c1672c11e7a16417a7b9d20fdf2fdd9da/research/W005_B_R9_MULTI_NEGATIVE_COMPARISON_REQUIREMENTS_2026-11-28.md)。SUGRL同负不同参照及过远负上界，实际MLP后传播、非平方L2/stopgrad及不同归一尺度，Photo K1、原图聚合读出；固定距离要求不总相容，不能以多目标当不同负互补实证。NCLA多头真实竞争、GraphECL不同模型负分区、RELGCL真实集合相对任务、C2F同负关系目标，区别实际学习作用。联系W001同预算facility反例及历史读出/辅助控制。GCL-GT部分公式/结果协议，ConCur/CGDS/PUGCL等未得完整目标，CGEN混合及聚类/GRASS属性目标保留边界。B9达到可接续质量但真实负互补覆盖仍部分；下一项B10方向内综合并比较具体发展入口，必要有限补核，不自动收束、选题或训练。仅B更新，待总体吸收，无项目新实验/增益。
