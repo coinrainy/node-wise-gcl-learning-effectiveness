@@ -746,3 +746,16 @@ F完成84份本地方法/项目资产映射并对统一地图进行反向审查�
 3. **任务耦合形式：** 区分共享InfoNCE分母、独立loss共同反传、共享候选但不同目标分布、pair-logit/权重控制、逐节点任务路由、时间分配/交替，以及独立预训练后的迁移估计与后融合。
 
 另需区分真实节点embedding负、corruption patch、错配node-subgraph、其他图summary、centroid/prototype、非边edge pair和feature-dimension对象。P/N字段不适用于所有MI、assignment、矩匹配和任务迁移目标。以上是分析维度，不是新的方法路线，也不表示所有方向均已完成覆盖。
+
+
+## W005-F S3.2 R1：任务对象与关系信息作用位置的比较认识（2026-11-29）
+
+来源：[F-S3.2 R1详细比较报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R1_TASK_OBJECTS_AND_RELATION_CONTROL_COMPARISON_2026-11-29.md)。本节只吸收可跨B/E复用的分析认识，不替代F分支详细论文证据。
+
+1. **表示来源多，不自动等于学习任务多。** 同一节点身份目标可以跨网络层、不同hop/扩散视图、不同编码器或不同模态表示执行。应检查正样本关系、真实负候选、分母和参数梯度，而不是按view/head数量数任务。LCN、MHGCL-HA、MUX-GCL、MDGCL、Sp2GCL是不同组织方式，但都可能仍以节点身份比较为核心。
+2. **比较对象改变，才是不同任务的重要证据。** G-Zoom的node-node、node-neighborhood、node-subgraph是不同对象任务；DGI/MVGRL的node-global使用corruption negatives；不能仅因更大感受野就把同一节点身份任务改称global任务。
+3. **群体关系作用位置至少有五类：** 过滤真实节点负候选（S3-CL）、改变已入选pair贡献（HALO/DCMSL/MUX-GCL）、增加独立node-group/prototype目标（gCooL/S3-CL/DCMSL）、逐节点切换任务（CurGL）、以centroid替代真实节点负（CGWD/IGCL-CS）。这些机制改变的候选、分母、梯度或负对象单位不同，不应统一称为community contrastive。
+4. **保留真实节点负需要逐任务判断。** G-Zoom的micro保留真实节点负，而meso/macro使用corruption negatives；一个多粒度方法可以同时包含不同负对象。记录时须标明哪一项任务保留真实节点embedding负，不能把整篇论文笼统写成“所有任务使用真实节点负”。
+5. **R3补充的负对象边界继续生效：** N-real、N-group、N-context（注明node-subgraph/node-global/graph-summary）、N-corrupt、N-mismatch，并保留N-edge与N-feature子类。边重建中的非边负、特征维度竞争与真实节点embedding负不可互换。
+
+这些是任务地图和跨方向比较的共同检查点，不构成新的方法路线、正式选题或实验授权。
