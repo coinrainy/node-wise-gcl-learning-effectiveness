@@ -146,13 +146,16 @@ D不是多任务权重分配或训练调度的总称。它关注的是比较对�
 - `W005_E_S3_2_THEME1_GROUP_QUALITY_STABILITY_GRANULARITY_R2_2026-11-28.md`：说明分析维度不是统一GCL标准术语；
 - `W005_E_S3_2_THEME4_MULTIGRANULAR_TASKS_AND_NODE_READOUT_R1_2026-11-28.md`、`...R2...`：明确E4关注比较对象及其梯度/读出影响，任务协调与F交叉；
 - `W005_E_STAGE3_SYNTHESIS_2026-11-28.md`：修订四主题、四入口、E×F边界和开放范围；
+- `W005_E_INTEGRATION_R1_UNIFIED_LEARNING_PROCESS_MAP_2026-11-28.md`：区分节点—群体中心/原型比较与群体—群体成员组成向量比较；
+- `W005_E_BRANCH_REVIEW_AND_CLEANUP_2026-11-29.md`：同步修订E内部A–D入口、B/C边界及与W005总体R2入口的区别；
 - `W005_E_BRANCH_REVIEW_AND_CLEANUP_2026-11-29.md`：同步更新四个入口的定义；
-- `w005_methods/README.md`：增加本报告导航及E/F范围说明。
+- `w005_methods/README.md`：增加本报告导航及E/F范围说明；
+- `LOG.md`：记录语言范围复审及与W005总体R2接续状态的同步。
 
 本次没有修改B、F、main分支文件，没有删除或重建单篇论文文档，没有改变Suitable实验，没有运行代码或训练模型。跨分支重复主文档归属仍留待W005总协调处理。
 
 ## 7. 当前结论与接续
 
-E方向阶段3仍然完成；本次属于语言、研究范围和后续接续方式的质量修订，不新增论文研究轮次。
+E方向阶段3仍然完成；本次属于语言、研究范围和后续接续方式的质量修订，不新增论文研究轮次。进一步核对后确认，E阶段3成果已纳入W005总体R2；按总协调STATE，下一步先完成B-S3.4，再开展W005总体R3。
 
 E方向成果已纳入[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)。按总协调STATE，下一步先完成B-S3.4，再开展W005总体R3；届时继续比较不同学习对象、节点关系和任务组织方式的联系、证据及分岔。E的A–D是分支内部观察入口，不是跨方向方法候选，也不自动启动某一入口的实验或选题。
