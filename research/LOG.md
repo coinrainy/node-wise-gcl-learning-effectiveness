@@ -474,3 +474,9 @@
 ## 2026-11-28 — W005-B 第12轮（B10-F1）：假负角色与有限比较
 
 按F1恢复共同指导、B/E/F索引、H2及专项审查。核GraphRank 2024 v2原文/图表、有限排序及零margin退化边界（正式发表与源码未核，稿首页DOI错误）；补Node Similarity KDD2024身份、2022预印本公式/消融、作者官方SimEnhancedGCL固定38bc4549的GRACE+/GCA+实际训练/读出，原图身份PPR及属性独立双权、先聚合logit再exp与早期稿差异，batched目标及测试隔离边界。PMGCL正式算法图与同名匿名稿Eq1–12/Alg1正文证据分开，未认证最终公式/表/实际刷新。新增2主文档（1预印本、1部分），更新Node Similarity；51资产入口（41本分支/10共享）。AGCL/CGDS/AD-RGCL/LAD/PUGCL等仍缺完整原文/实现，F1部分达成。下一项F2继续假负专项，H缺口开放，不宣称整体充分，无训练或正式选题。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/360ca68757792082368fb7b215f16f0cb355380b/research/W005_B10_F1_FALSE_NEGATIVE_ROLE_AND_FINITE_COMPARISON_2026-11-28.md)。
+
+---
+
+## 2026-11-28 — W005-B 第13轮（B10-F2）：整体去偏与关系反馈
+
+恢复共同指导、B/E/F目录及F1。核DCL/HBNM原文与固定作者图像/图代码，区分整体去偏、可微困难分布及逐候选权；原HBNM图实验是图级，记录先验、clamp、梯度、冻结/测试边界。补历史C1-077未读TNNLS2024结构自适应GCL可读正文/Alg1，继承GDCL筛负并以伪簇关系监督结构、双层对比；代码/真实K未核，未恢复结构或传播冲突主线。修订FD4GCL/DGCL-PU协议及目标缺口。AGCL SSRN全文仍403，ECLA仅新线索，其余直接缺口保持。新增3文档（1直接、2跨域基础）、更新2，54入口（44本分支/10共享）。F2部分达成，F3定向补证与两专项覆盖复查，不以数量宣布完成，无训练/正式选题。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a2d6acbe63ab546f6ec6fd88d157f8fb8b46e483/research/W005_B10_F2_FALSE_NEGATIVE_DEBIASING_AND_STRUCTURE_FEEDBACK_2026-11-28.md)。
