@@ -487,3 +487,8 @@
 ## 2026-11-28 — R13 后专项覆盖审查（非实质研究轮次）
 
 用户要求参照负样本分支进行专题覆盖检查。核对E的36份主文档、R1–R13报告、历史文献索引（210行含200条C1编号记录）、机制索引、B/F共享目录与专项覆盖复核，定向外部检索并核核心引用链。建立[六专题覆盖审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9f2ba70fb86d3b8d0a21a65e950d251c6f9be10d/research/W005_E_TOPIC_COVERAGE_AUDIT_2026-11-28.md)，区分学习问题、证据深度与任务适配。MUSE为已审查目录中未登记的实际遗漏，已核部分原文及FOSSIL比较关系；M3SGCL为新增待核线索；GSCL、EA-MGCL、CGKS、AUAR、GLPACO等有不同程度的旧缺口，GGD等邻近任务不充当真实群体语义竞争证据。判定多成员共同学习、群体间关系最需补强；其余专题仍开放。原R14暂缓但保留为后续A/E语义协同专项；下一项E14-M1，按原文、实际机制和消融补强，不机械扩论文数量。此次不新增实质轮次及方法主文档，仍为13轮/36份，仅修改E分支报告、STATE、LOG和目录导航，不做正式综合、选题或实验。
+
+
+## 2026-11-28 — E14-M1 多成员共同学习与群体关系专项（第14轮）
+
+按R13后覆盖审查恢复B/E/F资产及RELGCL/STAR/FOSSIL/DCMSL。GSCL v3与RELGCL主要机制、作者和结果高度重合，避免独立计数，早期成员采样实验补核待F归属方吸收。新增[Community-CL](w005_methods/Community_CL.md)（正式全文/成员归属列对比+节点头，社区检测/真类数边界）与[MUSE](w005_methods/MUSE.md)（CIKM2023题录及预印本全文，FOSSIL明确引用的自身/邻域/融合三节点任务对照）。详见[固定报告fdde416](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/fdde416c8744c91e8451ad6d29b0fbbce21a8f57/research/W005_E14_M1_MEMBER_GROUP_RELATION_LEARNING_2026-11-28.md)。M3SGCL/EA-MGCL等关键全文或源码仍未得；新增GCL-CCSE线索，CEGCL作者稿入口待核。累计14轮/38份本地方法主文档，非全合规；B/C专项部分完成，E14-M2继续直接节点任务证据，不提前正式综合，不新增实验/选题，不修改其他分支。
