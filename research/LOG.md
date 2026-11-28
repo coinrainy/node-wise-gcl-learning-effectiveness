@@ -480,3 +480,10 @@
 ## 2026-11-28 — W005-B 第13轮（B10-F2）：整体去偏与关系反馈
 
 恢复共同指导、B/E/F目录及F1。核DCL/HBNM原文与固定作者图像/图代码，区分整体去偏、可微困难分布及逐候选权；原HBNM图实验是图级，记录先验、clamp、梯度、冻结/测试边界。补历史C1-077未读TNNLS2024结构自适应GCL可读正文/Alg1，继承GDCL筛负并以伪簇关系监督结构、双层对比；代码/真实K未核，未恢复结构或传播冲突主线。修订FD4GCL/DGCL-PU协议及目标缺口。AGCL SSRN全文仍403，ECLA仅新线索，其余直接缺口保持。新增3文档（1直接、2跨域基础）、更新2，54入口（44本分支/10共享）。F2部分达成，F3定向补证与两专项覆盖复查，不以数量宣布完成，无训练/正式选题。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a2d6acbe63ab546f6ec6fd88d157f8fb8b46e483/research/W005_B10_F2_FALSE_NEGATIVE_DEBIASING_AND_STRUCTURE_FEEDBACK_2026-11-28.md)。
+
+
+---
+
+## 2026-11-28 — W005-B 第14轮（B10-F3）：假负/困难负专项覆盖复查
+
+恢复main共同指导、W005路线、B/E/F目录、B前13轮报告及历史文献索引。确认PNS已在main C1-209/W001 R25完整研究，不是新发现；补归档B并与假负方法比较。完整补核AUGCL原文节点机制（anchor-dependent KMeans二分+Deep Gambler不确定性、权重乘真实负InfoNCE，估计器仅训练一次；官方代码只图级）、GCNSS固定作者代码确认半监督标签CE+top-k预测选负、NDSCL历史摘要扩展为正式全文确认半监督伪标签。补NegAmplify作者反对过度清除假负的立场；FD4GCL中文原文明确两套独立编码器、属性阈值公式/文字冲突及InfoNCE多正目标未核。新建PNS B归档、GCNSS/NDSCL边界资产、LAD/AD-RGCL部分主文档和AGCL/PUGCL/ECLA/DAENS四份线索文档；更新AUGCL/NegAmplify/FD4GCL。累计63资产入口（53本分支/10共享）。[F3专项覆盖复核报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4824a14f295766a1e57799dd2a0ba5f22ccc9241/research/W005_B10_F3_FALSE_NEGATIVE_COVERAGE_REASSESSMENT_2026-11-28.md)。结论：两专题主要学习方式已足以进入开放方法发展，但不是文献穷尽；ConCur/B2/GRAIL/LocWGCL及近期AGCL/AD-RGCL/LAD/PUGCL/ECLA仍有部分原文/实现缺口，按候选价值补证。未训练/正式选题；F3完成，等待用户决定继续补证或进入W005总体整合/方法发展，仅B更新。
