@@ -177,7 +177,7 @@ FD4GCL、DGCL-PU、GDCL、GRAIL、B²-Sampling、CGDS、MDGCL、GCL-GT、LocWGCL
 
 - **邻近/非标准节点目标**：GALE、AGE、SIGNA、RELGCL、DPCAC、DCMSL、DropMix、HCHSM。它们提供pairwise关系、群体任务、节点—图/子图、多粒度或相对集合学习思想；部分保留真实节点负，部分不是标准身份实例对比，必须按单篇文档解释。
 - **明确不符合无标签/类别数/评价约束**：GDCL公开路径使用真实类数和标签选择；ImGCL的K明确等于真实类别数；GCNSS/NDSCL含标签监督；HSAN用真实类别数且按真实标签ACC选checkpoint。它们可作机制边界参考，不能作项目合规底座。
-- **尚不能认证严格任务适配**：DPCAC公开配置K与真实类别数相同，虽然代码没有从标签动态读取K，仍使用了真实类别数对应的参数；GRAIL的可见默认聚类数/配置与Computers真实类别数相同，完整K选择及balanced loss缺失；SAGCL-Zhao的真实K独立性未核。DCMSL预训练目标未见真实类别数，但公开评估路径将test指标交给NNI并用于优化/停止，存在测试参与选择风险。上述方法可用于机制理解，不能不加修订直接当作严格合规实验底座。
+- **尚不能认证严格任务适配**：DPCAC公开配置K与真实类别数相同，虽然代码没有从标签动态读取K，仍使用了真实类别数对应的参数；GRAIL的可见默认聚类数/配置与Computers真实类别数相同，完整K选择及balanced loss缺失；SAGCL-Zhao的真实K独立性未核。DCMSL预训练目标未见真实类别数，但公开评估路径将test指标交给NNI并用于优化/停止，存在测试参与选择风险。DPCAC公开配置K=Photo8、Computers10、CS15、WikiCS10，与真实类别数相同；其评估脚本还周期性读取test指标并更新best/patience，存在真实K和测试驱动停止/结果选择两项风险。上述方法可用于机制理解，不能不加修订直接当作严格合规实验底座。
 - **跨领域基础/图级基准**：DCL、HBNM/HCL、FNC、IFND是视觉/通用对比基础；PyGCL困难负统一基准是负挖掘比较证据，不是一个节点级GCL新算法。
 - **线索而非完整方法**：AGCL、PUGCL、ECLA、DAENS等当前仍为线索或摘要证据；不纳入“已完整理解的直接方法”。
 
