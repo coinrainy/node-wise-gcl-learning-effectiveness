@@ -40,7 +40,7 @@
 - 第七组（关系形成/反馈/非混合负对象）：完成首轮，核HiTCo公开ZIP、WLGCL稿/代码、GALE原图关系比较及Hafidi GraphCL真实负采样；DCGCL仍为摘要证据。
 - 第八组（不确定关系的保留、暂缓及重新组织）：部分完成；CGDS预排序扩参与、AGE在线重排收缩、MDGCL去偏消除/缩放、FNC/IFND不同关系使用及日程；直接GCL全文与实际反馈缺口仍在。
 - 第九组（多真实负的不同判别要求）：SUGRL完整主路径、GCL-GT部分及NCLA/GraphECL/SimGRL/C2F/RELGCL共享比较；区分同负不同要求、不同表示/参照的负分区及真实负集合相对任务，实际多负互补机制仍需发展或补核。
-- 第十组（训练过程中的动态负样本调整，R15）：补充PHASES、AdNGCL、ConCur、CGDS、AdaS、GRAPE、IFL、ProGCL等动态变化机制；新增DCGCL部分证据、HCHSM多粒度选择及HSAN周期性pair权重更新。HSAN使用真实簇数和标签指标选checkpoint，作为图聚类邻近参考。区分候选身份、参与数量、权重、角色及负对象生成，区分当前模型反馈与预设课程日程。ConCur/CGDS/DCGCL等关键实现仍待核。
+- 第十组（训练过程中的动态负样本调整，R15）：补充PHASES、AdNGCL、ConCur、CGDS、AdaS、GRAPE、IFL、ProGCL等动态变化机制；新增DCGCL部分证据、HCHSM多粒度选择及HSAN周期性pair权重更新。HSAN使用真实簇数和标签指标选checkpoint，作为图聚类邻近参考。区分候选身份、参与数量、权重、角色及负对象生成，区分当前模型反馈与预设课程日程。HSAN使用真实簇数和标签指标选checkpoint，作为图聚类邻近参考；ConCur/CGDS/DCGCL等关键实现仍待核。
 - 第十一组（不同负样本比较任务协同，R16）：复用GraphECL、SUGRL、NCLA、C2F、RELGCL、SimGRL等共享资产，新增LCN直接节点级案例及HCHSM多层次邻近案例。区分多负来源共同分母、同一负集合承担不同要求、关系角色变化和多粒度任务。已形成可接续的协同方式地图，但不同论文的任务适配性不同。
 - B七轮后及R15/R16后均已进行覆盖检查：困难负/假负、动态调整、比较任务协同已有较广实质机制和代表证据，仍有原文/实现缺口；不将入口数视为穷尽，不默认选题或训练。
 
@@ -131,7 +131,7 @@
 - 判断：已有证据足以开始开放方法发展，不需要等所有受限全文；仍不能声称最新论文已穷尽。继续文献补证应按候选实际需要定向进行，不能无限扩张题录。未训练、无新实验、无正式选题。
 
 ## 第15轮成果与质量（R15：训练过程中的动态负样本调整，2026-11-28）
-[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/8503b5dd007e2a1b06bec1489ca37c74bdddf264/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)。复用ProGCL、PHASES、AdNGCL、AdaS、GRAPE、IFL等已核资产，重新按动态变化对象比较：候选身份、实际参与数量、负权重、正负角色和负对象生成。补核ConCur出版社完整引言/章节摘要并修订其主文档，确认节点级三路网络、easy-to-hard负记忆库，但难度公式、刷新和分母仍未核；CGDS明确是预排序后的课程边界扩展，不等同当前表示在线重估。新增DCGCL正式在线题录/摘要及章节预览部分主文档，确认双通道扰动生成和后期注入，但负对象粒度/传统节点负关系未知；新增HCHSM论文与公开训练/模型/判别器代码静态核查，确认动态困难节点选择和嵌套三层任务，但负样本是corrupted views，不符合传统真实节点负池，作为邻近参考。跨领域curricular weighting及temporal CurNM只作边界参考。动态机制地图达到可支持方法发展的质量，不等于穷尽或全部代码已核；未训练、未正式选题。
+[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/eb89256441411de6f26082e0919df6f66bf54fee/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)。复用ProGCL、PHASES、AdNGCL、AdaS、GRAPE、IFL等已核资产，重新按动态变化对象比较：候选身份、实际参与数量、负权重、正负角色和负对象生成。补核ConCur出版社完整引言/章节摘要并修订其主文档，确认节点级三路网络、easy-to-hard负记忆库，但难度公式、刷新和分母仍未核；CGDS明确是预排序后的课程边界扩展，不等同当前表示在线重估。新增DCGCL正式在线题录/摘要及章节预览部分主文档，确认双通道扰动生成和后期注入，但负对象粒度/传统节点负关系未知；新增HCHSM论文与公开训练/模型/判别器代码静态核查，确认动态困难节点选择和嵌套三层任务，但负样本是corrupted views，不符合传统真实节点负池，作为邻近参考；新增HSAN原文及官方代码核查，确认每10 epoch按伪簇关系和属性—结构相似度更新正负pair权重，但作者代码使用真实类别数并用真实标签ACC选checkpoint，作为图聚类邻近参考。跨领域curricular weighting、HBSAN摘要线索及temporal CurNM只作边界参考。动态机制地图达到可支持方法发展的质量，不等于穷尽或全部代码已核；未训练、未正式选题。
 
 ## 第16轮成果与质量（R16：不同负样本比较任务的协同，2026-11-28）
 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)。复用GraphECL、SUGRL、NCLA、C2F、RELGCL、SimGRL完整共享方法资产；新增LCN（Neurocomputing2026）论文核心目标、作者消融及官方主要训练代码核查。LCN以浅/深层表示为视图，层内与跨层真实节点负进入同一分母；作者消融在Cora/CiteSeer/DBLP支持完整双来源版本，在PubMed有反例。新增HCHSM邻近主文档，说明其节点—图/子图/节点三层BCE任务与动态嵌套选择，但corrupted负并非真实节点负。建立共同分母的多负来源、同一负集合的多比较要求、不同关系角色切换、多粒度任务四类组织方式；明确多loss不自动等于互补，需看负身份重叠、归一化、实际梯度及最终读出。协同方式地图达到可接续方法研究的质量，不代表文献穷尽或项目分类收益；未训练、未正式选题。
