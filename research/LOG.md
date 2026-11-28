@@ -570,3 +570,12 @@
 - 复用E分支Community-CL、MLGCL、DPCAC、MTGCL、M3SGCL、Injective Multi-Scale GCL；复用B分支CGDS；复用F-R13 DAMR，不重复建档。
 - C3实质补强；C4补充跨层effective patch和node/local/global候选；C5没有新增已完整核实的逐节点任务分配；C6增加target更新、样本课程、全局结构动态调整等不同证据。
 - R24部分完成；不进入方法构思、整体综合、实验或Suitable修改。下一项R25继续C3/C4开放拓展并保持C5/C6查漏。
+
+
+## 2026-11-28 — F-R25：表示空间分工、群体原型任务与逐节点邻居正样本组织（部分完成）
+
+- 新增[MLG-CPC](w005_methods/MLG_CPC.md)：IJCAI2023完整论文/公式/算法/消融核查。区分feature-level MSE/orthogonality、prototype-level ProDisc及cluster-level assignment/statistics consistency；作者以真实类别数K设置cluster predictor输出，最终返回cluster assignment，不是冻结节点分类，也没有标准节点embedding负池，作为C3/C4邻近参考。
+- 新增[GCL-GATH](w005_methods/GCL_GATH.md)：IJMLC2025正式摘要、Figure1/2和Algorithm1预览。使用拓扑/属性联合选择邻居正样本，并为边分配不同增强权重；作者仓库当前只见ZIP，未检查源码，精确负池、类数及冻结读出待核。
+- 复用E分支MCGRL完整文档，不重复建档。对照其global/local节点表示、SIoU群体匹配与MP1/MP2真实节点负样本；同时保留K-means真实类别数和半监督评价边界。
+- 与LCN、MUX-GCL、h-GCL、C-AFGCL等F资产比较，区分跨层身份任务、node/local/global对象、prototype/cluster空间和邻居正样本选择。
+- C3增加分空间表示职责证据；C4区分prototype/cluster assignment与global/local node对象；C5补充邻居正样本选择候选；C6补充边级自适应增强候选。R25部分完成；未进入方法构思、整体综合、选题、实验或Suitable修改。下一项R26继续寻找项目约束下的多对象节点级GCL。
