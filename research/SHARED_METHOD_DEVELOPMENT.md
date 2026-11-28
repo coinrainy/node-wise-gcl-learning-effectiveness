@@ -191,3 +191,32 @@ SPGCL补充了一个可复用完整GCL方法，但不自动重启图信号传播
 - **InfoMotif（E主文档复用）**：motif-specific MI/DGI与监督节点分类结合，属于motif任务组织邻近参考，不重复建档。
 
 可复用判断：必须分别说明预训练任务的对象单位、正负样本单位、损失是否独立/联合、最终读出单位及标签边界。Graph-level下游readout不自动意味着graph-level pretext；self-supervised MI辅助项不自动意味着整个训练无监督。
+
+
+## 2026-11-28 W005-F R22：跨层节点身份任务、节点—子图多目标与多图层次任务
+
+[F-R22固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_R22_CROSS_SCALE_NODE_AND_MULTIGRAPH_TASKS_2026-11-28.md)。
+
+### 1. 单图节点级方法的不同组织方式
+
+- **LCN（Neurocomputing 2026）**：同一节点浅层/深层表示构成正样本；其他节点的浅层和深层表示共同构成负样本。基础方法只输入原图一次，保留真实节点负样本，冻结Logistic Regression评价。正式论文是单一双向跨层身份任务，不是多粒度多任务。作者固定代码另加原始属性投影到浅层的辅助对比项；论文10/10/80划分与代码10%训练/90%测试存在差异。
+- **LS-GCL（Neural Networks 2024，E分支主文档）**：以PPR语义子图、全图和子图池化表示构成三组margin-triplet关系：子图节点—子图摘要、子图节点—全图节点、全图节点—子图摘要。每组都使用其他真实节点的相应表示作为负样本。作者下游使用少量标签微调，不是冻结线性协议；Eq8–10写positive-minus-negative+margin，正文称最大化共同信息，但作者代码不可用，实际优化方向未完全核实。
+- **G-Zoom（F-R21）**：micro节点跨视图任务使用其他真实目标节点负样本；meso节点—邻域和macro节点—采样子图使用corruption negatives。三项联合优化，但负样本机制并不统一。
+- **DCLN（F-R21）**：DGI node-global corruption、rank-selected真实节点node-level DCCM、feature-dimension DCCM共同训练。代码负样本排序使用平方cosine，且未显式屏蔽高阶正关系节点；完整正文仍待补。
+- **HeGCL（F-R21）**：异构图outline-node与meta-path-node跨视图匹配，其他真实节点错配表示为负；outline是全局非局部节点交互，不是单个graph summary。图级实验的graph readout不等于独立graph-level pretext。
+
+### 2. 多图 graph-level 的局部/全局任务组织
+
+- **GraphLoG（F-R22）**：多图数据集上同时有graph-instance对比、同图不同中心节点的subgraph-instance对比、层次global-semantic prototype目标。三类负对象分别是其他图、同图其他中心子图、同层其他prototype。global-semantic指跨图数据集的层次语义结构，不是单图node-global MI。作者下游微调GNN，不是冻结节点分类。
+- **MSSGCL（E分支主文档）**：global-global与global-local使用图级InfoNCE；local-local使用判别器/编码器交替的对抗目标，同图两个local views不直接拉近。负样本是其他图的图级子图表示。
+- **InfoGraph、SUGAR（F-R21）**：分别代表多图local patch—所属graph summary，以及监督图分类中的subgraph—graph summary；不得将其跨图负对象当作单图真实节点负样本。SUGAR整体训练还依赖标签和accuracy-driven RL pooling。
+
+### 3. 共同比较时必须保持的边界
+
+1. **任务对象单位**：单图节点embedding、节点中心子图embedding、池化子图embedding、图embedding、原型embedding不能混称。
+2. **负样本单位**：真实其他节点、corrupted node、错配node-subgraph、其他图summary、其他中心子图、prototype替换是不同关系。
+3. **任务数量与任务差异**：LCN是一个跨层身份目标；LS-GCL有三组对象不同的triplet关系；G-Zoom有三尺度但负机制分化；GraphLoG有图/子图局部实例和全局prototype目标。
+4. **评价协议**：无标签预训练不自动意味着冻结线性评价；LS-GCL和GraphLoG下游使用微调，LCN代码冻结probe，G-Zoom报告linear node classification。
+5. **论文—代码边界**：LCN代码多一个原始属性辅助目标；DCLN代码排序与正关系屏蔽需谨慎；GraphLoG代码有定义但未调用的gl_NCE helper；没有作者实现时不推断优化方向或实现细节。
+
+R22进一步扩展了F对跨层节点身份比较、跨尺度节点任务及多图graph-level局部/全局任务的覆盖，但不能据此宣布C1/C2充分，也不能把图级方法转成项目直接基线。C3–C6仍需独立补充。
