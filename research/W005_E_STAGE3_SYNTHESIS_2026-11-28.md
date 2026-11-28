@@ -264,3 +264,9 @@ E提供不同学习对象和关系：节点、群体中心/原型、成员集合
 **本轮没有提出完整新方法、没有正式选题、没有启动训练。**
 
 E方向阶段3成果已纳入[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)，不需要在E分支重复进行B/E/F交叉比较。按总协调STATE，当前先完成B-S3.4方向整体综合，之后由总协调开展W005总体R3，更新跨方向入口的证据强弱、重叠关系和关键分岔。E分支保持待机；是否进入具体方法研究、补证据或实验，由用户决定。
+
+---
+
+## 2026-11-29术语与内容复审接续
+
+本报告的核心研究结论保持成立。后续引用时，术语以[E分支GCL术语与研究内容全面复审](W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)为准，特别注意“节点实例对比”“其他真实节点负样本”“多粒度表示与比较对象”及群体/成员具体对象的区分。该复审修订的是表述精度，不改变四个内部观察入口或E5部分开放的判断。
