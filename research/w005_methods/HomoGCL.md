@@ -6,7 +6,7 @@ KDD 2023，arXiv:2306.09614。状态：原文机制、节点代码、作者主�
 利用同配图的成员关系，但不默认所有邻居等价。在线聚类得到软分配相似性，组织邻居正质量及原图同配辅助目标，随着节点表示更新而变化。
 
 ## 端到端框架
-原图及两次删边/特征mask共享GCN，原图H用于每轮k-means求K中心，增强U/V用于节点双向对比（代码可选投影）。**论文Eq.(5)–(6)：**先用共享方差σ²的Gaussian likelihood计算 (p(h_i|c_j)\propto\exp(-\|h_i-c_j\|_2^2/(2\sigma^2)))，再在等先验下得到 (R_{ij}=p(c_j|h_i)=\operatorname{softmax}_j(-\|h_i-c_j\|_2^2/(2\sigma^2)))。节点对saliency (S_{ij}) 是两个cluster-assignment向量沿cluster维L2归一化后的内积（即余弦相似度），用于给连接邻居的正项赋权。论文正质量是身份跨视图指数分数+同视图邻居指数分数乘S_ij；真实负是两视图非自身且非邻居节点。跨视图邻居仅移出负池，同视图低saliency邻居也不会恢复普通负；不是全原GRACE负库。辅助同配项为原图边两端R的MSE。训练后原图GCN detach用于线性分类。
+原图及两次删边/特征mask共享GCN，原图H用于每轮k-means求K中心，增强U/V用于节点双向对比（代码可选投影）。**论文Eq.(5)–(6)：**先用共享方差σ²的Gaussian likelihood计算 p(h_i|c_j) ∝ exp(−||h_i−c_j||₂²/(2σ²)，再在等先验下得到 R_ij=p(c_j|h_i)=softmax_j(−||h_i−c_j||₂²/(2σ²))。节点对saliency (S_{ij}) 是两个cluster-assignment向量沿cluster维L2归一化后的内积（即余弦相似度），用于给连接邻居的正项赋权。论文正质量是身份跨视图指数分数+同视图邻居指数分数乘S_ij；真实负是两视图非自身且非邻居节点。跨视图邻居仅移出负池，同视图低saliency邻居也不会恢复普通负；不是全原GRACE负库。辅助同配项为原图边两端R的MSE。训练后原图GCN detach用于线性分类。
 固定作者代码@a253ee1a中，faiss KMeans使用x.detach()形成中心；随后utils.py实际计算logits=-||x-c_j||²/sigma并softmax，**没有论文Eq.(6)中的2σ²**，代码参数sigma直接作为距离平方的分母，不能把代码式子误写成论文高斯后验公式。main.py以sim(R,R)计算confmatrix，sim会先对每行L2归一化再点积，与论文按cluster维归一化后求内积的saliency一致。中心本身停止梯度，但x未detach，因此R和saliency可微；节点损失不仅通过增强表示更新GCN，也通过saliency→原图H更新同一个GCN，同配项另有梯度；在线重聚类提供反馈。这区别gCooL的detach分配，不是单纯给负或正关系一个固定权。
 
 ## 代码差异与任务边界
