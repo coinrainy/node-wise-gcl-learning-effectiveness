@@ -507,3 +507,8 @@
 ## 2026-11-28 — E14-M4：社区引导节点选择与社区—子图联合方法（第17轮，部分完成）
 
 新增[E14-M4固定报告](W005_E14_M4_COMMUNITY_GUIDED_NODE_SELECTION_AND_SUBGRAPH_CONTRAST_2026-11-28.md)，补充MEDC、GCL-CCSE、M3SGCL的正式摘要/题录/二手来源证据与完整机制缺口。MEDC的Springer参考文献确认其引用MERIT和GDCL；复用F分支MERIT、B分支GDCL，不重复建档。交叉核查MERIT，确认Siamese并不等于negative-free；复核MPGCL正式摘要及可见代码，发现PPR/GDC+feature-KNN高阶图、online/target Top-k正样本与节点对比路径，但训练脚本导入的bgrl源文件缺失，代码不可视为完整可复现实现。复用E2已有GSC全文/代码，作为子图整体比较参照，不新增重复主文档；补记其只配置Cora、测试集选checkpoint等代码评价边界。更新MEDC/GCL-CCSE/M3SGCL/GSC主文档、方法目录及六专题覆盖审查。仍有46份本地方法文档，无新增训练、复现、正式综合或选题。下一项E14-M5沿Graph-CoRe、SaaN 2L-GRL、SOLA-GCL等子图引用链继续拓展，先核任务层级与完整学习对象。
+
+
+## 2026-11-28 — E14-M5：子图角色与社区引导节点对比（第18轮）
+
+沿E14-M4安排核查Graph-CoRe、SaaN 2L-GRL、SOLA-GCL，区分子图作为监督替换对象、两层GRL计算/结构抽象单元、图级增强策略单元；均不作为严格无监督节点级GCL底座。新增[CAP](w005_methods/CAP.md)：Pattern Recognition 2026作者预印本核心方法/算法/实验已核，Louvain/LPA社区划分、MCTS代表性子图筛选、同社区真实节点正样本、异社区真实节点负样本、单编码器InfoNCE。CAP满足无标签节点级预训练并保留真实节点负，但下游监督微调而非冻结线性；Eq8全局求和形式/anchor记号未解决，官方代码未找到。比较CAP与GDCL/gCooL/DPCAC/CSGCL/Community-CL/MEDC，明确CAP没有独立群体表示或群体级损失，社区通过节点正负采样影响表示。发现同作者团队CAG、社区价值预测CCCL、异常检测GraphAD-CMCL等后续入口。新增1份方法主文档，累计47份；无代码运行、复现、训练、正式综合或选题。详见[E14-M5报告](W005_E14_M5_SUBGRAPH_ROLES_AND_COMMUNITY_GUIDED_NODE_CONTRAST_2026-11-28.md)。下一项E14-M6优先核CAG完整机制与CAP关系，再核CCCL/GraphAD-CMCL跨层级对象，同时保持开放。
