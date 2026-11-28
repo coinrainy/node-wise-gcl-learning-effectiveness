@@ -640,3 +640,24 @@
 - P/N模板不适用于RELGCL集合相对比较、assignment consistency或GraphTCM任务关系估计等所有目标。
 
 地图骨架通过初步压力测试，但全量F资产映射尚未完成；R1只测试8种主要方法和1个跨W补充，不宣称C1–C6覆盖充分。本轮未进行F-S3.2实质比较、方法构思、选题或实验。下一项F-S3.1 R2：按F索引映射全部已有资产，按任务/控制/表示拆分记录，只有具体证据缺口才定向补核。
+
+
+## 2026-11-28 — W005-F F-S3.1 R2：全量已有资产映射
+
+完成F本地84份方法/项目资产的首轮任务—机制映射，并将F研究中实际调用的B/E跨W共享资产纳入对照。正式成果：
+- [F-S3.1 R2全量学习任务—机制对应矩阵](W005_F_S3_1_R2_FULL_TASK_MECHANISM_MAP_2026-11-28.md)
+- [F-S3.1 R2映射复核报告](W005_F_S3_1_R2_MAPPING_REVIEW_2026-11-28.md)
+
+本轮恢复main共同指导、W005整体研究路线、F STATE/LOG、C1–C6专项审查、R1地图与矩阵、F方法目录及实际调用的B/E主文档。没有重新精读全部84份论文；以已存在单篇主文档、关联报告、原文/代码证据状态为依据进行映射，未知内容仍保留未知。
+
+统一矩阵将学习任务分为节点身份、节点间关系、node-context、node-group/prototype、node-attribute、分配/分布约束、结构/属性辅助目标、任务关系与后融合；控制机制分为候选选择、pair贡献、逐节点任务路由、时间/阶段组织、任务权重/梯度协调、关系估计/反馈。逐资产另记表示共享、online/target职责和最终readout。
+
+本轮形成的重要判断：
+- 多视图、多头、多hop不自动构成多个独立任务；MDGCL、DiGCL、MHGCL-HA、MUX-GCL等必须按实际目标区分。
+- 群体关系可筛选节点负候选（S3-CL）、改变节点pair logits（HALO）、增加node-to-community目标（gCooL/DPCAC）、改变节点任务（CurGL），或替代节点负对象（CGWD/IGCL-CS）；这些作用位置不同。
+- corruption negatives、真实节点embedding negatives、prototype/centroid negatives、错配subgraph negatives及其他graph-summary negatives不能混称。
+- 样本选择、pair权重、节点任务分配、全局课程、任务权重/梯度协调及分时block调度是不同控制层级。
+- C1–C4已有较广的学习方式证据；C5/C6有实质机制覆盖，但满足项目全部约束的直接证据偏弱。
+- 发现F/E间DCMSL、LCN、Str-GCL、SubG-Con等文档存在重复或共享归属，待W005总协调确认唯一主文档；本轮未改动E/B分支。
+
+R2目标完成。没有新增论文、实验、方法候选或正式选题。下一项F-S3.1 R3：选取不同机制的代表资产反向压力审查统一地图，检查任务/条件/控制/表示来源、负对象、梯度路径及读出是否误分类；仅对影响判断的具体缺口定向补核。
