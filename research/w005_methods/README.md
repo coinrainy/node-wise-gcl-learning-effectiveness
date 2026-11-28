@@ -1,6 +1,6 @@
-# W005-E 单篇方法研究目录（E14-M4已完成本轮补强；46份方法文档，含邻近/部分核查）
+# W005-E 单篇方法研究目录（E14-M5已完成；47份方法文档，含邻近/部分核查）
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4 已研究资产；每篇唯一主文档。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -50,6 +50,7 @@
 | [GGD](GGD.md) | E14-M2；NeurIPS2022正式全文及官方citation代码；原/腐化来源组BCE，不是语义成员集合，无真实节点负 |
 | [DGD](DGD.md) | E14-M2；Neurocomputing2024摘要/引言部分核；partial corruption、多hop及BCE组判别，loss/代码/读出待核 |
 
+| [CAP](CAP.md) | E14-M5；Pattern Recognition 2026作者预印本核心机制/算法/消融已核；社区代表子图筛选节点正样本、异社区真实节点负；无标签预训练，但下游监督微调、非冻结线性；Eq8/anchor记号及代码待核 |
 | [MLGCL](MLGCL.md) | E14-M3；Neurocomputing2024正式题录/2021预印本全文，节点真实负＋图级腐化负联合；Eq4公式疑点/代码待核 |
 | [MSSGCL](MSSGCL.md) | E14-M3；IJCAI2023正式全文，图级local/global子图三种不同关系任务，非节点级直接方法 |
 | [M3SGCL](M3SGCL.md) | E14-M3/M4；正式摘要/引言及部分章节；high-order/global subgraph、online-target多路径；负池/采样/冻结读出未核；补MERIT/MPGCL引用链 |
@@ -97,3 +98,6 @@
 
 
 [E14-M4固定报告](W005_E14_M4_COMMUNITY_GUIDED_NODE_SELECTION_AND_SUBGRAPH_CONTRAST_2026-11-28.md)：第17轮，更新MEDC/GCL-CCSE/M3SGCL及复用GSC，交叉核查MERIT/MPGCL/GDCL。三篇目标论文仍未取得完整正文/代码；GSC为子图级对比但不保留传统节点负。46份方法文档不变，E14-M5继续沿子图引用链拓展，不进入正式综合。
+
+
+[E14-M5固定报告](W005_E14_M5_SUBGRAPH_ROLES_AND_COMMUNITY_GUIDED_NODE_CONTRAST_2026-11-28.md)：第18轮，核查Graph-CoRe、SaaN 2L-GRL、SOLA-GCL的子图角色，新增CAP主文档并复用B/E/F已有资产。CAP是社区引导节点级真实正负采样方法，但下游监督微调、非冻结线性；三篇原定论文均非严格直接方法。CAG/CCCL/GraphAD-CMCL列为下一轮新入口。当前47份文档，不进入正式综合。
