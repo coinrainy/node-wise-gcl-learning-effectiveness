@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前已完成F1–F3首轮。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前已完成F1–F4各自首轮；整体综合暂缓。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -11,8 +11,12 @@
 | [RGRL](RGRL.md) | F2；完整原文/同配图主代码已核，KL方向与代码评价模式边界、项目教师反例 |
 | [RELGCL](RELGCL.md) | F2；完整原文核心目标/消融已核，官方代码及实际选参待核 |
 | [STAR](STAR.md) | F3；原文、核心代码和少样本评价已核，任务适配/读出边界 |
-| [DCMSL](DCMSL.md) | F3；正式预览、完整核心训练代码已核；全文及消融待核 |
+| [DCMSL](DCMSL.md) | F3；正式预览、核心代码及实际delta配置已核；全文及消融待核；与E重复记录待总协调归并 |
+| [CaliGCL](CaliGCL.md) | F4；原文核心机制、节点结果及消融已核；代码ZIP无法读取，公式歧义待核 |
+| [CurGL](CurGL.md) | F4；正式原文核心任务转换、聚类结果已核；代码、k选择待核；非项目合规源框架 |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
 [F-R3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/31fa56757467a32fc1e6f3a69fa81cbd252c623d/research/W005_F_R3_COMMON_INDIVIDUAL_TASK_COORDINATION_2026-11-28.md)；gCooL/HomoGCL/CSGCL/GSC/FOSSIL复用E主文档，非F新建。
+
+[F-R4固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/c2ca28478547c6b834c366b0b9ed75f3087620b6/research/W005_F_R4_DYNAMIC_TASK_ORGANIZATION_2026-11-28.md)。CoCLR引用W002历史方法证据；F3 DCMSL公开配置方向已补正，待总协调确认唯一主文档。
