@@ -1,6 +1,6 @@
 # Current Research State — W005-B 负样本学习
 
-> 2026-11-28，W005子工作，已完成16轮实质关联研究（R3初步综合后重新开放；第14轮为B10-F3，第15轮补充训练动态负样本调整，第16轮补充不同负比较任务协同）。已进入阶段3“方向内部知识整合”；B-S3.1统一学习过程地图已完成，主题一、主题二、主题三均已阶段性收束；主题四已完成四轮比较，当前进入定向覆盖检查。第一轮建立多目标类型地图；第二轮追踪共同分母、独立loss、stop-gradient/EMA、共享编码器梯度累积及节点角色变化；第三轮核查作者消融、代码日程和最终读出，补充LCN、SUGRL、C2F、NCLA、DNGCL、HCHSM、ArieL、SP-AGCL精确表格；第四轮复用E/F完整资产，比较MUSE/ASP的多来源节点身份对比与融合、FOSSIL节点—子图不同粒度目标与分步门控、S3-CL节点身份负与DPMM原型语义任务、PARETOGNN共享encoder的MGDA梯度协调、GraphTCM独立任务预训练后的迁移性融合。关键边界：MUSE/ASP/FOSSIL/S3-CL论文层面保留真实节点负样本，但代码/评价有不同证据缺口；S3-CL论文机制符合未知K和线性评价，公开main代码不忠实实现；PARETOGNN含重建/预测任务，仅作邻近梯度协调参考；GraphTCM不是联合训练。当前下一项对B/E/F方法目录与R1–R16做主题四定向覆盖检查，确认是否还有未纳入且改变任务对象单位、共享参数更新或最终读出职责的成熟机制；若无则主题四阶段性收束并转B-S3.3作者证据与历史实验整合。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
+> 2026-11-28，W005子工作，已完成16轮实质关联研究（R3初步综合后重新开放；第14轮为B10-F3，第15轮补充训练动态负样本调整，第16轮补充不同负比较任务协同）。已进入阶段3“方向内部知识整合”；B-S3.1统一学习过程地图已完成，主题一、主题二、主题三均已阶段性收束；主题四完成四轮比较及定向覆盖检查，现已阶段性收束。四轮依次建立多目标类型地图、梯度/节点角色矩阵、作者消融/日程/冻结读出证据、跨B/E/F成熟多目标组织比较。定向覆盖检查确认主要类别已覆盖：同类InfoNCE多视图、共同分母多负分区、同一负集合多参照、节点—社区/原型、节点—子图、不同表示来源比较与融合、online/EMA、辅助表示/稳定性目标、共享encoder梯度协调、任务级调度、独立任务训练后融合及代表节点参与。GTCA、COIN、GradGCL、E2GCL、ControlG、AutoSSL等已归入相应主题或邻近参考，不构成新的项目合规多目标类别。PARETOGNN/GraphTCM/ControlG/AutoSSL等任务池或评价边界不适合作直接底座；S3-CL论文机制与公开main代码不一致；FOSSIL/MERIT/ASP/MUSE等保留源码与评价边界。未发现仍缺失的一整类高价值组织方式。下一项转入B-S3.3“作者证据与项目历史实验整合”，将B四主题/R1–R16作者证据与Suitable历史实验交叉映射，不提出新方法、不启动训练。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
 
 ## 研究定位及恢复入口
 - [W005整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断及其他子工作。
@@ -143,35 +143,31 @@
 
 **目标达成：完成第一版可核对底图；尚未完成方向内知识综合。** 仍未统一比较各方法的公式/梯度、作者消融与Suitable正反证据；不对67个入口做同等深读，不声称文献穷尽，不提出新方法或启动训练。
 
-## 当前下一步：B-S3.2 主题四定向覆盖检查——是否还有未纳入的多目标GCL组织方式
+## 当前下一步：B-S3.3 作者证据与项目历史实验整合
 
 [阶段3整合计划](W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)、[统一学习过程地图](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)采用四个比较主题与三个贯穿维度。
 
-**主题一、主题二已阶段性收束；主题三已完成三轮比较及定向覆盖检查，阶段性收束。**
+**主题一、主题二已阶段性收束；主题三已完成三轮比较及定向覆盖检查，阶段性收束；主题四已完成四轮比较及定向覆盖检查，阶段性收束。**
 
-**主题四已完成四轮比较：**
-1. [多个比较目标如何共同影响节点表示](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)：GraphACL、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及SUGRL/C2F/NCLA。
-2. [比较目标之间的梯度相互作用与节点角色变化](W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)：共同分母、独立loss、stop-gradient/EMA、共享参数和最终读出。
-3. [作者消融、训练日程与最终冻结读出证据](W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)：精确作者消融、训练日程、代码差异与最终读出。
-4. [机制不同的成熟多目标GCL组织](W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)：复用E/F的MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM，并补入S3-CL。
+主题四四轮报告：
+1. [多个比较目标如何共同影响节点表示](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)
+2. [比较目标之间的梯度相互作用与节点角色变化](W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)
+3. [作者消融、训练日程与最终冻结读出证据](W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)
+4. [机制不同的成熟多目标GCL组织](W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)
 
-第四轮新增的机制类别：
-- MUSE/ASP：不同表示来源上的多个节点身份对比任务；MUSE最终融合表示本身受对比训练，ASP通过跨模块目标协调多个分支；
-- FOSSIL：节点级真实负InfoNCE与子图级FGWD匹配并存，门控参数另行更新；
-- S3-CL：DPMM伪原型关系同时筛选结构任务中的真实节点负候选，并通过节点—原型语义对比更新共享encoder；论文与公开main代码存在重大差异；
-- PARETOGNN：MGDA协调共享encoder多任务梯度，但任务池包含重建/预测，仅作邻近参考；
-- GraphTCM：任务独立训练后估计线性迁移关系并融合，不是共享encoder联合优化。
+本轮[主题四定向覆盖检查](W005_B_S3_2_THEME4_TARGETED_COVERAGE_CHECK_2026-11-28.md)已对照B方法目录/R1–R16及E/F完整资产。结论：主要组织类别已覆盖，包括同类InfoNCE多视图、共同分母多负分区、同一负集合多参照、节点—社区/原型、节点—子图、不同表示来源比较与融合、online/EMA、辅助表示/稳定性目标、共享encoder梯度协调、任务级调度、独立任务训练后融合及代表节点参与。GTCA、COIN、GradGCL、E²GCL、ControlG、AutoSSL等已归入相应主题或邻近参考，不构成新的项目合规多目标类别。PARETOGNN/GraphTCM/ControlG/AutoSSL等任务池或评价边界不适合作直接底座；S3-CL论文机制与公开main代码不一致；FOSSIL/MERIT/ASP/MUSE等保留源码与评价边界。**未发现仍缺失的一整类高价值组织方式，主题四阶段性收束。**
 
-**下一项：主题四定向覆盖检查。**
-1. 对照B分支方法目录、R1–R16以及E/F分支已完整核查的多目标相关方法，确认是否还有未纳入的成熟组织方式。
-2. 重点检查是否还有不同对象单位（节点、原型/群体、子图/图）共同训练、共享encoder梯度协调、独立任务训练后表示融合等机制类别。
-3. 对每个候选区分完整直接证据、部分证据邻近参考和不适配方法；不因多分支、多loss或多视图数量增加而认定为新类别。
-4. 特别检查S3-CL与gCooL、FOSSIL与G-Zoom/HCHSM/MGDRL、PARETOGNN与GraphTCM/Contrast-Reg之间的机制边界，避免重复归类。
-5. 若没有新的高价值机制类别，则主题四阶段性收束，进入B-S3.3“作者证据与项目历史实验整合”；若有则只补关键方法，不泛搜。
+### 下一阶段：B-S3.3 作者证据与项目历史实验整合
 
-输出主题四覆盖检查报告，明确覆盖类别、未覆盖类别、部分证据缺口及项目适配边界。**不在本轮提出新方法、不启动训练、不写B方向最终综合报告。**
+本轮从完整B方向研究目标出发，把主题一至四与R1–R16的作者证据、代码事实和Suitable历史实验联系起来。重点：
+1. 建立**作者证据总表**：按关系证据/负样本角色、候选集合与实际参与、负表示构造、多目标组织四个主题，记录论文消融、代码事实、评价协议、证据等级和适配边界。
+2. 恢复**Suitable历史实验**：定位与B方向相关的实验分支、配置、代码和结果；区分已实际检验、仅实现未正确检验、未做实验及失败尝试。
+3. 建立**论文机制—项目实验映射**：哪些机制已有相似项目实验，实验支持/削弱了什么；哪些论文作者结果与项目实验协议不同；哪些方法差异值得保留。
+4. 形成**完整学习过程综合认识**：关系依据如何形成、候选集合如何变成实际负比较、负样本表示如何构造、不同比较目标如何共享节点表示/编码器，以及这些作用如何到达最终冻结读出。
+5. 保留失败尝试和反例，区分“具体实现失败”“作者证据不足”“项目未验证”和“宽泛机制被证伪”，不因一个变体失败就否定整个方向。
+6. 输出B方向阶段性综合报告和可供W005总协调吸收的证据地图；**不定稿方法、不替用户选题、不启动新训练**。若历史实验源或版本不清，先核实再判断，不凭摘要重构结果。
 
-**本分支不自动定题、不自动启动训练**；B方向阶段3成果待W005总协调吸收。
+本轮仅B分支状态推进；Suitable历史代码/结果只读，不修改实验。
 ## 待总体整合/共享成果
 未整合：R1固定证据 [报告提交4819ef29](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §3.3–3.5、§4–6。GRAPE实际两种角色学习及软mask纠正、AUGCL图级/节点边界、NML学习反馈和适合性/困难性/实际作用的统一认识可供E/F与其他W调用。总协调按实际读取版本核实后写入共同知识；本轮仅写B分支，不并发修改main或W005总分支，不改Suitable。
 
@@ -253,3 +249,6 @@
 
 
 未整合：主题四第四轮[机制不同的成熟多目标GCL组织](W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)。复用E/F资产MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM，并补入S3-CL。下一项主题四定向覆盖检查。仅B分支，待W005总协调吸收。
+
+
+未整合：主题四定向覆盖检查[报告](W005_B_S3_2_THEME4_TARGETED_COVERAGE_CHECK_2026-11-28.md)。结论为主题四主要组织类别已覆盖，阶段性收束；下一项进入B-S3.3作者证据与项目历史实验整合。仅B分支，待W005总协调吸收。
