@@ -440,3 +440,10 @@
 ## 2026-11-28 — W005-E R7：编码层与实际表示学习职责
 
 按STATE继续拓展，恢复历史A路线/属性结构研究及B/E/F资产。LCN正式原文与5639096普通/Wide、Str-GCL原文截图及ff89406规则/训练/评价、ASP-adaptive历史原文机制与a6db067现有代码/摘要；新增[LCN](w005_methods/LCN.md)、[Str-GCL](w005_methods/Str_GCL.md)、[ASP-adaptive](w005_methods/ASP_adaptive.md)三份主文档，累计18（非3篇新发现）。LCN Wide恒真条件导致所有图走单向真实节点loss，残差/作者对照边界；Str-GCL标量相消及实际匹配不保证逐成员对应、最终主GNN读出；ASP独立模块内任务/读出及代码权重/评价边界。复用F的MUL/ASPECT/MHGCL-HA/FB-GCL/HZ；定向扩展CGKS等题录，非精读。详见[R7报告](W005_E_R7_REPRESENTATION_LAYER_LEARNING_2026-11-28.md)（固定dd9750a）。2025 ASP全文/消融本轮未重获，代码均静态核查，未新训练或选题。E2/E5仍有明显覆盖缺口，下一项R8高阶成员与跨粒度交互，不提前正式综合。仅更新E分支，跨方向认识待总协调吸收。累计7轮。
+
+
+---
+
+## 2026-11-28 — W005-E R8：高阶成员关系与跨粒度学习
+
+恢复共同指导、三分支目录及历史TriCL/H²CL记录。补核TriCL AAAI2023原文/截图及22ecbc2主代码、H²CL正式摘要/809bc0b关键实现（原文仍受限），新核普通图PASCAL正式HTML及实验（代码未得）；新增[TriCL](w005_methods/TriCL.md)、[H²CL](w005_methods/H2CL.md)、[PASCAL](w005_methods/PASCAL.md)三份主文档，累计21份（证据不同）。核实三类任务的实际成员负置换及原H正、群体存活；TriCL与H²CL投影/loss尾段完全相同，成员选择/贡献才是实际改动；PASCAL按motif类型聚合但仍仅真实节点身份对比，区分高阶表示来源与独立成员任务。扩展GCHL、DualCL、HyperDepth、HyperCFN（有标签CE）及HAGCL等线索；[R8报告](W005_E_R8_HIGH_ORDER_MEMBER_RELATIONS_2026-11-28.md)固定6292279。未运行代码、新训练或选题，普通图显式成员与集合比较仍有覆盖缺口；R9回普通图N2N含负版本及实质关联多对象，CGKS等保留。正式综合按用户反馈暂缓。仅本分支更新，待总协调吸收。累计8轮。
