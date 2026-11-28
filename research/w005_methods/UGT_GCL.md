@@ -1,4 +1,4 @@
-# UGT-GCL — Unsupervised Graph Transformer With Augmentation-Free Contrastive Learning
+# Unsupervised Graph Transformer — Augmentation-Free Contrastive Learning
 
 ## Bibliographic information
 
@@ -7,6 +7,7 @@
 - **DOI:** https://doi.org/10.1109/TKDE.2024.3386984
 - **Author publication page:** https://yangxu.cn/paper.html
 - **Evidence status:** Author/publication abstract and bibliographic information checked. The full paper and an author implementation were not obtained in this round.
+- **Naming note:** “UGT-GCL” is used only as a short repository label in this index; the paper's official acronym was not verified.
 
 > This paper is distinct from the F-branch asset UGCL (ICDM2022). The similar abbreviations must not be merged.
 
