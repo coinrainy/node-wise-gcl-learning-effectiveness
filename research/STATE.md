@@ -1,6 +1,6 @@
 # Current Research State — W005-E 群体与成员关系、多层次表示
 
-> 2026-11-28，W005 子工作，已完成二十八轮实质关联研究（28轮），已有五个关联入口的实质研究；R13后专项覆盖审查已完成，六项审查入口均不能判定覆盖充分，E14-M1及E14-M2部分完成，E14-M3部分完成，E14-M4完成本轮证据补强但目标论文正文仍受限，E14-M5完成社区引导节点对比与子图角色核查，E14-M6完成跨层级社区对比与多粒度节点学习核查，E14-M7完成重叠成员、层次群体与动态非对齐多成员学习核查，E14-M8完成两轮正样本关系质量与实例级可靠性机制研究（方向覆盖部分完成），E14-M9前三轮部分完成，已区分集合排序、node-subgraph多目标、子图对齐、子图核正样本筛选及node-subgraph驱动邻居分组；E14-M10第一轮、第二轮均部分完成：第二轮研究CEGCL v1/v2（CueGCL）medoid伪监督与AGC聚类空间对齐；E14-M11专题覆盖复查已完成；下一项为E14-M12定向补强E2与E4，再决定E方向内部知识整合；暂不进入正式方向内综合。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作的完成轮次。
+> 2026-11-28，W005 子工作，已完成二十八轮实质关联研究（28轮），已有五个关联入口的实质研究；R13后专项覆盖审查已完成，六项审查入口均不能判定覆盖充分，E14-M1及E14-M2部分完成，E14-M3部分完成，E14-M4完成本轮证据补强但目标论文正文仍受限，E14-M5完成社区引导节点对比与子图角色核查，E14-M6完成跨层级社区对比与多粒度节点学习核查，E14-M7完成重叠成员、层次群体与动态非对齐多成员学习核查，E14-M8完成两轮正样本关系质量与实例级可靠性机制研究（方向覆盖部分完成），E14-M9前三轮部分完成，已区分集合排序、node-subgraph多目标、子图对齐、子图核正样本筛选及node-subgraph驱动邻居分组；E14-M10第一轮、第二轮均部分完成：第二轮研究CEGCL v1/v2（CueGCL）medoid伪监督与AGC聚类空间对齐；E14-M11专题覆盖复查已完成；E14-M12第一轮新增MGDRL重叠成员集合与跨粒度学习研究，部分完成；下一项为E14-M12第二轮继续E2定向补强，之后再转E4；暂不进入正式方向内综合。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作的完成轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -18,9 +18,9 @@
 | 关联组 | 已有主要学习方式 | 当前覆盖判断与下一步 |
 |---|---|---|
 | E1 节点与群体学习协同 | gCooL/HomoGCL/CSGCL；DPCAC/DCMSL/MCGRL/AUAR；CAP/CAGCL；CueGCL群体伪监督 | 机制覆盖较广；不再无边界搜索社区对比变体。重点比较不同群体作用位置、真实负池、反馈与最终读出 |
-| E2 成员共同学习 | GSC/FOSSIL；N2N/NCLA；PASCAL/ROSEN；STAR/GSCL/RELGCL；SPGCL；node-subgraph及超图邻近资产 | 部分覆盖，当前最高优先补强。寻找普通静态属性图中多个真实成员作为共同判别对象、保留节点真实负的完整GCL |
+| E2 成员共同学习 | GSC/FOSSIL；N2N/NCLA；PASCAL/ROSEN；STAR/GSCL/RELGCL；SPGCL；MGDRL重叠ego-subgraph集合；node-subgraph及超图邻近资产 | 部分覆盖，当前最高优先补强。寻找普通静态属性图中多个真实成员作为共同判别对象、保留节点真实负的完整GCL |
 | E3 群体形成与利用 | 固定、在线硬分配、软成员、可学习中心、双视角群体、跨拓扑匹配、重叠/层次群体、medoid伪监督 | 形成方式较广；K独立性、错误反馈、群体间真实比较仍未充分。已有资产可先做局部整合 |
-| E4 多层次表示与读出 | S3-CL/DCMSL；LCN/Str-GCL/ASP；LS/GL-GCL；CGKS/M3SGCL/Injective Multi-Scale；SAMCL/GCLPS；复用F的MUSE/FB-GCL/MUL/ASPECT | 机制覆盖较广但证据不均。定向补足普通节点图上的node-subgraph、subgraph-subgraph和跨尺度目标及其负池/读出 |
+| E4 多层次表示与读出 | S3-CL/DCMSL；LCN/Str-GCL/ASP；LS/GL-GCL；CGKS/M3SGCL/Injective Multi-Scale；SAMCL/GCLPS；MGDRL node-subgraph/subgraph-subgraph；复用F的MUSE/FB-GCL/MUL/ASPECT | 机制覆盖较广但证据不均。定向补足普通节点图上的node-subgraph、subgraph-subgraph和跨尺度目标及其负池/读出 |
 | E5 高阶成员与结构模式 | TriCL/H²CL/PASCAL；CTAug/InfoMotif/ROSEN | 部分覆盖，保持开放；暂不单独扩大，随E2/E4自然关联补充 |
 
 横向问题仍保留：共同/个体语义及多来源表示分工（复用F）；结构角色与等价关系（复用B及PASCAL/InfoMotif/ROSEN）。它们不强制归入某一个E入口。E1/E3可开始局部知识整合，E2/E4需要定向补强后再形成完整方向内地图。不能把邻近任务、摘要级线索或不满足项目约束的方法计为直接合规证据。
