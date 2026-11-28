@@ -104,6 +104,8 @@
 - 本目录的 MDGCL-Multiple Diffusion 与 B 分支的 MDGCL-Model Discrepancy 是两篇不同论文，不能因缩写相同而复用同一方法文档。
 - 本目录的拓扑保持图/超图 GCL 与不确定性引导 GCL 等其他同名缩写工作必须按完整标题区分。
 - SMHCL 原文训练标签使用的内部矛盾已补入 [SMHCL.md](SMHCL.md)；当前不将其计作严格无监督合规方法。
+- **MLG-CPC**（IJCAI2023, Multi-level Graph Contrastive Prototypical Clustering）与E分支 **MLGCL**（Neurocomputing2024, Multi-level Graph Contrastive Learning）是不同论文，不能合并。
+
 
 
 [R19固定报告](../W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)：补充SLGGCL的local-local/local-global MI任务主张、M3SGCL的online/target多路径子图对比、MS-CIA的InfoNCE+JS二级分类线索、EA-MGCL社区中心与density/pooling任务片段，以及SDCL正式题录。均按证据等级区分，未核实的anchor/positive/negative、真实节点负池、共享梯度和冻结读出不补写。R19部分完成，C2仍未判充分。下一轮R21继续扩展子图、全局与层次关系研究及真实节点负样本交集，不进入整体综合。
