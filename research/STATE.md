@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005 子工作 ACTIVE，已完成第26轮实质关联研究（R26补充真实节点负样本下的逐节点关系组织、跨阶段表示与替代比较对象；R26部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
+> 2026-11-28，W005 子工作 ACTIVE，已完成第27轮实质关联研究（R27补充节点身份与群体级判别任务的共同组织、群体负样本替代节点负样本的取舍及SCGAT部分证据；R27部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -193,29 +193,25 @@
 
 新增NHGMI、DiGCL、AdaGCL+三份单篇文档；复用CurGL、AutoSSL、GraphTCM既有主文档。明确区分逐节点样本选择（NHGMI）、逐节点任务分配（CurGL）、epoch级课程调度（DiGCL）、全局任务权重（AutoSSL）、训练后任务相关性/表示组合（GraphTCM）和动态增强参数（AdaGCL+）。NHGMI为异构图且相似度依赖缺失，代码验证存在test-selection泄漏；DiGCL为有向图且论文/默认代码负池不一致；CurGL后期可能不再保留真实节点负任务；AdaGCL+作者代码明确使用标签监督，不能计无监督方法。更新F方法目录、C1–C6覆盖审查、literature索引及main共享研究基础。MS-CIA、DCLN、HeGCL完整正文仍未取得，AdaGCL+完整正文也未取得。R23部分完成，C1–C6均未宣布覆盖充分。未进入整体综合、方法构思、选题或实验。
 
-## R26 已完成（部分）——真实节点负样本下的逐节点关系组织与阶段表示（2026-11-28）
+## R27 已完成（部分）——节点身份任务与群体级判别任务的共同组织（2026-11-28）
 
-固定报告：[W005_F_R26_NODEWISE_RELATION_ORGANIZATION_AND_STAGE_AWARE_LEARNING_2026-11-28.md](W005_F_R26_NODEWISE_RELATION_ORGANIZATION_AND_STAGE_AWARE_LEARNING_2026-11-28.md)。
+固定报告：[W005_F_R27_NODE_AND_COMMUNITY_TASK_ORGANIZATION_2026-11-28.md](W005_F_R27_NODE_AND_COMMUNITY_TASK_ORGANIZATION_2026-11-28.md)。
 
-新增5篇单篇方法文档：
-- [ML²-GCL](w005_methods/ML2_GCL.md)：ICML2025正式全文及作者代码静态核查；单视图、LLE闭式正样本权重、其他真实节点负、冻结LR，是本轮最接近项目约束的直接C5方法。代码存在负对角线/零权重补集及checkpoint实现边界。
-- [UGCL IJCAI2025](w005_methods/UGCL_IJCAI2025.md)：正式全文与公式核查；同一pair uncertainty共同影响多尺度增强边与真实节点负权重；K-means簇数选择、U_ij公式/文字不一致及增强邻接对称化待核。
-- [M3P-GCL](w005_methods/M3P_GCL.md)：AAAI2025正式全文与公开代码静态核查；priority/supporting表示和真实节点负，但真实标签派生edge homophily决定view role，不符合无标签预训练。
-- [SAGCL](w005_methods/SAGCL_AAAI2026.md)：AAAI2026正式全文及不完整作者代码静态核查；TAG的NodeMoE逐节点专家融合与FT/FP/LLM阶段对齐，使用shuffle真实节点负；文本图专用且代码不完整。
-- [GRASS](w005_methods/GRASS.md)：IJCAI2025正式全文、理论、实验及作者代码静态核查；node-attribute包含/不包含对比，不是传统node-node负；公开代码训练/读出存在严重差异。
+新增单篇方法资产：
+- [SCGAT（2026）](w005_methods/SCGAT_2026.md)：Chaos, Solitons & Fractals 2026出版社摘要/Highlights/引言与框架片段；ICP/ICD同节点InfoNCE、节点—社区中心cross-entropy、hub正则；K-means簇数、InfoNCE真实负池、完整公式/代码和冻结读出待核，属于部分证据邻近方法。
 
-跨分支复用：
-- B分支SGCL主文档用于比较连续正负关系要求，不重复建档；UGCL IJCAI2025与B负样本学习也有直接联系，保留本F主文档供B后续复用。
-- E分支NCLA主文档用于比较学习式多头邻居正样本权重，不重复建档。
-- 复用F已有C-AFGCL、h-GCL、GCL-GATH、MUX-GCL、LCN等资产，保留各自证据边界。
+跨分支复用与补充：
+- **IGCL-CS（E分支主文档）**：复用E主文档，不重复建档。F-R27从节点—群体共同任务角度复核原文和作者代码；METIS分区比例不依赖真实类数，但负样本单位是群体centroid而非其他真实节点。新增发现作者代码EMA方向与论文相反：target encoder被冻结且未更新，EMA实际作用于online encoder；并确认coarse_g对角项、loss广播及测试选择边界。补充已写回E分支IGCL_CS.md、E索引和LOG。
+- **gCooL、DPCAC、GraphAD-CMCL、CCCL**：复用E分支已有主文档，不重复建档；分别保留节点真实负+群体目标、双分区节点—群体任务、异常检测node-community/node-graph、社区图跨层预测等边界。
+- **cMLPs（F-R13筛查）**：复用原筛查，不新建主文档；本轮重新核对全文Eq.14–20，确认edge/feature/node-shuffle三种目标共享MLP，但整体含真实标签CE，node shuffle区分类内/类间，不是无监督节点级GCL。
 
-C3增加训练参照/最终读出不对称及节点/属性表示来源；C4进一步区分priority/supporting节点表示、FT/FP/LLM阶段表示与node-attribute比较对象；C5补充LLE逐节点正样本权重、UGCL pair uncertainty和NodeMoE逐节点专家来源；C6补充同一不确定性跨视图构造与负样本损失的协同。R26部分完成，C1–C6仍不宣布覆盖充分。
+R27的核心认识：群体级学习有多种不同角色，不能统一叫community contrastive。gCooL/DPCAC保留真实节点负样本并增加node-community任务，但原配置依赖真实类别数；IGCL-CS不依赖真实类数，但以群体centroid竞争替代节点负样本；SCGAT可能将node InfoNCE与node-community CE并存，但负池与K规则待核。C3/C4/C5得到实质补充，C6进一步区分每epoch视图重采样、固定分区与训练时间课程。R27部分完成，C1–C6仍不宣布覆盖充分。
 
-## 下一项具体任务 — R27：继续补足项目约束下的多对象节点级GCL
+## 下一项具体任务 — R28：寻找无真实类别数且保留节点负样本的群体任务GCL
 
-- 继续寻找普通同配属性图上同时保留传统真实节点embedding负样本、并让节点与局部/群体/全局表示承担不同判别职责的完整GCL。
-- 重点查找不同任务如何共享编码器、相互约束并共同形成最终节点表示；不要把单一InfoNCE中的多个负样本或多视图误称为多任务。
-- 真实类别数未知时仍能运行的群体/原型目标保持开放；复用MCGRL、MLG-CPC等已研究资产，不重复建档。
-- 若能取得新来源，补核UGCL的K-means簇数选择及增强邻接对称化；仅在取得完整公式/源码时补核h-GCL、GCL-GATH、C-AFGCL。
-- 复用ML²-GCL与B分支SGCL、E分支NCLA比较正样本组织，不重复建档。
+- 继续寻找普通同配属性图中，群体数量不依赖真实类别数、同时保留传统节点级负样本并具有独立node-community/community-community目标的完整GCL。
+- 优先检查METIS/结构分区、非参数原型、自组织聚类和层次群体等粒度来源；不要把分区比例自动视为已解决所有群体质量问题。
+- 继续补核SCGAT的InfoNCE负池、K-means簇数选择及完整公式；若没有新来源，不重复访问已确认受限的页面。
+- 沿gCooL、DPCAC、IGCL-CS、SCGAT的引用链拓展，但复用已有主文档，不重复阅读已核机制。
+- 继续区分群体中心作为正向目标、群体间作为负向竞争、群体作为高层视图、群体作为局部/全局判别对象等不同组织方式。
 - 仍以论文拓展为主，不进入方法构思、整体综合或实验，除非用户另行决定。
