@@ -733,3 +733,16 @@ S3.3第一轮形成四主题证据地图；第二轮继续逐项复核消融归�
 2. 作者完整模型优于删减版本不等于某一模块有独立因果贡献；要检查视图、增强、编码器、负池、读出和训练日程。
 3. Suitable历史正面/反例必须共同保留：H/Z及上下文正目标有正面结果；W001成员关系有配置依赖；W001简单负权小收益但复杂集合未胜简单质量；W003条件鲁棒未优于统一鲁棒；W004成员辅助与自身属性辅助接近。
 4. E阶段3完成后，四个入口应交W005总协调与B/F最新成果共同比较；不由E分支单独决定正式选题或训练。
+
+
+## W005-F S3.1 R2：可跨方向复用的任务组织分析维度（2026-11-28）
+
+来源：[F全量资产映射与反向审查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R2_FULL_ASSET_MAPPING_2026-11-28.md)；[F全量任务—机制矩阵](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R2_FULL_TASK_MECHANISM_MATRIX_2026-11-28.md)。
+
+F对84份本地方法/项目资产映射后，补充三项可供B/E及后续方法比较复用的检查维度：
+
+1. **节点参与角色：** 分开记录当前任务的anchor、其他anchor的positive/negative key、子图/群体上下文成员、仅经消息传播影响表示的节点，以及代表anchor子集。候选集合变化、key采样、anchor子集和逐节点任务路由不是同一机制。
+2. **目标来源与梯度路径：** 记录目标来自固定图关系、online表示、EMA/teacher、伪原型、assignment、corruption或其他任务输出；同时记录stop-gradient、实际接收梯度的参数及交替更新顺序。共享encoder本身不足以说明任务如何耦合。
+3. **任务耦合形式：** 区分共享InfoNCE分母、独立loss共同反传、共享候选但不同目标分布、pair-logit/权重控制、逐节点任务路由、时间分配/交替，以及独立预训练后的迁移估计与后融合。
+
+另需区分真实节点embedding负、corruption patch、错配node-subgraph、其他图summary、centroid/prototype、非边edge pair和feature-dimension对象。P/N字段不适用于所有MI、assignment、矩匹配和任务迁移目标。以上是分析维度，不是新的方法路线，也不表示所有方向均已完成覆盖。
