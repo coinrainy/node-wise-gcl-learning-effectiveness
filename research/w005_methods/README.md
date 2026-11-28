@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R20关联研究（R20完成本轮节点—全局/子图文献簇补强）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务；整体综合暂缓，按专项查漏与开放拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R21关联研究（R21完成节点—邻域/子图、异构跨视图及多图图级任务拓展）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -117,3 +117,21 @@
 **跨分支复用：** [HCHSM（B 分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HCHSM.md) 已完整记录 node-graph、node-subgraph、node-node 层次任务及 hard sample mining；R20 只复用，不在 F 重复建档。
 
 [R20 固定报告](../W005_F_R20_NODE_GLOBAL_SUBGRAPH_TASKS_2026-11-28.md)：系统区分 node-global、node-neighborhood、node-subgraph 三类对象，以及 corruption negatives、错配 node-subgraph negatives、非边重构 negatives。R20新增8份F主文档，C2仍未判充分；下一轮R21继续扩展子图、全局与层次关系研究及真实节点负样本交集。
+
+
+
+
+## R21 新增单篇方法资产（2026-11-28）
+
+| 主文档 | 论文与证据状态 | 对 F 的定位 |
+|---|---|---|
+| [G-Zoom](G_Zoom.md) | TNNLS2024；完整原文、作者消融已核，未找到作者官方代码 | 单图节点级 micro/meso/macro 三任务；仅 micro 保留真实节点负样本，meso/macro 使用 corruption |
+| [HDMI](HDMI.md) | WWW2021；完整原文与作者主要代码已核 | 节点—全局、节点—属性、节点—联合对象三种 MI；负样本均由 corruption 构造；HDMI 扩展 multiplex 层融合 |
+| [DCLN](DCLN.md) | TNNLS2024；正式摘要与作者代码已核，完整正文待补 | DGI + 节点级 rank-selected 真实节点负样本 + 特征维度级对比；课程采样实现存在平方 cosine 与正关系未屏蔽边界 |
+| [HeGCL](HeGCL.md) | TNNLS2024；摘要及作者 ACM/Molecule 代码已核，完整正文待补 | 异构图 outline-node 与 meta-path-node 匹配，负样本为其他真实节点错配；graph-level 是下游读出而非独立 graph contrast |
+| [InfoGraph](InfoGraph.md) | ICLR2020；完整原文与作者代码已核 | 多图 graph-level local-global MI；负样本是 batch 中其他图的 global summary，不是同图其他节点 |
+| [SUGAR](SUGAR.md) | WWW2021；完整原文与作者代码已核 | graph-level subgraph-global MI，但主任务和 RL reward 使用标签，整体是监督图分类，不能算无监督节点级 GCL |
+
+**跨分支复用：** [InfoMotif（E 分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/InfoMotif.md) 已记录 motif-specific MI/DGI 与监督节点分类的关系；R21 复用，不重复建档。
+
+[R21 固定报告](../W005_F_R21_NODE_SUBGRAPH_GRAPHLEVEL_TASKS_2026-11-28.md)：重点区分真实节点负样本、corruption negatives、跨图 summary negatives、标签依赖的图级负样本；明确区分单图节点任务、多图 graph-level 任务、图级下游读出。R21新增6份 F 主文档，C1/C2仍未判充分；下一轮 R22 继续开放扩展，不进入整体综合。
