@@ -65,9 +65,9 @@ TKDE 2024的摘要称，该方法使用Graph Transformer，并以nearest neighbo
 
 ### 2.4 USAF-GCL：全局/局部语义视图与pseudo-homology
 
-Pattern Recognition 2024的摘要称，该方法通过graph learner和后处理改进原图结构，并基于global/local semantics构造对比视图；同时引入pseudo-homology，使表示相似性与原始特征相似性保持联系。
+Pattern Recognition 2024的摘要及可检索方法片段称，该方法通过graph learner和后处理改进原图结构，并从global/local semantics构造structural positive embedding与neighbor positive embedding；同时引入pseudo-homology，使表示相似性与原始特征相似性保持联系。
 
-这里需要特别保留一个标签证据问题：摘要称方法不依赖外部标签，却又把pseudo-homology描述为最大化predicted and true labels之间的互信息。当前摘要不足以判断“true labels”指真实数据标签、伪标签目标还是内部关系目标。负样本来源、类数使用、最终读出和冻结线性协议也没有得到核查。
+这里需要特别保留一个标签证据问题：作者明确声称表示只由数据学习、不依赖外部标签，却又把pseudo-homology描述为最大化predicted and actual/target labels之间的互信息。当前可检索片段不足以确定目标侧的构造，不能直接把它解释成真实数据标签，也不能在没有公式时断言其完全不使用标签。负样本来源、类数使用、最终读出和冻结线性协议也没有得到核查。
 
 **本轮判断：** 保留为C3/C4候选，不计入严格无监督直接证据，不能按摘要自行消除标签歧义。
 
