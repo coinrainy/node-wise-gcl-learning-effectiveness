@@ -48,12 +48,12 @@
 | [InfoMotif](InfoMotif.md) | E5/R12；ICDM2020/KAIS2022邻近半监督，期刊正文与会议代码核查，类型/成员摘要及权重梯度差异 |
 | [ROSEN](ROSEN.md) | E2/E5/R12；WWW2024原文及关键截图，ego整体关系与实际局部正负，真类数搜索及源码/读出缺口 |
 
-| [ASP2023](ASP_2023.md) | E4/R13；AAAI2023原文/固定代码，三项节点实例对比、两模块协调、实际读出及消融边界 |
+| [ASP2023](ASP_2023.md) | E4/R13；AAAI2023原文/固定代码，三项节点级实例对比、两模块协调、实际读出及消融边界 |
 | [AMPGCL](AMPGCL.md) | E4/R13；2024正式HTML及固定代码，三任务及关系重叠辅助、MSE广播和测试选择边界 |
 | [CAMEL](CAMEL.md) | E2/E4/R13；IJCAI2025原生多视图邻近，主文核心已核；实际负、附录/源码和最终读出边界 |
 
 | [Community-CL](Community_CL.md) | E14-M1；Entropy2023正式全文、成员分配列对比；社区检测/真实类数/重构边界，非直接合规节点方法 |
-| [MUSE](MUSE.md) | E14-M1/F；CIKM2023题录+预印本原文、三项节点实例对比及融合控制器，与FOSSIL实际引用和比较；正式全文/源码待核 |
+| [MUSE](MUSE.md) | E14-M1/F；CIKM2023题录+预印本原文、三项节点级实例对比及融合控制器，与FOSSIL实际引用和比较；正式全文/源码待核 |
 
 | [GGD](GGD.md) | E14-M2；NeurIPS2022正式全文及官方citation代码；原/腐化来源组BCE，不是语义成员集合，无真实节点负 |
 | [DGD](DGD.md) | E14-M2；Neurocomputing2024摘要/引言部分核；partial corruption、多hop及BCE组判别，loss/代码/读出待核 |
