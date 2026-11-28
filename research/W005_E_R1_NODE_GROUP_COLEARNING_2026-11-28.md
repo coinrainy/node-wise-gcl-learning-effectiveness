@@ -1,6 +1,8 @@
 # W005-E R1：节点与群体学习协同的第一组关联研究
 2026-11-28。W005 整体路线 A 部分，E 子工作首轮。继承 W005 R1–R4，不计为本分支轮次；未获新训练/正式选题授权。
 
+> **当前GCL术语说明（2026-11-29）：** 本报告保留当轮研究记录。涉及节点级跨视图同一实例匹配时，当前统一称“节点实例对比”；“其他真实节点负样本”不表示已知语义异类。多视图、多尺度、多粒度和层次化按具体对象与结构分别理解，统一规则见[GCL术语与研究内容全面复审](W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。
+
 ## 1. 本轮范围与轻量研究地图
 恢复 main [AGENTS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)、[RESEARCH_TOPIC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)、[SHARED_METHOD_DEVELOPMENT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)、W005 [整体路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 及总协调 STATE、本分支 STATE；利用 [R4](W005_R4_MATURE_FRAMEWORK_DEVELOPMENT_2026-11-28.md)、W001 [第一阶段综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE1_SYNTHESIS.md)、[成熟方法资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/W001_METHOD_DEVELOPMENT_RESET_2026-11-28.md)。未重复读全库或全历史。
 以下按实际学习目的暂分组，允许重叠、增补与调整；不是固定论文题目/阶段顺序。
@@ -14,7 +16,7 @@
 
 ## 2. E1 三种相关成熟学习方式
 ### 2.1 gCooL：独立群体学习目标（复用R4完整证据）
-[WWW2022 作者论文](https://arxiv.org/pdf/2110.14863) §3.1–3.3 Eq6–17及Appendix B；[固定作者代码@85c2151d](https://github.com/lblaoke/gCooL/tree/85c2151d2130413cb8a5154c241d56f476fae12e)。双增强共享GCN，投影表示执行真实节点身份对比（原方法不把同组其他真实节点自动移出负池）；DeCA由图的组内/组间边密度学习社区分配；节点-社区对比促使成员与同组中心相近、与其他社区区别。原文L_node+alpha L_DeCA+(1-alpha)L_com，逐步转换群体形成与群体利用的权重，最终读投影前原图GCN。
+[WWW2022 作者论文](https://arxiv.org/pdf/2110.14863) §3.1–3.3 Eq6–17及Appendix B；[固定作者代码@85c2151d](https://github.com/lblaoke/gCooL/tree/85c2151d2130413cb8a5154c241d56f476fae12e)。双增强共享GCN，投影表示执行真实节点实例对比（原方法不把同组其他真实节点自动移出负池）；DeCA由图的组内/组间边密度学习社区分配；节点-社区对比促使成员与同组中心相近、与其他社区区别。原文L_node+alpha L_DeCA+(1-alpha)L_com，逐步转换群体形成与群体利用的权重，最终读投影前原图GCN。
 实际代码与论文区别见R4：分配输入h.detach，DeCA仅通过中心更新，argmax硬分配、实际另一视图成员均值detach作为社区key；cos分支与原文RBF重权不同；s21=s12重复方向，训练代码的共同衰减导致Computers社区项200轮后退场。实际群体反馈是当前表示改变后重新分配，并非对比分配路径可微；同组节点仍在实例负库。Appendix B K按真实类别数附近设置，与本项目无真实类数要求冲突，须独立无标签选择K并重新评价，不能照搬作者得分。
 作者Table7 WikiCS指数余弦，node-only 75.09、community-only 65.78、node+community 77.29、完整78.74 Micro-F1。两项均有贡献，但联合目标价值不等于每个模块单独有效，且非项目复现。作者代码eval取测试最大值边界仍保持。本文不重新运行原作者代码。
 
