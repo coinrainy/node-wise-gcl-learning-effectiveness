@@ -130,31 +130,31 @@
 [E14-M3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3e712637e809d674dce83a005034248ca0cd0796/research/W005_E14_M3_MULTISCALE_SUBGRAPH_AND_COMMUNITY_METHODS_2026-11-28.md)：新增MLGCL、MSSGCL、M3SGCL、GCL-CCSE、MEDC、SLGGCL六份主文档；复用F分支MERIT。累计46份方法主文档，非全部合规。E14-M4已对MEDC/GCL-CCSE/M3SGCL进行证据补强，详见下方固定报告。
 
 
-[E14-M4固定报告](W005_E14_M4_COMMUNITY_GUIDED_NODE_SELECTION_AND_SUBGRAPH_CONTRAST_2026-11-28.md)：第17轮，更新MEDC/GCL-CCSE/M3SGCL及复用GSC，交叉核查MERIT/MPGCL/GDCL。三篇目标论文仍未取得完整正文/代码；GSC为子图级对比但不保留传统节点负。46份方法文档不变，E14-M5继续沿子图引用链拓展，不进入正式综合。
+[E14-M4固定报告](../W005_E14_M4_COMMUNITY_GUIDED_NODE_SELECTION_AND_SUBGRAPH_CONTRAST_2026-11-28.md)：第17轮，更新MEDC/GCL-CCSE/M3SGCL及复用GSC，交叉核查MERIT/MPGCL/GDCL。三篇目标论文仍未取得完整正文/代码；GSC为子图级对比但不保留传统节点负。46份方法文档不变，E14-M5继续沿子图引用链拓展，不进入正式综合。
 
 
-[E14-M5固定报告](W005_E14_M5_SUBGRAPH_ROLES_AND_COMMUNITY_GUIDED_NODE_CONTRAST_2026-11-28.md)：第18轮，核查Graph-CoRe、SaaN 2L-GRL、SOLA-GCL的子图角色，新增CAP主文档并复用B/E/F已有资产。CAP是社区引导节点级真实正负采样方法，但下游监督微调、非冻结线性；三篇原定论文均非严格直接方法。CAG/CCCL/GraphAD-CMCL列为下一轮新入口。当前47份文档，不进入正式综合。
+[E14-M5固定报告](../W005_E14_M5_SUBGRAPH_ROLES_AND_COMMUNITY_GUIDED_NODE_CONTRAST_2026-11-28.md)：第18轮，核查Graph-CoRe、SaaN 2L-GRL、SOLA-GCL的子图角色，新增CAP主文档并复用B/E/F已有资产。CAP是社区引导节点级真实正负采样方法，但下游监督微调、非冻结线性；三篇原定论文均非严格直接方法。CAG/CCCL/GraphAD-CMCL列为下一轮新入口。当前47份文档，不进入正式综合。
 
 
-[E14-M6固定报告](W005_E14_M6_CROSS_LEVEL_COMMUNITY_CONTRAST_AND_COMMUNITY_AWARE_GCL_2026-11-28.md)：第19轮，新增CAG、CCCL、GraphAD-CMCL、CAGCL四份方法主文档。区分MCTS代表子图、跨层社区图视图、节点—社区/全图双目标及社区引导真实节点正负组织；所有任务边界和证据等级见报告。当前51份文档，不进入正式综合；下一项E14-M7拓展成员可靠性、重叠/层次群体及多群体共同学习。
+[E14-M6固定报告](../W005_E14_M6_CROSS_LEVEL_COMMUNITY_CONTRAST_AND_COMMUNITY_AWARE_GCL_2026-11-28.md)：第19轮，新增CAG、CCCL、GraphAD-CMCL、CAGCL四份方法主文档。区分MCTS代表子图、跨层社区图视图、节点—社区/全图双目标及社区引导真实节点正负组织；所有任务边界和证据等级见报告。当前51份文档，不进入正式综合；下一项E14-M7拓展成员可靠性、重叠/层次群体及多群体共同学习。
 
 
-[E14-M7固定报告](W005_E14_M7_OVERLAPPING_HIERARCHICAL_AND_NONALIGNED_GROUP_LEARNING_2026-11-28.md)：第20轮，新增FCGL、Mazi、CL-OND三份主文档，分别覆盖同层模糊重叠成员、跨层嵌套硬社区、动态快照非对齐多正样本。成员可靠性不等于模糊归属度；当前仍缺少直接估计成员质量并用于静态节点级GCL的完整合规方法。当前54份文档，不进入正式综合；下一项E14-M8聚焦成员可靠性。
+[E14-M7固定报告](../W005_E14_M7_OVERLAPPING_HIERARCHICAL_AND_NONALIGNED_GROUP_LEARNING_2026-11-28.md)：第20轮，新增FCGL、Mazi、CL-OND三份主文档，分别覆盖同层模糊重叠成员、跨层嵌套硬社区、动态快照非对齐多正样本。成员可靠性不等于模糊归属度；当前仍缺少直接估计成员质量并用于静态节点级GCL的完整合规方法。当前54份文档，不进入正式综合；下一项E14-M8聚焦成员可靠性。
 
 
-[E14-M8固定报告](W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)：第21–22轮，新增SPGCL（ICML2026节点级GCL）与Bayes-MIL（ICLR2023跨域实例不确定性）两份主文档；复用HEATS/GPS/ASFS及B分支负关系方法。明确pair质量、成员贡献可靠性、结构代表性、pair困难度与负不确定性的边界。UAMIPL为摘要级近邻。当前56份文档，E14-M8两轮完成但方向覆盖仍部分完成；下一项E14-M9转向多个真实成员如何共同形成群体表示与判别任务。
+[E14-M8固定报告](../W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)：第21–22轮，新增SPGCL（ICML2026节点级GCL）与Bayes-MIL（ICLR2023跨域实例不确定性）两份主文档；复用HEATS/GPS/ASFS及B分支负关系方法。明确pair质量、成员贡献可靠性、结构代表性、pair困难度与负不确定性的边界。UAMIPL为摘要级近邻。当前56份文档，E14-M8两轮完成但方向覆盖仍部分完成；下一项E14-M9转向多个真实成员如何共同形成群体表示与判别任务。
 
 
-[E14-M9第一轮固定报告](W005_E14_M9_CROSS_GRANULARITY_NODE_SUBGRAPH_GRAPH_LEARNING_2026-11-28.md)：复用GL-GCL历史机制报告，新增CGKS、TKDE Injective Multi-Scale GCL两份部分核查主文档，分别覆盖两层图视图中的node/node-subgraph/subgraph-subgraph任务、粗化图金字塔跨尺度view-to-view synergy、injective节点增强下的三粒度任务。GSCL/RELGCL已由E14-M1研究，本轮不重复。两篇新增方法的完整负池/冻结读出均未核；GL-GCL缺口沿用历史报告，当前仅为机制入口。累计58份主文档，E14-M9第一轮部分完成；下一轮优先补新来源与普通同配属性图直接证据。
+[E14-M9第一轮固定报告](../W005_E14_M9_CROSS_GRANULARITY_NODE_SUBGRAPH_GRAPH_LEARNING_2026-11-28.md)：复用GL-GCL历史机制报告，新增CGKS、TKDE Injective Multi-Scale GCL两份部分核查主文档，分别覆盖两层图视图中的node/node-subgraph/subgraph-subgraph任务、粗化图金字塔跨尺度view-to-view synergy、injective节点增强下的三粒度任务。GSCL/RELGCL已由E14-M1研究，本轮不重复。两篇新增方法的完整负池/冻结读出均未核；GL-GCL缺口沿用历史报告，当前仅为机制入口。累计58份主文档，E14-M9第一轮部分完成；下一轮优先补新来源与普通同配属性图直接证据。
 
 
-[E14-M9第二轮固定报告](W005_E14_M9_SECOND_ROUND_SUBGRAPH_ALIGNMENT_AND_KERNEL_GUIDED_POSITIVES_2026-11-28.md)：新增SAMCL（GAD邻近，EMD对齐非对齐子图并做节点—子图任务）与GCLPS（子图核仅用于node-node正样本筛选）两份方法主文档；补充ArieL图实例级目标边界。当前60份方法文档，M9两轮均部分完成，仍未进入正式方向综合。
+[E14-M9第二轮固定报告](../W005_E14_M9_SECOND_ROUND_SUBGRAPH_ALIGNMENT_AND_KERNEL_GUIDED_POSITIVES_2026-11-28.md)：新增SAMCL（GAD邻近，EMD对齐非对齐子图并做节点—子图任务）与GCLPS（子图核仅用于node-node正样本筛选）两份方法主文档；补充ArieL图实例级目标边界。当前60份方法文档，M9两轮均部分完成，仍未进入正式方向综合。
 
 
-[E14-M9第三轮固定报告](W005_E14_M9_THIRD_ROUND_NODE_SUBGRAPH_GUIDED_NEIGHBOR_GROUPING_2026-11-28.md)：新增DCL-GFD（AAAI2025）完整原文资产，补充node-subgraph关系作为邻居角色评分并改变消息聚合的实例；任务为部分监督fraud detection，不能当作无监督GCL。M9三轮局部研究后，下一项E14-M10转向群体形成与节点表示反馈，M9缺口保留。
+[E14-M9第三轮固定报告](../W005_E14_M9_THIRD_ROUND_NODE_SUBGRAPH_GUIDED_NEIGHBOR_GROUPING_2026-11-28.md)：新增DCL-GFD（AAAI2025）完整原文资产，补充node-subgraph关系作为邻居角色评分并改变消息聚合的实例；任务为部分监督fraud detection，不能当作无监督GCL。M9三轮局部研究后，下一项E14-M10转向群体形成与节点表示反馈，M9缺口保留。
 
 
-[E14-M10第一轮固定报告](W005_E14_M10_R1_CLUSTER_ASSIGNMENT_NODE_REPRESENTATION_FEEDBACK_2026-11-28.md)：新增AUAR独立主文档，复用main历史C1-068；与gCooL/HomoGCL/DPCAC/MCGRL比较群体分配和节点表示反馈。M10第一轮部分完成，下一轮转向CEGCL等群体形成—节点表示协同方法。
+[E14-M10第一轮固定报告](../W005_E14_M10_R1_CLUSTER_ASSIGNMENT_NODE_REPRESENTATION_FEEDBACK_2026-11-28.md)：新增AUAR独立主文档，复用main历史C1-068；与gCooL/HomoGCL/DPCAC/MCGRL比较群体分配和节点表示反馈。M10第一轮部分完成，下一轮转向CEGCL等群体形成—节点表示协同方法。
 
 | [CueGCL（v2；v1题名 CEGCL）](CueGCL.md) | E14-M10第二轮；arXiv:2311.11073v2；medoid伪监督＋DEC式聚类空间对齐＋节点级对比；正文公式/作者代码/K设定/冻结线性协议未核，部分机制来自架构图及二手说明 |
 | [MGDRL](MGDRL.md) | E14-M12第一轮；ICLR 2026匿名审稿稿；三视图解耦＋模糊成员聚合＋node-subgraph/subgraph-subgraph对比；有非成员真实节点负与冻结LR评价，但无独立node-node InfoNCE；子图重叠图定义待澄清，无作者代码 |
