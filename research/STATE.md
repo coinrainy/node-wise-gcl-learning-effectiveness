@@ -1,6 +1,6 @@
 # Current Research State — W005-B 负样本学习
 
-> 2026-11-28，W005子工作，已完成9轮实质关联研究（R3初步综合后重新开放）；R9完成多真实负比较要求关联研究；用户质疑核心负样本文献收集质量，专项复核确认覆盖不足，暂缓原B-R10综合，下一项B10-H困难负样本专项补强。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
+> 2026-11-28，W005子工作，已完成10轮实质关联研究（R3初步综合后重新开放；第10轮为B10-H1）。专项复核确认核心负样本覆盖不足，原B-R10总体综合暂缓；已完成困难负渐进屏蔽与统一基准补深，下一项B10-H2继续困难负专项。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
 
 ## 研究定位及恢复入口
 - [W005整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断及其他子工作。
@@ -26,6 +26,8 @@
 
 
 第九轮新增SUGRL核心机制/代码主文档、GCL-GT部分已核主文档，共享登记E的NCLA及F的GraphECL、SimGRL、C2F四项（RELGCL此前已登记）。当前44个入口（34本分支、10共享），含部分/邻近/跨域及不完全合规方法，不等同44篇完整适配或复现。
+
+第10轮（B10-H1）新增PHASES独立资产、PyGCL困难负基准证据资产及SIGNA历史近邻资产；当前47入口（37本分支、10共享），非47篇直接困难负或假负论文，也非47篇完整合规/复现。
 
 ## 当前部分及关联组进度
 总体路线第一部分A：分方向深入理解相互关联的成熟方法。已有main共同基础、W001负关系/负集合实验、W003/W004负样本研究、W005 R1/R3。轻量地图见[R1报告](W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §1。
@@ -109,10 +111,13 @@
 用户质疑两个专题的论文收集是否合格。核B44入口、历史索引、定向外部检索与引用链，形成[专项覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5bb1124c466c5b9a403efffd9444835ab5952e13/research/W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)。结论：**尚未达到支撑后续方法发展的专项覆盖质量**；44入口混有邻近/跨域/部分与其他学习问题，不代表两个专题充分。具体新遗漏PHASES（TKDE2023；已读NML-GCL参考文献直接引用，原B目录及实际检查历史索引无此项）、An Empirical Study of GCL（NeurIPS D&B2021，原文§3.3 Fig6已核四类负挖掘统一图上比较）；已有LocWGCL、GRAIL、B2、ConCur、CGDS、PUGCL、AGCL、PMGCL、LAD、AD-RGCL等关键机制仍不全。历史ReGCL/PiGCL/G2CL/HEATS等按真实负机制与项目边界调用，不重启已暂停传播—对比冲突。确认DGCL旧arXiv:2110.02027为ProGCL早期版本，避免重复计数。
 本次仅审查覆盖与修订任务，不新增第十轮实质精读或主文档计数，保留R1–R9实际成果及研究入口。原B10方向内发展综合暂缓，先做两个专项；非正式排除方向。
 
-## 下一项具体任务 — B10-H 困难负样本专项补强（可自主接续）
-**目的：** 优先恢复有效困难负研究的真实文献发展、直接成熟方法及其实际证据，纠正用整体资产数代替专题覆盖的问题。
-**实施：** 按[专项复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5bb1124c466c5b9a403efffd9444835ab5952e13/research/W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)先核PHASES正式版本/可读作者稿、可能代码及完整目标、实际负池、日程、作者实验、最终冻结读出；结合NeurIPS D&B2021统一图上HNM/DCL/HBNM/CNS对照及附录D、ProGCL、AdaS、AUGCL、GRAPE、NML既有实核资产。沿核心论文的相关工作、引用/后续论文、实验基线继续追踪ConCur、B2/GRAIL、AdNGCL等及新直接近邻，按实际不同学习思想推进，必要时分轮。区分困难度/真负适合性、权/筛选/生成/屏蔽、动态参与和实际训练贡献；核发表版本、无标签/类数、传统真实负及评价边界。不以篇数验收或把搜索线索计为精读；已核足够则复用，访问限制明确记录。新增重要方法独立主文档和专题关联报告，更新实际覆盖状态。
-**后续B10-F：** 假负样本专项，以GDCL/ProGCL→FD4GCL、DGCL-PU、Node Similarity、LocWGCL、GRAPE、NML/IFL及PUGCL/LAD等为证据链，按价值补完整原文/实现与AGCL、CGDS、PMGCL、AD-RGCL等直接近邻，区分识别与实际去偏/屏蔽/转正/延迟利用，不偏纯正样本。其它B入口保留；两个专题达到有研究价值的质量再讨论原B10综合，用户可提前选择具体发展。无正式选题、实验授权；仅B更新，待总协调吸收。
+## 第10轮成果与质量（B10-H1，2026-11-28）
+[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1ff3cfa0df6a0deeb4a1037abf0d96c50f59adb5/research/W005_B10_H1_HARD_NEGATIVE_PROGRESSIVE_MASKING_AND_BENCHMARK_2026-11-28.md)。补PHASES TKDE2023正式题录/2022作者预印本§3–4/表2–5可读文字，正式全文及官方代码未确认；NML参考文献直接引用。恢复NeurIPS D&B2021正文及补充材料、早期/当前PyGCL固定代码，区分论文统一对照与公开实现的实际维度/负计数/符号/掩码疑点，未确认发表实验确切代码，不称复现、不否定论文。沿PHASES引用链核SIGNA原文及3436157主代码，随机邻居转负/Norm-JSD与渐进hard negative屏蔽不同（历史C1-192，非新发现或直接难负挖掘）。PHASES预印本Eq17–18独立代数核查：固定logit/mask下剩余负直接梯度增强而正梯度绝对值减小，非原文文字两者增强；不外推到共享参数或正式版。联系ProGCL和AdaS作者对照、W001真实反例，明确困难度、适合性、实际梯度和训练时序。三份新资产含基准/近邻，ConCur/B2/GRAIL/LocWGCL/PUGCL等关键机制仍不全，未宣布覆盖充分，无新训练/选题。
+
+## 下一项具体任务 — B10-H2 困难负样本专项继续（可自主接续）
+**目的：** 在H1已核PHASES与统一基准基础上补足有效困难负识别、学习过程管理和主动利用的直接研究；不转回总体综合。
+**实施：** 读取[H1报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1ff3cfa0df6a0deeb4a1037abf0d96c50f59adb5/research/W005_B10_H1_HARD_NEGATIVE_PROGRESSIVE_MASKING_AND_BENCHMARK_2026-11-28.md)及[专项复核](W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)，沿PHASES/ProGCL/NML的参考文献、后续引用、作者比较对象，优先核ConCur、LocWGCL、B2/GRAIL、PUGCL及新直接近邻的可靠全文/主实现，按实际不同机制选组，必要分轮。已有NegAmplify/AdNGCL/PNS/GRAPE等完整证据直接调用。核困难度与真负适合性、强化/抑制/退出、真实负候选身份和实际分母/梯度、学习反馈、最终冻结读出、作者消融及任务边界。不机械追同一受限入口；受阻明确状态，能取得的直接相关原文优先，不以入口数验收。建立独立方法资产与关联报告，更新专项质量。
+**后续B10-F：** 假负专项仍独立待做：以GDCL/ProGCL→FD4GCL、DGCL-PU、Node Similarity、LocWGCL、GRAPE、NML/IFL及PUGCL/LAD等为证据链，按价值补AGCL、CGDS、PMGCL、AD-RGCL等直接工作。区别识别、去偏、屏蔽、转正/延迟利用和实际训练作用；不偏纯正样本，不预设群体学习或底座。两专项有实质质量再讨论原综合；仅B分支更新，待总协调吸收，无正式选题/实验授权。
 
 ## 待总体整合/共享成果
 未整合：R1固定证据 [报告提交4819ef29](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §3.3–3.5、§4–6。GRAPE实际两种角色学习及软mask纠正、AUGCL图级/节点边界、NML学习反馈和适合性/困难性/实际作用的统一认识可供E/F与其他W调用。总协调按实际读取版本核实后写入共同知识；本轮仅写B分支，不并发修改main或W005总分支，不改Suitable。
@@ -136,3 +141,5 @@
 未整合：R9 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0c5d7f1c1672c11e7a16417a7b9d20fdf2fdd9da/research/W005_B_R9_MULTI_NEGATIVE_COMPARISON_REQUIREMENTS_2026-11-28.md)，SUGRL原文/代码的不同要求、非平方距与stopgrad/归一及读出边界，GCL-GT部分证据，NCLA/GraphECL/SimGRL/C2F/RELGCL学习职责比较与B10方向内综合入口。仅B更新，待总体吸收。
 
 未整合：R9后[困难负/假负专项覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5bb1124c466c5b9a403efffd9444835ab5952e13/research/W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)，暂缓原B10综合，先B10-H、后B10-F专项补强。PHASES、统一GCL负挖掘对照及直接候选缺口；不新增实质轮次/44入口计数。仅B更新，待总协调吸收。
+
+未整合：B10-H1 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1ff3cfa0df6a0deeb4a1037abf0d96c50f59adb5/research/W005_B10_H1_HARD_NEGATIVE_PROGRESSIVE_MASKING_AND_BENCHMARK_2026-11-28.md)，PHASES渐进屏蔽与作者预印本梯度文字边界、PyGCL基准及静态代码可复现性边界、SIGNA历史近邻的随机角色转换。第10轮实质研究，专项继续H2，不据47入口判断覆盖充分；仅B更新，待总协调吸收。
