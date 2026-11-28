@@ -1403,3 +1403,39 @@ NeurIPS2023 **GraphACL: Simple and Asymmetric Graph Contrastive Learning without
 4. 从完整GCL过程整合关系依据、负样本候选与实际参与、负表示构造、多个比较目标、共享编码器梯度和最终冻结读出。
 5. 保留失败尝试与反例，不把具体实现失败升级为宽泛机制被证伪。
 无新方法定稿、无训练授权、无正式选题。
+
+
+---
+
+## 2026-11-29 — W005-B S3.3：作者证据与Suitable历史实验交叉整合
+
+### 本轮目标
+
+将B四主题/R1–R16及单篇方法资产中的作者证据，与Suitable历史负样本、关系使用、负向梯度、群体/成员和多目标实验交叉映射。判断哪些机制已被实际检验、哪些只得到作者协议支持、哪些被项目简单替代削弱、哪些仍未验证。
+
+### 恢复材料
+
+- main最新AGENTS、RESEARCH_TOPIC、SHARED_METHOD_DEVELOPMENT；
+- W005整体研究路线/STATE；
+- B STATE、S3.1统一学习过程地图、S3.2四主题报告及定向覆盖检查；
+- B单篇方法目录和重要论文主文档；
+- Suitable的codex/cora-relations-training experiment_phenomena及索引、negative-effects、negative-routing、W001负集合、W001群体竞争、W003、W004及node-utility-diagnostic固定报告。
+
+### 主要工作与新增认识
+
+1. 建立四主题作者证据地图：关系证据/节点角色、候选集合/实际参与、负对象表示构造、多目标组织。分别标注作者消融、整体结果、代码事实、评价协议和项目适配边界。
+2. 核对作者结果与实现差异：PNS DPP消融、NegAmplify难度分组、AdNGCL门控/交换、ProGCL-mix与M-Mix/ID-MixGCL、gCooL、GraphECL、LCN、SUGRL、C2F、NCLA、MUSE/ASP/FOSSIL/S3-CL等。
+3. 恢复Suitable旧负项权重、负向梯度更新、encoder/projector负池路由、关系负权、样本选择、W001 R24/R25、W001群体竞争、W003正负角色及W004共同特征负权实验。
+4. 识别实现正确但无增益的实验：negative_effects的逐负项权重没有优于baseline；negative_updates的图平滑负向梯度没有转化为分类增益，mean-scale控制更好；negative-routing没有证明encoder/projector分池有独立价值。
+5. 保留项目正面与反例：W001 R24原H128小幅增益、W003上下文正目标10/10正向；同时保留W001强配方收益缩小、R25复杂集合不及简单替代、W003负库用途不对称、W004负权降低事后同类负压力但分类下降等证据。
+6. 把POT节点效用诊断放在邻近证据，而非传统负样本候选/角色方法；避免把所有节点损失权重都计为B直接方法。
+
+固定报告：[W005_B_S3_3_AUTHOR_AND_SUITABLE_EVIDENCE_MAP_2026-11-29.md](W005_B_S3_3_AUTHOR_AND_SUITABLE_EVIDENCE_MAP_2026-11-29.md)。
+
+### 质量与证据边界
+
+**S3.3目标完成。** 主要机制已有作者/项目证据映射；没有将作者结果当作Suitable复现，也没有把单个实验变体失败扩大成整个研究方向被证伪。历史单encoder seed、十个分类划分、test-guided development、不同readout和训练预算等边界均被保留。没有新训练、没有重新拟合分类器、没有修改Suitable。
+
+### 下一步
+
+进入B-S3.4方向整体综合与发展入口：从完整GCL过程整合关系依据、候选与实际参与、负表示构造、多目标比较、梯度反馈和最终冻结读出，形成少量有证据的发展入口及其未决问题；不重开宽泛论文搜索、不定正式选题、不启动训练。完成后交W005总协调开展总体R3。
