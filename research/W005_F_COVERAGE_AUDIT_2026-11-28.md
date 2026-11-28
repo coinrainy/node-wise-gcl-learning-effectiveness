@@ -185,3 +185,45 @@ R21显著补充了C1/C2中节点—邻域、节点—子图、节点—属性/�
 ### 下一项 R22
 
 继续开放搜索2023–2026单图节点级跨尺度GCL，尤其是保留真实节点负样本的 node-neighborhood/node-subgraph/local-global 任务；同时扩展 GraphLoG 和较新的 multi-scale subgraph contrastive graph-level 工作，严格区分多图 graph-level 与单图 node-level。若可获得来源，补核DCLN、HeGCL全文和G-Zoom作者代码。继续回查C3–C6，不进入整体综合、方法构思、选题或实验。
+
+
+## R22 补充：跨层节点任务、节点—子图三目标与多图层次任务（2026-11-28）
+
+[R22固定报告](W005_F_R22_CROSS_SCALE_NODE_AND_MULTIGRAPH_TASKS_2026-11-28.md)。
+
+### 新增/补强的直接节点级证据
+
+| 方法 | 任务组织 | 负样本单位 | 项目边界 |
+|---|---|---|---|
+| LCN（2026） | 同节点浅层—深层双向身份对比；代码另有原始属性—浅层辅助项 | 两层中其他真实节点表示 | 基础版本无外部图增强，冻结Logistic Regression；论文与代码划分、辅助目标有差异 |
+| LS-GCL（2024，E资产复用） | 子图节点—子图摘要、子图节点—全图节点、全图节点—子图摘要三组triplet关系 | 每组均使用其他真实节点的对应表示 | 无标签预任务，但作者下游使用少量标签微调；Eq8–10正负分数符号与优化方向需作者代码验证 |
+| G-Zoom（R21资产复用） | micro节点身份、meso节点—邻域、macro节点—采样子图 | micro为真实节点；meso/macro为corruption | 冻结线性评价，只有一个任务保留传统节点负样本 |
+| DCLN（R21资产复用） | DGI node-global、node-level DCCM、feature-dimension DCCM | node-level rank-selected真实节点；DGI为corruption；维度负不是节点负 | 作者摘要和代码已核，完整正文仍待补 |
+| HeGCL（R21资产复用） | outline-node与meta-path-node跨视图匹配 | 其他真实节点错配表示 | 异构图邻近，完整正文仍待补 |
+
+### 多图 graph-level 的补充证据
+
+| 方法 | 局部/全局组织 | 负样本单位 | 不能误判为 |
+|---|---|---|---|
+| GraphLoG（新F主文档） | graph-instance、同图节点中心subgraph-instance、层次global prototypes；在线EM联合优化 | 其他图、同图其他中心子图、同层其他prototype | 单图节点级GCL；其图内subgraph负不是节点embedding负 |
+| MSSGCL（E资产复用） | global-global、global-local InfoNCE，加local-local对抗判别；同图local views允许保持差异 | 其他图的global/local子图表示 | 节点级群体成员对比 |
+| InfoGraph（R21资产复用） | 多图local patch—所属图summary | 其他图summary | 同图其他节点负样本 |
+| SUGAR（R21资产复用） | graph-level subgraph-summary MI | 跨图子图错配，且标签参与负图选择 | 严格无监督节点预训练 |
+
+### 任务覆盖的新认识与边界
+
+1. **跨层身份对比是一个独立任务组织类型。** LCN通过同一编码器的浅层/深层构造两种节点观察，其他真实节点同时进入两层负池；它不是多个不同粒度损失。
+2. **LS-GCL的三个任务共享真实节点错配机制，但对象表示不同。** 其负样本是其他节点的子图节点表示、全图节点表示或子图摘要；作者下游微调协议不符合冻结线性要求，公式方向也尚无代码验证。
+3. **多尺度任务不保证负样本机制一致。** G-Zoom micro使用真实节点，meso/macro使用corruption；DCLN的DGI与DCCM节点目标也使用不同负来源。
+4. **多图global不等于单图global。** GraphLoG的global-semantic是跨整个图数据集的层次原型组织；MSSGCL/InfoGraph的global是单个图的graph embedding；二者都不能自动算作单图节点—全图summary目标。
+5. **多图内的中心子图负样本仍有价值，但单位不同。** GraphLoG将同图其他中心节点的L-hop子图作为负对象，是图级预训练中的subgraph-instance竞争，不是标准节点embedding实例负样本。
+
+### 当前覆盖判断
+
+R22增加了直接节点级证据：LCN满足无标签预训练、真实节点负样本与冻结线性评价；LS-GCL提供三组跨尺度真实节点负关系；G-Zoom提供三粒度但混合负样本来源的实例；DCLN提供动态rank节点负样本与特征维度任务。与此同时，GraphLoG/MSSGCL补足多图graph-level局部/全局任务的组织脉络。
+
+**C1/C2仍不能判覆盖充分。** 目前还存在MS-CIA全文/代码、DCLN/HeGCL正文、G-Zoom代码、LS-GCL优化方向等证据缺口；也不能因本轮出现数个多任务方法就认为任务协同方式已经穷尽。C3–C6仍需独立扩展；R22的层次原型、跨层身份对比和local-local对抗目标只是新增证据，不等于这些专题完成。
+
+### 下一步
+
+R23继续寻找单图节点级跨尺度任务及其他真实节点负关系组织方式，补核AdaGCL+、MS-CIA、DCLN、HeGCL等来源；C3–C6按实际文献补充，不提前综合或选题。
