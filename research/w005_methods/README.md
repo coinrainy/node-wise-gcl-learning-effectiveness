@@ -1,6 +1,8 @@
 # W005-E 单篇方法研究目录（阶段3方向内部知识整合进行中；66份方法文档，含邻近/部分核查）
 
-阶段3安排：[W005-E阶段3工作计划](../W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md)；当前S3.2主题一第一轮已完成，进入成员质量/稳定性与群体粒度第二轮。\n\n统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9前三轮/M10第一轮 已研究资产；每篇唯一主文档。
+阶段3安排：[W005-E阶段3工作计划](../W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md)；当前S3.2主题一两轮比较已完成，下一项为主题二第一轮。
+
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9前三轮/M10第一轮 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -59,7 +61,8 @@
 | [FCGL](FCGL.md) | E14-M7；Chaos, Solitons & Fractals 2026正式摘要/引言/框架片段；模糊成员矩阵、fuzzy Jaccard加权对比、成员感知增强和多任务；负池/K/代码/冻结读出未核，重叠社区检测任务 |
 | [Mazi](Mazi.md) | E14-M7；ECML-PKDD 2022全文核心目标/算法/实验；跨层parent表示、模块度与Skip-gram联合，细到粗/粗到细交替更新；非GCL、无属性输入、同层硬划分 |
 | [CL-OND](CL_OND.md) | E14-M7；Neurocomputing 2025正式全文Eq1–13及消融；相邻快照多正样本邻居对比、非邻居真实节点负；动态非重叠社区、类别数依赖、非冻结线性 |
-| [SR-SPG](SR_SPG.md) | S3.2主题一；Neural Networks 2026；EMA原型引导与时间平滑自训练目标；仅摘要/预览级，负池、K、代码和冻结读出待核 |\n| [SPGCL](SPGCL.md) | E14-M8；ICML2026全文及作者同配代码静态核查；Dirichlet energy分工与低能量特征引导邻边Bernoulli正样本，其他真实节点为负；论文冻结线性/无类别数，代码评价与论文有差异；pair-level质量，非群体成员可靠性 |
+| [SR-SPG](SR_SPG.md) | S3.2主题一；Neural Networks 2026；EMA原型引导与时间平滑自训练目标；仅摘要/预览级，负池、K、代码和冻结读出待核 |
+| [SPGCL](SPGCL.md) | E14-M8；ICML2026全文及作者同配代码静态核查；Dirichlet energy分工与低能量特征引导邻边Bernoulli正样本，其他真实节点为负；论文冻结线性/无类别数，代码评价与论文有差异；pair-level质量，非群体成员可靠性 |
 | [CAP](CAP.md) | E14-M5；Pattern Recognition 2026作者预印本核心机制/算法/消融已核；社区代表子图筛选节点正样本、异社区真实节点负；无标签预训练，但下游监督微调、非冻结线性；Eq8/anchor记号及代码待核 |
 | [MLGCL](MLGCL.md) | E14-M3；Neurocomputing2024正式题录/2021预印本全文，节点真实负＋图级腐化负联合；Eq4公式疑点/代码待核 |
 | [MSSGCL](MSSGCL.md) | E14-M3；IJCAI2023正式全文，图级local/global子图三种不同关系任务，非节点级直接方法 |
