@@ -322,3 +322,37 @@ R25新增MLG-CPC完整论文研究和GCL-GATH部分证据，并复用E分支MCGR
 - 与已有F资产保持区分：LCN/MUX-GCL改变同一节点参与比较的表示来源；MCGRL建立global/local node和cluster群体对象；MLG-CPC将feature/prototype/assignment放在不同表示空间；GCL-GATH改变邻居正样本参与和边增强。
 
 R25没有发现已确认满足全部项目约束的新直接方法。C3/C4得到邻近机制补充；C5/C6得到新的候选入口，证据仍不完整。未进行方法构思、整体综合、选题或实验。
+
+
+## W005-F R26：逐节点关系组织、阶段表示与替代比较对象（2026-11-28）
+
+[R26固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_R26_NODEWISE_RELATION_ORGANIZATION_AND_STAGE_AWARE_LEARNING_2026-11-28.md)。本轮新增五篇方法资产，部分是跨W可复用的负样本/关系组织证据。
+
+### 1. 可直接复用的节点级关系组织
+
+- **ML²-GCL（ICML2025）**：单视图GCN；每个anchor以k-hop邻居为正候选，通过LLE局部线性重构闭式解为不同邻居分配正权重，其他真实节点作为均匀负样本。节点分类实验k=1，预训练目标不使用真实标签/类别数，冻结Logistic Regression读出。它是单一节点对比任务中的逐anchor正样本组织，不是多任务。代码静态核查发现负权重补集未显式排除对角线、零权重邻居会落入负补集、best_loss未更新等边界。
+- **UGCL（IJCAI2025）**：同一pair uncertainty U_ij同时控制增强视图边保留和真实节点负样本权重。高不确定节点对不容易成为增强图中的潜在正边，同时在负样本分母中得到更高权重。它是view construction与negative utilization的跨组件协同，不是独立语义多任务。K-means簇数k如何选择未说明；U_ij公式使用sigma_j而文字使用sigma_i，且矩阵按公式不对称。该资产与B负样本学习有直接联系，后续B可复用，不重复建档。
+- **与既有B/E资产比较**：ML²-GCL的LLE闭式正权重不同于E的NCLA学习式多头邻居注意力，也不同于B的SGCL平滑正/负连续约束；UGCL的U矩阵跨增强和负损失共享，不能简化为只给负样本加权。
+
+### 2. 训练参照与阶段表示
+
+- **SAGCL（AAAI2026）**：TAG中NodeMoE为每个节点组合多个LLM专家，GNN的feature transformation、feature propagation与LLM/NodeMoE表示形成三个同节点阶段对齐目标；负样本来自随机shuffle的真实节点表示。最终读出是GNN FP表示，LLM分支是训练参照。NodeMoE属于逐节点表示来源路由，不是逐节点任务类型分配。方法依赖文本/LLM特征，非一般属性矩阵方法；作者代码不完整，project_embeddings在forward中新建未注册Linear层。
+- **M3P-GCL（AAAI2025）**：priority/supporting两种节点表示通过同一节点身份InfoNCE对齐，分母包含视图内/视图间真实节点负；global-hop传播是supporting节点表示的一部分，不是独立graph-summary任务。作者代码根据真实标签计算edge homophily并选择view role，因此不符合项目无标签预训练约束。macro/micro是消息传递层面的组织，不是两个独立对比任务。
+
+### 3. 替代比较对象
+
+- **GRASS（IJCAI2025）**：node-attribute二部图上，以节点—包含属性为正、节点—未包含属性为负；理论上通过二部图两跳关系隐式促进共享属性节点对齐。但它没有传统其他真实节点embedding负样本，不能以“隐式node-node co-inclusion”替代明确node-node negative pool。作者代码把拓扑/PPMI投影设为冻结，decoder训练不影响get_emb读出，且随机负采样未排除已有包含边；代码快照与论文目标存在严重差异。
+- **C-AFGCL（F-R17）**仍是更直接的node-node多对象近邻：局部邻居正/其他真实节点负，加global propagation和attribute reconstruction；重建分支与项目偏好存在冲突，公式/代码仍不完整。
+- **h-GCL（R24）**有node/local/global正样本与online/target参照，但核心负池未核；不能计为保留真实节点负的直接方法。
+
+### 4. 跨W可复用的分类边界
+
+| 机制 | 实际改变的对象 | 不应混称 |
+|---|---|---|
+| ML²-GCL | 每个anchor的正邻居贡献权重 | 不等于多任务或多尺度表示 |
+| UGCL IJCAI2025 | pair uncertainty同时改变增强边和负项权重 | 不等于epoch级课程或逐节点任务类型 |
+| SAGCL NodeMoE | 每个节点的表示来源专家权重 | 不等于逐节点任务分配 |
+| M3P-GCL | 图级priority/supporting视图角色与传播路径 | macro/micro不等于宏观/微观对比任务 |
+| GRASS | node-attribute inclusion/non-inclusion | 不等于真实节点embedding负样本 |
+
+R26新增的直接候选以ML²-GCL最接近项目约束，UGCL还需核实K-means簇数；M3P-GCL因标签派生view-role不合规，SAGCL为TAG邻近参考，GRASS为替代比较对象。F仍需继续寻找真正独立的node/local/group/global判别任务在共享编码器上协同优化的直接方法。未进行方法构思、整体综合或实验。
