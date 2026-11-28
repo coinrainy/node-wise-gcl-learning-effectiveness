@@ -1,6 +1,8 @@
 # W005-E R2 — 成员集合共同学习：从 GSC 到 FOSSIL
 2026-11-28；W005整体路线A部分，E2首组关联研究。承接[E R1](W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md)与本分支STATE。未训练、未正式选题。恢复main共同指导、W005总路线、单篇方法资产规范及B/E/F最新目录，未发现这两篇重复主文档。定向读取旧direction-2的RESEARCH_REPORT、MECHANISM_COMPARISON、GROUP_RELATION_REVIEW、REASSESSMENT；实际取得的这些版本包含N2N等详细核查但未找到此前FOSSIL专门记录，不能声称已恢复全部旧核查。本轮直接用FOSSIL正式原文追溯其明确前身GSC，而非按名称凑STAR/N2N；N2N作为历史对照保留。未搜索大规模论文池。
 
+> **当前GCL术语说明（2026-11-29）：** 本报告保留当轮研究记录。涉及节点级跨视图同一实例匹配时，当前统一称“节点实例对比”；“其他真实节点负样本”不表示已知语义异类。多视图、多尺度、多粒度和层次化按具体对象与结构分别理解，统一规则见[GCL术语与研究内容全面复审](W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。
+
 ## 1. 核查与主文档
 - [GSC主文档](w005_methods/GSC.md)，[固定版本@0c84189](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0c84189a55b92d78ef30d2dff593cc22355fa7c4/research/w005_methods/GSC.md)；ECCV2022原文§3–4、Eq1–12、图1、表1–3和转导训练代码（[ecb41ab](https://github.com/yh-han/GSC/tree/ecb41abebbfa0147c10d5731b5e2e3628e3152a0)）。
 - [FOSSIL主文档](w005_methods/FOSSIL.md)，[固定版本@b74c9a1](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b74c9a108c054fa0972390548212f025b591b8d8/research/w005_methods/FOSSIL.md)；TMLR2025正式原文§4–5、Eq5–15、表2–6，主代码及评估（[d4703a6](https://github.com/sangaram/FOSSIL/tree/d4703a62e721fa370b325c6364f14791841b4205)）。OpenReview截图部分受验证限制，已用arXiv作者版核图、表3、融合公式。所有代码静态阅读，无实测；未完整核替代消融和归纳实现。
