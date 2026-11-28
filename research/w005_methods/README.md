@@ -51,7 +51,7 @@
 
 | [MUX-GCL](MUX_GCL.md) | F-R24；Electronics2025正式全文、实验/消融与作者代码静态核查；代码快照缺失依赖/配置，默认权重与test-selection存在复现边界 |
 | [h-GCL](h_GCL.md) | F-R24；2026正式摘要/引言与算法预览；node/local/global任务及online/target职责可见；L_OC/L_MI正则公式可见，核心损失/负池/冻结读出/可执行代码待核 |
-| [UGT-GCL](UGT_GCL.md) | F-R24；TKDE2024摘要级；augmentation-free、nearest-neighbor正样本、多尺度表示，负池/读出/标签协议待核；与UGCL(ICDM2022)区分 |
+| [Unsupervised Graph Transformer](UGT_GCL.md) | F-R24；TKDE2024摘要级；augmentation-free、nearest-neighbor正样本、多尺度表示，负池/读出/标签协议待核；与UGCL(ICDM2022)区分 |
 | [USAF-GCL](USAF_GCL.md) | F-R24；Pattern Recognition2024摘要级；global/local语义视图与pseudo-homology，真实标签歧义、负池及读出待核 |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
