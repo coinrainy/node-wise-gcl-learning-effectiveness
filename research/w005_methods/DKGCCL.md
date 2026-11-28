@@ -12,7 +12,7 @@ Xiang Chen, Kun Yue, Wenjie Liu, Zhenyu Zhang, Liang Duan. AAAI 2026, 40(17):145
 - q=sigmoid(x)，M=P^T q，C=normalize(P^T x)，K=exp(CC^T/τ)。乘积版的每节点分子 q_i^T[(K⊙B)M]_{g(i)}，分母 q_i^T(KM)_{g(i)}。展开后每个真实成员有相似度贡献，按社区大小归一；正向质量由群体结构关系决定，不是纯“社区向量作为所有负对象”。
 - 同配图 args.homogeneous=True 实际选加和版及蒸馏：p_n=q_i·M_{g(i)}，d_n=q_i·sum_all(q)；p_g=sum_h B_gh K_gh，d_g=sum_h K_gh。每节点损失 −log[α p_n+(1−α)p_g]+log[α d_n+(1−α)d_g]。个体正项仅所属群体（区别论文式(9)邻接群体的求和表述），分母全节点（含自身）。个体正项均值 vs 分母总和，尺度并非相同；群体项在同社区共享，anchor 平均按社区规模间接加权。Cora α=.6、τ=.09、width1024、epochs15（实际 range+1）、k=10、kd_epochs500。
 - 原图 adj_embed_add 为 ReLU(.05*x+mean_k A^k x)（k=0 单独处理）；蒸馏阶段固定训练好的 encoder embedding 和传播 target，用 SmoothL1 学两层 ReLU Distiller，而非原文 MSE/最终显式残差；最终 kd_embed 直接 Distiller 输出。非蒸馏路径直接传播 embedding；products 取末次传播。分别优化，不把蒸馏梯度当成前阶段对比梯度。
-- 真实节点在核质量中确实分别贡献，但无传统同节点身份正对及其实例负关系组织，因此不能作为严格合规底座。代码分区比率和模型宽度不直接读标签；扩展稿 D.3 提及按节点/类别数调整社区数、最优尺度为真实类别数数十倍，未知类别数条件下选参不能认证。实际一 encoder 后10划分线性头，验证准确率及loss联合选择时 final_test=max(acc_test,final_test)，存在 test 参与结果保留。冻结并不等价严格测试隔离。
+- 真实节点在核质量中确实分别贡献，但无传统同一节点跨视图正样本对及其他真实节点负样本的实例对比组织，因此不能作为严格合规底座。代码分区比率和模型宽度不直接读标签；扩展稿 D.3 提及按节点/类别数调整社区数、最优尺度为真实类别数数十倍，未知类别数条件下选参不能认证。实际一 encoder 后10划分线性头，验证准确率及loss联合选择时 final_test=max(acc_test,final_test)，存在 test 参与结果保留。冻结并不等价严格测试隔离。
 
 ## 作者证据
 Table 1 同作者协议 StructComp→DKGCCL：Cora81.28→83.77、CiteSeer71.46→72.68、PubMed80.47→82.56、Photo92.62→93.86。附录 Table 6 全方法 vs 去图传播 vs 去蒸馏：Cora83.77/74.79/83.58，CiteSeer72.68/70.22/71.82，PubMed82.56/75.35/81.45，Photo93.86/89.33/93.77；Physics 去蒸馏96.14略高于全方法96.12。Figure 3 作者核消融支持个体核信息有价值，不能将全部提升归因于双粒度目标；图传播及蒸馏也贡献。未运行；不跨论文协议比较绝对水平。
