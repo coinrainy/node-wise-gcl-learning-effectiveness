@@ -11,7 +11,7 @@ Xiaojuan Zhang, Jun Fu, Shuang Li. IEEE CYBER 2023, pp.23–28, [DOI](https://do
 ## 实际公开实现
 [model.py](https://github.com/xiaomi4356/CDLG/blob/32b1c1f7750c610f2e351968cc8ef76f809602b6/CDLG/model.py)、[main.py](https://github.com/xiaomi4356/CDLG/blob/32b1c1f7750c610f2e351968cc8ef76f809602b6/CDLG/main.py)、[utils.py](https://github.com/xiaomi4356/CDLG/blob/32b1c1f7750c610f2e351968cc8ef76f809602b6/CDLG/utils.py)。
 - 一个Linear输出K*d，切分后L2归一化，无论文式显式激活；z=x[src]预取，c=x，循环先算cos/dot路由softmax，再c.index_add_(0,trg,weighted z)，分通道归一化。后续迭代累加上一次c，而非每次重新从初始自身z开始；第一步别名/in-place可能有autograd兼容风险，未运行，不断言代码必报错。两增强view在训练循环之前生成一次，非每epoch重新增强。
-- 主路径调用cos_loss：P=Σlog sigmoid(cos(同节点同通道))。每轮m次全节点randperm采样节点负，各通道同索引；NS=Σlog(1−sigmoid(cos))。另n次randperm(K)采样同节点跨通道负；固定点/原索引没有排除，可能出现正例碰撞。默认m=10,n=4。保留实际异节点负，但不是完整全量身份负池。无真实标签进入loss，类数nclass只用于下游LogReg。
+- 主路径调用cos_loss：P=Σlog sigmoid(cos(同节点同通道))。每轮m次全节点randperm采样其他节点作为负样本，各通道同索引；NS=Σlog(1−sigmoid(cos))。另n次randperm(K)采样同节点跨通道负；固定点/原索引没有排除，可能出现正例碰撞。默认m=10,n=4。保留其他真实节点负样本，但负样本池为随机采样子集，并非全图节点实例负样本池。无真实标签进入loss，类数nclass只用于下游LogReg。
 - **关键实现差异：** cos_loss及未使用的pretext_loss在CI循环内每次覆盖neg_intra_loss，然后加上NS循环中遗留的变量loss，最终得到 −[P+(1/m)ΣNS_t+(1/n)(CI_last+NS_last)]/(N K)。不是完全没有CI梯度，而是仅最后一次跨通道负项保留，并额外混入最后一次NS负项；其余CI采样不累积。不能把公开结果当论文中完整CI目标已实证。
 - 默认K=5,d=32（160维），routit=4，固定200epoch，按无标签loss保存最优（在对应optimizer.step之前保存）；原始图eval/no_grad取得拼接H。一个encoder后默认10次LogReg训练（同Planetoid划分而非10独立预训练），val最高保存头再test；外部超参开发未核。设备表达式gpu>=−1总走cuda:1（默认−1），正seed分支固定356，均为公开代码可运行性/复现注意点，未执行或修复。
 
