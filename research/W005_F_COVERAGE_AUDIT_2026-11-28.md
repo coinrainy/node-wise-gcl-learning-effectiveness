@@ -148,3 +148,40 @@ R20进一步确认，论文中的“negative”至少有四种不同含义：
 ### 后续入口
 
 R21继续核查G-Zoom、InfoMotif、HDMI、DCLN、HeGCL及其他节点—子图/图级方法；区分图级任务与单图节点任务，并主动寻找保留传统节点级负样本的跨尺度/局部—全局GCL。C1、C3–C6仍开放。
+
+
+---
+
+## R21 补充：节点—邻域/子图、多图 local-global 与层次任务（2026-11-28）
+
+[R21 固定报告](W005_F_R21_NODE_SUBGRAPH_GRAPHLEVEL_TASKS_2026-11-28.md)。新增 G-Zoom、HDMI、DCLN、HeGCL、InfoGraph、SUGAR 六份单篇文档；复用 E 分支 InfoMotif，不重复建档。
+
+### C1/C2 新增的任务对象和组织方式
+
+| 方法 | 数据与下游单位 | 训练对象/任务 | 负样本实际来源 | 覆盖意义与边界 |
+|---|---|---|---|---|
+| G-Zoom | 单图节点分类 | Micro node-node；Meso node-neighborhood；Macro node-sampled-subgraph | Micro 为两视图中其他真实目标节点；Meso/Macro 为特征腐化节点 | 直接多粒度节点级GCL；三任务联合而非阶段课程；只有micro保留真实节点负 |
+| DCLN | 单图节点表示/图聚类 | DGI node-global；DCCM node-level；DCCM feature-dimension | DGI为corruption；node-level为按当前表示rank采样的真实节点；feature-level为其他维度 | 直接相关；真实节点负样本课程与维度级比较并存；完整论文正文待补，代码有平方cosine及正关系未屏蔽风险 |
+| HDI/HDMI | 单图 attributed / multiplex | Extrinsic node-global；Intrinsic node-feature；Joint node-summary-feature；HDMI再扩展到每层和融合表示 | 三项均由corruption构造 | 多目标职责和关系层融合的直接任务组织证据，但不保留传统真实节点负样本 |
+| HeGCL | 异构图节点分类及分子图分类 | Outline-node 与 meta-path-node 跨视图匹配；多个meta-path共享BCE | 其他真实节点的meta-path表示错配 | 异构图邻近；代码显示graph-level主要是下游sum-pooling，不是独立graph-level pretext |
+| InfoGraph | 多图 graph classification | 局部node/patch表示—所属图global representation | batch中其他图的global summary | 经典multi-graph graph-level local-global任务；不是同一图内真实节点负样本 |
+| SUGAR | 多图监督 graph classification | 子图—图级summary MI，另有RL subgraph pooling | 跨图子图错配；代码按不同类别选负图，另有corruption变体 | MI是监督图分类的辅助项，RL reward使用分类准确率，不是无监督节点GCL |
+| InfoMotif（E资产复用） | 单图监督节点分类 | motif-specific MI/DGI正则及motif成员加权 | corruption | motif任务组织邻近参考；完整训练包含监督分类，不是严格无监督 |
+
+### 本轮特别澄清的分类边界
+
+1. **图级下游 readout 不等于图级预训练任务。** HeGCL 的分子图实验先做节点级 outline/meta-path 匹配，再对 outline 节点表示做图级 pooling；没有据此确认独立 graph-to-graph 对比目标。
+2. **global/outline view 不等于单一 graph summary。** HeGCL 的 outline view 通过非局部节点交互形成节点表示；InfoGraph 则明确把每张图的全局 readout 与其局部 patch 匹配。
+3. **self-supervised MI 辅助项不等于整体无监督。** SUGAR 的图分类CE和RL accuracy reward都依赖标签；InfoMotif也包含监督节点分类。
+4. **多任务数量不等于负样本机制一致。** G-Zoom 的 micro 使用真实节点负样本，meso/macro 使用corruption；DCLN的DGI和DCCM节点目标也使用不同负来源；HDMI三目标则全部使用corruption。
+5. **多图与单图的负样本单位不同。** InfoGraph的负对象是其他图的summary；SUGAR的负对象是其他图的子图表示；这两类都不能计为同图节点身份负样本。
+
+### 当前覆盖判断
+
+R21显著补充了C1/C2中节点—邻域、节点—子图、节点—属性/联合对象、outline—meta-path、局部patch—graph summary及跨图subgraph-global等任务形式。当前有两项较直接的单图节点级真实负样本实例：G-Zoom micro、DCLN node-level DCCM；HeGCL另提供异构图中的真实节点错配负样本，但不直接适配普通同配属性图。
+
+这仍不足以宣布C1/C2覆盖充分：G-Zoom未取得作者代码；DCLN和HeGCL完整论文正文待补；其他任务组织与训练动态仍有缺口。C3获得HDMI注意力融合、HeGCL训练参照/最终读出不对称等证据；C4–C6仍须独立拓展，不能因本轮有DCLN课程和SUGAR强化学习就宣布动态任务组织已覆盖。
+
+### 下一项 R22
+
+继续开放搜索2023–2026单图节点级跨尺度GCL，尤其是保留真实节点负样本的 node-neighborhood/node-subgraph/local-global 任务；同时扩展 GraphLoG 和较新的 multi-scale subgraph contrastive graph-level 工作，严格区分多图 graph-level 与单图 node-level。若可获得来源，补核DCLN、HeGCL全文和G-Zoom作者代码。继续回查C3–C6，不进入整体综合、方法构思、选题或实验。
