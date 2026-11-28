@@ -1,6 +1,6 @@
 # Current Research State — W005-B 负样本学习
 
-> 2026-11-28，W005子工作，已完成16轮实质关联研究（R3初步综合后重新开放；第14轮为B10-F3，第15轮补充训练动态负样本调整，第16轮补充不同负比较任务协同）。已进入阶段3“方向内部知识整合”；B-S3.1统一学习过程地图已完成，主题一、主题二、主题三均已阶段性收束；主题四第一轮已完成，继续开放。主题三前三轮比较混合/生成负样本表示、非混合式图/特征扰动视图、节点级负对象身份与实际参与；定向覆盖检查补入GROC（2021）和SP-AGCL（KDD2023）。主题四第一轮比较GraphACL（NeurIPS2023）、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16已有SUGRL/C2F/NCLA，区分独立目标共享表示、多个负比较分区进入同一目标、多视图复用同一对比目标、同一负集合承担多个参照要求、替代目标与层次判别任务。关键梯度路径：gCooL代码DeCA分支主要更新社区中心，节点/社区对比更新编码器；GraphACL target encoder不接收梯度、通过EMA更新，邻居预测与online uniformity共同影响online encoder；GraphECL GNN/MLP两路共同更新但最终只读MLP；LCN层间与输入—浅层对比项对不同参数路径影响不对称；ArieL/SP-AGCL多视图对比项共享编码器。GraphACL以邻居预测为核心，因项目不以预测任务为主仅作邻近参照；HCHSM的BCE负对象不是传统真实节点负样本。下一项主题四第二轮继续核查目标间梯度相互作用、共同/独立分母、同一节点跨任务正负角色变化与最终冻结读出。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
+> 2026-11-28，W005子工作，已完成16轮实质关联研究（R3初步综合后重新开放；第14轮为B10-F3，第15轮补充训练动态负样本调整，第16轮补充不同负比较任务协同）。已进入阶段3“方向内部知识整合”；B-S3.1统一学习过程地图已完成，主题一、主题二、主题三均已阶段性收束；主题四已完成两轮比较，继续开放。主题四第一轮比较GraphACL（NeurIPS2023）、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16已有SUGRL/C2F/NCLA，区分独立目标共享表示、多个负比较分区进入同一目标、多视图复用同一对比目标、同一负集合承担多个参照要求和替代目标。第二轮形成目标—表示—梯度作用矩阵：GraphECL/GraphACL共同分母中的比较项相互耦合；gCooL/DNGCL/HCHSM/LCN/ArieL/SP-AGCL等独立目标在共享参数处累积梯度；gCooL DeCA主要更新社区中心，GraphACL target encoder只做EMA，LCN辅助项不直接更新深层输出；SUGRL同一负集合接受多种距离约束，C2F粗/细目标对同一候选集分配不同关系质量；RELGCL/NCLA改变节点正负角色。GraphACL邻居预测为核心，因项目不以预测任务为主仅作邻近参照；HCHSM的BCE负对象不是传统真实节点负样本。下一项主题四第三轮检查作者消融、目标互补/冲突、训练日程与最终冻结读出之间的联系。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
 
 ## 研究定位及恢复入口
 - [W005整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断及其他子工作。
@@ -143,36 +143,28 @@
 
 **目标达成：完成第一版可核对底图；尚未完成方向内知识综合。** 仍未统一比较各方法的公式/梯度、作者消融与Suitable正反证据；不对67个入口做同等深读，不声称文献穷尽，不提出新方法或启动训练。
 
-## 当前下一步：B-S3.2 主题四第二轮——任务之间的梯度相互作用与节点角色变化
+## 当前下一步：B-S3.2 主题四第三轮——作者消融、目标互补/冲突与最终冻结读出
 
 [阶段3整合计划](W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)、[统一学习过程地图](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)采用四个比较主题与三个贯穿维度。
 
-**主题一、主题二已阶段性收束；主题三已完成三轮比较及定向覆盖检查，阶段性收束。** 主题三报告与覆盖检查见：
-- [混合/生成负样本表示](W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)
-- [非混合式图/特征扰动与生成视图](W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)
-- [节点级负对象身份与实际参与](W005_B_S3_2_THEME3_NODE_NEGATIVE_OBJECT_IDENTITY_AND_PARTICIPATION_2026-11-28.md)
-- [主题三定向覆盖检查](W005_B_S3_2_THEME3_TARGETED_COVERAGE_CHECK_2026-11-28.md)
+**主题一、主题二已阶段性收束；主题三已完成三轮比较及定向覆盖检查，阶段性收束。** 主题三报告和覆盖检查见地图§1.6–1.9。
 
-**主题四第一轮已完成：** [多个比较目标如何共同影响节点表示](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)。已比较：
-- **GraphACL（NeurIPS 2023）**：邻居表示预测与online节点均匀性负项整合为联合目标；target encoder由EMA更新。因预测目标是核心，作为邻近参照，不作为本项目直接候选。
-- **gCooL**：节点实例对比、DeCA社区分配、节点—社区对比；代码DeCA使用detach节点表示，主要更新社区中心，node/community contrast更新编码器。
-- **GraphECL**：GNN内部与跨模型负比较分区进入一个广义对比目标，GNN/MLP两路共同更新，最终读MLP。
-- **LCN**：层间对比与输入—浅层辅助对比共享部分编码链，梯度覆盖不对称。
-- **DNGCL**：节点判别、差异幅度约束和节点—图级MI三目标。
-- **HCHSM**：节点—图、节点—子图、节点—节点三个BCE判别层次，负样本为corrupted views。
-- **ArieL/SP-AGCL**：多个视图配对重复使用同一种节点级对比目标。
-- **RELGCL**：Pair/List是替代目标而非同时优化。
-- **SUGRL/C2F/NCLA**：同一负集合多种参照要求、粗细目标分布及正负角色变化等边界见R16。
+**主题四已完成两轮比较，继续开放：**
+1. [多个比较目标如何共同影响节点表示](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)：GraphACL、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16中的SUGRL/C2F/NCLA。
+2. [比较目标之间的梯度相互作用与节点角色变化](W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)：共同分母与独立loss、stop-gradient/EMA、共享编码器梯度累积、节点跨任务正负角色变化和最终读出。
 
-**下一项：主题四第二轮——任务之间的梯度相互作用与节点角色变化。**
-本轮不再扩展大量论文，优先对第一轮方法做横向机制核查：
-1. **共同分母 vs 独立目标**：GraphECL的负分区、GraphACL的预测/均匀性联合分母、LCN两项InfoNCE、gCooL三项loss分别如何影响归一化与梯度。
-2. **共享与停止梯度**：gCooL的DeCA detach、GraphACL的EMA target、DNGCL的多个目标、HCHSM的两路编码器，哪些参数被各目标更新。
-3. **节点角色变化**：RELGCL、NCLA、SUGRL、C2F中同一节点在不同任务/参照下何时变为正、负或成员；是否仍保留原始真实节点负样本任务。
-4. **视图任务的梯度累积**：ArieL、SP-AGCL多视图损失如何在共享编码器上叠加，是否只是重复相同目标，还是引入了不同学习要求。
-5. **最终冻结读出**：每个任务真正影响的表示是否就是最终评估使用的表示；若只更新中心/教师/辅助分支，不能夸大其对节点编码器的直接影响。
+**下一项：主题四第三轮——作者消融、目标互补/冲突与最终冻结读出。**
+本轮不再以增加方法数量为主，而是从已有论文与代码证据回答：
+1. **作者消融真正支持什么**：分别移除某个目标、改变权重/日程、改变候选或正负角色时，冻结节点分类表现如何变化；区分作者实验和本轮推断。
+2. **目标之间是否互补**：例如gCooL node/community、DNGCL node discriminator/difference/MI、HCHSM不同层次判别；检查联合收益是否跨数据集稳定，还是依赖特定配置/读出。
+3. **目标之间是否冲突**：同一节点在一个目标中是正样本、另一个目标中是负样本或差异目标时，是否存在可见梯度/损失冲突；证据不足时不推断冲突。
+4. **训练日程的实际作用**：gCooL社区目标退场、HCHSM困难节点比例变化、ArieL对抗权重课程、不同loss权重等；区分论文日程和代码实际日程。
+5. **最终冻结表示**：确认每个任务是否直接更新最终读出分支；例如GraphECL只读MLP、LCN读深层GCN、gCooL读原图GCN、ArieL/SP-AGCL读原图online encoder。不能把辅助分支指标或投影头结果当成最终节点表示收益。
+6. **项目适配边界**：保留传统节点级真实负样本、无标签/不使用类别数、冻结编码器线性分类、真实同配属性图；不以预测任务、掩码重建或增强本身作为主要方向。
 
-输出一份目标—表示—梯度作用矩阵，区分论文事实、代码事实、作者实验支持和本轮分析。不要将多项loss并列自动称为互补，不以损失下降替代冻结分类证据。继续使用GCL准确术语，不引入其他领域术语替代节点、视图、anchor、正样本、负样本、分母、梯度和编码器。
+优先使用已核实的论文消融表、附录、固定代码和R1–R16报告；只对影响判断的缺口定向补核，不重新阅读完整论文。形成“目标—作者消融—代码梯度路径—最终读出—项目适配”证据矩阵。主题四仍不定稿研究方法、不启动实验。
+
+**术语要求：** 严格区分作者消融、代码实现和本轮分析；不把loss下降等同于冻结分类提升，不把多个目标并列自动称为互补，不把没有证据的梯度冲突写成事实。
 
 **本分支不自动定题、不自动启动训练**；B方向阶段3成果待W005总协调吸收。
 ## 待总体整合/共享成果
@@ -247,3 +239,6 @@
 
 
 未整合：主题四第一轮[多个比较目标如何共同影响节点表示](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)。新增GraphACL_NeurIPS2023与gCooL单篇文档；主题四第二轮继续核查梯度相互作用和最终冻结读出。仅B分支，待W005总协调吸收。
+
+
+未整合：主题四第二轮[比较目标之间的梯度相互作用与节点角色变化](W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)。形成目标—表示—梯度作用矩阵，下一轮检查作者消融、目标互补/冲突、训练日程和最终冻结读出。仅B分支，待W005总协调吸收。
