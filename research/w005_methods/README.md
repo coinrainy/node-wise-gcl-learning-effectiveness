@@ -81,3 +81,18 @@
 [F-R16 C2任务协作补强](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2376290723f63bf6ccceadfc0b0d77c68f001fcb/research/W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)；[AutoSSL@97d009e6](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/97d009e66bd0cd0b3cb6b5feb58a4ef007eca3ae/research/w005_methods/AutoSSL.md)、[PARETOGNN@5ea1aa45](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5ea1aa45dfba809f797fe17109f7594597c972fe/research/w005_methods/PARETOGNN.md)。任务关系测量、全局代理权重、共享梯度协调与逐节点/时间调度的区别；当前38篇图相关资产（含邻近），非全部合规。C2继续补直接GCL协作证据，C1与C3–C6保留。
 
 [F-R17 C2直接GCL多任务协作](W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)（[固定ab4fe16b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ab4fe16b813e2ca3ae621e711c6c2a59b2d0aecb/research/W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)）；[C-AFGCL@34f119cc](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/34f119cc6054aef442a7a03f0904bddf60f6bf82/research/w005_methods/C_AFGCL.md)、[MS-CIA@a7ffcbcd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a7ffcbcd9714c5a128bb06561b79e31d5c7d6b91/research/w005_methods/MS_CIA.md)。复用E的EA-MGCL审查，新增出版页信息，不复制E文档。当前40篇图相关方法主文档（含邻近/部分核查），不等于40个合规基线。下一轮R18继续局部/全局/多尺度直接GCL任务引用链与真实负池补强。
+
+
+## R18 新增单篇方法资产（2026-11-28）
+
+| 文档 | 论文 | 证据状态 | 对 F 的定位 |
+|---|---|---|---|
+| [HyperGCL.md](HyperGCL.md) | *HyperGCL: Multi-Modal Graph Contrastive Learning via Learnable Hypergraph Views*（IJCNN 2025） | 完整 arXiv 原文 | 三项跨视图节点级对比任务；但总目标含真实标签交叉熵，不符合严格无监督约束 |
+| [MDGCL_MULTIPLE_DIFFUSION.md](MDGCL_MULTIPLE_DIFFUSION.md) | *Graph Contrastive Learning Framework with Multiple Graph Diffusion Methods*（2024） | 出版方完整原文 | PPR/Markov 全局扩散进入视图，仍是单一 local-local 节点 InfoNCE；无监督、真实节点负样本、冻结 LR |
+| [MHVGCL.md](MHVGCL.md) | *Robust Graph Contrastive Learning with Multi-Hop Views for Node Classification*（2025） | 摘要/正文片段与后续引用 | 多跳视图中的同身份节点对比；全文、代码、精确负池与标签协议待核 |
+| [Topology_Preserving_Hypergraph_GCL.md](Topology_Preserving_Hypergraph_GCL.md) | *Topology-Preserving and Structure-Aware (Hyper)graph Contrastive Learning for Node Classification*（2025） | 摘要与附录 A 可读 | 图/超图结构视图仍使用单一节点级跨视图对比目标，附加结构敏感项 |
+
+**缩写注意：**
+- 本目录的 MDGCL-Multiple Diffusion 与 B 分支的 MDGCL-Model Discrepancy 是两篇不同论文，不能因缩写相同而复用同一方法文档。
+- 本目录的拓扑保持图/超图 GCL 与不确定性引导 GCL 等其他同名缩写工作必须按完整标题区分。
+- SMHCL 原文训练标签使用的内部矛盾已补入 [SMHCL.md](SMHCL.md)；当前不将其计作严格无监督合规方法。
