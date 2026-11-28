@@ -229,11 +229,11 @@ S3.1的共同坐标是观察完整学习过程；它不意味着后续只能按�
 | **GROC** | 两个随机特征mask视图，再对两视图进行梯度驱动的边添加/删除 | 同一节点在两个视图中的表示 | 其他节点在同视图和跨视图中的表示 | 否 |
 | **SP-AGCL** | 两个普通增强视图、特征kNN相似性保持视图、对抗视图 | 每个配对视图中的同一节点表示 | 每个配对视图中的其他节点表示 | 否 |
 
-GROC是节点级对抗边变换的早期先例；SP-AGCL同时引入特征kNN视图和对抗视图。两者均改变GNN接收的图视图和节点表示，但仍按节点身份定义正负样本，没有生成独立负样本向量。SP-AGCL中的kNN邻居也没有直接变成正样本，kNN图只改变消息传递和对应节点表示。
+GROC是节点级对抗边变换的早期先例；SP-AGCL同时引入特征kNN视图和对抗视图。两者均改变GNN接收的图视图和节点表示，但仍按节点实例对应关系定义正负样本，没有生成独立负样本向量。SP-AGCL中的kNN邻居也没有直接变成正样本，kNN图只改变消息传递和对应节点表示。
 
 **跨主题保留：** NeurIPS2023 GraphACL（Teng Xiao et al., *Simple and Asymmetric Graph Contrastive Learning without Augmentations*）是节点级方法，使用非对称邻居预测目标与uniformity负样本约束；其负样本均匀性项与邻居预测任务的共同作用更适合在主题四研究。它与TKDD2024图级GraphACL（对抗生成图级负样本库）不是同一篇论文。AFANS同样是图级负样本生成方法，不计本项目节点级覆盖。
 
-**主题三阶段性收束判断：** 当前已覆盖真实节点负样本的跨视图来源限制、对抗/生成视图中的节点身份正负角色、额外扰动节点key、混合/生成负样本表示、局部潜在假负加权、对抗视图非对称去偏、动态后期注入，以及图级/节点级对象边界。LAD、AD-RGCL、DCGCL、HiTCo、ACGA、DAENS等具体公式或实现缺口继续保留，但它们属于已识别机制的证据不完整，不代表仍有一整类尚未覆盖的节点级负对象学习方式。因此主题三达到阶段性收束条件，进入主题四。
+**主题三阶段性收束判断：** 当前已覆盖真实节点负样本的跨视图来源限制、对抗/生成视图中的节点实例对比正负角色、额外扰动节点key、混合/生成负样本表示、局部潜在假负加权、对抗视图非对称去偏、动态后期注入，以及图级/节点级对象边界。LAD、AD-RGCL、DCGCL、HiTCo、ACGA、DAENS等具体公式或实现缺口继续保留，但它们属于已识别机制的证据不完整，不代表仍有一整类尚未覆盖的节点级负对象学习方式。因此主题三达到阶段性收束条件，进入主题四。
 
 ## 1.10 主题四第一轮：多个比较目标如何共同影响节点表示
 
@@ -356,7 +356,7 @@ GROC是节点级对抗边变换的早期先例；SP-AGCL同时引入特征kNN视
 2. 多个真实负比较分区进入同一广义分母（GraphECL、LCN）；
 3. 同一真实负集合承担多个正参照/距离要求（SUGRL、C2F）；
 4. 节点实例与社区/原型目标共同训练（gCooL、S3-CL、HALO）；
-5. 不同表示来源上的节点身份比较与融合（MUSE、ASP、MERIT等）；
+5. 不同表示来源上的节点实例对比与融合（MUSE、ASP、MERIT等）；
 6. 节点实例对比InfoNCE与节点—子图结构匹配并存（FOSSIL及邻近方法）；
 7. 主节点对比与辅助表示/稳定性目标共同训练（Str-GCL、POT、DNGCL）；
 8. online/EMA跨网络比较（MERIT，GraphACL为邻近参照）；
@@ -427,7 +427,7 @@ S3.4以本地图、S3.2四主题报告、B R1–R16及单篇方法文档为依�
 
 ## 3. 候选池、负对象与实际参与：三件不同的事
 
-| 方法 | 负对象/anchor是谁 | 候选如何形成或参与 | 与普通全节点身份竞争的关系 |
+| 方法 | 负对象/anchor是谁 | 候选如何形成或参与 | 与普通全节点实例对比的关系 |
 |---|---|---|---|
 | [NegAmplify](w005_methods/NegAmplify.md) | 每个节点仍作anchor，候选为其他真实节点 | 按当前相似度分easy/middle/hard，CSS分层采样；训练趋缓时增加采样比例 | 论文为同/跨视图真实负；固定代码实际只使用跨视图矩阵且分层实现与论文百分位不同 |
 | [AdNGCL v2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md) | 全部节点作anchor | 每anchor固定容量候选池K=256；同/跨视图分区并按难度分组；active数量B(t)小于或等于K | 负样本是真实节点；HANS调整全图共享的组利用率，RCR替换不可靠候选，定期组内刷新改变active身份；v2无可确认官方代码 |
@@ -469,7 +469,7 @@ S3.4以本地图、S3.2四主题报告、B R1–R16及单篇方法文档为依�
 
 | 方法 | 实际比较要求 | 真实节点负的状态 | 共同更新与读出边界 |
 |---|---|---|---|
-| [LCN](w005_methods/LCN.md) | 层内负与跨层负来自同一节点身份集合、不同GCN层表示；两组负进入同一个分母 | 保留真实其他节点负 | 单个多层GCN，浅/深层互为正观察；作者消融Cora/CiteSeer/DBLP支持完整两组，PubMed有反例 |
+| [LCN](w005_methods/LCN.md) | 层内负与跨层负来自同一节点实例集合、不同GCN层表示；两组负进入同一个分母 | 保留真实其他节点负 | 单个多层GCN，浅/深层互为正观察；作者消融Cora/CiteSeer/DBLP支持完整两组，PubMed有反例 |
 | [GraphECL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e2481074cd0e57e8a8f146887b70c31937c5b2ae/research/w005_methods/GraphECL.md) | GNN结构表示与MLP属性表示形成不同参照；广义邻域目标有GNN内部与跨模型真实节点竞争分区 | 保留真实节点负，但正/自身也可能出现在广义分母，不能把每项都叫纯负 | 两编码器共同更新，最终读出投影前MLP；论文与代码负分区索引/方向有差异 |
 | [SUGRL](w005_methods/SUGRL.md) | 同一随机真实负集合分别相对结构正、邻居正和负距离上界接受要求 | 真实节点负存在；源方法不保留普通双视图身份NCE | 多个triplet/上界目标共同训练；公开小图读出为结构聚合H⁺归一化，非MLP或concat |
 | [C2F](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e2481074cd0e57e8a8f146887b70c31937c5b2ae/research/w005_methods/C2F.md) | 同一真实负候选矩阵参与coarse与fine目标分布，最后形成联合目标 | 真实负保留在共同候选矩阵；目标方向/代码未核全 | 共享GAT编码，最终原图节点表示；Eq12目标分布方向有歧义，不能套标准CE梯度 |
