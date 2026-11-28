@@ -1,8 +1,8 @@
 # W005-E 单篇方法研究目录（阶段3方向内部知识整合进行中；66份方法文档，含邻近/部分核查）
 
-阶段3安排：[W005-E阶段3工作计划](../W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md)；当前S3.2主题一至主题四均已完成两轮比较，当前进入S3.3作者实验与Suitable历史证据整合。
+阶段3安排：[W005-E阶段3工作计划](../W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md)；当前S3.2主题一至主题四均已完成两轮比较；S3.3第一轮已完成，当前进入第二轮证据归因复核。
 
-主题二第一轮：[多个成员如何共同参与学习](../W005_E_S3_2_THEME2_MEMBER_COLEARNING_R1_2026-11-28.md)；第二轮：[成员差异、成员贡献与集合内部关系](../W005_E_S3_2_THEME2_MEMBER_DIFFERENCES_CONTRIBUTION_AND_INTERNAL_RELATIONS_R2_2026-11-28.md)。主题三第一轮：[群体关系怎样改变节点正负样本学习](../W005_E_S3_2_THEME3_GROUP_RELATIONS_IN_NODE_CONTRAST_R1_2026-11-28.md)。主题三第二轮：[群体关系与节点真实负样本怎样共同作用](../W005_E_S3_2_THEME3_GROUP_NEGATIVE_INTERACTION_R2_2026-11-28.md)。主题四第一轮：[不同层次的表示和学习任务怎样共同塑造节点表示](../W005_E_S3_2_THEME4_MULTIGRANULAR_TASKS_AND_NODE_READOUT_R1_2026-11-28.md)；第二轮：[跨层任务的梯度、最终读出与作者消融](../W005_E_S3_2_THEME4_GRADIENT_READOUT_ABLATION_R2_2026-11-28.md)。主题四两轮完成，当前进入S3.3作者实验与Suitable历史证据整合。
+主题二第一轮：[多个成员如何共同参与学习](../W005_E_S3_2_THEME2_MEMBER_COLEARNING_R1_2026-11-28.md)；第二轮：[成员差异、成员贡献与集合内部关系](../W005_E_S3_2_THEME2_MEMBER_DIFFERENCES_CONTRIBUTION_AND_INTERNAL_RELATIONS_R2_2026-11-28.md)。主题三第一轮：[群体关系怎样改变节点正负样本学习](../W005_E_S3_2_THEME3_GROUP_RELATIONS_IN_NODE_CONTRAST_R1_2026-11-28.md)。主题三第二轮：[群体关系与节点真实负样本怎样共同作用](../W005_E_S3_2_THEME3_GROUP_NEGATIVE_INTERACTION_R2_2026-11-28.md)。主题四第一轮：[不同层次的表示和学习任务怎样共同塑造节点表示](../W005_E_S3_2_THEME4_MULTIGRANULAR_TASKS_AND_NODE_READOUT_R1_2026-11-28.md)；第二轮：[跨层任务的梯度、最终读出与作者消融](../W005_E_S3_2_THEME4_GRADIENT_READOUT_ABLATION_R2_2026-11-28.md)。主题四两轮完成。S3.3第一轮：[作者实验与Suitable历史证据对照](../W005_E_S3_3_AUTHOR_AND_SUITABLE_EVIDENCE_MAP_R1_2026-11-28.md)。当前进入第二轮证据归因复核与项目历史结果逐项映射。
 
 统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9前三轮/M10第一轮 已研究资产；每篇唯一主文档。
 
