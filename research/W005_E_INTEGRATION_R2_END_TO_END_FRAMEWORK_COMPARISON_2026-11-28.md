@@ -23,16 +23,16 @@
 
 | 方法 | 群体/成员如何形成 | 关系进入节点学习的位置 | 节点真实负与其他负对象 | 反馈路径与最终读出 |
 |---|---|---|---|---|
-| **gCooL** | 当前节点表示经DeCA形成硬社区分配，学习中心及密度结构 | 保留node-node身份对比，另加node-community比较和社区分配目标 | 保留其他真实节点负；社区目标以其他群体为负。不能据此认为同群节点从实例负池中移除 | 代码分配输入detach、argmax硬成员、社区key均值detach；节点表示改变后下一轮重新分组。最终原图GCN节点表示；K与作者评价需适配 |
+| **gCooL** | 当前节点表示经DeCA形成硬社区分配，学习中心及密度结构 | 保留节点实例对比，另加node-community比较和社区分配目标 | 保留其他真实节点负；社区目标以其他群体为负。不能据此认为同群节点从实例负池中移除 | 代码分配输入detach、argmax硬成员、社区key均值detach；节点表示改变后下一轮重新分组。最终原图GCN节点表示；K与作者评价需适配 |
 | **HomoGCL** | 原图节点表示在线K-means，得到软成员分配 | 软成员相似度形成saliency，改变邻居正项质量；另有原图边两端分配一致性目标 | 真实负为非自身、非邻居节点；跨视图邻居从负池移除。不是完整GRACE原分母 | K-means中心停止梯度，但软分配与saliency可微并回传原图H；最终原图GCN节点表示 |
 | **CSGCL** | 训练前Leiden固定社区及社区强度 | 社区强度改变增强保留率/属性选择，并以候选强度重组原节点InfoNCE竞争质量 | 保留所有有效真实异节点候选；正身份候选也按强度加权 | 社区不随训练更新，只有encoder/projection训练；最终原图未投影节点表示 |
 | **DPCAC** | 两种在线群体分配：一侧可学习软中心/硬成员，一侧K-means | 两视图共同归属调整真实节点负权；另有node-community与DeCA目标，群体loss早期退场但关系权重继续重算 | 真实跨视图异节点仍竞争，但分母权重被共同归属调节；不是显式删除所有同群负 | 多条分配路径有detach/硬索引/中心更新差异；作者公开K与真实类别数相同，测试选择边界明显；最终原图encoder节点表示 |
-| **FOSSIL** | 对每个中心采样局部子图，保留成员特征及内部结构；生成子图视图 | 子图成员运输匹配/FGWD与节点身份InfoNCE并行；属性/结构融合门控另有独立更新 | 保留真实节点负，但v2实际node pool限于采样子图成员并集；子图任务另有其他中心子图负 | 两步更新：先detach gate训练encoder/generator与对比目标，再固定表示训练融合gate；最终读出原图融合H。公开评估代码存在test-max边界 |
+| **FOSSIL** | 对每个中心采样局部子图，保留成员特征及内部结构；生成子图视图 | 子图成员运输匹配/FGWD与节点节点实例InfoNCE并行；属性/结构融合门控另有独立更新 | 保留真实节点负，但v2实际node pool限于采样子图成员并集；子图任务另有其他中心子图负 | 两步更新：先detach gate训练encoder/generator与对比目标，再固定表示训练融合gate；最终读出原图融合H。公开评估代码存在test-max边界 |
 | **S3-CL** | 多跳传播视图形成节点多尺度表示；DPMM推断语义原型和伪标签 | 节点在局部与多个高阶传播视图之间做结构InfoNCE；另有node-prototype语义目标，伪簇也用于过滤负样本 | 结构InfoNCE使用其他真实节点负并按推断伪簇过滤；原型任务使用其他原型作为竞争对象 | 原型E/M式更新及momentum encoder；最终混合阶传播后的节点表示，而不是简单拼接全部尺度 |
 | **G-Zoom** | 原图/扩散视图；PPR top-k邻居注册表；batch目标节点与邻居/随机节点形成采样子图 | Micro node-node、meso node-neighborhood、macro node-sampled-subgraph三任务联合 | 只有micro保留batch内真实节点负；meso/macro使用特征腐化目标节点，不是其他真实节点/子图负 | 三项同轮更新共享encoder；最终相加原图与扩散视图节点表示。作者消融显示增量大小依数据集而异 |
 | **MGDRL** | 每个节点一阶闭邻域形成重叠ego-subgraph，模糊成员权重聚合成员表示 | subgraph-subgraph与node-subgraph共同学习，另有视图解耦目标 | node-subgraph以非成员真实节点为负；subgraph-subgraph以不相交子图为负；没有独立node-node InfoNCE | 模糊权重由readout/transition视图形成，聚合embedding视图成员；匿名审稿稿，子图关系定义有歧义，最终输出分支待核 |
 | **CueGCL** | 周期性选择真实medoid，形成群体伪类别；AGC另学聚类空间 | 基础节点对比之外增加PeST伪监督、聚类和空间对齐目标 | 基础节点对比保留其他节点负；是否显式过滤同群负未核，不能把缓解class collision等同于假负删除 | medoid选择离散，伪监督loss回传encoder；AGC软分配路径另有梯度。K、作者代码和冻结线性协议未核 |
-| **tree-guided MTGCL** | BFS多跳树结构形成局部结构视图 | 全局跨视图node-node身份对比＋tree-view局部结构node-node比较 | 全局与局部路径均使用真实节点负；局部树边与hop负样本定义存在原文歧义 | 共享encoder/投影联合更新；L2 logistic regression评价，但最终使用的具体输出分支仍待核 |
+| **tree-guided MTGCL** | BFS多跳树结构形成局部结构视图 | 全局跨视图节点实例对比＋tree-view局部结构node-node比较 | 全局与局部路径均使用真实节点负；局部树边与hop负样本定义存在原文歧义 | 共享encoder/投影联合更新；L2 logistic regression评价，但最终使用的具体输出分支仍待核 |
 
 ### 2.1 五种群体作用位置的真实差异
 
@@ -67,7 +67,7 @@
 ### 3.3 多粒度任务如何与不同节点实例之间的区分协同
 
 - G-Zoom在一个encoder中同时训练节点、邻域、采样子图三个任务，但只有micro有真实节点负。
-- S3-CL把节点身份的跨尺度一致性和语义原型目标共同训练，最终混合阶表示保留到读出。
+- S3-CL把同一节点不同传播尺度表示之间的一致性和语义原型目标共同训练，最终混合阶表示保留到读出。
 - MLGCL把节点InfoNCE与图摘要对比联合，但图摘要不进入最终节点读出。
 - MTGCL把全局节点身份与局部树结构节点关系共同训练，局部正负定义仍有歧义。
 - MGDRL把node-subgraph和subgraph-subgraph作为主任务，但不保留独立node-node InfoNCE。
