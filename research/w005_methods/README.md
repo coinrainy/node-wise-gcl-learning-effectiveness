@@ -58,7 +58,7 @@
 | [DCL](DCL.md) | F2；跨域基础，NeurIPS2020原文/作者代码已核，整体去偏及实际梯度，严格先验/评价边界 |
 | [HBNM/HCL](HBNM.md) | F2；跨域基础，ICLR2021原文/作者代码，原图实验为图级；可微困难权与DCL关系 |
 | [Structure-Adaptive GCL（Zhao）](SAGCL_Zhao.md) | F2；TNNLS2024、历史C1-077，原文核心机制已核，截图/代码/真实K与协议仍待核 |
-| [PNS / Probing Negative Sampling](Probing_Negative_Sampling.md) | B10-F3；复用main C1-209/W001 R25既有完整核查，正式归档至B；局部正先验、分布比筛负、DPP多样性、困难权重 |
+| [PNS / Probing Negative Sampling](Probing_Negative_Sampling.md) | B10-F3；复用main C1-209/W001 R25既有完整核查，正式归档至B；K-hop/Mixup正集合用于分布估计，最终仍为身份正项，DPP筛选剩余负并加权 |
 | [GCNSS](GCNSS.md) | B10-F3；Information Sciences2022作者代码已核；半监督CE+预测top-k筛负，明确不符合无监督约束 |
 | [NDSCL](NDSCL.md) | B10-F3；历史C1-179摘要资产，本轮补正式全文；监督伪标签，明确不符合无监督约束 |
 | [LAD](LAD.md) | B10-F3；部分已核：局部kNN/一阶邻居分布生成及潜在假负加权，全文目标/实现待核 |
