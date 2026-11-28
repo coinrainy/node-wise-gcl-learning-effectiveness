@@ -185,6 +185,7 @@
 **跨分支复用：**
 - E分支Community-CL、MLGCL、DPCAC、MTGCL、M3SGCL及Injective Multi-Scale GCL复用E主文档，不重复建档。
 - B分支CGDS复用[CGDS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/CGDS.md)，其动态变化是逐节点样本集合边界/课程，不等同CurGL式逐节点任务分配。
+- LCN已在F-R9研究，本轮复用其浅层/深层表示比较与最终读出证据，不重复建档；与MUX-GCL的跨增强视图、全尺度比较及软负样本权重不同。
 - DAMR已在F-R13按部分证据登记，本轮不重复建档；其global指图结构动态重构，不是node-global representation task。
 
 [R24固定报告](../W005_F_R24_CROSS_SCALE_REPRESENTATION_AND_MULTILEVEL_TASKS_2026-11-28.md)：C3补充跨层训练参照与最终读出职责，C4补充隐式k-hop patch和node/local/global候选；C5/C6保持开放。R24部分完成，未进入方法构思或整体综合。
