@@ -3,7 +3,7 @@
 日期：2026-11-28  
 分支：phase2/w005-e-group-learning  
 轮次：第23轮（E14-M9第一轮，部分完成）  
-状态：纠正历史重复安排；研究GL-GCL、CGKS和TKDE injective multi-scale GCL的现有可核机制，复用GSC/FOSSIL/STAR/N2N/NCLA/M3SGCL/HPoolGCL等资产，尚未取得三篇目标论文的完整方法证据。本轮不进入正式方向综合、不构思新方法、不启动训练或选题。
+状态：纠正历史重复安排；复用既有GL-GCL/LS-GCL历史研究报告，新增核查CGKS和TKDE injective multi-scale GCL，复用GSC/FOSSIL/STAR/N2N/NCLA/M3SGCL/HPoolGCL等资产。两篇新增论文均仅有摘要级证据。本轮不进入正式方向综合、不构思新方法、不启动训练或选题。
 
 ## 1. 本轮范围修正：不重复GSCL/RELGCL
 
@@ -15,13 +15,13 @@
 
 本轮因此不重复GSCL/RELGCL。E14-M9转向与hop-shell集合相对排序不同的学习对象：节点、节点诱导子图、池化子图、粗化图视图之间的跨粒度比较任务。
 
-## 2. GL-GCL：两层图视图中的节点和子图多目标
+## 2. GL-GCL：复用既有机制研究，不重复建档
 
-新增部分核查主文档[GL-GCL](w005_methods/GL_GCL.md)。
+**GL-GCL不是本轮新发现，也不是本轮首次研究。** main历史分支已有[GL-GCL机制研究及LS-GCL发展脉络报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md)，其中已根据出版社预览核查两层图视图、KNN补结构、PPR子图、三类表示、四种对比对象，并完整补读LS-GCL v1原文及其与GL-GCL的差别。本轮直接复用该报告和E分支[LS-GCL主文档](w005_methods/LS_GCL.md)，不再建立GL-GCL副本。下面仅摘取与本轮跨粒度比较直接相关的内容。
 
 论文：Wen Li, Kairong Li, Kai Yang, *Global Augmentation and Local-aware Multi-view Graph Contrastive Learning*, Physica A 673 (2025), 130685, DOI 10.1016/j.physa.2025.130685。
 
-### 已核机制
+### 已核机制（历史报告已记录，本轮复用）
 
 出版社摘要/预览和SSRN元数据/摘要确认：
 1. 两个图层次：原始图，以及通过图增强生成的global-structure graph；出版社结论片段说明用KNN确保每个节点至少k个邻居。
@@ -118,15 +118,15 @@ IEEE摘要确认：
 
 **目标部分完成。**
 - 纠正了重复研究GSCL/RELGCL的安排，严格复用E14-M1，不重复建档。
-- 新增3份部分核查方法主文档：GL-GCL、CGKS、TKDE Injective Multi-Scale GCL。
+- 新增2份部分核查方法主文档：CGKS、TKDE Injective Multi-Scale GCL；GL-GCL复用main历史报告及E分支LS-GCL主文档，不重复建档。
 - 形成三种跨粒度学习对象组织的实质区分，并与GSC/FOSSIL/STAR/N2N/NCLA/M3SGCL/HPoolGCL等已有资产对照。
 - 重要缺口仍在：三篇新方法都未取得完整损失与负池证据；尚不能判断其是否保留传统真实节点负、是否不依赖真实类别数、是否采用冻结线性读出。
 - 没有作者代码运行、复现、训练、正式方向综合或选题。文档数量不代表研究覆盖完成。
 
 ## 8. 下一项E14-M9第二轮
 
-继续研究跨粒度对象之间的完整学习方式，不回到GSCL/RELGCL重复阅读。优先：
-1. 继续寻找TKDE Injective Multi-Scale GCL、GL-GCL和CGKS的全文/作者实现，核对正负对象、负池、损失交互、类别数及冻结读出；若没有新来源，不重复访问同一受限链接。
+继续研究跨粒度对象之间的完整学习方式，不回到GSCL/RELGCL重复阅读，也不重复访问GL-GCL/CGKS/TKDE已确认受限的同一入口。优先：
+1. 寻找TKDE Injective Multi-Scale GCL、CGKS的新全文/作者实现来源；GL-GCL仅在出现新可读来源时补核，原有机制继续引用历史报告。重点核对正负对象、负池、损失交互、类别数及冻结读出。
 2. 寻找其他完整证据更充分的普通属性图节点级方法，重点关注node-subgraph、subgraph-subgraph、graph-pyramid及节点与群体跨层关系，不能仅因题名含multi-scale就收录。
 3. 复用GSC/FOSSIL/STAR/M3SGCL/HPoolGCL/MTGCL/StructComp等文档，比较实际成员是逐个参与、被匹配、被池化，还是作为粗图视图之间的关系对象。
 4. 对每种方法单独核查传统真实节点负、无标签/未知类别数、冻结线性分类及作者消融。不能把负采样、腐化样本或粗图负对象当成同一类负样本。
