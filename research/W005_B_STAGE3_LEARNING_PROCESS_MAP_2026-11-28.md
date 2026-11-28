@@ -75,6 +75,27 @@ S3.1的共同坐标是观察完整学习过程；它不意味着后续只能按�
 
 主题一阶段性覆盖判断：已覆盖有代表性的关系证据来源及其主要作用路径；未核全文/代码的LocWGCL、CGDS、MDGCL、PMGCL等仍保留边界。此判断是阶段性收束，不是文献穷尽。后续不再为增加关系类型而扩大搜索；在主题二/四中按实际机制联系调用这些方法。
 
+## 1.3 主题二第一轮：候选集合、active集合与Anchor/Key角色
+
+第一轮比较报告：[候选集合、实际参与集合与Anchor/Key角色](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)。
+
+| 方法 | Anchor集合 | 候选负集合 | 每轮实际参与 | 组织层次 |
+|---|---|---|---|---|
+| **PNS** | 所有真实节点（每个节点形成局部query/key表示并产生损失） | 关系拟合后保留的其他真实节点 | 对过滤后的集合执行DPP选择，再加权比较；具体预算/核未完全核 | 单次比较的集合级联合选择 |
+| **NegAmplify** | 所有真实节点 | 每个anchor的同/跨视图其他节点（论文） | 按anchor相似度分E/M/H，再由全局`κ`日程决定各池采样比例 | 每个anchor难度分层 + 全局数量日程 |
+| **AdNGCL v2** | 所有真实节点 | 每个anchor固定K=256候选，同/跨视图位置各半 | 每组active数量由全图共享`η_c`决定；周期重评、RCR和组内刷新改变身份 | 每个anchor候选池 + 全局组预算 + 跨epoch身份管理 |
+| **E2Neg** | 仅谱中心节点 | 其他中心节点 | 中心集合中的其他真实节点基本全部参与 | 全局代表中心选择，同时改变anchor、key和训练子图 |
+
+**必须贯穿的角色区别：** Anchor是直接产生损失行的节点；key是某个anchor当前的比较对象；message source只需为GNN提供输入信息。未进入某个anchor的active负集合，不代表该节点退出训练；但仅作为message source也不等于它自己的输出表示直接受到anchor损失。
+
+**四种不同的多样性/代表性：**
+- PNS：一次比较中的集合内部多样性（DPP；实际核和预算仍有缺口）；
+- NegAmplify：每个anchor覆盖不同难度区间；
+- AdNGCL：难度组和预算不变时，跨epoch刷新active key身份；
+- E2Neg：全局选择代表节点并缩小anchor/key集合、重构训练图。
+
+这些机制不可统一称作负样本多样性。完整比较及作者/代码证据边界见第一轮报告。项目R25同预算实验对复杂DPP/facility选择形成约束，但不是PNS复现，也不否定集合级选择的所有形式。
+
 ## 2. 关系证据如何形成，以及关系如何改变实际角色
 
 ### 2.1 关系证据的来源
@@ -248,4 +269,4 @@ FD4GCL、DGCL-PU、GDCL、GRAIL、B²-Sampling、CGDS、MDGCL、GCL-GT、LocWGCL
 
 **质量判断：** B-S3.1达到“可核对的第一版底图”目标，未达到阶段3整体综合完成。主要增量是把过去分散的专题放回完整学习链条，并明确候选池、实际参与、比较任务、动态变化和最终读出的区别。下一步不应继续扩大文献名单，也不应直接提出新方法。
 
-**S3.2主题一已完成两轮核心比较及有边界覆盖检查**：第一轮[关系证据与节点学习角色](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)，第二轮[关系处置方式与梯度作用](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)，覆盖检查[PU/伪簇、局部结构与群体关系证据](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)。主题一现已阶段性收束：主要关系证据来源及其软权、候选排除、分布级负质量去偏、正目标修改、角色重分配和采样/参与日程已有代表性机制；CGDS的渐进纳入与MDGCL的质量抵消保留部分证据边界。下一步转入主题二“负样本集合如何形成、选择和组织”，重点区分候选池容量、active负集合、anchor集合、key集合、区域/难度预算、集合多样性、刷新与课程参与；优先比较PNS、NegAmplify、AdNGCL、PHASES、GraphTP、E2Neg、GRAIL、B²-Sampling、ConCur、CGDS。主题三、四及三个贯穿维度继续保留；S3.2完成后进入S3.3作者实验/项目历史正反证据整合。不在本阶段定稿方法或启动训练。
+**S3.2主题一已阶段性收束；主题二第一轮已完成。** 主题一报告见[关系证据与节点学习角色](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)、[关系处置方式与梯度作用](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)及[关系证据覆盖检查](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)。主题二第一轮[候选集合、active集合与Anchor/Key角色比较](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)已区分PNS集合级选择、NegAmplify难度分层、AdNGCL候选池/全局预算/跨epoch刷新、E2Neg全局中心anchor/key缩减。下一步开展主题二第二轮：比较动态参与日程、候选刷新、渐进mask及区域/代表性组织，优先PHASES、CGDS、ConCur，并按原文/实现证据评估GraphTP、GRAIL、B²-Sampling。继续追踪候选身份、active预算、累计key曝光、anchor/key/message-source和实际梯度；不重复关系证据主题，也不提前进入主题三或实验。主题三、四及三个贯穿维度继续保留；S3.2完成后进入S3.3作者实验/项目历史正反证据整合。
