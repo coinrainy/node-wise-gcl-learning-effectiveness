@@ -147,4 +147,5 @@
 
 
 [E14-M10第一轮固定报告](W005_E14_M10_R1_CLUSTER_ASSIGNMENT_NODE_REPRESENTATION_FEEDBACK_2026-11-28.md)：新增AUAR独立主文档，复用main历史C1-068；与gCooL/HomoGCL/DPCAC/MCGRL比较群体分配和节点表示反馈。M10第一轮部分完成，下一轮转向CEGCL等群体形成—节点表示协同方法。
-\n\n| [CueGCL（v2；v1题名 CEGCL）](CueGCL.md) | E14-M10第二轮；arXiv:2311.11073v2；medoid伪监督＋DEC式聚类空间对齐＋节点级对比；正文公式/作者代码/K设定/冻结线性协议未核，部分机制来自架构图及二手说明 |\n
+
+| [CueGCL（v2；v1题名 CEGCL）](CueGCL.md) | E14-M10第二轮；arXiv:2311.11073v2；medoid伪监督＋DEC式聚类空间对齐＋节点级对比；正文公式/作者代码/K设定/冻结线性协议未核，部分机制来自架构图及二手说明 |
