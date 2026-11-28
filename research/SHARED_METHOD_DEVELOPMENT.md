@@ -367,3 +367,50 @@ R25没有发现已确认满足全部项目约束的新直接方法。C3/C4得到
 | GRASS | node-attribute inclusion/non-inclusion | 不等于真实节点embedding负样本 |
 
 R26新增的直接候选以ML²-GCL最接近项目约束，UGCL还需核实K-means簇数；M3P-GCL因标签派生view-role不合规，SAGCL为TAG邻近参考，GRASS为替代比较对象。F仍需继续寻找真正独立的node/local/group/global判别任务在共享编码器上协同优化的直接方法。未进行方法构思、整体综合或实验。
+
+
+## W005-F R27：节点身份任务与群体级判别任务的共同组织（2026-11-28）
+
+[R27固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_R27_NODE_AND_COMMUNITY_TASK_ORGANIZATION_2026-11-28.md)。
+
+### 1. 群体对象参与GCL的不同方式
+
+- **gCooL（E资产）**：节点身份InfoNCE保留其他真实节点负样本，同时增加node-to-community目标；社区中心数K在原始配方中依赖真实类别数附近的设置。
+- **DPCAC（E资产）**：节点级跨视图真实节点竞争与双分区node-to-community中心目标共同训练；公开配置K与真实类别数一致，群体直接损失随训练进程衰减。
+- **IGCL-CS（E资产）**：METIS图分区形成community centroids，成员节点与所属中心对齐，群体中心之间承担竞争/邻接关系；没有传统其他真实节点embedding负样本。群体数由partition ratio×N决定，不依赖真实类别数。
+- **SCGAT（F-R27新部分证据）**：ICP/ICD同节点InfoNCE、节点到ICP社区中心cross-entropy、hub-aware regularizer；K-means簇数与InfoNCE负池未核，最终社区聚类而非冻结线性节点分类。
+- **GraphAD-CMCL（E资产）**：node-community与node-graph双层目标，但负样本明确包括synthetic anomalies，任务是图异常检测。
+- **CCCL（E资产）**：node-level graph view与community-level coarsened graph view跨层对比，最终社区价值回归，属于预测任务。
+- **cMLPs（F-R13筛查）**：edge-level、feature-level、node-shuffle三类目标共享MLP，但总loss包含真实标签CE，node shuffle还区分类内/类间，不是无监督GCL。
+
+### 2. IGCL-CS公开代码新增问题
+
+F-R27重新核查E分支既有IGCL-CS主文档及作者代码快照chenx-hi/IGCL-CS@829891cade83063650770bdb9b0b369beb790e39，新增确认：
+- 论文Algorithm 1要求target encoder由online PCN encoder通过EMA更新。
+- 公开代码的update_moving_average()实际把online encoder参数向target初始参数做EMA；target encoder设置requires_grad=False且没有被更新。代码中的目标分支因此不是论文描述的动态EMA target。
+- coarse_g来自带自环的图，代码没有显式清除群体邻接对角项；partition_score会包含本群体自身项。
+- 公开分类代码在多个validation合格轮次之间按test accuracy取最大值，存在测试参与轮次选择的问题。
+完整补充写入E分支唯一主文档IGCL_CS.md，不重复建档。
+
+### 3. 跨方法比较的关键取舍
+
+| 方法 | 节点身份真实负样本 | 群体目标 | 群体数量边界 |
+|---|---|---|---|
+| gCooL | 保留 | node-community目标 | 原配方K依赖真实类别数附近设置 |
+| DPCAC | 保留 | 双分区node-community中心目标 | 公开配置K与真实类别数一致 |
+| IGCL-CS | 不保留，改用群体centroid竞争 | node-community成员对齐及community-community关系 | METIS partition ratio×N，不依赖真实类数 |
+| SCGAT | InfoNCE存在但具体负池未核 | node-community中心CE、hub正则 | K-means K未说明 |
+| GraphAD-CMCL | 真实节点负未证实，明确synthetic anomalies | node-community、node-graph | 异常检测任务 |
+| CCCL | 跨层负池未核 | node-graph/community-graph跨层视图 | 社区价值预测 |
+
+**当前经验性观察：** 已核查的方法中，保留真实节点负样本并增加群体目标的gCooL/DPCAC存在真实类别数依赖；不依赖真实类别数的IGCL-CS则以群体负样本替代节点负样本；SCGAT可能同时具有节点InfoNCE和节点—社区中心CE，但负池和K规则未核。这不是领域不存在其他方案的结论，后续仍需扩大论文覆盖。
+
+### 4. 对项目方向的影响
+
+- 群体中心可作为成员的正向共同目标；
+- 群体之间可以承担负向竞争或相邻关系保持；
+- 社区粗化图可以作为高层表示视图；
+- 节点—全图和节点—社区是不同判别对象，不能统称多尺度融合；
+- “节点身份+群体目标共同训练”与“用群体目标替换节点负样本”是不同设计，后续必须明确区分。
+
+F-R27部分完成，新增SCGAT部分证据，复用IGCL-CS及E分支群体方法；未进入方法构思、整体综合或实验。
