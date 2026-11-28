@@ -20,7 +20,7 @@
 | F3 共同与个体学习 | 首轮完成；STAR、DCMSL及E共享gCooL/HomoGCL/CSGCL/FOSSIL等，DCMSL原文消融待核。 |
 | F4 训练过程组织 | 两组完成；CaliGCL/CurGL、WCL/TS及既有GCL资产关联，代码缺口保留。 |
 | 互补能力、特征与比较要求 | 三组完成；ASPECT/MHGCL-HA、IFM/MUL、SimGRL/C2F，复用Xue、RELGCL/RGRL、SGCL/NeRS及历史H/Z。保留近邻拓展入口。 |
-| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；F-R11补深GradGCL/DNGCL/HAGCL，新增MASS多标签邻近研究；F-R12拓展CDLG/GTCA/Local-GCL；F-R13补深MERIT/SSD/IDEAL，完成轻量覆盖检查；F-R14补深Contrast-Reg/POT及邻近ControlG，扩大直接节点GCL证据和训练时间组织认识；其余入口按各自证据等级保留，不固定下一轮范围。 |
+| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；F-R11补深GradGCL/DNGCL/HAGCL，新增MASS多标签邻近研究；F-R12拓展CDLG/GTCA/Local-GCL；F-R13补深MERIT/SSD/IDEAL，完成轻量覆盖检查；F-R14补深Contrast-Reg/POT及邻近ControlG；F-R15补强C1/C2基础任务比较与任务迁移；F-R16补深AutoSSL/PARETOGNN的全局任务权重和共享梯度协调；其余入口按各自证据等级保留，不固定下一轮范围。 |
 组可调整、交叉、增加或先发展其中特定研究思想，不是固定论文列表与顺序。
 
 ## 已完成 F-R1 与质量
@@ -146,7 +146,7 @@
 覆盖判断：C1代表性基础证据更实，仍有InfoGCL、AUAR、OS-GCL及Architecture Matters相关工作的真实缺口；C2已从组合配方拓展到任务关系测量和作者多任务比较，AutoSSL/ParetoGNN原文及直接GCL协作对照仍待补。C3/C4关联增量不视作完整专项，C5/C6保留独立检查。当前36篇图相关方法主文档（含邻近）、3篇跨域、H/Z内部资产；不据数量宣布覆盖充分。专项审查报告已追加进度，不覆盖历史记录。未训练、未构思、未选题、未整体综合。
 
 ## 已完成 F-R16 与质量（C2任务协作第二组）
-[第十六轮报告](W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)（[固定23762907](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2376290723f63bf6ccceadfc0b0d77c68f001fcb/research/W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)）；[AutoSSL@2a9314be](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2a9314be7de3e6e68e4117bdc7bbe6f3e7146e19/research/w005_methods/AutoSSL.md)、[PARETOGNN@5ea1aa45](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5ea1aa45dfba809f797fe17109f7594597c972fe/research/w005_methods/PARETOGNN.md)。恢复R15、C1–C6覆盖审查及B/E/F最新目录，沿GraphTCM比较项补深AutoSSL/PARETOGNN完整原文与固定作者代码，未运行。
+[第十六轮报告](W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)（[固定23762907](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2376290723f63bf6ccceadfc0b0d77c68f001fcb/research/W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)）；[AutoSSL@97d009e6](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/97d009e66bd0cd0b3cb6b5feb58a4ef007eca3ae/research/w005_methods/AutoSSL.md)、[PARETOGNN@5ea1aa45](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5ea1aa45dfba809f797fe17109f7594597c972fe/research/w005_methods/PARETOGNN.md)。恢复R15、C1–C6覆盖审查及B/E/F最新目录，沿GraphTCM比较项补深AutoSSL/PARETOGNN完整原文与固定作者代码，未运行。
 - AutoSSL：ICLR2022五项任务共享一层GCN；一项DGI对比（corrupted feature负），四项预测/节点对关系伪目标。ES以CMA-ES搜全局λ；DS用伪同配性外层目标做单步元梯度在线调权。代码KMeans伪类数5/10、λ逐项限制[0,1]但不sum-normalize；论文理论为二元平衡条件，实际多类soft cluster，保证不可直接照搬。作者分类大多优于单任务，但Photo-ES略低、Computers-ES持平；labels不参与task search。不是传统节点身份负GCL。
 - PARETOGNN：ICLR2023五任务（FeatRec、TopoRec、RepDecor、MI-NG、MI-NSG）共享GNN及任务头；每step按共享encoder梯度用MGDA求min-norm凸组合。MI-NSG保留真实节点身份负，另四项包括mask reconstruction、edge prediction、corrupted DGI和decorrelation。代码MGDA只协调共享encoder梯度，task heads经加权总loss更新；权重允许为0，不保证每项每步都有梯度。作者节点分类avg rank1.9、w/o Pareto2.1；更明显收益在其他下游任务，具体数据有反例。代码小图评估20/80+CV与论文10/10/80描述不一致，未复现。
 - C2机制区分更清楚：GraphTCM测跨任务线性迁移/后融合；AutoSSL以全局伪同配性代理搜任务权重；PARETOGNN以共享encoder梯度每步协调；CurGL是节点级任务切换；ControlG是训练block时间分配；直接GCL已有固定联合任务（MERIT、Contrast-Reg、POT、Str-GCL、FB-GCL、HAGCL、DNGCL、COIN及E ASP/AMPGCL等）。这些是不同控制层级，不能统称多loss。
