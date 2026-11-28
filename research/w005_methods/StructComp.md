@@ -11,7 +11,7 @@ Shengzhong Zhang, Wenjie Yang, Xinyuan Cao, Hongwei Zhang, Zengfeng Huang. **Str
 ## 固定代码核查（GRACE）
 [src/grace/train.py](https://github.com/szzhang17/StructComp/blob/fa5d095444f750e9bdd72b600e8e11e9b24a6e58/src/grace/train.py)、[networks.py](https://github.com/szzhang17/StructComp/blob/fa5d095444f750e9bdd72b600e8e11e9b24a6e58/src/grace/networks.py)、[classification.py](https://github.com/szzhang17/StructComp/blob/fa5d095444f750e9bdd72b600e8e11e9b24a6e58/src/grace/classification.py)：
 - METIS 默认 cluster=300，去重空 partptr。view1 是全部成员平均，view2 每轮 random.sample 无放回抽 floor(size/2) 个成员（与论文 Bernoulli DropMember 描述并非逐字一致）。若产生单成员社区，空集合均值可能为 NaN，静态风险，未执行确认。
-- 一层 Linear+PReLU，二层投影 ELU，温度 .5；GRACE 双向分母包括全部跨视图社区及同视图其他社区。训练中没有传统真实节点负池。
+- 一层 Linear+PReLU，二层投影 ELU，温度 .5；GRACE 双向分母包括全部跨视图社区及同视图其他社区。训练中没有传统节点实例对比中的其他真实节点负样本池。
 - 周期性复制 lin1 权重和 bias、PReLU 至原图 GCNConv；无需再训练 GCN。no_grad 读取，model_test 未显式 eval，但该 GCN 路径无 dropout/BN，不能据此声称结果错误。
 - classify 加载预存 train/test split 文件，50 次 LogisticRegression；每 10 epoch 及第 1 epoch 评价，未见自动 test-max 保存，但有周期性测试暴露。训练目标和分区参数未见直接读取真实类数；完整调参协议未独立核验。单视图代码本轮未逐一审计。
 
