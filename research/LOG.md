@@ -884,3 +884,60 @@ PHASES的K_max平均类规模启发存在类别数独立性边界；CGDS/ConCur�
 
 ### 下一项
 执行B-S3.2主题三第二轮：补充非混合式负样本表示构造、图/特征扰动生成及反事实负样本。优先HiTCo-GCL、DCGCL及CGC/CCGC等尚未充分核实的工作；先确认负样本对象单位（节点表示、节点对、图视图或图级样本），再追踪正负样本集合、对比损失分母、真实节点负样本保留、梯度路径和冻结读出。对只适用于图级任务的工作保留为邻近参考，不计入项目直接方法覆盖。无训练授权、无正式选题。
+
+
+---
+
+## 2026-11-28 — W005-B 阶段3.2主题三第二轮：非混合式图/特征扰动与生成视图
+
+### 本轮目标
+按STATE研究非混合式负样本表示构造与图/特征扰动生成。优先核查HiTCo-GCL、DCGCL、CGC/CCGC，并扩展真正相关的节点级图扰动方法。重点不是“是否用了生成器/反事实名称”，而是确认扰动后对象的单位、节点身份、anchor/正/负角色、真实节点负样本是否保留、对比损失分母、梯度路径及最终冻结读出。
+
+### 本轮恢复与外部证据
+恢复main AGENTS/RESEARCH_TOPIC/SHARED_METHOD_DEVELOPMENT、W005路线、B STATE/阶段3计划/统一地图、R3后覆盖复核和HiTCo-GCL、DCGCL、LAD等单篇文档。
+新增核查：
+- **ArieL**：ACM TKDD 2024论文全文、官方仓库固定commit `e761cb824199967bc66d860928a590df50e5a267` 的node_cls/train.py、model.py、attack.py、eval.py及README。官方代码静态核查，未运行。
+- **ACGA**：AAAI-25论文全文；官方仓库固定commit `e9c8ab3046a7be880c706a68de0b1ec7f6a68535` 的ACGA.py、models_ACGA.py、lib.py。代码静态核查，未运行。
+- **DNGCL**：Fundamental Research 2025正式全文/DOI；核对三种增强、node discriminator、cosine difference、cross-scale MI、行打乱特征负样本及冻结LR评价。未取得可核实作者代码。
+- **CGC**：WWW2023全文及公式；
+- **CCGC**：2026 Wiley全文及压缩、图级InfoNCE；
+- **BalanceGCL**：AAAI-26全文，核对按伪类别生成K-1图级负图。
+未运行代码、未启动训练。
+
+### 主要方法机制与角色
+1. **ArieL**：原图两个普通增强视图之外，通过PGD对邻接和特征进行受约束扰动，形成第三个对抗图视图。该视图不是一张整体负图。对anchor i，同节点i的对抗表示是正样本，其他节点j≠i的对抗表示是负key；普通视图其他真实节点仍为负。官方node代码的semi_loss分母明确含同视图非对角和跨视图非对角项；训练中先冻结模型参数优化PGD扰动，再恢复模型参数最小化普通视图及对抗视图的InfoNCE。代码最终用原图编码器表示，detach后进行逻辑回归评价，预训练不读真实标签。限制：每轮随机500节点子图；当前代码移除论文epsilon课程更新；多数默认数据集lamb=0未启用信息正则；评价使用10%训练标签+GridSearchCV，和项目最终统一协议不同。
+2. **ACGA论文**：度作为辅助变量，先构造典型正/负关系图，再用C-VGAE生成正/负图。跨图triplet比较原图节点h_i、正图同节点h_i+、负图同节点h_i−；另一个intra-GCL把同度节点作正、不同度节点作负。它有节点级真实负比较，但不是传统同ID正/全其他节点负的标准身份InfoNCE。
+3. **ACGA代码差异**：get_ep_data按度中位数产生二值辅助分组；generate_graph_smi_new按特征欧氏距离构造同度最近正关系图和不同度远端负关系图；train_present编码原图/正关系图/负关系图；loss_co用embedding内积矩阵BCE重建正/负关系图；train_rep使用triplet margin、度组内std和关系图重建，未直接实现论文Eq14。最关键的是train_cls使用batch.y真实标签CE并与rep_loss联合更新，因此公开节点分类代码路径不符合本项目纯无监督预训练边界。
+4. **DNGCL**：共享GCN编码原图与扰动/重建/生成三种增强视图；L_ND区分原始与增强节点，L_diff约束对应节点embedding距离与特征/结构cosine dissimilarity幅度关系，L_cl是节点—图级cross-scale MI。MI负样本通过特征矩阵逐行shuffle产生。它不是传统节点—节点身份负样本学习。生成式增强使用AutoGCL训练模型，AutoGCL训练包含下游任务分类器，标签来源需核；故作为视图差异/多任务邻近参考，不计直接负样本覆盖。
+5. **CGC/CCGC/BalanceGCL**：三者均为图级GCL，生成的负样本是整图embedding。CGC以结构扰动图和特征mask图作为图级负key；CCGC先用特征重建和层间teacher-free蒸馏压缩特征，再生成图级负图；BalanceGCL按预训练分类器伪标签及类别数K为每图生成K−1个目标类别负图。它们不属于单图节点级负样本，不能按论文数计入B方向直接覆盖。CGC/CCGC类别预测器的真实标签/类别数边界未认证；BalanceGCL显式依赖K。
+6. **HiTCo-GCL**：既有固定代码显示打乱/二值化特征输入经共享GNN形成额外节点表示，在选定邻居索引处作为额外负项；原真实节点负样本保留，但损失分母处理存在非标准风险。随机扰动不自动等于语义反事实。
+7. **DCGCL**：仍只有正式摘要/章节预览。双通道生成器扰动邻接和特征，训练后期动态注入困难负样本；对象粒度、是否节点级、是否与原真实节点负共同进入分母、梯度路径仍未知。
+8. **LAD/AD-RGCL/DAENS**：复用已有部分证据作为下一轮补核入口，不在本轮将摘要线索升级为完整方法。
+
+### 关键研究结论
+- **对抗视图不等于负图**：ArieL的对抗视图中，同节点对应表示仍是正样本，其他节点表示是负key。它同时改变正/负节点表示，保留真实节点负样本。
+- **负生成图中的同一节点不等于真实节点负池**：ACGA的跨图triplet负对象是负生成图中同一节点的表示；它的intra-GCL才用不同度真实节点作为负。
+- **原始/增强节点判别不等于身份InfoNCE**：DNGCL的node discriminator与difference loss是视图差异学习；其MI负来自行打乱特征。
+- **图级负图不等于节点级负样本**：CGC/CCGC/BalanceGCL都在图级embedding上对比；不计入项目节点级方法覆盖。
+- **“生成负样本”必须说明对象单位**：是整图、同一节点在另一图视图中的对应表示、其他节点在扰动视图中的key，还是由扰动输入形成的额外节点表示；名称不能替代损失分析。
+
+### 新增方法文档与仓库更新
+新增：
+- `w005_methods/ArieL.md`
+- `w005_methods/ACGA.md`
+- `w005_methods/DNGCL.md`
+- `w005_methods/CGC.md`
+- `w005_methods/CCGC.md`
+- `w005_methods/BalanceGCL.md`
+
+新增[主题三第二轮比较报告](W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)。
+同步更新：统一学习过程地图、阶段3整合计划、STATE、方法目录README、main SHARED_METHOD_DEVELOPMENT.md和本LOG。B分支新增6份方法文档；README资产入口计数由67更新为73（本分支63份、共享10份）。main共享文档新增ArieL/ACGA等跨W可复用机制与术语边界。没有修改E/F、W005总分支或Suitable。
+
+### 完成度与质量判断
+**本轮完成：** 对ArieL、ACGA、DNGCL及CGC/CCGC/BalanceGCL完成定向机制研究；与HiTCo/DCGCL/LAD已有证据统一比较。
+**质量增量：** 发现ArieL是项目适配较好的直接节点级对抗视图方法；纠正了将对抗视图直接称作负图的潜在误读；确认ACGA论文与公开代码存在目标和标签使用差异；确认CGC/CCGC/BalanceGCL是图级负图方法，不计节点级覆盖。
+**未完成：** DCGCL完整公式/代码未得；HiTCo损失分母仍有问题；ACGA公开代码不合规；LAD/AD-RGCL/DAENS仍有待核证据；非混合式节点负样本构造尚未穷尽。主题三不收束。
+**质量判断：** 本轮避免把所有扰动生成都归为“负样本生成”，并明确正样本视图、负向图视图、节点级负key、跨尺度MI和图级负图之间的差别。没有用摘要补写DCGCL，也没有把图级方法计入节点级覆盖。
+
+### 下一项
+进入主题三第三轮：围绕“非混合式节点级负对象如何形成并进入传统节点级负样本学习”做定向覆盖补充。优先复用ArieL、HiTCo、ACGA、LAD、AD-RGCL、DAENS、DCGCL现有证据；不再广泛搜索图级counterfactual负图。检查生成对象身份、正负角色、真实节点负样本是否保留、是否共同进入节点级InfoNCE分母、梯度路径和最终冻结读出。无训练授权、无正式选题。
