@@ -11,7 +11,7 @@ Dongjin Lee, Kijung Shin. AAAI 2023, 37(7), 8456–8464. [正式原文](https://
 
 ## 实际实现与新增辨析
 固定[train.py](https://github.com/wooner49/TriCL/blob/22ecbc2d9df59fd39cbc09d0f6dfa7d7f134a4c5/train.py)、[models.py](https://github.com/wooner49/TriCL/blob/22ecbc2d9df59fd39cbc09d0f6dfa7d7f134a4c5/TriCL/models.py)、[layers.py](https://github.com/wooner49/TriCL/blob/22ecbc2d9df59fd39cbc09d0f6dfa7d7f134a4c5/TriCL/layers.py)、[evaluation.py](https://github.com/wooner49/TriCL/blob/22ecbc2d9df59fd39cbc09d0f6dfa7d7f134a4c5/TriCL/evaluation.py)：
-- 模型添加每个真实节点的单成员自环超边，仅用于编码、输出群体向量时切除；node_mask算了但节点loss不使用，默认所有真实节点参加。群体任务只用双视图均存活的原超边交集。分批只切anchor行，默认num_negs=None全量跨视图分母；子采样可选randperm不严格排除同身份。
+- 模型添加每个真实节点的单成员自环超边，仅用于编码、输出群体向量时切除；node_mask算了但节点loss不使用，默认所有真实节点参加。群体任务只用双视图均存活的原超边交集。分批只切anchor行，默认num_negs=None全量跨视图分母；子采样可选randperm，但不严格排除与anchor为同一节点实例的候选。
 - 成员正例由原始hyperedge_index按目标侧非空超边mask筛选并重编号，不是增强侧保留成员交集。因此某原关联被mask，只要另一视图目标群体未消失，仍可能为正。实际两组负分别全局随机置换节点/群体，再按成员索引取key。双线性判别+sigmoid后指数温度，两项二分类式NCE分别计算，再和/平均，跨视图两方向平均；不是按真实非成员显式采样。**负例仍可能为原始真实成员，甚至固定点**。对于某节点i、当前可用群体集E'，均匀置换下群体负仍是真实成员的边际概率为|{e∈E':i∈e}|/|E'|；节点置换负属于固定群体的边际概率为该原群体规模/N。置换下不同关系的采样非独立。此为静态分析，不是作者实测或新方法；也不说明成员正/负必须等价真实类别。成员任务有自己的负关系，不改变节点InfoNCE完整跨视图池。
 - 固定epochs、默认5个预训练seed，每encoder 20个划分；原始图model.eval、evaluation detach、独立线性头固定轮数并计算train/val/test，未见默认test选择预训练checkpoint；完整外部选参未核。真标签及类别数仅用于评价/聚类，训练仅X/H。作者§4普通图基线使用超图clique expansion，不能将其结果视为同一普通图原始数据比较。
 
