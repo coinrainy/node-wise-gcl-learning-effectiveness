@@ -24,3 +24,16 @@ Haonan Zhang, Yuyang Ren, Luoyi Fu, Xinbing Wang, Guihai Chen, Chenghu Zhou. IEE
 - 与MUSE（E主文档）不同：MUSE三项目标均围绕节点自身、邻域和融合表示的同ID跨视图比较；MS-CIA明确引入子图级、图级、节点级粒度。
 - 与M3SGCL（E主文档）不同：M3SGCL当前仅有online/target encoder、多尺度子图视图及多条对比路径的摘要线索，真实负池和学习单位未核；不能仅因标题相近就合并。
 MS-CIA是值得继续补全文的直接节点级GCL候选，但目前只能确认三粒度目标的作者设计意图，不能判断是否满足传统节点负、未知类数和冻结线性评价。下一次若取得完整原文，应先还原三个目标各自的anchor/positive/negative、共享encoder及联合梯度，再判断它是否为真正多任务，而不是把多尺度视图数量当作任务数量。未训练、未复现、未选题。
+
+
+## R19 补充：多目标类型的二级分类线索（2026-11-28）
+
+本轮补查了 Newiz430 的 *A Survey on Self-Supervised Graph Foundation Models: Knowledge-Based Perspective* 配套公开文献表。该表在两个分类位置都列出 MS-CIA：
+- 在 node instance discrimination 分类下标为 InfoNCE；
+- 在 node-graph discrimination 分类下标为 JS（Jensen–Shannon）。
+
+这与论文摘要提出的 subgraph-level、graph-level、node-level 三种训练粒度相呼应，提示 MS-CIA 可能并非三项完全相同的 InfoNCE，而是混合了节点实例对比与节点—图/全局表示判别。**但这仍是二级综述的分类，不是 MS-CIA 原文公式或作者代码证据。** 目前不能将 InfoNCE/JS 分别映射到三个目标，也不能确认哪些目标使用真实节点负样本、是否全图摘要作为负对象、各损失如何共同更新编码器。
+
+因此修订上一段中“第三方索引将主要任务归为 node instance discrimination（InfoNCE）”的表述：现有二级分类存在至少两种任务标签，应记录为“InfoNCE 节点实例判别 + JS 节点—图判别的双类型线索”，但证据仍不足以还原具体目标分工。必须取得原文公式或作者实现后才能确认。
+
+来源：<https://github.com/Newiz430/Pretext>（该项目的 survey taxonomy 与 paper table；属于二级分类，不是作者证据）。
