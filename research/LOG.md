@@ -1069,3 +1069,95 @@ NeurIPS2023 **GraphACL: Simple and Asymmetric Graph Contrastive Learning without
 
 ### 下一项
 转入主题四第一轮：不同比较目标如何共同影响节点表示。重点恢复NeurIPS2023 GraphACL、DNGCL、gCooL、GraphECL、RELGCL、HCHSM、LCN，以及SP-AGCL/ArieL完整训练方式，分析各目标的anchor/正/负对象、共享节点表示/投影头/编码器、梯度如何共同作用及最终冻结读出。不将多项loss并列称作“协同”，必须说明实际共享对象与梯度路径。无训练授权、无正式选题。
+
+
+---
+
+## 2026-11-28 — W005-B 阶段3.2主题四第一轮：多个比较目标如何共同影响节点表示
+
+### 本轮目标
+主题三阶段性收束后，转入主题四。研究重点从“负对象如何构造/参与”转为“不同比较目标如何共享节点表示、编码器、投影头与梯度”，避免把多个loss机械称为多任务协同。
+
+### 恢复与核查材料
+恢复main共同指导、W005路线、B STATE/阶段3计划/统一地图、B R16不同负样本比较任务协同报告、W005 R4 gCooL/GraphECL完整方法与代码核查、DNGCL/HCHSM/LCN/RELGCL/ArieL/SP-AGCL单篇文档。
+新增核查：
+- **GraphACL (NeurIPS 2023)**：正式论文Eq.(3)–(5)、Appendix A.1及作者官方同配图代码homo/main.py、model.py、utils.py。固定代码树SHA `c3aa4b2ba8b901c630140c7ab689a8cb4a693457`，未运行。
+- **gCooL (WWW 2022)**：沿用W005 R4已核论文§2、§3.1–3.3、§4、Appendix及固定作者代码@85c2151d，整理为单篇方法文档，不重复运行或重核。
+未运行作者代码或训练。
+
+### 主要方法机制与梯度路径
+
+1. **GraphACL（NeurIPS 2023）**：
+   - 无图增强；online encoder得到中心节点表示，predictor生成预测表示，EMA target encoder给一跳邻居提供正目标；
+   - online encoder的全体节点表示作为uniformity负样本；
+   - 作者最终Eq.(5)把邻居预测正项与online节点均匀性负项整合在同一个分母中，并非两个独立InfoNCE简单相加；
+   - target encoder不接收梯度、由EMA更新；online encoder和predictor更新；
+   - 官方代码负相似度矩阵对全体节点求和，包含对角线自相似项；
+   - 最终读online encoder原图节点表示，标签只用于下游LogReg。
+   - 核心任务是邻居表示预测，因此不符合用户“不以预测任务为主方向”的偏好，只作为多比较目标邻近参照，不作直接候选。
+
+2. **gCooL（WWW 2022）**：
+   - 论文三目标：节点实例InfoNCE、DeCA社区分配、节点—社区对比；
+   - 论文使用时间权重逐步从社区分配转向节点—社区比较，节点身份对比始终保留；
+   - 固定代码DeCA使用detach的节点表示，主要更新社区中心/分配结构，不直接更新GCN；节点对比和节点—社区对比更新GCN/投影头；
+   - 实际community contrast使用argmax成员均值并detach，而不是直接使用可学习中心；
+   - 最终读原图GCN输出；
+   - 真实类别数附近设K的论文/配置边界不符合项目预训练约束，代码的实际任务日程和论文Eq.(17)也不同。
+   - 作者Table7支持node/community完整配方优于部分消融，但不是项目复现或普适互补证明。
+
+3. **GraphECL（ICML 2024）**：
+   - GNN结构表示与MLP属性表示共同参与一个广义对比目标；
+   - GNN内部与跨模型真实节点负比较分区在一个目标内共同归一，不是两个独立loss；
+   - GNN与MLP两路共同更新，最终冻结读出仅MLP；
+   - 论文与固定代码的分母索引/方向存在差异，不能混写。
+
+4. **LCN（2026）**：
+   - 基础层间节点InfoNCE之外，固定作者代码还有输入属性—浅层表示辅助InfoNCE；
+   - 两项共享浅层表示和decoder，深层主要接收层间目标，输入变换分支只接收辅助目标；
+   - 最终读原图深层GCN表示；
+   - 基础LCN与Wide LCN分开，不能把增强分支算作基础方法必要组成。
+
+5. **DNGCL**：
+   - 原始/增强节点判别、同节点差异幅度约束、节点—图级MI三个目标共享GCN；
+   - MI负来自特征行打乱，非传统真实节点负池；生成式增强的AutoGCL训练来源有标签边界。
+   - 作为多目标协同参考，不是直接满足传统负样本约束的方法。
+
+6. **HCHSM**：
+   - 节点—图、节点—子图、节点—节点三个BCE判别任务共享两路独立GCN输出；
+   - 后两级使用嵌套困难节点子集，比例按训练进度下降；
+   - 负样本是corrupted views，不是传统真实节点InfoNCE。
+
+7. **ArieL / SP-AGCL**：
+   - 多个视图配对分别调用同一种节点级InfoNCE，多个损失项共享编码器/投影头，梯度在共享参数上累积；
+   - ArieL另有信息正则，PGD攻击阶段冻结模型参数，正常训练阶段再更新编码器；
+   - 它们是同一对比目标在多个视图配对中的重复使用，不是多种不同类型的比较目标。
+
+8. **RELGCL / SUGRL / C2F / NCLA**：
+   - RELGCL的Pair/List是替代目标，不是两个loss同时优化；
+   - SUGRL同一真实负集合承担结构正triplet、邻居正triplet和负距离上界等多种要求；
+   - C2F让同一负集合参与粗/细关系目标，但公式Eq.12方向与代码边界仍需谨慎；
+   - NCLA多头正关系改变邻居的正负角色，不能等同保留原身份负分母后简单加任务。
+   这些机制沿用B R16，不重复建立同论文文档。
+
+### 本轮形成的实质认识
+- 多目标协同至少分为：独立目标共享节点表示、多个负比较分区整合进同一目标、同一对比目标在多视图配对中重复使用、同一负集合接受不同参照要求、以及不同目标通过stop-gradient/EMA/离散分配更新不同参数。
+- 共享编码器不意味着每个任务都直接更新同一节点表示。gCooL的DeCA主要更新中心；GraphACL的target encoder只做EMA；LCN两项对比对浅/深层的梯度覆盖不对称。
+- GraphECL的不同负分区共同进入一个目标，和gCooL多个独立目标相加，是不同的梯度归一化机制。
+- ArieL/SP-AGCL多个view-pair losses使用相同InfoNCE目标，不能仅凭loss数量称为多种学习任务。
+- GraphACL核心是邻居预测，按用户偏好仅作为邻近参考，不作为项目主方向。
+
+### 新增产物与仓库更新
+新增：
+- `research/w005_methods/GraphACL_NeurIPS2023.md`
+- `research/w005_methods/gCooL.md`
+- [主题四第一轮比较报告](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)
+
+同步更新方法目录README、统一学习过程地图、阶段3计划、STATE和本LOG；main `SHARED_METHOD_DEVELOPMENT.md`新增跨W可复用的目标/梯度边界。新增两个独立研究资产，入口数由75更新为77（本分支67、共享10）。仅B分支和main共享研究基础更新，没有修改E/F或Suitable。
+
+### 完成度与质量判断
+**本轮完成：** 建立主题四第一版多比较目标地图，重点核查GraphACL/gCooL，并恢复GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16既有比较。
+**质量增量：** 把多loss数量与真实梯度协同区分；明确不同目标的共享表示、分母结构、停止梯度和最终读出；识别GraphACL预测目标的项目适配边界。
+**尚未完成：** 主题四仍需深入比较梯度相互作用、同一节点跨任务角色变化、共同/独立分母和最终冻结读出；不作最终综合。
+
+### 下一项
+主题四第二轮：优先对第一轮方法做横向机制核查，不扩展大量论文。重点比较GraphECL/GraphACL共同目标分母，gCooL/LCN/DNGCL/HCHSM多个目标的梯度更新范围，ArieL/SP-AGCL视图损失梯度累积，以及RELGCL/NCLA/SUGRL/C2F的节点角色变化。输出目标—表示—梯度作用矩阵，区分论文事实、代码事实、作者实验支持和本轮分析。无训练授权、无正式选题。
