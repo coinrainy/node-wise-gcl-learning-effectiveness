@@ -96,3 +96,20 @@ C-AFGCL与MS-CIA的单篇文档均显式标记部分证据，不计完整合规�
 5. SDCL、GLFormer、G2CL 等新线索目前只作为待核查入口，不根据标题推断其任务组织或约束适配。
 
 **结论边界：** C2 的研究对象已覆盖到多视图、跨视图多任务、节点/社区/子图/图级辅助任务和训练交互等不同形式，但不能据此宣布文献覆盖完整。当前主要问题是部分多粒度论文的完整原文/代码和负池证据不足，而不是缺少带 local/global/multi-scale 名称的论文。继续按 R19 逐篇补证，不进入整体综合。
+
+
+---
+
+## R19 补充：多粒度任务对象与真实负池证据（2026-11-28）
+
+### 新增可确认内容
+
+- **SLGGCL（E分支主文档复用）**：出版社页面明确 local views 由 edge perturbation/attribute masking 生成，global views 由 graph diffusion 生成；作者明确最大化 local-local 与 local-global 两种 MI。具体 anchor/positive/negative、MI estimator、是否保留逐节点真实负样本及冻结线性读出未核实。
+- **M3SGCL（E分支主文档复用）**：出版社页面确认 multiple structure views、sampled subgraph sets、high-order/global augmented views、online/target encoder、multiple contrastive paths 和 subgraph-level multi-scale loss。作者同时称降低对 negative pairs 的依赖并构造 positive/negative pairs，故不能称为 negative-free；具体负池、EMA/stop-gradient、路径损失和最终读出仍未知。作者强调非同质数据上的效果，不能直接外推到本项目同配图。
+- **MS-CIA（F主文档补充）**：官方摘要确认 subgraph-level、graph-level、node-level 三种训练粒度；二级survey文献表同时将其列为 node instance discrimination (InfoNCE) 与 node-graph discrimination (JS)。这提示混合判别目标的可能性，但不是原文公式或代码，不能把两种估计器映射到具体三个目标。
+- **EA-MGCL（E旧审查复用）**：出版社框架片段确认 community center matrix、density-based community contrastive tasks 和 pooling community contrastive tasks；社区数、算法、每个任务的精确正负对象、传统节点负池和联合梯度仍未知。ZIP内部源码仍未能解包。
+- **SDCL**：补充 IJCNN 2025 正式题录和 DOI；全文、作者实现和训练机制仍未取得，不从题名推断。
+
+### C2 当前判断
+
+R19 进一步增加了局部/全局、子图/图/节点、节点—社区—社区任务的作者设计证据，但没有解决最关键的任务适配问题：真实节点负样本是否保留、各任务对象和分母如何定义、不同任务怎样共同更新节点表示，以及最终冻结线性读出是什么。R19部分完成，C2仍不能判充分，也不能因这些论文已有先例而关闭整个任务组织方向。后续继续开放扩展可完整核实的节点—图/子图判别方法，避免仅按 local/global/multi-scale 关键词堆积文献。
