@@ -179,37 +179,37 @@
 
 | 资产 | 对F地图的任务增量 | 重要边界 |
 |---|---|---|
-| gCooL | T1节点身份InfoNCE + T4节点—社区中心目标 + 社区分配DeCA；节点真实负持续保留 | 共享GCN；原配置K接近真实类别数，代码中分配/中心路径存在detach，不能与HomoGCL的可微关系反馈混为一谈 |
-| HomoGCL | T1身份对比 + 邻居正质量按软群体分配相似度调整 + 原图同配一致性目标 | 同组/邻居筛选改变实际负候选；分配从当前表示在线重算，代码可微路径与gCooL不同 |
-| CSGCL | T1节点身份InfoNCE；固定社区强度加到候选pair logits | 真实节点竞争保留；不是独立community contrast，固定社区不等于在线任务反馈 |
-| DPCAC | T1节点身份对比 + T4双分区node-community目标；同组负项降权 | 多种群体关系同时组织节点负与群体目标；公开配置K依赖真实类别数，需保留项目适配边界 |
-| S3-CL | T1多尺度节点身份结构对比，真实节点负按不同DPMM伪原型筛选；T4 node-to-prototype语义softmax | 论文层面未知K、真实节点负和原型任务并存，最接近F的交叉条件；公开main代码未实现论文完整路径 |
-| IGCL-CS | T4节点—群体成员对齐及community-centroid竞争 | METIS分区比例不依赖真类数，但以centroid替代传统节点负；作者代码EMA方向与论文相反 |
-| NCLA | T1邻居多正样本/多头对比，其他真实节点负 | 多头/邻居权重不能自动称独立语义任务；最终拼接表示 |
-| MTGCL | T1全局节点身份任务 + T1局部树结构节点身份任务 | 两任务都保留真实节点负；局部树任务消融跨数据集有反例 |
-| MLGCL | T1节点身份真实负对比 + T3图级summary对比 | 图级负由corruption构造；最终仍读节点表示 |
-| M3SGCL | T3多结构视图、sampled subgraph及online/target多路径对比 | 真实负池、EMA/stop-gradient和最终读出仍有缺口 |
-| LS-GCL | T2节点/子图/全图不同表示间的triplet关系 | 三组负对象均为其他真实节点对应表示；作者下游有少量标签微调，不等同冻结线性 |
-| ASP2023 / AMPGCL | 多种节点级任务/分支共同更新表示，含真实节点比较及辅助关系目标 | 具体每项任务、负池和最终读出按E主文档核验；不把模块数量直接算作独立任务数量 |
-| SPGCL | T1节点身份对比，Dirichlet energy指导低能量特征邻边正样本；其他真实节点为负 | 正样本质量选择与群体成员可靠性不同；代码评价与论文有差异 |
-| CAP | C1社区代表子图筛选正样本，异社区真实节点为负 | 论文无标签预训练，但下游监督微调，不是严格冻结线性 |
-| HCL / HPoolGCL | T3多尺度节点—图summary；池化层次中保留节点与原图目标/被舍弃节点的比较 | 负对象多为corruption或池化节点，不自动等于传统全量节点负 |
-| MUSE / Community-CL | 节点身份、社区分配或社区层次目标在不同方法中承担不同作用 | 需按各自主文档区分社区检测、聚类数和最终读出，不把同名“community task”统一处理 |
+| [gCooL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/gCooL.md) | T1节点身份InfoNCE + T4节点—社区中心目标 + 社区分配DeCA；节点真实负持续保留 | 共享GCN；原配置K接近真实类别数，代码中分配/中心路径存在detach，不能与HomoGCL的可微关系反馈混为一谈 |
+| [HomoGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/HomoGCL.md) | T1身份对比 + 邻居正质量按软群体分配相似度调整 + 原图同配一致性目标 | 同组/邻居筛选改变实际负候选；分配从当前表示在线重算，代码可微路径与gCooL不同 |
+| [CSGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CSGCL.md) | T1节点身份InfoNCE；固定社区强度加到候选pair logits | 真实节点竞争保留；不是独立community contrast，固定社区不等于在线任务反馈 |
+| [DPCAC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DPCAC.md) | T1节点身份对比 + T4双分区node-community目标；同组负项降权 | 多种群体关系同时组织节点负与群体目标；公开配置K依赖真实类别数，需保留项目适配边界 |
+| [S3-CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/S3_CL.md) | T1多尺度节点身份结构对比，真实节点负按不同DPMM伪原型筛选；T4 node-to-prototype语义softmax | 论文层面未知K、真实节点负和原型任务并存，最接近F的交叉条件；公开main代码未实现论文完整路径 |
+| [IGCL-CS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/IGCL_CS.md) | T4节点—群体成员对齐及community-centroid竞争 | METIS分区比例不依赖真类数，但以centroid替代传统节点负；作者代码EMA方向与论文相反 |
+| [NCLA](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/NCLA.md) | T1邻居多正样本/多头对比，其他真实节点负 | 多头/邻居权重不能自动称独立语义任务；最终拼接表示 |
+| [MTGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MTGCL.md) | T1全局节点身份任务 + T1局部树结构节点身份任务 | 两任务都保留真实节点负；局部树任务消融跨数据集有反例 |
+| [MLGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MLGCL.md) | T1节点身份真实负对比 + T3图级summary对比 | 图级负由corruption构造；最终仍读节点表示 |
+| [M3SGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/M3SGCL.md) | T3多结构视图、sampled subgraph及online/target多路径对比 | 真实负池、EMA/stop-gradient和最终读出仍有缺口 |
+| [LS-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/LS_GCL.md) | T2节点/子图/全图不同表示间的triplet关系 | 三组负对象均为其他真实节点对应表示；作者下游有少量标签微调，不等同冻结线性 |
+| [ASP2023 / AMPGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/ASP_2023.md) | 多种节点级任务/分支共同更新表示，含真实节点比较及辅助关系目标 | 具体每项任务、负池和最终读出按E主文档核验；不把模块数量直接算作独立任务数量 |
+| [SPGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/SPGCL.md) | T1节点身份对比，Dirichlet energy指导低能量特征邻边正样本；其他真实节点为负 | 正样本质量选择与群体成员可靠性不同；代码评价与论文有差异 |
+| [CAP](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CAP.md) | C1社区代表子图筛选正样本，异社区真实节点为负 | 论文无标签预训练，但下游监督微调，不是严格冻结线性 |
+| [HCL / HPoolGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/HCL.md) | T3多尺度节点—图summary；池化层次中保留节点与原图目标/被舍弃节点的比较 | 负对象多为corruption或池化节点，不自动等于传统全量节点负 |
+| [MUSE / Community-CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MUSE.md) | 节点身份、社区分配或社区层次目标在不同方法中承担不同作用 | 需按各自主文档区分社区检测、聚类数和最终读出，不把同名“community task”统一处理 |
 
 ### 3.2 B分支：负样本集合和关系组织对F的补充
 
 | 资产 | 对F地图的任务增量 | 重要边界 |
 |---|---|---|
-| ProGCL | T1原身份对比不变；C1/C2用BMM估计负可靠性、权重化真实负，并可构造额外混合负表示 | 不删除原有负样本；可靠性后验不是真实类别概率 |
-| GRAPE | 学习节点对关系矩阵，并将关系用于不同方案的负样本屏蔽或正样本增加 | 关系矩阵估计与群体分配不同；论文/代码方案需分开 |
-| NML-GCL | T1真实节点对比，另学习负度量网络并交替更新 | 负度量是训练系统中的可学习对象，不是预先固定的语义标签 |
-| PNS | T1身份正项保留；C1用DPP从候选负集合选代表并加权 | DPP作用于负集合选择，不等于InfoNCE分母中存在负—负直接比较 |
-| NegAmplify / AdNGCL v2 | T1身份对比；easy/medium/hard负样本分池与动态参与 | 多个难度池可共同进入同一分母，不自动等于独立对比任务 |
-| E2Neg | C1从全图候选中选代表负样本中心并训练局部结构观察 | 代表选择、子图构造与真实负样本机制需拆开；不能用中心数替代负池证据 |
-| SGCL | T1节点跨视图关系用结构平滑的正/负mask形成平方误差目标 | 真实节点对保留，但不是普通InfoNCE分母 |
-| NeRS | T2一阶/二阶结构关系形成带符号的节点目标，并与跨视图身份对齐共同训练 | 负关系可具有负目标质量，不能当普通非负权重 |
-| CGDS | C1每个节点的正、负、fuzzy候选集合随课程边界扩展 | 样本集合变化不等于CurGL式逐节点任务路由；标签使用和实际loss仍待核 |
-| HCHSM | T3 node-global、node-subgraph、node-node多层次互信息任务，逐级筛选困难节点 | 负样本主要是corrupted views，不是传统真实节点负；筛选改变任务参与节点 |
+| [ProGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ProGCL.md) | T1原身份对比不变；C1/C2用BMM估计负可靠性、权重化真实负，并可构造额外混合负表示 | 不删除原有负样本；可靠性后验不是真实类别概率 |
+| [GRAPE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/GRAPE.md) | 学习节点对关系矩阵，并将关系用于不同方案的负样本屏蔽或正样本增加 | 关系矩阵估计与群体分配不同；论文/代码方案需分开 |
+| [NML-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/NML_GCL.md) | T1真实节点对比，另学习负度量网络并交替更新 | 负度量是训练系统中的可学习对象，不是预先固定的语义标签 |
+| [PNS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/PNS.md) | T1身份正项保留；C1用DPP从候选负集合选代表并加权 | DPP作用于负集合选择，不等于InfoNCE分母中存在负—负直接比较 |
+| [NegAmplify / AdNGCL v2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/NegAmplify.md) | T1身份对比；easy/medium/hard负样本分池与动态参与 | 多个难度池可共同进入同一分母，不自动等于独立对比任务 |
+| [E2Neg](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/E2Neg.md) | C1从全图候选中选代表负样本中心并训练局部结构观察 | 代表选择、子图构造与真实负样本机制需拆开；不能用中心数替代负池证据 |
+| [SGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SGCL.md) | T1节点跨视图关系用结构平滑的正/负mask形成平方误差目标 | 真实节点对保留，但不是普通InfoNCE分母 |
+| [NeRS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/NeRS.md) | T2一阶/二阶结构关系形成带符号的节点目标，并与跨视图身份对齐共同训练 | 负关系可具有负目标质量，不能当普通非负权重 |
+| [CGDS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/CGDS.md) | C1每个节点的正、负、fuzzy候选集合随课程边界扩展 | 样本集合变化不等于CurGL式逐节点任务路由；标签使用和实际loss仍待核 |
+| [HCHSM](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HCHSM.md) | T3 node-global、node-subgraph、node-node多层次互信息任务，逐级筛选困难节点 | 负样本主要是corrupted views，不是传统真实节点负；筛选改变任务参与节点 |
 | NCLA（E主文档） | T1多头邻居正样本与真实节点负 | 同时作为B/E/F交叉资产，唯一主文档归E |
 
 ---
