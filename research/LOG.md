@@ -678,3 +678,48 @@
 
 ### 下一项
 转入B-S3.2主题二“负样本集合如何形成、选择和组织”。优先比较PNS、NegAmplify、AdNGCL v2、PHASES、GraphTP、E2Neg、GRAIL、B²-Sampling、ConCur、CGDS；重点区分候选池容量、active负集合、anchor/key集合、预算/区域/难度、多样性、刷新和课程参与，以及这些变化对分母、共享编码器和最终读出的影响。主题一与主题二交叉调用，但不重复关系估计本身。无训练授权、无正式选题。
+
+
+---
+
+## 2026-11-28 — W005-B 阶段3.2主题二第一轮：候选集合、active集合与Anchor/Key角色比较
+
+### 本轮目标
+按B STATE进入主题二第一轮，比较候选集合如何转化为实际参与的负样本集合，并明确anchor、key和message source之间的角色边界。优先研究PNS、NegAmplify、AdNGCL v2，以E2Neg作为改变anchor集合的边界对照。未启动训练、未提出正式方法候选。
+
+### 实际恢复材料
+恢复main AGENTS/RESEARCH_TOPIC/SHARED_METHOD_DEVELOPMENT、W005整体路线、B STATE、阶段3整合计划、统一学习过程地图、主题一三份报告及R2固定报告。直接重读B单篇PNS、NegAmplify、E2Neg；恢复历史整合分支固定提交7943c98e6b2883c64dff2f4187be8ca58832d9aa中的AdNGCL v2完整机制报告；复用历史E2Neg/AdNGCL/NegAmplify参与机制比较。没有把历史摘要当作单篇文档替代；AdNGCL主文档继续保留在其历史归属，不复制或修改其他分支。
+
+### 主要比较结果
+1. **PNS：** 所有真实节点均形成局部随机游走query/key并承担anchor；先用关系拟合过滤负候选，再对剩余负集合做DPP联合选择和相似度加权。DPP是集合级选择意图，不等同逐key独立top-k。实际核、距离索引、预算、权重stop-gradient及推理读出仍有缺口；Eq4正分子仍是身份正，拟合S+不等于真实多正参与。
+2. **NegAmplify：** 所有节点保留anchor与正对；论文从每个anchor的同/跨视图其他节点候选按E/M/H难度分层，CSS各池使用共同采样比例，数量由全局loss窗口日程控制。作者固定代码只计算跨视图，middle切片、比例增长步长、正分母mask和test-guided选择均有已记录的实现/协议风险，不能把代码当论文忠实实现或复现。
+3. **AdNGCL v2：** 所有节点保留anchor；每个anchor固定K=256候选池，same/cross位置各半，按当前相似度分E/I/H；每组active数量由全图共享利用率eta决定。每20 epoch重评，RCR替换positive-like候选，组内周期刷新active身份；HANS门控不是逐节点预算。v2仍为预印本，未取得作者代码/S1，不能混入v1动态步长或旧结果。
+4. **E2Neg：** 谱中心集合同时成为anchor与key集合，非中心邻居可只作为消息来源；训练图被重构，非中心节点不一定进入任何训练子图，最终再用完整原图读取所有节点H。它改变anchor集合和消息路径，不是单纯改变某个anchor的负key池。固定源码有谱分解方向和原地增强alias疑点，静态检查未运行。
+5. **统一角色认识：** 一个节点未进入anchor i的active负集合，不代表它退出训练；它可能仍作为自己的anchor、其他anchor的key或message source。反之，仅作message source不等于自身输出行直接受到anchor loss。必须分别跟踪候选容量、active负集合、anchor集合、key集合、message source和累计key曝光。
+
+### 重要的跨方法区别
+- PNS：一次比较中的集合内部多样性（DPP意图）；
+- NegAmplify：每个anchor的难度覆盖；
+- AdNGCL：候选池与active预算分离、跨epoch身份刷新；
+- E2Neg：全局代表节点选择并缩小anchor/key集合。
+这些不能统称为负样本多样性。负样本数量也不等于梯度贡献；active key的直接梯度取决于当前分母softmax份额，key在多个anchor行中的累计作用需逐行统计。NegAmplify数量增长会机械改变loss与归一化；AdNGCL的组均值响应弱化计数影响，但仍受候选身份、正对相似度和重分组变化影响。
+
+### 作者证据与项目边界
+复用PNS Table3、NegAmplify v1 Table4、AdNGCL v2 TableIII/IV、E2Neg Table1/4的单篇文档记录；这些均为作者协议下结果，不跨论文排名，不是本项目复现。Suitable W001 R25同预算结果显示简单去重复在该项目设置下不弱于复杂facility/条件quality-DPP，但不是PNS复现，只用于约束“复杂集合算子必然有益”的假设。未运行作者代码或新增实验。
+
+### 新增产物与仓库更新
+新增主题二第一轮比较报告：W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md。同步更新：
+- research/W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md：增加主题二第一轮比较地图；
+- research/W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md：更新主题二进度与下一轮；
+- research/STATE.md：当前接续任务改为主题二第二轮；
+- research/w005_methods/README.md：增加报告导航；
+- 本LOG记录本轮。
+仅修改B分支，没有修改main、W005总分支、E/F或Suitable。
+
+### 完成度与质量判断
+**本轮完成：** 完成PNS、NegAmplify、AdNGCL v2和E2Neg四种完整学习方式的第一轮比较，明确候选集合、active集合、anchor/key和message-source的差别，并把集合内部多样性、难度覆盖、跨epoch身份刷新、全局代表节点选择分开。
+**尚未完成：** 主题二还未比较PHASES渐进mask、CGDS模糊区课程纳入、ConCur动态参与、GraphTP/GRAIL/B²区域或代表性组织；AdNGCL v2代码/S1、PNS DPP核、NegAmplify正式版/源码对应和E2Neg源码疑点仍有边界。
+**质量判断：** 本轮已从“采样算法分类”推进到“完整GCL中不同节点角色和集合层次的实际组织”。但不能由此判断哪种方式对冻结节点分类最好；也不能把anchor缩减、key采样和message source缩减混成同一个参与比例。
+
+### 下一项
+执行B-S3.2主题二第二轮：优先PHASES、CGDS、ConCur，比较动态参与日程、候选重排、渐进mask/模糊关系纳入；再按原文/实现证据评估GraphTP、GRAIL、B²-Sampling的区域配额、代表节点或集合组织。继续追踪候选身份、active预算、累计key曝光、anchor/key/message-source与实际梯度。完成后再判断主题二是否达到阶段性收束条件。无训练授权、无正式选题。
