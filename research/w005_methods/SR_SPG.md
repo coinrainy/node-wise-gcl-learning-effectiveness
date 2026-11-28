@@ -1,6 +1,6 @@
 # SR-SPG — Contrastive Graph Clustering with Structure-Robust Learning and Stable Prototype Guidance
 
-Yuanfu Ding, Xiufang Xu, Sen Xu, Xuesheng Bian, Shanliang Yao, Naixuan Guo, Wei Wang, Tian Zhou, Yuyang Shen. Neural Networks 202 (2026), Article 109056. [DOI](https://doi.org/10.1016/j.neunet.2026.109056) · [Publisher article page](https://www.sciencedirect.com/science/article/pii/S0893608026005162) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/42090868/) · [Institutional research news](https://xinxi.ycit.edu.cn/info/1105/21242.htm).
+Yuanfu Ding, Xiufang Xu, Sen Xu, Xuesheng Bian, Shanliang Yao, Naixuan Guo, Wei Wang, Tian Zhou, Yuyang Shen. Neural Networks 202 (2026), Article 109056. [DOI](https://doi.org/10.1016/j.neunet.2026.109056) · [Publisher article page](https://www.sciencedirect.com/science/article/pii/S0893608026005162) · [PubMed record](https://pubmed.ncbi.nlm.nih.gov/42090868/) · [Institutional research news](https://xinxi.ycit.edu.cn/info/1131/21232.htm).
 
 **Evidence status: partial.** The publisher preview, PubMed abstract and institutional research notice confirm the central framework and the role of its components. The full paper's detailed equations, update schedule, ablations and author code have not been independently inspected. Do not fill in missing formulas or claim this is a fully verified implementation.
 
