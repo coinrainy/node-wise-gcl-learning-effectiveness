@@ -13,7 +13,7 @@
 
 | 研究部分 | 当前状态 |
 |---|---|
-| 第一部分：各方向关联成熟方法研究 | B/E/F各完成首轮关联研究；已有单篇方法资产和关联报告，原W005 R1–R4不计入各入口轮次。三个入口下一组任务仍独立。 |
+| 第一部分：各方向关联成熟方法研究 | B已完成16轮并进入方向内知识整合S3.2；E已完成22轮，继续补强成员共同学习；F已完成22轮，继续扩展跨尺度节点任务与多图层次任务。三个入口独立维护单篇方法资产、覆盖审查和下一轮任务，原W005 R1–R4不计入各入口轮次。 |
 | 第二部分：方向内综合后的总体知识整合、共同判断 | 尚未开始新的实质整合。由各子对话先形成可追溯的方向内认识；本分支负责汇合和用户参与的选择。可以按已有成果提前部分整合，不必等待所有方向全部完成。 |
 | 第三部分：基于研究积累的具体方法发展 | 保留历史候选，不默认续接；待有足够可靠认识且用户选择有价值的思想后，可开独立方法研究对话并深入发展。 |
 | 第四部分：共同评价及GPT/Codex实验协同 | 无新增训练授权、实验或正式选题。由实际研究价值决定何时进行有限实验，不强制阶段顺序。 |
@@ -22,11 +22,11 @@
 
 | 工作 | 分支与独立状态入口 | 当前任务与质量 |
 |---|---|---|
-| W005-B：负样本学习 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/STATE.md) | 已完成1轮；B1负适合性、困难程度及利用，5篇资产；下一组为多负对象竞争与集合组织。 |
-| W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成1轮；E1节点与群体协同，3篇资产；下一组为成员共同学习（E2）。 |
-| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成1轮；F1表示与职责，3篇论文资产及H/Z；下一组为关系与比较任务（F2）。 |
+| W005-B：负样本学习 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/STATE.md) | 已完成16轮；B-S3.1学习过程地图已完成，当前推进S3.2跨方法联系与差异比较；ConCur、CGDS、DCGCL、B2、GRAIL等仍有原文/实现缺口。 |
+| W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成22轮；已扩展社区/成员、跨层级、重叠群体、成员可靠性等研究；下一项E14-M9研究多个真实成员如何共同形成群体表示与判别任务。 |
+| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成22轮；已补强跨层节点身份、节点—邻域/子图、多图graph-level局部/全局任务；下一项R23继续单图节点级跨尺度任务与真实负关系组织。 |
 
-各入口第一轮的具体任务、起始证据及预期成果已写入各自STATE。每个子对话独立维护本分支；每轮记录目标、实际成果、质量、遗留问题、下一步、待总体整合的证据。不固定阅读名单、轮次或论文数量。上述摘要为建立时状态；实时进展必须读取各子分支最新STATE，不能从本表推断。子分支不是新的W或固定论文题目。
+各入口持续独立维护本分支；每轮记录目标、实际成果、质量、遗留问题、下一步及待总体整合的证据。不固定阅读名单、轮次或论文数量。上述摘要是最近一次协调快照；实时进展必须读取各子分支最新STATE，不能从本表推断。子分支不是新的W或固定论文题目。
 
 ### 当前共同资产组织（2026-11-28，用户确认）
 [单篇方法研究资产规范与导航](W005_METHOD_ASSET_GUIDE.md) 为W005三个并行入口的共同要求。首轮整理已完成11篇论文主文档及1份项目内部H/Z资产（复用既有证据，不代表全部机制均已核全），各方向下一项任务保持。固定资产目录：[B@3dee571b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3dee571bfea6cb308522f54b7bd98530529a0aa1/research/w005_methods/README.md)、[E@69b501d7](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/69b501d77eae20fed3d8e2ba87a76f19a6a47a8d/research/w005_methods/README.md)、[F@4bc67c26](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4bc67c2667d598f36366ad904b1e421793baf484/research/w005_methods/README.md)。本次读取并更新后各子分支提交B 502dceaf、E 8f4ef4a8、F 8b6f7c07。以后按源索引与固定证据去重，关联研究同步完善单篇文档，方法发展充分利用完整资产，不以建档数计研究进展。此为W005组织调整而非总体实质整合、全局规则变化、选题或训练授权。
@@ -43,7 +43,7 @@ R4已核gCooL、GraphECL完整机制、关键消融和作者代码边界，较R1
 4. 需要用户选择研究思想、跨方向综合或实验投入时，呈现有依据且实质不同的选项和独立建议。经用户选择的具体方法可另开独立分支；同一候选的多轮发展通常保持一个对话。跨方向成果及项目级共用知识由总协调核实后写入 main，子对话不并发改写共同文件。
 
 ### 已汇合成果
-三个新子工作已各有首轮成果，尚未进行总体实质综合或吸收为main共同知识。总协调后续记录读取的子分支版本、吸收的关键认识、遗漏与补充任务；原始证据保留在源分支。W001–W004和历史Suitable结果仍为共同知识，不重置其工作状态。
+B/E/F持续积累了单篇方法资产和专题报告；main的SHARED_METHOD_DEVELOPMENT已同步吸收至W005-F R22。尚未进行新的W005整体实质综合或正式方向选择。总协调后续记录读取的子分支版本、吸收的关键认识、遗漏与补充任务；原始证据保留在源分支。W001–W004和历史Suitable结果仍为共同知识，不重置其工作状态。
 
 ## 历史研究成果（保留原判断及时间边界）
 
