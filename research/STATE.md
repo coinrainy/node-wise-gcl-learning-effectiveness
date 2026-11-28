@@ -1,6 +1,6 @@
 # Current Research State — W005-B 负样本学习
 
-> 2026-11-28，W005子工作，已完成4轮实质关联研究（R3初步综合后重新开放）；B4取得部分实质进展、覆盖仍开放，下一项B-R5。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
+> 2026-11-28，W005子工作，已完成5轮实质关联研究（R3初步综合后重新开放）；B5取得实质机制覆盖，B4/B5证据缺口仍开放，下一项B-R6。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
 
 ## 研究定位及恢复入口
 - [W005整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断及其他子工作。
@@ -12,7 +12,9 @@
 已整理首轮资产：[固定目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3dee571bfea6cb308522f54b7bd98530529a0aa1/research/w005_methods/README.md)，ProGCL、Node Similarity、AUGCL、GRAPE、NML-GCL（5篇）。本次复用首轮及既有原文/代码记录，保留未核部分，不新增文献研究轮次、训练或选题；本次组织调整不改变研究轮次。不是要求先整理全库再开始研究。
 第二轮已新增PNS、NegAmplify独立文档并登记[AdNGCL v2历史完整主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7943c98e6b2883c64dff2f4187be8ca58832d9aa/research/PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md)，现本目录有8个核心论文入口（7份本分支文件、1份共享既有专篇）。具体证据范围见索引及报告。
 第三轮新增M-Mix、ID-MixGCL、HNGCL独立主文档，登记共享DropMix主文档并复用ProGCL。R3时12个方法入口（本分支10份，共享2份，含DropMix邻近方法），证据状态不同，不将代码核查等同复现，不将邻近任务当合规实现。
-第四轮新增FD4GCL、IFL-GCL、DGCL-PU、GDCL独立主文档。当前16个入口（本分支14份、共享2份；含部分核实和不完全合规/邻近方法），证据详见主文档。
+第四轮新增FD4GCL、IFL-GCL、DGCL-PU、GDCL独立主文档。R4时16个入口（本分支14份、共享2份；含部分核实和不完全合规/邻近方法），证据详见主文档。
+
+第五轮新增AdaS、SGCL、NeRS、UGCL四份主文档，复用F的CaliGCL主文档（固定536857ff）。当前21个方法入口（本分支18份、共享3份；证据级别不一），详见目录；不等于21篇完整复现或均已严格合规。
 
 ## 当前部分及关联组进度
 总体路线第一部分A：分方向深入理解相互关联的成熟方法。已有main共同基础、W001负关系/负集合实验、W003/W004负样本研究、W005 R1/R3。轻量地图见[R1报告](W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §1。
@@ -20,7 +22,8 @@
 - 第二组（多负对象竞争与集合组织）：已完成首轮关联研究，PNS、NegAmplify、AdNGCL v2为主组；E2Neg仅作节点角色参照。
 - 第三组（负对象构造及实际学习作用）：已完成关联研究。ProGCL、M-Mix、ID-MixGCL、HNGCL及DropMix邻近实现覆盖附加负、改变query/身份目标、替换负与可学习负对象的不同组织；非全部成熟方法穷尽。
 - 第四组（潜在假负与不确定关系角色）：首轮关联研究取得实质进展，四份主文档；LocWGCL、CGDS、PMGCL/LAD原文/实现缺口及暂缓角色机制仍开放，非充分覆盖。
-- B方向前三组及第四组已有成果可供部分汇合，但经用户反馈及覆盖复核，尚未达到整体充分展开的判断；恢复更多实质相关学习方式组，不默认进入总体整合或方法选择。
+- 第五组（负目标与困难响应）：AdaS非单调采样与极化、SGCL平方相似目标、NeRS带符号关系目标、CaliGCL分块与关系校准、UGCL观察关系和负权协调，首轮研究已达可接续质量；PUGCL及实际实现边界仍开放。
+- B方向前五组已有成果可供部分汇合，但经用户反馈及覆盖复核，尚未达到整体充分展开的判断；恢复更多实质相关学习方式组，不默认进入总体整合或方法选择。
 
 ## 第1轮成果与质量（2026-11-28）
 [详细报告（固定提交）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md)
@@ -55,10 +58,16 @@
 - DGCL-PU原图一次PU估计与在线难度融合，非硬转正或额外正例；K、§4.2标记样本指称、非负保护、权重梯度和严格评价未认证。GDCL作者联合学习目标与公开代码存在边界，后者预设真实簇数、真实标签聚类准确率用于checkpoint/停止、test选probe最高，不合规。FD4GCL阈值方向文字/公式矛盾及中文/英文差异待核，未取得完整多正分母实现。
 - LocWGCL正确DOI修为3370149，依旧只得历史原作者后续GA-GCC复述；CGDS全文403、PMGCL仅算法片段、LAD摘要/片段。不创建无实质内容的主文档或认证完整机制；B4仍开放补核。现有阶段仅达到继续相关方式研究的程度，不转入默认总整合。没有新训练、正式选题或证实新增分类收益。
 
-## 下一项具体任务 — B入口第五轮（可自主接续）
-**目的：** 研究不同负学习目标及困难响应、去偏、关系平滑，不局限于关系筛选、挖正或负权相似度。  
-**实施：** 按[覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/713b9e7d55e21f969fc52de0696326dd1a710903/research/W005_B_COVERAGE_REASSESSMENT_2026-11-28.md)恢复AdaS、SGCL、CaliGCL历史记录，选具有实质区别的若干完整方法，视证据纳入NeRS、UGCL/PUGCL等关联工作及其他真实近邻。核完整架构、实际正负对象/损失、困难响应、优化与最终读出、作者实验及任务适配；同步独立主文档和比较报告，不为填数量凑论文。联系R1/R4真实梯度作用与已有项目反例；如有源码按需核实，不预设必须开发新损失、统计推导或GRACE底座。   
-**保留入口：** B4局部假困难负、模糊/暂缓关系及PMGCL证据缺口，若取得原文/可核实不同方式可另补；B5不固定一轮结束。B6多负关系平衡、区域与参与（E2Neg、GRAIL、B2-Sampling、GraphTP、共享DPCAC/DCMSL等）；B7关系形成/训练反馈/非混合构造（WLGCL、HiTCo/DCGCL等）。按实际进展多轮研究，部分成果可共享；不按主文档数决定结束，不默认整合、固定选题或训练授权。
+## 第5轮成果与质量（2026-11-28）
+[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/299a77303e78aa2fff38f16a4f1e44ae41a4538e/research/W005_B_R5_NEGATIVE_OBJECTIVES_AND_DIFFICULTY_RESPONSE_2026-11-28.md)。按计划研究AdaS、SGCL、CaliGCL、NeRS，额外核UGCL正式主文作为不同机制的关联补充。新增四份独立主文档，复用F的CaliGCL，不重复建档。
+- AdaS非单调采样+PoR+PU去偏：PoR并非直接推远负样本，简化w×exp(D)峰值不同于采样重要性；先验/源码/严格协议待核。SGCL实际两个独立GCN、平方掩码目标；固定单对score最优不等于关系权，公开代码标准化内积、掩码平方、方向及批更新与论文有差异。直接查Suitable固定SGCL pilot：CiteSeer 70.5708%，1 encoder seed/10下游划分，encoder1，历史test-guided，不等于发表分数复现或方向否定。
+- NeRS实际signed target使非邻居获得额外排斥，不是置信权；两MLP对应不同关系任务，跨视图真实节点实例竞争。作者Table9负平滑有明确消融证据，但Eq10不含融合α，更新、r/K选参和严格线性待核。CaliGCL复用F原文/实现边界，分块指数聚合不是独立语义头，也不必降低假负score；关系判别与表示学习反馈有研究价值。UGCL同U通过1−U参与边选择、U参与真实负项，主文已核，附录/源码/K/读出/更新待核；不以增强为主线。
+- 实质增量：区分选择/估计关系、负比较要求、当前学习对后续负作用反馈、不同关系任务配合。联系W001真实复杂负集合反例、W003统一鲁棒对照和W004辅助/读出差异。保留不同发展入口，不预设组合、新公式或底座。PUGCL仅摘要/题录，保留缺口，不建空壳文档。第五组达到可继续其他相关方式的质量，未穷尽覆盖/未认证新分类增益，未运行新实验或选题。
+
+## 下一项具体任务 — B入口第六轮（可自主接续）
+**目的：** 研究多个真实负对象的竞争组织、区域均衡、参与和实际判别职责，不只研究单个负权、R2简单集合选择或群体聚合。
+**实施：** 恢复E2Neg历史完整记录，按实际联系优先GRAIL、B2-Sampling、GraphTP及可核实近邻，复用E的DPCAC/DCMSL及F相关资产；DCMSL E/F重复主文档待总协调归并，B不再重复。核完整训练、负对象/组或区域的真正学习角色、候选与实际负贡献、组间及组内竞争是否独立、最终读出、真实类数/标签/冻结协议、作者实证与公开实现。联系W001 R24/R25实际反例、R2数量与曝光区别，不预设群体学习或复杂选负。同步单篇主文档和实质比较报告。
+**保留入口：** B4局部假困难负/模糊暂缓角色/PMGCL，B5 PUGCL及实现边界按价值补核；B6可多轮。B7关系形成、训练反馈和非混合负构造（WLGCL、HiTCo/DCGCL等）仍开放。按证据调整顺序与深度，不按文档数量结束，不默认总体整合、选题或训练授权。
 
 ## 待总体整合/共享成果
 未整合：R1固定证据 [报告提交4819ef29](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §3.3–3.5、§4–6。GRAPE实际两种角色学习及软mask纠正、AUGCL图级/节点边界、NML学习反馈和适合性/困难性/实际作用的统一认识可供E/F与其他W调用。总协调按实际读取版本核实后写入共同知识；本轮仅写B分支，不并发修改main或W005总分支，不改Suitable。
@@ -70,3 +79,5 @@
 未整合：R3后[覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/713b9e7d55e21f969fc52de0696326dd1a710903/research/W005_B_COVERAGE_REASSESSMENT_2026-11-28.md)，当前B研究重新开放，前三组不是整体充分覆盖；总协调应读取本节最新判断，不沿用旧的默认收束建议。
 
 未整合：R4 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/59846150f0899c419c15b9b4802118753b93ee99/research/W005_B_R4_FALSE_NEGATIVE_ROLE_AND_RELATION_FEEDBACK_2026-11-28.md)及四份独立主文档。IFL额外匹配与竞争分母、方向缓存/评价差异，DGCL-PU原图与在线负作用，GDCL标签与测试选择不合规，FD4GCL中文/英文证据与阈值差异。B4不足仍开放；下一项B5，不把R4视为整体覆盖完成。仅B更新。
+
+未整合：R5 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/299a77303e78aa2fff38f16a4f1e44ae41a4538e/research/W005_B_R5_NEGATIVE_OBJECTIVES_AND_DIFFICULTY_RESPONSE_2026-11-28.md)，AdaS/SGCL/NeRS/UGCL新主文档和CaliGCL F主文档共享登记。实际负梯度/目标/反馈区别、SGCL源码和项目历史pilot、NeRS signed目标及融合边界、UGCL观察/负权协调等可供总协调吸收。仅B分支更新。
