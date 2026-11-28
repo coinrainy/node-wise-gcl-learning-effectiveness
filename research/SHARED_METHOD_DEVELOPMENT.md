@@ -737,9 +737,9 @@ S3.3第一轮形成四主题证据地图；第二轮继续逐项复核消融归�
 
 ## W005-F S3.1 R2：可跨方向复用的任务组织分析维度（2026-11-28）
 
-来源：[F全量资产映射与反向审查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R2_FULL_ASSET_MAPPING_2026-11-28.md)；[F全量任务—机制矩阵](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R2_FULL_TASK_MECHANISM_MATRIX_2026-11-28.md)。
+来源：[R2全量任务—机制映射](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R2_FULL_TASK_MECHANISM_MAP_2026-11-28.md)；[R3统一地图反向压力审查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_1_R3_REVERSE_PRESSURE_AUDIT_2026-11-28.md)。
 
-F对84份本地方法/项目资产映射后，补充三项可供B/E及后续方法比较复用的检查维度：
+F完成84份本地方法/项目资产映射并对统一地图进行反向审查后，补充三项可供B/E及后续方法比较复用的检查维度：
 
 1. **节点参与角色：** 分开记录当前任务的anchor、其他anchor的positive/negative key、子图/群体上下文成员、仅经消息传播影响表示的节点，以及代表anchor子集。候选集合变化、key采样、anchor子集和逐节点任务路由不是同一机制。
 2. **目标来源与梯度路径：** 记录目标来自固定图关系、online表示、EMA/teacher、伪原型、assignment、corruption或其他任务输出；同时记录stop-gradient、实际接收梯度的参数及交替更新顺序。共享encoder本身不足以说明任务如何耦合。
