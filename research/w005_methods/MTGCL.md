@@ -1,0 +1,11 @@
+# MTGCL — Multi-scale tree-guided contrastive learning for structure-aware graph representation
+Jiajie Du et al. Complex & Intelligent Systems 12, article 92 (2026-01-06). [DOI/正式开放全文](https://link.springer.com/article/10.1007/s40747-025-02219-7)。W005-E R6。**原文核心框架与作者实验已核，实际源码、树边定义/具体读出仍有缺口。** 复用[历史机制索引MTGCL条目](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/LEARNING_MECHANISM_INDEX.md)，本轮定向补核正式HTML §方法 Eq1–20、实验/消融与Data availability；无PDF分析、无训练。论文未提供明确源码链接，按题名及作者检索未找到可确认官方仓库。注意区别同名其他MTGCL。
+## 完整原文框架
+输入真实属性图A/X，作者首先围绕各节点用BFS提取k-hop局部树，固定度上限Dmax=10，访问集合/排序邻接决定树，合并各中心的树边得到保持N节点的全图结构视图T_k。它不是HCL/HPoolGCL删除节点的嵌套层次，也不是最小结构熵社区编码树。作者Eq2写E_k(v)={(v,u):u∈N_k(v)}且称first-visited；正文及算法讨论BFS树与访问路径，Eq2看似root到多跳节点的边，和论文报告Cora K=2、degree10时5158条unique edge/原图5429的描述并不完全澄清实际实现。局部正例究竟原图一阶邻居、BFS父子树边还是root连接多跳节点须核代码。
+双观察边drop、属性mask，原文Eq5–8使用预先定概率/每轮重采样，并非已经实现每节点在线自适应概率；Eq5写树邻接，Eq7/8写A且两个视图式相同，具体视图构造细节需实际实现确认。共享两层GCN+BN/ReLU，双视图及树结构观察均通过共享编码器与两层MLP投影（BN/ReLU）。所有节点进入full graph encoder。两个任务：
+- 全局Eq12–14跨视图同身份正、所有其他真实节点为负，两个方向描述（Eq13第二分母写U_j^2与U_i^1，似重复第一行而非反向转置；不假定实际正确对称）。保留传统真实节点级负（至少跨视图，不是GRACE同/跨完整分母）。
+- 局部Eq15–16在树结构U^(k)上逐个节点i，以E_k中相邻j为正，非自身且不属于P(i)的真实节点作为负；对每个(i,j)单独计算一正多负CE，再按w_ij=(p_i+p_j)/2加权/正边数量归一。论文文字k>=2者为负，与Eq2可能包含多跳root-edge的表达存在实质歧义。不能称该目标确切区分所有k-hop层，也没有独立群体摘要/层间匹配。加权p的来源及实际实现待核。
+- Eq17 L=L_info+lambda L_struct，Adam共同训练共享GCN和projector，无EMA/额外独立群体编码器。原文理论描述两个任务共同产生梯度；局部结构任务可能帮助区分不同局部关系，也可能与全局实例或类别共同性冲突（分析，非作者实测）。§实验使用scikit-learn L2逻辑回归，10/10/80划分、固定SSL轮数、作者声明验证网格选参且不用test；未明确最终编码原图或树图、投影前后/融合与严格冻结代码，不从常见GRACE推断。预训练构造不显示真标签/类数，监督仅下游；核心论文真实负原则适配，完整协议未核。
+## 作者实验及可继承价值
+作者Table3完整Cora85.3/CiteSeer76.4/PubMed86.4/DBLP85.1/PolBlogs93.3。Table4去TV Cora83.3/CiteSeer72.1/PubMed86.7/DBLP84.2/PolBlogs82.8；完整前三图85.3/76.4/86.4。PubMed去TV反而更高，不能说每个图受益。去ED/FM也有对照，但TV消融改变树视图与相关任务配方，不独立隔离结构loss的效果；作者对GAT/GraphSAGE的弱底座比较亦不能归为单个机制的因果。原文没有证实动态增强，且PolBlogs不是真实同配属性图的直接等价证据。所有数字为作者协议，不是Suitable新结果。
+与[HPoolGCL](HPoolGCL.md)/[HCL](HCL.md)的实际区别：MTGCL全图实例区别保持，通过结构视图再组织细粒度关系判别，不以节点丢弃或摘要负代替实例任务。与F的RELGCL多hop群体相对比较、DCMSL节点+社区、HomoGCL邻居关系学习有关联；MTGCL主要是逐边节点任务，不能仅因名为tree就理解为真正的层次群体对比。后续可研究不同粒度学习任务如何保留原有实例区别、怎样自然处理结构与共同语义，而非默认把多跳变成负或改传播/增强作为主方向。重要对照是固定架构/读出下任务开关、简单可靠结构关系；保留论文/代码边界和D001。无新增实验或选题。
