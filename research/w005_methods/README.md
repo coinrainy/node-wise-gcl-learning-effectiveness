@@ -129,8 +129,6 @@
 **主题三定向覆盖检查已完成**：[覆盖检查报告](W005_B_S3_2_THEME3_TARGETED_COVERAGE_CHECK_2026-11-28.md)。本轮补入GROC（2021）和SP-AGCL（KDD2023）两个此前未进入B方法目录的节点级对抗/辅助视图方法；明确它们都通过节点身份保持的视图对比改变正负节点表示，不生成独立负样本向量。NeurIPS2023 GraphACL（非增强式邻居预测+uniformity负项）转为主题四入口；TKDD2024 GraphACL和AFANS是图级方法，不计节点级覆盖。主题三达到阶段性收束条件，LAD/AD-RGCL/DCGCL等公式/代码缺口保留，不阻塞主题四。
 
 
-**S3.2主题四第一轮已形成[多个比较目标如何共同影响节点表示报告](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)**：恢复并比较GraphACL（NeurIPS2023）、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16已有SUGRL/C2F/NCLA。区分独立目标共享表示、多个负比较分区进入同一目标、多视图复用同一对比目标、同一负集合承担不同参照要求和替代目标。GraphACL以邻居预测和uniformity为核心，因项目不以预测任务为主而仅作邻近参照；gCooL的DeCA代码分支主要更新社区中心，社区对比和节点对比更新节点编码器；GraphECL是一个广义目标中的多负分区；LCN代码含层间与输入—浅层两个对比项。主题四继续开放。
-
 
 **S3.2主题四第一轮已形成[多个比较目标如何共同影响节点表示报告](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)**：恢复并比较GraphACL（NeurIPS2023）、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16已有SUGRL/C2F/NCLA。区分独立目标共享表示、多个负比较分区进入同一目标、多视图复用同一对比目标、同一负集合承担不同参照要求和替代目标。GraphACL以邻居预测和uniformity为核心，因项目不以预测任务为主而仅作邻近参照；gCooL的DeCA代码分支主要更新社区中心，社区对比和节点对比更新节点编码器；GraphECL在单一广义目标内整合不同负比较分区；LCN代码含层间与输入—浅层辅助对比；HCHSM的多层次BCE负对象不是传统真实节点负样本。主题四继续开放。
 
