@@ -1,0 +1,135 @@
+# E14-M9 第一轮：跨粒度节点—子图—图对象学习
+
+日期：2026-11-28  
+分支：phase2/w005-e-group-learning  
+轮次：第23轮（E14-M9第一轮，部分完成）  
+状态：纠正历史重复安排；研究GL-GCL、CGKS和TKDE injective multi-scale GCL的现有可核机制，复用GSC/FOSSIL/STAR/N2N/NCLA/M3SGCL/HPoolGCL等资产，尚未取得三篇目标论文的完整方法证据。本轮不进入正式方向综合、不构思新方法、不启动训练或选题。
+
+## 1. 本轮范围修正：不重复GSCL/RELGCL
+
+原计划曾建议重新研究GSCL与RELGCL。恢复E14-M1后确认该组已在第14轮深入核查：
+- GSCL arXiv v3与RELGCL IJCAI2025正式原文已作版本及机制关系核查；
+- 两者核心组织、主要作者和主要同配结果/消融高度重合，不作为两次独立实证；
+- Pairwise/Listwise目标、真实成员集合的相对比较及GSCL均匀/PageRank成员采样实验已记录；
+- E14-M1明确不另建GSCL主文档，避免重复计数。
+
+本轮因此不重复GSCL/RELGCL。E14-M9转向与hop-shell集合相对排序不同的学习对象：节点、节点诱导子图、池化子图、粗化图视图之间的跨粒度比较任务。
+
+## 2. GL-GCL：两层图视图中的节点和子图多目标
+
+新增部分核查主文档[GL-GCL](w005_methods/GL_GCL.md)。
+
+论文：Wen Li, Kairong Li, Kai Yang, *Global Augmentation and Local-aware Multi-view Graph Contrastive Learning*, Physica A 673 (2025), 130685, DOI 10.1016/j.physa.2025.130685。
+
+### 已核机制
+
+出版社摘要/预览和SSRN元数据/摘要确认：
+1. 两个图层次：原始图，以及通过图增强生成的global-structure graph；出版社结论片段说明用KNN确保每个节点至少k个邻居。
+2. 两个图层次都形成local和global两种观察。
+3. local侧：通过节点排名形成语义子图，不局限一阶邻居；目标节点/子图经共享GNN编码得到local target-node embedding；对局部子图节点表示进行average pooling得到subgraph embedding。
+4. global侧：使用共享GNN encoder与MLP得到global node embeddings。
+5. 作者明确提出四种对比视角：global node-node、local node-node、node-subgraph、subgraph-subgraph。
+
+### 证据边界
+
+ScienceDirect全文及SSRN 16页PDF访问受限，未取得公式/附录/代码。正负对象、四项分母、正样本对应方式、任务权重、增强细节、最终读出、预训练是否用真实标签/类别数、冻结线性评价均未核。没有确认作者官方代码。
+
+### 与已有方法的区别
+
+- GSC/FOSSIL：使用WD/GW/FGWD运输匹配子图成员及内部结构；GL-GCL的预览明确以average pooling形成子图向量，并设置node-subgraph/subgraph-subgraph对比。
+- STAR：DeepSets形成集合表示并做set InfoNCE，且有node identity目标、集合表示进入最终读出；GL-GCL的可见框架是平均池化和四个多层次对比任务。
+- N2N/NCLA：前者先聚合邻域，后者逐邻居比较；GL-GCL额外明确subgraph-subgraph任务。
+- M3SGCL：multi-scale high-order/global subgraph views、online/target Siamese及多路径loss；GL-GCL明确原图/全局增强图两层、local/global两类观察和四个任务。
+- CGKS：图金字塔中粗粒度图视图两两对比，不等于GL-GCL的节点—子图与子图—子图任务。
+
+### 项目适配
+
+GL-GCL是直接GCL且报告节点分类/链路预测，但增强是核心构成；真实节点负、无标签/未知类别数和冻结线性读出都未核。它是重要的多对象任务组织参照，不是已确认合规基线。
+
+## 3. CGKS：粗化图金字塔之间的跨尺度协同
+
+新增部分核查主文档[CGKS](w005_methods/CGKS.md)。
+
+论文：Yifei Zhang et al., *Contrastive Cross-scale Graph Knowledge Synergy*, KDD 2023, pp.3422–3433, DOI 10.1145/3580305.3599286。
+
+### 已核机制
+
+官方KDD proceedings与作者/学校记录确认：
+- 建立由多个coarse-grained graph views组成的graph pyramid；
+- 每个图视图由topology-aware graph coarsening layer生成，方法扩展Laplacian Eigenmaps并使用negative sampling；
+- 不同coarse-grained graph views之间建立pairwise contrastive loss，联合优化cross-scale knowledge synergy；
+- 作者主张该目标促进尺度间知识共享并稳定训练。
+
+### 关键边界
+
+目前只有官方摘要/作者记录，ACM全文403，未定位作者代码。特别要区分：coarsening layer中的negative sampling不等于传统节点级InfoNCE的真实节点负样本池。下游任务是否包括节点分类、节点与粗图的映射、正负分母、冻结读出、类别数依赖及作者消融都未核。
+
+### 与已有方法的区别
+
+- StructComp/IGCL-CS：社区/图粗化改变训练对象；CGKS强调多个粗图视图之间的pairwise cross-scale synergy。
+- HPoolGCL：层次池化和跨粒度目标；CGKS以拓扑感知coarsening生成图金字塔。
+- Mazi：跨层parent社区表示与节点表示交替更新，但不是GCL；CGKS没有已核node-parent语义目标。
+- GL-GCL：明确node-node/node-subgraph/subgraph-subgraph任务；CGKS当前可核证据是coarse-view-to-coarse-view对比。
+
+CGKS是E4跨尺度图视图协同的重要线索，但目前不能归入合规节点级GCL直接证据。
+
+## 4. TKDE 2024：Injective Node Augmentation多粒度学习
+
+新增部分核查主文档[Injective Multi-Scale GCL](w005_methods/Injective_MultiScale_GCL.md)。
+
+Haonan Zhang et al., *Multi-Scale Self-Supervised Graph Contrastive Learning With Injective Node Augmentation*, IEEE TKDE 36(1), 2024, pp.261–274, DOI 10.1109/TKDE.2023.3278463。
+
+IEEE摘要确认：
+- 以每个节点及其邻居组成子图，提出理论上injective的可训练node augmentation；
+- subgraph-level目标比较augmented与original node views；
+- graph-level和node-level目标分别从原图提取global与local contextual information；
+- 作者在四个真实数据集上报告node classification结果。
+
+全文、具体公式、负样本、三任务梯度、标签/类别数使用、最终冻结读出和代码均未核。该工作是直接的多粒度节点GCL线索，但目前只能作为摘要级资产。
+
+## 5. 三种跨粒度组织方式的区别
+
+| 方法 | 跨粒度对象 | 主要关系 | 当前证据 |
+|---|---|---|---|
+| GL-GCL | node、pooled subgraph、global node；原图与增强图两层 | 四个node/node-subgraph/subgraph-subgraph对比任务 | 摘要/预览，完整公式与负池未核 |
+| CGKS | graph pyramid中的多个coarse-grained graph views | 任意两粗图视图的pairwise cross-scale contrast | 官方摘要，任务单位和负池未核 |
+| TKDE Injective Multi-Scale GCL | augmented node view、node-induced subgraph、原图node/global context | subgraph、node、graph三种粒度目标 | IEEE摘要，完整损失与读出未核 |
+
+它们都被称为multi-scale/multi-granularity，但不是同一种学习方式：
+- GL-GCL是多个局部/全局对象之间的对比；
+- CGKS是粗化图视图之间的跨尺度知识协同；
+- TKDE工作是以injective node augmentation构造子图级观察，并与原图node/graph context共同学习。
+
+不能把它们统称为“多尺度池化”，也不能把CGKS coarsening中的negative sampling当作节点负样本保留的证据。
+
+## 6. 与已有E资产的联系
+
+- **GSC/FOSSIL**：局部子图内部成员的结构/属性匹配与真实节点任务；
+- **STAR**：成员集合函数及set contrastive，最终读出也使用集合表示；
+- **N2N/NCLA**：邻域先聚合与邻居逐个比较；
+- **M3SGCL**：多尺度子图视图、online/target和多路径目标；
+- **HPoolGCL/HCL/MTGCL**：层次池化、不同结构层级及树/多跳任务；
+- **StructComp/IGCL-CS**：图粗化、社区对象与原图节点表示；
+- **GSCL/RELGCL**：已在E14-M1完成的hop-shell成员集合相对排序，本轮不重复。
+
+这组资产说明，跨粒度任务至少涉及成员匹配、集合表示、node-subgraph对比、subgraph-subgraph对比、粗图视图协同和层次池化等不同学习对象。它们的负样本单位、梯度路径和最终读出仍需要逐方法核实。
+
+## 7. 本轮质量判断
+
+**目标部分完成。**
+- 纠正了重复研究GSCL/RELGCL的安排，严格复用E14-M1，不重复建档。
+- 新增3份部分核查方法主文档：GL-GCL、CGKS、TKDE Injective Multi-Scale GCL。
+- 形成三种跨粒度学习对象组织的实质区分，并与GSC/FOSSIL/STAR/N2N/NCLA/M3SGCL/HPoolGCL等已有资产对照。
+- 重要缺口仍在：三篇新方法都未取得完整损失与负池证据；尚不能判断其是否保留传统真实节点负、是否不依赖真实类别数、是否采用冻结线性读出。
+- 没有作者代码运行、复现、训练、正式方向综合或选题。文档数量不代表研究覆盖完成。
+
+## 8. 下一项E14-M9第二轮
+
+继续研究跨粒度对象之间的完整学习方式，不回到GSCL/RELGCL重复阅读。优先：
+1. 继续寻找TKDE Injective Multi-Scale GCL、GL-GCL和CGKS的全文/作者实现，核对正负对象、负池、损失交互、类别数及冻结读出；若没有新来源，不重复访问同一受限链接。
+2. 寻找其他完整证据更充分的普通属性图节点级方法，重点关注node-subgraph、subgraph-subgraph、graph-pyramid及节点与群体跨层关系，不能仅因题名含multi-scale就收录。
+3. 复用GSC/FOSSIL/STAR/M3SGCL/HPoolGCL/MTGCL/StructComp等文档，比较实际成员是逐个参与、被匹配、被池化，还是作为粗图视图之间的关系对象。
+4. 对每种方法单独核查传统真实节点负、无标签/未知类别数、冻结线性分类及作者消融。不能把负采样、腐化样本或粗图负对象当成同一类负样本。
+5. 继续开放E1—E5，不因本轮三篇跨粒度方法而将E方向收窄为子图对比或图粗化。
+
+本轮仅更新E分支，不修改main、B、F或Suitable。
