@@ -1,4 +1,4 @@
-# W005-E 单篇方法资产目录
+# W005-E 单篇方法研究目录（E14-M4已完成本轮补强；46份方法文档，含邻近/部分核查）
 
 统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3 已研究资产；每篇唯一主文档。
 
@@ -7,7 +7,7 @@
 | [gCooL](gCooL.md) | E1；原文/核心代码已核，类数及评估适配边界 |
 | [HomoGCL](HomoGCL.md) | E1；原文/主代码已核；论文2σ²方差公式与代码sigma分母差异已分列，完整选参待核 |
 | [CSGCL](CSGCL.md) | E1；历史原文/固定代码已核，本轮原文直开受限 |
-| [GSC](GSC.md) | E2；原文与转导主代码完整机制已核，真实节点负缺失/测试选encoder边界 |
+| [GSC](GSC.md) | E2/E14-M4复用；全文与转导代码机制已核；子图对比而非传统节点负，测试选checkpoint/代码范围边界见主文档 |
 | [FOSSIL](FOSSIL.md) | E2；原文/主模型、损失、训练、评估代码已核，实际融合梯度/FGWD及测试评估边界 |
 | [S3-CL](S3_CL.md) | E4；正式原文核心机制/公开主代码已核，但主脚本不对应完整论文机制 |
 | [DCMSL](DCMSL.md) | E1/E3/E4；部分已核：出版社预览及公开端到端节点分类代码，全文/消融/预计算来源待核；F并行重复资产待总协调确认归属 |
@@ -52,9 +52,9 @@
 
 | [MLGCL](MLGCL.md) | E14-M3；Neurocomputing2024正式题录/2021预印本全文，节点真实负＋图级腐化负联合；Eq4公式疑点/代码待核 |
 | [MSSGCL](MSSGCL.md) | E14-M3；IJCAI2023正式全文，图级local/global子图三种不同关系任务，非节点级直接方法 |
-| [M3SGCL](M3SGCL.md) | E14-M3；2025出版社摘要/引言/部分章节；online-target多尺度subgraph路径，loss/真实负/读出待核 |
-| [GCL-CCSE](GCL_CCSE.md) | E14-M3；IJCNN2025作者主页/目录/摘要，community+subgraph辅助信息；全文及损失待核 |
-| [MEDC](MEDC.md) | E14-M3；KSEM2023正式摘要/参考文献，community指导node正负选择；正文/类数/负池待核 |
+| [M3SGCL](M3SGCL.md) | E14-M3/M4；正式摘要/引言及部分章节；high-order/global subgraph、online-target多路径；负池/采样/冻结读出未核；补MERIT/MPGCL引用链 |
+| [GCL-CCSE](GCL_CCSE.md) | E14-M3/M4；官方题录/作者页＋二手摘要；community partition与subgraph sampling线索；全文、目标组织和负池未核 |
+| [MEDC](MEDC.md) | E14-M3/M4；Springer正式摘要/参考文献；Siamese＋deep clustering引导节点正负选择；引用MERIT/GDCL，正文/负池/类数/读出未核 |
 | [SLGGCL](SLGGCL.md) | E14-M3；EAAI2025摘要/引言，local subgraph+global diffusion的node分类邻近，公式/负池待核 |
 | [MERIT（F分支共享）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MERIT.md) | E14-M3复用；IJCAI2021节点级cross-network/cross-view，真实异节点负保留；F已有唯一主文档，不重复计数 |
 
@@ -94,3 +94,6 @@
 
 
 [E14-M3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3e712637e809d674dce83a005034248ca0cd0796/research/W005_E14_M3_MULTISCALE_SUBGRAPH_AND_COMMUNITY_METHODS_2026-11-28.md)：新增MLGCL、MSSGCL、M3SGCL、GCL-CCSE、MEDC、SLGGCL六份主文档；复用F分支MERIT，不重复建档。MLGCL为直接节点方法且保留真实节点负；MSSGCL图级；其余四篇为部分证据。累计46份本地方法主文档，非全部合规。下一项E14-M4补齐MEDC/GCL-CCSE/M3SGCL全文机制。
+
+
+[E14-M4固定报告](W005_E14_M4_COMMUNITY_GUIDED_NODE_SELECTION_AND_SUBGRAPH_CONTRAST_2026-11-28.md)：第17轮，更新MEDC/GCL-CCSE/M3SGCL及复用GSC，交叉核查MERIT/MPGCL/GDCL。三篇目标论文仍未取得完整正文/代码；GSC为子图级对比但不保留传统节点负。46份方法文档不变，E14-M5继续沿子图引用链拓展，不进入正式综合。
