@@ -466,3 +466,41 @@ F-R27重新核查E分支既有IGCL-CS主文档及作者代码快照chenx-hi/IGCL
 - “节点身份+群体目标共同训练”与“用群体目标替换节点负样本”是不同设计，后续必须明确区分。
 
 F-R27部分完成，新增SCGAT部分证据，复用IGCL-CS及E分支群体方法；未进入方法构思、整体综合或实验。
+
+
+## W005-F R28：未知K、真实节点负样本与多层次对象任务（2026-11-28）
+
+[R28固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_R28_UNKNOWN_K_AND_MULTILEVEL_NODE_CONTRAST_2026-11-28.md)。
+
+### 1. S3-CL（E分支既有资产）的关键交叉认识
+
+S3-CL（AAAI2023，E分支主文档）使用DPMM从节点表示推断未知原型数量；结构对比保留真实节点embedding负样本，但正式论文§4.1明确每个anchor的负候选从**被分配到不同伪原型**的节点中选择，而非均匀使用所有其他节点。语义项以节点所属原型为正、所有推断原型进入softmax分母，直接更新共享encoder：
+
+\[
+L=\gamma L_{\mathrm{str}}+(1-\gamma)L_{\mathrm{sem}}.
+\]
+
+作者报告独立Logistic Regression linear evaluation。论文层面因此同时具有未知K、伪原型筛选的真实节点负、node-to-prototype语义目标和linear evaluation，是目前与项目交叉约束最接近的完整方法之一。**但E分支已有作者代码审计显示公开main脚本未执行论文完整DPMM/跨尺度结构对比路径**，不能把该脚本当作忠实复现。
+
+### 2. RGC（ACM MM2023）：未知K与node InfoNCE的另一种组织
+
+[RGC主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/RGC_MM2023.md)。
+
+- InfoNCE使用同节点跨视图正样本，其他真实节点embedding为负。
+- K由强化学习质量网络在有界候选范围内选择（作者代码为2–10）。
+- encoder另有cluster assignment sharpening/KL目标；node/cluster state及群体紧凑—分离reward训练Q网络。
+- 因而群体反馈主要用于K决策，和S3-CL直接对节点—原型做语义对比不同。
+- 作者代码用NMI跨轮选择best K，且只做聚类评价，没有冻结线性节点分类。
+
+### 3. 不同层次对象的其他近邻
+
+- **MHGC（IPM2025）**：node-node、node-subgraph、subgraph-subgraph三种对象级InfoNCE共同更新模型；BMM按聚类置信度调节pair权重。作者代码cluster_num取真实标签唯一值数量，评价每epoch按ACC选择，不是未知K/冻结线性方法。
+- **RCLG（IJCAI2026）**：节点InfoNCE保留真实节点负；不同传播深度的局部表示attention融合，cluster centers作为global attention上下文。原型是表示来源而非独立prototype contrastive loss。作者代码K取真实类别数并包含邻接BCE，评价为聚类。
+- **MSCH（Applied Soft Computing2026）**：摘要确认高置信伪簇指导正负样本、graph-to-node与node-to-node多尺度对比，异簇中心作为负样本；真实节点负池、K规则及冻结读出待核。
+- **HALO（IJAR2026）**：摘要确认两种cluster-level结构信号与instance similarity形成bilevel hardness，并用OT对齐assignment；真实节点负池、K规则和冻结读出待核。
+
+### 4. 研究边界修正
+
+此前W005-F R27认为尚未找到未知K与真实节点负样本共存的已核方法，原因是没有把E分支S3-CL重新调用到该交叉问题。该结论过宽，R28已修正。后续不再把“未知K+真实节点负样本”这一宽泛组合当作空白；应进一步比较**群体关系如何筛选真实负候选、群体原型是否直接承担独立判别目标、不同对象任务是否共享encoder并影响最终节点表示**。
+
+R28为F方向论文拓展，新增RGC/MHGC/RCLG主文档，S3-CL补充留在E唯一主文档；未进入方法构思、整体综合或实验。
