@@ -468,3 +468,10 @@
 ## 2026-11-28 — W005-E R11：潜在语义因素与多表示分工
 
 恢复STATE、main共同基础、三分支最新目录及历史A路线机制索引。新增[CDLG](w005_methods/CDLG.md)（IEEE CYBER2023预印本及32b1c1f主代码补核）、[SMDGCL](w005_methods/SMDGCL.md)（软件学报2026-09-18在线正式全文/关键截图新核）、[DGCL图级](w005_methods/DGCL_graph.md)（NeurIPS2021原文/作者消融，邻近图任务）。CDLG实际CI循环仅最后跨通道项并混入最后节点负，仍有CI梯度而非完整设计；SMDGCL各通道共用匹配关系、部分传统负变正，作者分类与低相关代理非一致，GCLPS错引/源码及冻结边界；DGCL实例条件因素学习与F的ASPECT融合指导不同。复用COIN/E²GCL及旧MGRD（原文仍未得），不重复建档。详见[R11关联报告](W005_E_R11_LATENT_FACTORS_AND_REPRESENTATION_ROLES_2026-11-28.md)固定4ad4dc3。累计30份主文档（非全合规），无运行、实验或选题。下一项R12结构模式的成员群体及实际学习任务，核CTAug节点路径/GCHL等，MHGCL先核任务；保留其他开放入口，不提前正式综合。仅E分支更新，共享证据待总协调。累计11轮。
+
+
+---
+
+## 2026-11-28 — W005-E R12：结构模式与成员共同学习
+
+恢复STATE/main及三分支目录，复用PASCAL/FOSSIL/Local-GCL/GTCA等。新增[CTAug](w005_methods/CTAug.md)（WWW2024原文HTML、00c5fe1节点路径）、[InfoMotif](w005_methods/InfoMotif.md)（ICDM2020/KAIS2022期刊正文及cca1ffa会议版公开代码，半监督邻近）、[ROSEN](w005_methods/ROSEN.md)（WWW2024原文及关键页截图，无可确认源码）。CTAug群体先验不直接参与群体对比，实际GRACE uniform绕过权重、外层test选择；InfoMotif成员类型辅助任务，代码批次摘要与期刊中心内部实例区别、权重detach及监督阶段；ROSEN ego成员整体关系推断、两环节作者消融、真类数搜索及实际负池/冻结缺口。GCHL/MHGCL全文受限，调整后者研究对象并保留线索。F新增CDLG重复主文档及CI实际证据待总协调处理。详见[R12关联报告](W005_E_R12_STRUCTURAL_PATTERNS_AND_MEMBER_TASKS_2026-11-28.md)固定2987026。累计33份（非全合规），未运行代码或训练，无新题。下一项R13跨来源表示和关系学习协调，不提前正式综合；仅E分支更新。累计12轮。
