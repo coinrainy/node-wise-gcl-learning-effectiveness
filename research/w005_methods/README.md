@@ -19,6 +19,7 @@
 | [HPoolGCL](HPoolGCL.md) | E3/R6；正式原文/公开主训练及损失已核，自定义池化文件缺失、评分梯度/评价边界；缺完整传统实例负 |
 | [HCL](HCL.md) | E3/R6；正式原文与消融已核，代码及具体读出待核，腐化负邻近参照 |
 | [MTGCL](MTGCL.md) | E3/E1/R6；历史机制补核正式原文与作者实验，保留真实跨视图负，树边/代码及读出待核 |
+| [G-Zoom（F分支共享资产）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/G_Zoom.md) | E4/R21复用；micro真实node-node负＋meso node-neighborhood＋macro node-sampled-subgraph；仅micro用真实节点负，其他两项用腐化目标节点；linear node classification，严格冻结/测试选择细节待核 |
 | [LCN](LCN.md) | E4/R7；历史机制及正式原文、普通/Wide主代码补核，Wide恒真条件与评价重复边界 |
 | [Str-GCL](Str_GCL.md) | E4/R7；原文、主代码/规则/实际读出已核，整体匹配与节点对应区别 |
 | [ASP-adaptive](ASP_adaptive.md) | E4/R7/R13；正式正文文字镜像及固定主要代码已核，原PDF精确消融图值待核，评价/任务权重差异 |
