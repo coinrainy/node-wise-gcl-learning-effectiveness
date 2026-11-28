@@ -1,6 +1,6 @@
 # Probing Negative Sampling for Contrastive Learning to Learn Graph Representations
 
-Shiyi Chen, Ziao Wang, Xinni Zhang, Xiaofeng Zhang, Dan Peng. ECML PKDD 2021, LNCS 12976, pp.434–449. [Proceedings PDF](https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/former-websites/2021/wp-content/uploads/2021/07/sub_704.pdf) · [DOI](https://doi.org/10.1007/978-3-030-86520-7_27). **节点级无监督方法，原文核心框架、算法1、损失及实验已核；未确认官方代码，未复现。** 本轮B10-F3发现的重要历史遗漏，既有B目录和历史索引均未找到此论文。
+Shiyi Chen, Ziao Wang, Xinni Zhang, Xiaofeng Zhang, Dan Peng. ECML PKDD 2021, LNCS 12976, pp.434–449. [Proceedings PDF](https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/former-websites/2021/wp-content/uploads/2021/07/sub_704.pdf) · [DOI](https://doi.org/10.1007/978-3-030-86520-7_27). **节点级无监督方法，原文核心框架、算法1、损失及实验已核；未确认官方代码，未复现。** 此论文此前已在main历史索引C1-209及W001 R25完成完整研究（不是全项目新发现）；本轮将其正式纳入B专项方法目录，补充与B内ProGCL/AUGCL/FD4GCL等的机制比较。参见[W001 R25既有完整报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/W001_REPRESENTATIVE_NEGATIVE_SET_LEARNING_2026-11-28.md)。
 
 ## 研究问题和完整框架
 作者指出节点实例对比有两个相互关联的问题：同类节点被当负（class collision），以及负样本嵌入密度不均导致anchor受密集区域过度影响。方法从节点中心出发，用两次随机游走采样得到的ego-subgraph作为两种观察，分别经GCN和readout得到同节点正表示；不是全图两增强直接取同一节点表示。两层GCN对诱导子图编码，readout为mean(H_i)+max(H_i)后sigmoid。无真实标签的预训练节点级InfoNCE，最终冻结/训练线性模型评估节点分类。
