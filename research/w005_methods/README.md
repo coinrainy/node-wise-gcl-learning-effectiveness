@@ -135,3 +135,18 @@
 **跨分支复用：** [InfoMotif（E 分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/InfoMotif.md) 已记录 motif-specific MI/DGI 与监督节点分类的关系；R21 复用，不重复建档。
 
 [R21 固定报告](../W005_F_R21_NODE_SUBGRAPH_GRAPHLEVEL_TASKS_2026-11-28.md)：重点区分真实节点负样本、corruption negatives、跨图 summary negatives、标签依赖的图级负样本；明确区分单图节点任务、多图 graph-level 任务、图级下游读出。R21新增6份 F 主文档，C1/C2仍未判充分；下一轮 R22 继续开放扩展，不进入整体综合。
+
+
+## R22 新增与补强单篇方法资产（2026-11-28）
+
+| 主文档 | 论文与证据状态 | 对 F 的定位 |
+|---|---|---|
+| [GraphLoG](GraphLoG.md) | ICML2021；完整原文与作者代码静态核查 | 多图graph-level：graph-instance、节点中心subgraph-instance及层次prototype；不同层次负样本单位不同，不是单图节点级方法 |
+| [LCN](LCN.md) | Neurocomputing2026；正式全文与作者固定代码补核 | 同节点浅层—深层为正、两层其他真实节点为负；基础版本无外部图增强，冻结Logistic Regression；代码另有输入属性辅助项和评价划分差异 |
+
+**跨分支复用：**
+- [LS-GCL（E分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/LS_GCL.md)：R22取得完整原文证据，确认三个triplet关系都使用其他真实节点的对应表示作负样本；作者下游使用少量标签微调，且Eq8–10的优化方向缺少代码验证，不重复建档。
+- [MSSGCL（E分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MSSGCL.md)：多图graph-level global-global、global-local与local-local对抗目标；同图两个local view不被一律拉近。
+- [InfoMotif（E分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/InfoMotif.md)：复用，不重复建档。
+
+[R22 固定报告](../W005_F_R22_CROSS_SCALE_NODE_AND_MULTIGRAPH_TASKS_2026-11-28.md)：新增GraphLoG主文档，补强LCN，复用LS-GCL/MSSGCL等；区分单图节点任务与多图graph-level任务、真实节点负样本与图/子图/原型错配负样本。R22完成本轮拓展，但C1/C2仍未判充分；下一轮R23继续开放扩展。
