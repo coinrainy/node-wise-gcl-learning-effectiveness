@@ -67,7 +67,7 @@ target/teacher通常不接收当前对比损失的梯度，而由online参数的
 
 | 方法 | 同一步优化什么 | 群体/原型参照如何产生 | 对节点编码器的实际作用 | 最终冻结读出 |
 |---|---|---|---|---|
-| [gCooL](w005_methods/gCooL.md) | 节点身份、DeCA分配、节点—社区比较按加权目标组织 | 可学习社区中心；代码用硬成员分配，社区key为另一视图成员均值 | 节点身份和community contrast更新GCN；DeCA输入H被detach，主要更新社区中心；community key也detach，梯度主要从anchor节点侧回传 | 原图GCN投影前节点表示 |
+| [gCooL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/gCooL.md) | 节点身份、DeCA分配、节点—社区比较按加权目标组织 | 可学习社区中心；代码用硬成员分配，社区key为另一视图成员均值 | 节点身份和community contrast更新GCN；DeCA输入H被detach，主要更新社区中心；community key也detach，梯度主要从anchor节点侧回传 | 原图GCN投影前节点表示 |
 | [DCMSL](w005_methods/DCMSL.md) | 节点对比与社区均值对比同一步联合优化 | 固定Leiden分组；同一投影表示按组求可微社区均值 | 节点损失和社区损失均通过共享投影/GCN更新；社区均值路径将梯度分回成员 | 原图GCN投影前节点表示 |
 | [S3-CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/S3_CL.md) | M-step中结构节点对比与节点—原型语义目标共同优化online encoder | E-step根据动量表示推断DPMM原型和成员 | 两项损失均更新online encoder；原型推断/动量target不接收当前损失梯度，target之后由EMA更新 | 混合传播输入经冻结encoder得到的投影前节点表示 |
 
