@@ -2,7 +2,7 @@
 
 日期：2026-11-28  
 分支：`phase2/w005-b-negative-learning`  
-状态：**执行中；B-S3.1第一版地图已完成，S3.2待开展**  
+状态：**执行中；S3.1第一版地图已完成，S3.2四主题结构已确定，主题一第一轮比较已完成**  
 依据：main 最新 `AGENTS.md`、`RESEARCH_TOPIC.md`、W005 `W005_RESEARCH_ROADMAP.md`、B 最新 `STATE.md`、`w005_methods/README.md` 及 W005 单篇方法资产规范。
 
 ## 1. 阶段3的目标
