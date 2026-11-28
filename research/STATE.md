@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005 子工作 ACTIVE，已完成第23轮实质关联研究（R23补强逐节点样本选择、逐节点任务分配及训练动态组织；R23部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
+> 2026-11-28，W005 子工作 ACTIVE，已完成第24轮实质关联研究（R24补强跨层表示职责、节点/局部/全局任务及相关候选；R24部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -193,6 +193,28 @@
 
 新增NHGMI、DiGCL、AdaGCL+三份单篇文档；复用CurGL、AutoSSL、GraphTCM既有主文档。明确区分逐节点样本选择（NHGMI）、逐节点任务分配（CurGL）、epoch级课程调度（DiGCL）、全局任务权重（AutoSSL）、训练后任务相关性/表示组合（GraphTCM）和动态增强参数（AdaGCL+）。NHGMI为异构图且相似度依赖缺失，代码验证存在test-selection泄漏；DiGCL为有向图且论文/默认代码负池不一致；CurGL后期可能不再保留真实节点负任务；AdaGCL+作者代码明确使用标签监督，不能计无监督方法。更新F方法目录、C1–C6覆盖审查、literature索引及main共享研究基础。MS-CIA、DCLN、HeGCL完整正文仍未取得，AdaGCL+完整正文也未取得。R23部分完成，C1–C6均未宣布覆盖充分。未进入整体综合、方法构思、选题或实验。
 
-## 下一项具体任务 — R24：继续扩展逐节点任务组织与表示职责/群体学习
+## R24 已完成（部分）——跨尺度表示职责与节点/局部/全局任务（2026-11-28）
 
-继续寻找普通同配属性图上的逐节点样本集合选择、逐节点任务分配和多任务动态组织，尤其检查整个无监督预训练过程中是否保留传统真实节点负样本。同步扩大C3/C4：不同表示来源如何分工、共享、互补，训练参照与最终读出不一致的成熟方法，以及节点/群体表示之间是否存在真正独立的判别任务。对MS-CIA、DCLN、HeGCL、AdaGCL+只有在出现新的可读来源时再补核，不重复访问已确认不可读页面。仍处于论文拓展阶段，不进入整体综合、方法构思、选题或实验。
+固定报告：[W005_F_R24_CROSS_SCALE_REPRESENTATION_AND_MULTILEVEL_TASKS_2026-11-28.md](W005_F_R24_CROSS_SCALE_REPRESENTATION_AND_MULTILEVEL_TASKS_2026-11-28.md)。
+
+新增单篇文档：
+- [MUX-GCL](w005_methods/MUX_GCL.md)：正式全文、消融与作者代码静态核查；最终层与中间层跨视图比较，其他真实节点负样本按拓扑patch affinity软加权；代码依赖/配置和评价实现有明显缺口。
+- [h-GCL](w005_methods/h_GCL.md)：node/local/global正样本层次与online/target训练参照；负样本池和冻结读出未核实，作者代码未公开。
+- [UGT-GCL](w005_methods/UGT_GCL.md)：augmentation-free Graph Transformer、nearest-neighbor正样本和多尺度表示；目前仅摘要级。
+- [USAF-GCL](w005_methods/USAF_GCL.md)：global/local语义视图和pseudo-homology；真实标签含义、负池及读出待核。
+
+跨分支复用：
+- E：Community-CL、MLGCL、DPCAC、MTGCL、M3SGCL、Injective Multi-Scale GCL，不重复建档。
+- B：CGDS复用B主文档；动态改变逐节点样本集合边界，不等于CurGL式逐节点任务分配。
+- F：DAMR复用R13部分证据，不重复建档；其global是全局图结构重构，不是node-global embedding任务。
+
+C3有实质补强；C4增加跨层effective patch及node/local/global候选；C5未发现新的、已完整核实的逐节点任务分配方法；C6增加target更新、样本课程和图结构动态调整等不同证据。R24仍为部分完成，不能宣布C3–C6覆盖充分。
+
+本轮没有方法构思、整体综合、选题、实验或Suitable修改。
+
+## 下一项具体任务 — R25：继续开放扩展C3/C4，并保持C5/C6查漏
+
+- 优先补核h-GCL、UGT-GCL、USAF-GCL的原文/代码证据，重点确认真实负样本、标签/类数使用、各层目标与最终冻结读出。
+- 继续寻找单图节点级GCL中节点表示、局部/群体表示和全局表示作为不同学习对象共同优化的完整方法；不把多视图、层表示、graph summary和社区分配混为一类。
+- C5/C6继续查找普通同配属性图上的逐节点任务组织与训练动态方法；复用NHGMI、CurGL、DiGCL、CGDS等已研究资产，不重复建档。
+- 继续保持论文拓展为主，不进入方法构思、整体综合或实验，除非用户另行决定。
