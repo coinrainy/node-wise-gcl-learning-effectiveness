@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005 子工作 ACTIVE，已完成第27轮实质关联研究（R27补充节点身份与群体级判别任务的共同组织、群体负样本替代节点负样本的取舍及SCGAT部分证据；R27部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
+> 2026-11-28，W005 子工作 ACTIVE，已完成第28轮实质关联研究（R28补充未知K、真实节点负样本与多层次对象任务的交叉证据；R28部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -207,11 +207,27 @@
 
 R27的核心认识：群体级学习有多种不同角色，不能统一叫community contrastive。gCooL/DPCAC保留真实节点负样本并增加node-community任务，但原配置依赖真实类别数；IGCL-CS不依赖真实类数，但以群体centroid竞争替代节点负样本；SCGAT可能将node InfoNCE与node-community CE并存，但负池与K规则待核。C3/C4/C5得到实质补充，C6进一步区分每epoch视图重采样、固定分区与训练时间课程。R27部分完成，C1–C6仍不宣布覆盖充分。
 
-## 下一项具体任务 — R28：寻找无真实类别数且保留节点负样本的群体任务GCL
+## R28 已完成（部分）——未知K、真实节点负样本与多层次对象任务（2026-11-28）
 
-- 继续寻找普通同配属性图中，群体数量不依赖真实类别数、同时保留传统节点级负样本并具有独立node-community/community-community目标的完整GCL。
-- 优先检查METIS/结构分区、非参数原型、自组织聚类和层次群体等粒度来源；不要把分区比例自动视为已解决所有群体质量问题。
-- 继续补核SCGAT的InfoNCE负池、K-means簇数选择及完整公式；若没有新来源，不重复访问已确认受限的页面。
-- 沿gCooL、DPCAC、IGCL-CS、SCGAT的引用链拓展，但复用已有主文档，不重复阅读已核机制。
-- 继续区分群体中心作为正向目标、群体间作为负向竞争、群体作为高层视图、群体作为局部/全局判别对象等不同组织方式。
+固定报告：[W005_F_R28_UNKNOWN_K_AND_MULTILEVEL_NODE_CONTRAST_2026-11-28.md](W005_F_R28_UNKNOWN_K_AND_MULTILEVEL_NODE_CONTRAST_2026-11-28.md)。
+
+新增单篇方法资产：
+- [RGC（ACM MM2023）](w005_methods/RGC_MM2023.md)：RL在有界K∈[2,10]范围内选择群体数；节点InfoNCE保留其他真实节点负样本；cluster KL更新encoder，群体状态与reward训练Q网络。代码用NMI选择best K，最终为聚类评价。
+- [MHGC（IPM2025）](w005_methods/MHGC_IPM2025.md)：node-node、node-subgraph、subgraph-subgraph三种对象层次的对比任务共享模型；BMM按聚类置信度调节pair权重；代码K取真实类别数，且以聚类指标选择结果。
+- [RCLG（IJCAI2026）](w005_methods/RCLG_IJCAI2026.md)：多尺度局部表示与global cluster prototype attention共同形成节点表示，node InfoNCE保留真实节点负；代码K取真实类别数并含邻接BCE，不是合规方案。
+
+跨分支复用：
+- **S3-CL（E分支主文档）**：复用E主文档，不重复建档。R28重新核对AAAI正式PDF §3.2–3.3、§4.1–4.2，确认结构对比的真实节点负样本从不同DPMM伪原型的节点中选择；语义项以所属原型为正、所有推断原型为竞争对象，直接更新共享encoder；作者报告独立Logistic Regression linear evaluation。论文层面同时具备未知K、真实节点负、node-to-prototype语义目标及线性评价，是目前最接近R28交叉条件的方法；但E已有作者代码审计发现公开main脚本未执行论文的完整DPMM/跨尺度训练路径。负样本筛选细节已补回E分支S3_CL.md、E索引。
+- **MSCH、HALO、CGEN**：仅获得2025–2026出版页摘要/章节片段，真实节点负池、K规则、冻结读出仍待核，作为后续检索线索，不计完整方法资产。
+
+R28最重要的判断：R27“未知K与真实节点负样本尚无已核方法”的结论过宽，原因是没有将E分支S3-CL重新放入F的交叉问题中比较。S3-CL论文已经提供DPMM未知K、按不同伪原型筛选的真实节点负样本、node-to-prototype语义对比及linear evaluation；RGC进一步提供RL动态K与node InfoNCE并存的另一种机制。因此“未知K+真实节点负样本”本身不能再称为空白。不同方法仍有关键差别：S3-CL的群体原型直接参与语义对比，RGC的群体状态/reward主要用于K选择，MHGC改变比较对象单位，RCLG则把原型用作注意力上下文。
+
+R28部分完成，C3/C4/C5/C6均有实质补充，但C1–C6仍不宣布覆盖充分；未进入方法构思、整体综合、选题或实验。
+
+## 下一项具体任务 — R29：沿不同群体作用路径继续拓展
+
+- 沿S3-CL、RGC、MSCH、HALO的引用链继续寻找更具体的学习组织，不再重复搜索“未知K+真实节点负样本”这一宽泛组合。
+- 重点核查群体关系如何改变真实节点负样本候选、群体原型是否作为独立对比目标、节点/子图/群体对象是否共同更新共享encoder，以及这些任务是否直接影响最终节点表示。
+- 继续寻找以节点分类或冻结线性评价为目标的多层次节点GCL；聚类专用方法继续作为邻近参考，严格记录评价差异。
+- 对MSCH、HALO、CGEN仅在获得新全文/代码入口时补核，不重复访问受限页面；必要时拓展其他不同机制，不把研究范围锁定在这三篇。
 - 仍以论文拓展为主，不进入方法构思、整体综合或实验，除非用户另行决定。
