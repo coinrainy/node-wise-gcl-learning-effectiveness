@@ -17,5 +17,6 @@ main 维护共同知识与导航；各 W 保留独立研究状态、报告、论
 | W002 | [phase2/w002-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w002-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w002-open-gcl/research/STATE.md) |
 | W003 | [phase2/w003-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w003-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/STATE.md) |
 | W004 | [phase2/w004-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w004-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md) |
+| W005 | [phase2/w005-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) |
 
-四 W 是可并行、交叉、待机的独立研究工作，不是四个固定论文题目。方向二/三及其他历史实验分支保留。详细证据见各分支 RESEARCH_GUIDE、literature、methods、experiments；实验仓库 [Suitable](https://github.com/coinrainy/Suitable) 的记录按共同知识入口中的来源使用。
+各 W 是可并行、交叉、待机的独立研究工作，不是四个固定论文题目。方向二/三及其他历史实验分支保留。详细证据见各分支 RESEARCH_GUIDE、literature、methods、experiments；实验仓库 [Suitable](https://github.com/coinrainy/Suitable) 的记录按共同知识入口中的来源使用。
