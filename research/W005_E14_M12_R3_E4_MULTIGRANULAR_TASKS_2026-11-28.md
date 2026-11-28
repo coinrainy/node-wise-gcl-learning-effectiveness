@@ -85,3 +85,16 @@ E4现在已经有实质不同的完整学习方式：
 - 保留未核缺口，不宣称方向穷尽，不构思新方法、不启动训练、不作正式选题。
 
 完成后返回W005总协调，与B/F进行交叉整合。
+
+
+## 第三轮补充：多层次任务单位与负样本来源（2026-11-28）
+
+本节复用[E4多层次任务补充报告](W005_E14_M12_R3_MULTILEVEL_TASKS_AND_READOUT_2026-11-28.md)，不新增研究轮次。补充对照了G-Zoom、MLGCL、S3-CL及tree-guided MTGCL的完整学习对象、负样本与读出：
+
+- **G-Zoom（F分支R21共享资产）：** micro node-node保留batch内真实节点负；meso node-neighborhood和macro node-sampled-subgraph使用特征腐化目标节点作负；三项同轮联合优化，最终相加原图/扩散视图节点表示。
+- **MLGCL：** node-node真实负InfoNCE与graph-graph腐化摘要目标联合；最终保留GNN节点表示，图pooling不进入节点读出。
+- **S3-CL：** 多跳传播视图间node InfoNCE，其他节点为负并用推断伪簇过滤；另有DPMM原型语义目标，最终使用混合阶传播表示。
+- **tree-guided MTGCL：** 全局跨视图node-node真实负＋局部tree-view节点结构真实负；Eq2树边与局部正负范围仍有歧义，最终LR使用的具体表示分支未完全确认。
+- 这些任务不能统称“多尺度融合”：node-neighborhood、node-subgraph、node-graph summary、subgraph-subgraph、多跳node views、node-prototype是不同学习对象。
+
+**当前整合判断：** E4已拥有足以形成方向内部学习过程地图的机制参照；层次池化的梯度、跨层目标和最终读出仍有证据缺口，但这些作为整合报告中的待核问题保留，不再自动触发新一轮无边界搜索。详见补充报告。
