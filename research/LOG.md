@@ -527,3 +527,21 @@
 ## 2026-11-28 — W005-F R21：节点—邻域/子图、多图 local-global 与层次任务拓展
 
 [关联报告](W005_F_R21_NODE_SUBGRAPH_GRAPHLEVEL_TASKS_2026-11-28.md)。新增G-Zoom、HDMI、DCLN、HeGCL、InfoGraph、SUGAR六份F单篇文档；InfoMotif复用E分支主文档。G-Zoom三尺度任务中仅micro保留真实节点负样本，meso/macro使用corruption；DCLN代码含DGI node-global、rank-selected真实节点负样本和feature-dimension对比，完整论文正文待补，发现平方cosine排序与高阶正关系未屏蔽的实现边界；HDMI三种MI目标均使用corruption；HeGCL实际预训练是outline-node与meta-path-node跨视图匹配，负样本为其他真实节点错配，graph-level是下游readout；InfoGraph为多图graph-level local-global MI，负对象是其他图summary；SUGAR和InfoMotif包含监督训练/标签依赖，不计严格无监督方法。更新F单篇目录、literature索引、C1–C6覆盖审查、STATE及main共享研究基础。R21完成指定文献簇，不宣称C1/C2覆盖充分；未训练、未构思、未选题、未整体综合。下一轮R22继续扩展跨尺度节点任务与多图层次对比脉络。
+
+
+---
+
+## 2026-11-28 — W005-F R22：跨层节点任务、节点—子图多目标与多图层次任务拓展
+
+[R22固定报告](W005_F_R22_CROSS_SCALE_NODE_AND_MULTIGRAPH_TASKS_2026-11-28.md)。新增GraphLoG单篇方法主文档；补强LCN正式论文全文与作者固定代码；复用E分支LS-GCL、MSSGCL及InfoMotif，不重复建档。
+
+本轮主要证据：
+- LCN（Neurocomputing2026）：同节点浅层/深层为正，其他节点两层表示均为负；基础LCN不依赖外部图增强，冻结Logistic Regression评价。正式论文是单一跨层身份任务；作者代码额外有原始属性到浅层的辅助对比项，且论文10/10/80与固定代码10/90评估划分不同。
+- LS-GCL（Neural Networks2024，复用E资产）：PPR语义子图节点表示、子图池化表示和全图节点表示之间有三组margin-triplet关系；三组负样本均为其他真实节点的对应表示。作者使用少量标签微调；Eq8–10为positive-minus-negative形式，正文称最大化共同信息，但无代码确认实际优化方向。
+- G-Zoom（R21资产复用）：micro真实节点负、meso/macro corruption负；三尺度任务联合训练。
+- DCLN（R21资产复用）：DGI node-global、rank-selected真实节点node-level DCCM和feature-dimension DCCM；完整正文仍待补。
+- GraphLoG（新F主文档）：多图graph-level graph-instance、同图中心subgraph-instance及层次prototype global-semantic；代码确认intra/inter/prototype目标，未调用定义的gl_NCE helper；下游微调GNN，不是冻结节点分类。
+- MSSGCL（E资产复用）：多图graph-level global-global、global-local和local-local对抗目标；同图不同local views不一律作为正样本。
+- HeGCL完整正文和G-Zoom作者代码仍未取得；MS-CIA仍只有部分证据。AdaGCL+只作为摘要级新线索，未判其负样本与标签协议。
+
+更新F单篇方法目录、C1–C6覆盖审查、STATE及main共享研究基础。R22显著补充跨层节点身份比较与三组跨尺度真实负关系证据，但C1/C2仍不能判覆盖充分；C3–C6仍开放。未训练、未构思、未选题、未整体综合。下一轮R23继续单图节点级跨尺度任务及真实负关系组织研究。
