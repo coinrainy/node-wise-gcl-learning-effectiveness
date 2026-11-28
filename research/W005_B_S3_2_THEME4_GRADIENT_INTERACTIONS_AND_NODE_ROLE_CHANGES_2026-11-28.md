@@ -162,7 +162,7 @@ C2F使用同一批真实负节点：
 | HCHSM | 三项BCE | 各自BCE | 三层判别共同更新两路GCN | 两路表示融合 |
 | ArieL | 两项InfoNCE+可选信息正则 | 两个独立InfoNCE分母 | 普通视图/对抗视图对比 | 原图GCN |
 | SP-AGCL | 三项InfoNCE | 三个独立分母 | 三种视图配对 | 原图online encoder |
-| SUGRL | 多个triplet hinge要求 | 独立hinge项、共享负样本 | 多个距离约束 | MLP输出/结构正输出按作者协议 |
+| SUGRL | 多个triplet hinge要求 | 独立hinge项、共享负样本 | 多个距离约束 | 结构正输出 (h_p=A_{norm}\cdot MLP(X)) |
 | C2F | 粗细目标分布联合 | 同一相似度矩阵上的联合目标 | 联合关系目标 | 原图共享GAT |
 | RELGCL | Pair/List替代目标 | 由所选目标决定 | 被选Pair或List目标 | GCN |
 | NCLA | 多头邻居比较 | 单一邻居对比目标组织 | 多头邻居比较 | 多头拼接 |
