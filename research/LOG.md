@@ -493,7 +493,7 @@
 
 ## 2026-11-28 — W005-B 第15轮（R15）：训练过程中的动态负样本调整
 
-用户要求补充“训练过程中的动态负样本调整”覆盖缺口。恢复B STATE、H1/H2/F1/F2/F3报告及相关单篇方法文档，按动态变化对象和触发来源重组已有证据：PHASES动态重排/渐进屏蔽、AdNGCL v2难度组active数量与刷新、ConCur课程记忆库、CGDS预排序后的边界扩展、AdaS分数驱动非单调采样、GRAPE周期关系重估、IFL warm-up后周期角色调整，并纠正ProGCL关键BMM后验在指定轮次拟合一次而非每epoch重拟合。补核ConCur出版社可见完整引言/章节摘要，更新ConCur主文档但保留部分证据等级；补DCGCL（Neural Networks 2026 online）正式题录、摘要和方法章节预览，新增部分主文档；核HCHSM论文与WxTu/HCHSM公开训练/模型/判别器代码，新增邻近方法文档，明确其动态选择的是困难节点参与多粒度BCE任务、负样本是corrupted views而非真实节点负。跨领域curricular weighting与temporal CurNM只作边界参考。形成[固定R15报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/8503b5dd007e2a1b06bec1489ca37c74bdddf264/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)。动态机制地图达到可支持方法研究质量，但ConCur/CGDS/DCGCL仍有全文/实现缺口；无训练/新候选/正式选题。当前累计15轮实质研究，仅更新B分支。
+用户要求补充“训练过程中的动态负样本调整”覆盖缺口。恢复B STATE、H1/H2/F1/F2/F3报告及相关单篇方法文档，按动态变化对象和触发来源重组已有证据：PHASES动态重排/渐进屏蔽、AdNGCL v2难度组active数量与刷新、ConCur课程记忆库、CGDS预排序后的边界扩展、AdaS分数驱动非单调采样、GRAPE周期关系重估、IFL warm-up后周期角色调整，并纠正ProGCL关键BMM后验在指定轮次拟合一次而非每epoch重拟合。补核ConCur出版社可见完整引言/章节摘要，更新ConCur主文档但保留部分证据等级；补DCGCL（Neural Networks 2026 online）正式题录、摘要和方法章节预览，新增部分主文档；核HCHSM论文与WxTu/HCHSM公开训练/模型/判别器代码，新增邻近方法文档，明确其动态选择的是困难节点参与多粒度BCE任务、负样本是corrupted views而非真实节点负。跨领域curricular weighting与temporal CurNM只作边界参考。形成[固定R15报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/eb89256441411de6f26082e0919df6f66bf54fee/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)。动态机制地图达到可支持方法研究质量，但ConCur/CGDS/DCGCL仍有全文/实现缺口；无训练/新候选/正式选题。当前累计15轮实质研究，仅更新B分支。
 
 ---
 
