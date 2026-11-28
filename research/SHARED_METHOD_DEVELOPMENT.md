@@ -76,6 +76,17 @@
 
 **可复用的比较原则：** 区分负样本的身份（真实节点还是生成/扰动对象）、来源视图（同视图/跨视图/对抗/生成）、在每个anchor损失中的角色（正/负/其他目标）、负项权重和是否共同进入分母。DAENS改变负key来源但不生成新对象；LAD/AD-RGCL目前支持负项作用加权但精确分母未知；ArieL对抗视图同节点为正、其他节点为负；HiTCo额外加入扰动视图节点表示；DCGCL的生成对象单位仍未知。不要把它们统称为“生成困难负样本”。
 
+### W005-B S3.2主题三覆盖补充：GROC、SP-AGCL与GraphACL的任务边界
+
+来源：[B方向主题三定向覆盖检查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_S3_2_THEME3_TARGETED_COVERAGE_CHECK_2026-11-28.md)。
+
+- **GROC（arXiv 2021）**：先随机mask特征，再按节点级对比损失梯度添加/删除边；同一节点在两个视图中的表示为正，其他节点在同视图和跨视图中的表示为负。它改变视图中的节点表示，不生成独立负样本向量。
+- **SP-AGCL（KDD 2023）**：两个普通增强视图之外增加特征kNN相似性保持视图和对抗视图。普通视图、kNN视图、对抗视图之间的每项对比仍按节点身份确定正负：同节点为正，其他节点为负。kNN邻居不会自动变成正样本；kNN图只改变GNN消息传递和对应节点表示。官方node代码使用原图online encoder输出作冻结读出。
+- **NeurIPS 2023 GraphACL（Teng Xiao et al., Simple and Asymmetric Graph Contrastive Learning without Augmentations）**：节点级非增强式方法，以邻居表示预测为目标，并使用uniformity项约束来自同一online encoder的节点负样本。其“邻居预测+负样本均匀性”共同训练更适合主题四多比较目标研究，不应与TKDD 2024图级GraphACL（对抗生成图级负样本库）混淆。
+- **TKDD 2024 GraphACL与AFANS**：均是图级负样本生成/对抗学习方法，负对象为整图表示，不计单图节点级负样本覆盖。
+
+**可复用原则：** 对抗视图、特征相似性视图、kNN视图均不等于新增负样本池；必须按每个anchor确认同节点跨视图正样本和其他节点负样本，并确认同视图/跨视图负项是否都进入分母。节点级GraphACL的邻居预测和uniformity约束则是不同的比较目标，应在完整目标与梯度层面研究。
+
 ### W005 R3 补充：对比任务与判别特征的可复用性
 
 [Which Features are Learnt by Contrastive Learning? ICML2023](https://proceedings.mlr.press/v202/xue23d.html) 与[IFM NeurIPS2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9089441/) 的作者理论/受控任务显示简单解与比较难度可能影响类相关特征保留，非真实同配图普适结论。[gCooL WWW2022](https://par.nsf.gov/servlets/purl/10332505) §3.1–3.2/Eq6–17联合社区密度、真实节点实例对比、节点-社区对比；社区数量/代码任务边界未新核。[RELGCL IJCAI2025](https://ijcai.org/proceedings/2025/358) §3.1–3.3采用同一anchor相对不同hop集合的学习，不能等同多个节点共同承担判别。[PC-CLIP](https://arxiv.org/abs/2409.09721)对图像表示差与外部差异文本进行对比，作者报告属性排序/零样本分类收益，不可直接外推无标签图。前期[W001 support/query](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE5_DEEP_OPEN_EXPLORATION_SUPPORT_QUERY_CONTRAST_2026-11-26.md)已研究从部分节点形成可用于其他节点的判别方向，不应重新宣称发现该思想。[W005 R3](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_R3_REUSABLE_NEGATIVE_DISCRIMINATION_2026-11-28.md)发展实际负参考对与其他成员相对判别的具体任务组织，保留原节点真实负；未证独立贡献或分类增益。此次PDF部分截图403/502，以可读文本及历史报告为准，未运行作者代码或新训练。共同知识只保留成熟事实与前身入口，不将R3设为全局方向。
