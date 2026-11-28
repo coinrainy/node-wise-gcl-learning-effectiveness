@@ -232,6 +232,6 @@ E方向当前保留四种有证据的研究观察入口，但它们不是互斥�
 
 以上是E分支内部的研究观察入口，不是正式方法候选、优先级排名或必须同时包含的模型模块。它们与W005总协调R2中形成的四个跨方向发展入口不是同一套编号；跨方向判断以[W005总体整合R2报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)为准。
 
-**下一项工作归属W005总协调：** 恢复B/E/F最新STATE和报告，比较E四个入口与B负样本学习、F任务组织之间的联系、实质差异、正面证据和反例，判断哪些入口值得进入具体方法研究、哪些需要补证据、哪些暂时保留。不要只凭E分支内部结果确定方向。
+**下一项工作归属W005总协调：** E阶段3成果已纳入[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)。按总协调STATE，当前先完成B-S3.4方向整体综合，之后开展W005总体R3，更新跨方向入口的证据强弱、重叠/互补关系和关键分岔。E分支不重复进行B/E/F交叉整合，也不自动开展新的论文拓展、方法构思或训练。
 
 本分支阶段3不再自动开展后续研究。用户决定后续方法构思、实验投入和正式选题；无新训练授权。
