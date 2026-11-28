@@ -137,3 +137,6 @@
 
 
 **S3.2主题四第三轮已形成[作者消融、训练日程与最终冻结读出证据报告](W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)**：核查gCooL、GraphECL、LCN、SUGRL、C2F、NCLA等作者组合消融，ArieL/SP-AGCL/DNGCL/HCHSM等训练日程和最终读出。作者证据支持特定协议下的组合收益，但数据集依赖与论文—代码日程差异明显；尚无普遍多目标互补/冲突结论。下一轮主题四第四轮只补机制上真正不同的成熟多目标GCL框架并做覆盖检查。
+
+
+**S3.2主题四第四轮已形成[机制不同的成熟多目标GCL组织报告](W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)**：复用E/F已完成的MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM单篇研究，并补充S3-CL。新增组织类别包括不同表示来源的节点身份对比与融合（MUSE/ASP）、节点实例负与子图结构匹配（FOSSIL）、DPMM伪原型筛选真实节点负并与节点—原型语义目标联合（S3-CL）、共享encoder梯度协调（PARETOGNN，邻近参考）、独立任务训练后迁移性融合（GraphTCM，邻近参考）。不复制E/F文档、不新增重复论文资产。下一步主题四定向覆盖检查。
