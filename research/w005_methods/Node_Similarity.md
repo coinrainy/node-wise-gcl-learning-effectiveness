@@ -1,5 +1,5 @@
 # Enhancing Contrastive Learning on Graphs with Node Similarity
-KDD 2024（题录沿用既有核查），arXiv:2208.06743。状态：部分已核；已有预印本§3.3–3.4关键原文机制，正式版本差异、官方实现、具体训练日程与冻结读出需进一步确认。2026-11-28从已有研究整理。
+KDD 2024（题录沿用既有核查），arXiv:2208.06743。状态：F1补核正式题录（DOI 10.1145/3637528.3671898）、早期预印本原文/消融及作者官方仓库GRACE+/GCA+主代码、读出；正式ACM全文版本差异仍待核，未运行。2026-11-28从已有研究整理。
 来源：[预印本](https://arxiv.org/abs/2208.06743)、[W003 R8](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/W003_R8_EVIDENCE_AND_COMPARISON_2026-11-27.md)、[B-R1 §3.2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md)。
 
 ## 研究问题与思想
@@ -11,3 +11,24 @@ KDD 2024（题录沿用既有核查），arXiv:2208.06743。状态：部分已�
 
 ## 实验、边界与发展
 此前报告未在本轮重新核对完整作者表格和消融，暂不补报数字。可复用的是来自X/A的关系依据及其独立正负职责，区别ProGCL基于当前表示可靠性、GRAPE自表达关系和NML学习负度量。对一个近似节点，减少排斥与增加吸引在损失和梯度上不同；W003统一鲁棒正目标已能解释主要收益，不能把新增关系吸引或条件化直接当独立贡献。未来优先核真实节点目标、权映射及作者消融，比较成熟角色调整方式；不恢复旧多正候选或宣称已证新收益。
+
+## B10-F1 正式题录、预印本与作者主代码补核（2026-11-28）
+[KDD 2024](https://doi.org/10.1145/3637528.3671898)，[作者官方实现固定38bc4549](https://github.com/frankhlchi/SimEnhancedGCL/tree/38bc454925786c3d2543e39a3a291c153717f80d)（作者主页链接定位）。[2022预印本PDF](https://arxiv.org/pdf/2208.06743) §3.3.1–3.4 Eq16–19、§5.2/5.4 Table2/4，已核PDF第4、5、6、8页截图。ACM正式全文403；下面分开记录，不能假定两版本一致。Graph-MLP+是半监督端到端路径，不作本项目合规底座。
+
+**预印本机制**：原属性余弦与图结构PPR值或PPR行余弦，按均值比例统一量级并线性混合；T(S)=exp(S/tau_p)−1、D(S)=exp(−S/tau_n)，正负估计独立归一（Eq19），非互补概率，作者希望正保守、负可更积极调整。Eq18分子为加权指数和，分母身份正及加权真实负指数和；两权参与同一学习过程而非硬性分离正负集合。
+
+**实际公开实现**：核GracePlus/model.py(blob 8f2223b0)、train.py(b6679777)、propagate.py(7f78cfb1)、eval.py(33c931a5)，GCAPlus/pGRACE/model.py(80098c2f)、train.py(fae7484c)、propagate.py(3bd10ff9)、pGRACE/eval.py。训练前原图X/A固定预计算：APPNP(20,.1)扩散节点ID单位矩阵，非真实类别onehot；虽然函数传labels、读取len(labels.unique())，后者变量m未使用，身份矩阵只用节点数。特征余弦F，PPR矩阵A'，r=mean(A')/mean(F)，S=(1−beta)A'+beta*rF。负权W−=exp(−S/tau_n)对角0、每行归一至和N−1；正权W+=exp(S/tau_p)−1（上界clamp、nan_to_num、对角至少1），每行归一至和1（有限非零情况下）。负S可能使W+负，均值零及数值保护不保证一般有符号属性图稳定，不能自动视为概率。权固定缓存，不在线拟合。
+双增强（GRACE随机、GCA自适应），共享GCN/ELU两层projector。dense semi_loss令r,b为两种视图的余弦除温度，D=exp(b_ii)+Σ_{j≠i} W−_ij[exp(r_ij)+exp(b_ij)]，Q=exp(Σ_{j≠i}W+_ij r_ij)+exp(Σ_j W+_ij b_ij)，L=log D−log Q，双向平均。注意Q先汇聚logit再exp，与预印本Eq18的加权exp和不同；D仍含所有非零权真实负，同节点还可进入Q，两权不是硬性互斥；Q/D不应未经证明当标准归一概率。固定权、非对角某一view logit的直接梯度=W−exp(l)/D−rho_view W+，rho_view为对应Q分量/Q，净作用可拉近或推远；不等于仅从分母去除假负或增加逐正log-prob。batched_semi_loss随机抽anchor行、全列候选，Q把同视图对角在指数后扣减，非dense中先移除对角，公式不等价；GRACE+的PubMed/DBLP使用5000，GCA+的CS/Physics 1024；其他所核路径dense。未运行验证。
+
+**读出与评价**：GRACE+最终f(A,X) detach+L2归一，随机10/10/80，训练集内5折C搜索，3次重复同划分，Cora run脚本30个预训练seed；GCA+预训练每100epoch评估，末轮评估，原图H detach、LogReg，验证集最佳对应测试；每次rand:0.1代码重新抽划分，传入preload_split但rand分支未使用；WikiCS20官方划分。训练过程读取测试指标、NNI上报(val,test)元组，超参选择是否隔离未核；不能认证严格测试隔离。类别数用于下游线性分类，不认定真实标签参与预训练目标；若严格实施需移除未用类别信息及训练阶段测试输出。
+
+**作者预印本Table4（ACC%，非正式版逐字核对）**：
+| 方法 | Cora | CiteSeer | PubMed | DBLP |
+|---|---:|---:|---:|---:|
+| GRACE |82.56|71.23|86.12|84.43|
+| +P |83.59|71.53|86.41|84.76|
+| +N |83.20|72.19|86.31|84.89|
+| +G |83.19|71.40|86.34|84.55|
+| +F |82.71|71.90|86.11|84.65|
+| +P+N |83.62|72.26|86.45|84.77|
+Table2 GCA→GCA+ Computers87.49→88.15、Photo92.03→92.52、WikiCS76.46→78.64、Co-CS92.73→92.82。原文称两权有互补性，但DBLP仅负权更高；不能将早期表格效果视为当前不同实现的复现。实际净作用与相似权设置、共享模型和真实负池相关。该方法直接支持研究假负不必硬分配单一角色；独立正负信号和不同聚合方式是已有先例，不是新方法贡献。无新训练。
