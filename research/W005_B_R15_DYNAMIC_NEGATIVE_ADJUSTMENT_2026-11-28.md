@@ -41,6 +41,7 @@
 
 - *Mining Negative Samples on Contrastive Learning via Curricular Weighting Strategy*（Information Sciences, 2024）提出根据模型表现动态调整负样本权重，从易到难转移关注，并对困难负权重施加L2正则以防后期过度强调潜在假负。它是通用对比学习，不是图节点级GCL；目前仅有出版社摘要/引言证据，不将其公式迁移成GCL已验证方法。
 - CurNM（2025，temporal networks）维护由random/historical/hard negatives组成的动态负池，并将近期活动边信息与退火随机负结合。其任务是时序网络，不是静态同配属性图节点分类；只作为“多来源负池随训练更新”的跨任务参考。
+- UDGCL（Engineering Applications of AI，2026 online）面向动态时序图节点分类/异常检测；出版社摘要称它用temporal contrast uncertainty调整时间窗口，并用多尺度时间核调节负样本权重、降低不可靠或结构不兼容的时间对比。它比一般时序负采样更接近动态GCL，但仍是动态图任务，当前仅有摘要证据，不能作为静态同配属性图的直接覆盖或合规底座。
 
 ## 4. 这轮补充后真正得到的认识
 
