@@ -4,11 +4,11 @@
 
 最近的[整体审查](REPOSITORY_AUDIT_2026-11-26.md)重点分析知识如何转成具体研究工作。目录和论文记录基本可用；优先补好证据更正与学习机制的连续调用，不再重建文献池或另一套阶段流程。
 
-**W001当前任务（第二次实验交接，2026-11-28）：** 用户要求以R24/R25为两个开放起点，研究负节点关系、有效竞争与代表集合，进入GPT/Codex协同实验。已在Suitable从ec862dd4创建独立分支 `codex/w001-negative-set`，详见[当前方法与实验交接](https://github.com/coinrainy/Suitable/blob/a9367e22340a652fef0d15eb198a62b747c2366f/research/active/W001_NEGATIVE_SET.md)（a9367e22）。默认纯GRACE，先Cora；以ProGCL型成熟可靠困难学习、匹配全库权重及同预算负选择、简单贪心/quality-DPP为参照，按证据自主调整方法，不固定最终实现。旧实验可复用资产需实际核实；新训练尚未启动，GRAIL全文/代码仍未获。当前权限与后续接续见STATE。
+**W001当前研究状态（第二次实验完成，2026-11-28）：** [Suitable实际实验报告](https://github.com/coinrainy/Suitable/blob/90178214d6fd5531de994a5447bd0c04b26d1128/reports/w001_negative_set/report.md)（90178214）与[GPT独立实现及方法复核](W001_NEGATIVE_SET_EXPERIMENT_REVIEW_2026-11-28.md)。R24在原配方三种子+0.3210，适配配方不稳定；R25 facility不超同预算简单质量/多样性选择。静态输入密度五种子+0.0889，新种子对真实关系置换无优势。实际R25后期代表与普通质量top高度重叠，R24几乎为全局key密度，成熟可靠权不能无条件移作硬选样。暂缓具体修订链，保留宽泛兴趣；B²-Sampling/GRAIL完整机制待核。最新结果仅开发验证。后续以STATE和用户选择为准，无新训练。
 
-**R25方法研究：** [可靠困难度与负样本集合覆盖](W001_REPRESENTATIVE_NEGATIVE_SET_LEARNING_2026-11-28.md)。新增直接GCL先例PNS（ECML PKDD 2021，C1-209），作者DPP单组件有正面结果，源子图框架及实际损失/协议边界保留。R25在成熟GRACE/ProGCL依据下，背景真实负与候选池中新增有效覆盖的可靠代表共同参与同一负分母；集合选择依赖已选成员，不再只独立赋权。成熟简单贪心/quality-DPP与同预算质量top均为重要参照；R24保留全库对照。尚无本项目新训练，GRAIL全文未获。
+**R25方法研究：** [可靠困难度与负样本集合覆盖](W001_REPRESENTATIVE_NEGATIVE_SET_LEARNING_2026-11-28.md)。新增直接GCL先例PNS（ECML PKDD 2021，C1-209），作者DPP单组件有正面结果，源子图框架及实际损失/协议边界保留。R25在成熟GRACE/ProGCL依据下，背景真实负与候选池中新增有效覆盖的可靠代表共同参与同一负分母；集合选择依赖已选成员，不再只独立赋权。成熟简单贪心/quality-DPP与同预算质量top均为重要参照；R24保留全库对照。初始构思已交实验；实际结果见上方复核，GRAIL全文未获。
 
-**历史候选（R24）：** [负节点间软冗余与共同竞争](W001_NEGATIVE_REDUNDANCY_COMPETITION_2026-11-28.md)。用户质疑近期核心假设过多，撤回R22/R23默认实验建议，从ProGCL-weight的可靠困难度、E2Neg代表节点、GRAIL/BCL群体负质量等成熟证据发展：保留完整节点级GRACE，以负节点之间两视图高相似软关系修正重复竞争，全部真实负仍参与同一分母，最终H不变。与R17 anchor→negative可靠性、R21局部难负、历史组独立分母及DPP/HT近似全库区分。GRAIL全文仍未获，暂无新实验或论文贡献证明。完成第九次阶段检查，当前状态见STATE。
+**历史候选（R24）：** [负节点间软冗余与共同竞争](W001_NEGATIVE_REDUNDANCY_COMPETITION_2026-11-28.md)。用户质疑近期核心假设过多，撤回R22/R23默认实验建议，从ProGCL-weight的可靠困难度、E2Neg代表节点、GRAIL/BCL群体负质量等成熟证据发展：保留完整节点级GRACE，以负节点之间两视图高相似软关系修正重复竞争，全部真实负仍参与同一分母，最终H不变。与R17 anchor→negative可靠性、R21局部难负、历史组独立分母及DPP/HT近似全库区分。GRAIL全文仍未获，初始构思后续已完成实验，见上方复核。完成第九次阶段检查，当前状态见STATE。
 
 **历史候选（R23）：** [跨成员协同的组合式GCL](W001_CROSS_MEMBER_COMPOSITIONAL_LEARNING_2026-11-28.md)。结合MiCE/Modular Meta-learning/TAG/SAGCL完整机制，R22的单步系数梯度不自动代表成员迁移；改由同组两半成员实际完整对比任务选出共享函数组合并交叉应用，全部实际r按原GRACE训练。优先候选非定稿，普通共享残差、节点/群体gate及随机组为强替代。C²GMoE全文未取得。R22及其它合理群体学习组织仍开放；无实验。
 
