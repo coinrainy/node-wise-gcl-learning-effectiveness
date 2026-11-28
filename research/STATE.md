@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005子工作ACTIVE，已完成R1–R29关联研究；F-S3.1 R1/R2已完成（统一学习任务地图、代表方法压力测试、F本地84份方法/项目资产全量映射与反向审查）；B/E共享资产按唯一主文档复用；当前下一步为F-S3.2不同学习组织方式的实质比较。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的R1–R4为W005历史成果，不计入本子工作轮次。
+> 2026-11-28，W005子工作ACTIVE，已完成R1–R29关联研究；F-S3.1 R1/R2已完成（统一学习任务地图、代表方法压力测试、F本地84份方法/项目资产全量映射与反向审查）；B/E共享资产按唯一主文档复用；当前下一步为F-S3.1 R3统一地图反向压力审查。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的R1–R4为W005历史成果，不计入本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -303,19 +303,3 @@ R2形成的关键认识：
 - 建议压力样本：MUL/COIN、DGI/MVGRL/G-Zoom、NHGMI/ML²-GCL/HALO、S3-CL/DCMSL/CGWD、AutoSSL/PARETOGNN/ControlG、GraphTCM/MHGCL-HA/MUX-GCL。
 - 检查C1–C6是否有真实遗漏或错误归类；只对影响地图判断的具体公式、代码、梯度或读出缺口定向补核。
 - 不扩展论文池，不提出方法，不选题，不启动实验。R3通过后再进入F-S3.2实质比较。
-
-
-## F-S3.1 R2 已完成——全量已有资产映射与反向压力审查（2026-11-28）
-
-固定报告：[W005_F_S3_1_R2_FULL_ASSET_MAPPING_2026-11-28.md](W005_F_S3_1_R2_FULL_ASSET_MAPPING_2026-11-28.md)；配套矩阵：[W005_F_S3_1_R2_FULL_TASK_MECHANISM_MATRIX_2026-11-28.md](W005_F_S3_1_R2_FULL_TASK_MECHANISM_MATRIX_2026-11-28.md)。
-
-- 以F方法目录为范围，完成84份本地方法/项目资产映射；其中H/Z为项目内部资产，其余包含直接GCL、邻近图SSL、跨领域和部分证据方法。没有把literature历史题录池全部重新精读或重新映射。
-- 调用B分支ProGCL、PNS、Node Similarity、NegAmplify、E2Neg、CGDS、HCHSM、SGCL、NeRS、SUGRL、ImGCL等；调用E分支gCooL、S3-CL、HomoGCL、CSGCL、DPCAC、IGCL-CS、LS-GCL、MLGCL、MSSGCL、MTGCL、NCLA、FOSSIL、MCGRL、Community-CL、InfoMotif等唯一主文档，不重复建档。
-- 确认同一身份目标跨多视图/层/扩散不自动构成多任务；候选过滤、pair-logit加权、独立对象目标、逐节点任务路由是不同机制；anchor子集、key候选与消息传播上下文必须分开；共享encoder不自动说明任务耦合方式相同。
-- 反向压力审查保留R1七环节骨架，补强三个记录维度：节点角色/参与范围、目标来源及梯度路径、任务间实际耦合形式。矩阵已明确区分真实节点负、corruption、错配子图、graph summary、centroid/prototype、非边和feature-dimension等对象。
-- C1–C6均已有多种可追溯组织方式，足以进入实质比较；但C5/C6直接项目合规证据仍薄弱，若干方法仍为摘要/预览或代码未核。不能将84份资产等同84个合规方法。
-- 本轮未新增论文、未提出方法、未选择方向、未运行Suitable或训练。
-
-### 下一项：F-S3.2 不同学习组织方式的实质比较
-
-围绕同一身份任务跨表示与独立任务联合训练、关系控制作用位置、节点参与范围、任务梯度/参数协作，以及训练参照如何进入最终冻结表示开展比较。调用R2矩阵和单篇主文档；只对影响判断的关键证据缺口定向补核。暂不进入方法构思、选题或实验。
