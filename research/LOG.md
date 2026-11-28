@@ -428,4 +428,4 @@ R27分支头记录：F分支phase2/w005-f-task-organization当前HEAD为25c0651b
 F分支R28部分完成并更新单篇方法资产、覆盖审查、STATE和LOG。新增RGC（ACM MM2023）、MHGC（IPM2025）、RCLG（IJCAI2026）三份单篇方法文档；复用E分支S3-CL并补核其真实节点负样本按不同DPMM伪原型筛选、node-to-prototype语义目标及linear evaluation。R28修正R27关于未知K+真实节点负样本缺少已核先例的过宽结论：S3-CL论文已提供该组合，RGC提供RL动态K与node InfoNCE并存的另一机制。E分支S3_CL.md及索引已补充，main SHARED_METHOD_DEVELOPMENT吸收R28认识。F下一项R29；未开展方法构思、整体综合、实验或Suitable修改。
 
 
-R28分支头记录：F分支phase2/w005-f-task-organization当前HEAD为待最终确认；方法索引已更新至R28。
+R28分支头记录：F分支phase2/w005-f-task-organization当前HEAD为c8f96468bb3c1fe2c4bbb4332ebd021db1a1652a（2026-11-28）；方法索引已更新至R28。
