@@ -43,7 +43,7 @@ Lei Meng, Mingyuan Li, Yanlin Yang, Zhonglin Ye, Haixing Zhao. *Expert Systems w
 
 | 方法 | 已确认的多层次/多视角组织 | 与GLPACO的区别 |
 |---|---|---|
-| MTGCL（2026） | 全局跨视图节点身份对比＋多尺度树视图局部结构对比 | MTGCL的两类负对象和局部结构关系较明确；GLPACO的具体负池尚未知 |
+| MTGCL（2026） | 全局跨视图节点实例对比＋多尺度树视图局部结构对比 | MTGCL的两类负对象和局部结构关系较明确；GLPACO的具体负池尚未知 |
 | G-Zoom（2024，复用F） | micro节点—节点、meso节点—邻域、macro节点—采样子图三任务联合 | G-Zoom明确区分三种任务及负样本来源；GLPACO摘要只确认local/global两类视角和自适应协同 |
 | MGDRL（ICLR 2026投稿稿） | 重叠ego-subgraph模糊成员聚合，node-subgraph和subgraph-subgraph对比 | MGDRL明确以成员集合为对象；GLPACO是否形成独立子图级学习对象未核 |
 | MUSE（复用F） | 自身、邻域、融合三种表示任务 | MUSE是来源表示分工与任务交替；GLPACO强调局部/全局提取和自适应损失校准 |
