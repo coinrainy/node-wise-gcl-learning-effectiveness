@@ -492,3 +492,8 @@
 ## 2026-11-28 — E14-M1 多成员共同学习与群体关系专项（第14轮）
 
 按R13后覆盖审查恢复B/E/F资产及RELGCL/STAR/FOSSIL/DCMSL。GSCL v3与RELGCL主要机制、作者和结果高度重合，避免独立计数，早期成员采样实验补核待F归属方吸收。新增[Community-CL](w005_methods/Community_CL.md)（正式全文/成员归属列对比+节点头，社区检测/真类数边界）与[MUSE](w005_methods/MUSE.md)（CIKM2023题录及预印本全文，FOSSIL明确引用的自身/邻域/融合三节点任务对照）。详见[固定报告fdde416](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/fdde416c8744c91e8451ad6d29b0fbbce21a8f57/research/W005_E14_M1_MEMBER_GROUP_RELATION_LEARNING_2026-11-28.md)。M3SGCL/EA-MGCL等关键全文或源码仍未得；新增GCL-CCSE线索，CEGCL作者稿入口待核。累计14轮/38份本地方法主文档，非全合规；B/C专项部分完成，E14-M2继续直接节点任务证据，不提前正式综合，不新增实验/选题，不修改其他分支。
+
+
+## 2026-11-28 — E14-M2：group discrimination与真实成员集合学习边界（第15轮，部分完成）
+
+沿E14-M1继续补强B/C。新增[GGD](w005_methods/GGD.md)：NeurIPS2022正式全文与官方7cf72db citation代码，核明positive/negative group是原图/特征行置换腐化样本来源组、逐节点标量BCE，不是语义社区或真实成员集合比较，也不保留真实异节点负；推理H+A^5H。新增[DGD](w005_methods/DGD.md)：Neurocomputing2024摘要/引言部分核，单层MLP、多hop views、partial corruption、learnable aggregation及BCE，完整公式/代码未得。GA-GGD摘要/引言显示semantic attack generator仍在来源组判别框架。M3SGCL出版社摘要/引言及章节片段核实multi-view/subgraph sets、online-target Siamese和多路径loss，但实际负池/各路径对象/冻结读出未核；GCL-CCSE核作者主页及官方会议目录的题名、作者和页码900–907，全文/代码未得，不沿用未经验证的三层任务说法。详见[E14-M2固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0b25b78f4eed7a35c22ed47cc8644d797a281479/research/W005_E14_M2_GROUP_DISCRIMINATION_AND_MEMBER_SET_LEARNING_2026-11-28.md)。累计15轮/40份本地资产（含邻近/部分核查，非40个合规基线）；E14-M2部分完成，下一项E14-M3优先多尺度子图成员及GCL-CCSE完整机制。无新训练/选题/正式综合，仅E分支更新。
