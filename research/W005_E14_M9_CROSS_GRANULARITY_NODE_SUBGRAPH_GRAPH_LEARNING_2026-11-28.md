@@ -46,6 +46,19 @@ ScienceDirect全文及SSRN 16页PDF访问受限，未取得公式/附录/代码�
 
 GL-GCL是直接GCL且报告节点分类/链路预测，但增强是核心构成；真实节点负、无标签/未知类别数和冻结线性读出都未核。它是重要的多对象任务组织参照，不是已确认合规基线。
 
+
+
+### 与LS-GCL的既有发展脉络（复用E分支主文档及历史报告）
+
+E分支已有[LS-GCL主文档](w005_methods/LS_GCL.md)，main历史报告也已核查LS-GCL v1：
+- LS-GCL以PPR排序为每个中心节点构造top-K语义子图，使用共享GNN得到全图节点表示 \(g_i\)、局部子图中心表示 \(l_i\)、子图成员均值表示 \(s_i\)。
+- 三个目标分别比较 \(l_i\) 与 \(s_i\)（L_NS）、\(l_i\) 与 \(g_i\)（L_NG）、\(g_i\) 与 \(s_i\)（L_SG）；同中心对象为正，其他节点/子图对象构成负比较。LS-GCL v1的margin hinge符号与通常最小化方向存在疑点，正式版/代码未核。
+- GL-GCL公开预览显示：在原图之外增加KNN构造的global-structure graph；两个图层级都抽取PPR子图；在节点—节点、节点—子图、子图—子图三个关系类型基础上，形成global/local四种对比视角。
+- 两篇论文共享作者Kai Yang，且问题叙述与局部/全局多粒度框架高度相关；但作者组合不同，GL-GCL全文未取得，不能确认它是LS-GCL的直接后续版本、代码继承或逐项扩展。可确认的只是公开框架层面的发展联系。
+- 这条脉络说明：PPR子图、中心节点—子图均值以及三种节点/子图关系在LS-GCL中已经出现，不能将它们当成GL-GCL或本项目的新机制；GL-GCL公开可见的推进是增加第二图层级及跨图层的四类对象组织，但精确配对和负池仍未知。
+
+详见[历史GL-GCL/LS-GCL机制报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md)和[LS-GCL主文档](w005_methods/LS_GCL.md)。
+
 ## 3. CGKS：粗化图金字塔之间的跨尺度协同
 
 新增部分核查主文档[CGKS](w005_methods/CGKS.md)。
@@ -119,7 +132,7 @@ IEEE摘要确认：
 **目标部分完成。**
 - 纠正了重复研究GSCL/RELGCL的安排，严格复用E14-M1，不重复建档。
 - 新增2份部分核查方法主文档：CGKS、TKDE Injective Multi-Scale GCL；GL-GCL复用main历史报告及E分支LS-GCL主文档，不重复建档。
-- 形成三种跨粒度学习对象组织的实质区分，并与GSC/FOSSIL/STAR/N2N/NCLA/M3SGCL/HPoolGCL等已有资产对照。
+- 形成GL-GCL/LS-GCL、CGKS和TKDE三种跨粒度学习对象组织的实质区分，并与GSC/FOSSIL/STAR/N2N/NCLA/M3SGCL/HPoolGCL等已有资产对照。
 - 重要缺口仍在：三篇新方法都未取得完整损失与负池证据；尚不能判断其是否保留传统真实节点负、是否不依赖真实类别数、是否采用冻结线性读出。
 - 没有作者代码运行、复现、训练、正式方向综合或选题。文档数量不代表研究覆盖完成。
 
