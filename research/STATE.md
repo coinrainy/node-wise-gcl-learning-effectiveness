@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-29，W005子工作ACTIVE，已完成F-R1–R29关联研究及F-S3.1 R1–R3（统一学习任务地图、84份本地资产映射、反向压力审查）；F-S3.2 R1–R3均已完成，方向内完整学习组织综合与作者/项目证据交叉判断已完成；下一步进入W005总协调的B/E/F交叉综合。B/E共享资产按唯一主文档复用。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的W005 R1–R4为历史成果，不计入本子工作轮次。
+> 2026-11-29，W005子工作ACTIVE，已完成F-R1–R29关联研究及F-S3.1 R1–R3、F-S3.2 R1–R3；F方向内部知识整合达到可汇合质量。W005总体整合R2已完成B/E/F阶段性交叉综合；下一项由B完成S3.3作者证据与Suitable历史实验整合，再由W005总协调开展总体R3。F当前没有新的独立论文扩展任务，后续是否深入四个发展入口由用户决定。B/E共享资产按唯一主文档复用。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的W005 R1–R4为历史成果，不计入本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -348,6 +348,6 @@ R3使用MUL/COIN、DGI/MVGRL/G-Zoom、NHGMI/ML²-GCL/HALO、S3-CL/DCMSL/CGWD、A
 
 **质量判断：** F方向内部知识整合达到可汇合质量；四个发展入口均有成熟方法和历史证据，但不是互斥候选或正式选题。C5/C6直接满足项目全部约束的证据仍偏弱。无新增论文池、具体方法构思、选题、Suitable修改或训练。
 
-### 下一步
+### 下一步与跨方向交接（2026-11-29更新）
 
-F-S3.1与F-S3.2完成，下一步将本方向综合成果交W005总协调，与B负样本学习、E群体/成员及多粒度方向的成果开展交叉综合。F分支不再默认扩展论文池；若后续继续F内部研究，应由用户选择具体入口和问题。
+F-S3.1与F-S3.2完成。W005总体整合R2已将F成果与B当前S3.2、E阶段3综合交叉整合，固定报告：[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)。当前B-S3.3作者证据与Suitable历史实验整合仍待完成；其完成后由W005总协调开展总体R3。F分支不再默认扩展论文池；若用户选择继续F内部研究，应围绕四个发展入口中的具体完整学习关系开展，不回到无边界搜索。
