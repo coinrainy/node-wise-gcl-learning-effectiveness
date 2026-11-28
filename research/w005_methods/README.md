@@ -60,7 +60,7 @@
 
 | [CAG](CAG.md) | E14-M6；IEEE摘要/引言；MCTS Community Subgraph Explorer筛选稠密代表子图以增强全局特征；contrastive loss对象、负池、训练/读出未核；与CAP同团队关联，非独立验证 |
 | [CCCL](CCCL.md) | E14-M6；Neural Networks 2026正式预览；edge-dropped节点图与coarsened社区图跨视图对比；预定义社区、社区价值回归；配对/负池/代码未核 |
-| [GraphAD-CMCL](GraphAD_CMCL.md) | E14-M6；ESWA 2026摘要/引言；node-community与node-global summary双层目标，synthetic anomalies为负；异常检测，真实节点负池/公式/代码未核 |
+| [GraphAD-CMCL](GraphAD_CMCL.md) | E14-M6；ESWA 2026摘要/引言；node-community与node–graph-level summary双层目标，synthetic anomalies为负；异常检测，真实节点负池/公式/代码未核 |
 | [CAGCL](CAGCL.md) | E14-M6；CIKM2025正式摘要＋作者代码静态核查；同社区真实节点正、异社区真实节点负及社区消息增强；监督bot检测、K=2类别数依赖、test-max seed边界 |
 | [FCGL](FCGL.md) | E14-M7；Chaos, Solitons & Fractals 2026正式摘要/引言/框架片段；模糊成员矩阵、fuzzy Jaccard加权对比、成员感知增强和多任务；负池/K/代码/冻结读出未核，重叠社区检测任务 |
 | [Mazi](Mazi.md) | E14-M7；ECML-PKDD 2022全文核心目标/算法/实验；跨层parent表示、模块度与Skip-gram联合，细到粗/粗到细交替更新；非GCL、无属性输入、同层硬划分 |
