@@ -2,7 +2,7 @@
 
 日期：2026-11-28  
 分支：`phase2/w005-b-negative-learning`  
-状态：**执行中；S3.1第一版地图已完成，S3.2四主题结构已确定，主题一已阶段性收束，当前转入主题二**  
+状态：**执行中；S3.1第一版地图已完成，S3.2四主题结构已确定，主题一已阶段性收束，主题二第一轮已完成**  
 依据：main 最新 `AGENTS.md`、`RESEARCH_TOPIC.md`、W005 `W005_RESEARCH_ROADMAP.md`、B 最新 `STATE.md`、`w005_methods/README.md` 及 W005 单篇方法资产规范。
 
 ## 1. 阶段3的目标
@@ -169,4 +169,4 @@ S3.2采用**四个比较主题 + 三个贯穿观察维度**。四个主题用于
 
 ## 6. 当前接续指令
 
-**B-S3.1已完成第一版工作底图**：[W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。B-S3.2采用四个比较主题与三个贯穿维度。主题一已完成第一轮[关系证据与节点学习角色比较](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)、第二轮[关系处置方式及梯度比较](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)，并完成[PU/伪簇、局部结构与群体关系证据覆盖检查](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)。主题一已阶段性收束：关系证据来源已覆盖到原始属性/结构、当前表示/不确定性、伪簇/PU、模型间差异、局部结构/邻居、群体/社区和预排序模糊边界；主要作用包括逐候选软权、候选排除、分布级负质量去偏、正目标修改/额外匹配、角色重分配及参与日程。MDGCL的质量抵消和CGDS的渐进纳入保留部分证据边界，不升级为成熟直接机制。下一步转入主题二“负样本集合如何形成、选择和组织”，重点比较候选池、active集合、anchor/key身份、预算/区域/难度、多样性和刷新/课程参与。S3.2不写最终综合报告、不定稿方法、不启动实验。
+**B-S3.1已完成第一版工作底图**：[W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。B-S3.2采用四个比较主题与三个贯穿维度。主题一已完成第一轮[关系证据与节点学习角色比较](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)、第二轮[关系处置方式及梯度比较](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)，并完成[PU/伪簇、局部结构与群体关系证据覆盖检查](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)，现已阶段性收束。主题二第一轮已形成[候选集合、active集合与Anchor/Key角色比较报告](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)，比较PNS集合级选择、NegAmplify逐anchor难度分层与全局数量日程、AdNGCL v2固定候选容量/全局组预算/跨epoch身份管理，以及E2Neg同时缩小anchor/key集合并重构训练图。下一步开展主题二第二轮：比较动态参与日程、候选刷新、渐进mask及区域/代表性组织，优先PHASES、CGDS、ConCur，并按原文/实现证据评估GraphTP、GRAIL、B²-Sampling；继续追踪active预算、累计key曝光、anchor/key/message-source和实际梯度。S3.2不写最终综合报告、不定稿方法、不启动实验。
