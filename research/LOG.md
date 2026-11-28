@@ -516,3 +516,42 @@
 建立[W005-B阶段3工作安排](W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)，明确以单篇方法文档作为具体机制事实入口、R1–R16关联报告作为跨论文比较基础、main共同研究基础和Suitable历史实验作为项目级证据。阶段3分为：S3.1统一学习过程地图；S3.2跨方法联系与实质差异比较；S3.3整合作者消融和项目历史正反证据；S3.4形成B方向整体综合报告及多个发展入口。明确不逐篇重写、不重新精读全库、不把67个资产入口视为同等证据、不要求文献穷尽，不在本阶段定稿方法或启动训练。
 
 当前第一项任务明确为B-S3.1：从完整GCL训练过程提取方法的关系依据、负对象/候选池、实际参与、比较目标与角色、动态更新、共同优化、最终读出和作者证据，形成可追溯工作底图。阶段3计划已写入B分支STATE；本次仅为工作安排，不新增实质研究轮次、方法候选、选题或实验授权。
+
+
+---
+
+## 2026-11-28 — W005-B 阶段3.1：建立统一学习过程地图
+
+### 本轮目标
+正式进入方向内部知识整合，执行B-S3.1。按阶段3计划，以单篇方法文档作为具体机制主要依据，以R1–R16关联研究报告作为跨论文比较基础，恢复main共同指导/任务定义/共同研究基础及W005整体路线，建立B方向统一学习过程底图；不写最终综合、不提出新方法、不启动训练。
+
+### 实际恢复与材料
+- main：AGENTS、RESEARCH_TOPIC、SHARED_METHOD_DEVELOPMENT。
+- W005：W005_RESEARCH_ROADMAP、总协调STATE。
+- B：STATE、阶段3计划、单篇方法目录、R1–R9、R3阶段综合、困难负/假负覆盖复核、B10-H1/H2/F1/F2/F3、R15/R16。
+- 单篇方法文档：直接检查ProGCL、Node Similarity、AUGCL、GRAPE、NML-GCL、PNS、NegAmplify、M-Mix、ID-MixGCL、HNGCL、FD4GCL、IFL、DGCL-PU、GDCL、AdaS、SGCL、NeRS、UGCL、E2Neg、GraphTP、GRAIL、B2-Sampling、ImGCL、HiTCo-GCL、WLGCL、GALE、Hafidi GraphCL、CGDS、MDGCL、AGE、SUGRL、GCL-GT、NCLA、GraphECL、SimGRL、C2F、PHASES、PyGCL benchmark、SIGNA、LocWGCL、ConCur、GraphRank、PMGCL、DCL、HBNM、SAGCL、LCN、HCHSM、HSAN、DCGCL，以及共享CaliGCL、DPCAC、DCMSL、RELGCL等。对部分文件按其核心章节、机制与证据边界定向读取；未对所有文档/论文重做逐式逐代码全量审计。
+
+### 主要形成的地图认识
+1. 将完整学习过程拆成可交叉观察的环节：输入/观察与编码、负关系依据、候选池、实际参与/anchor集合、比较目标与角色、动态更新、共同优化、最终冻结读出。
+2. 区分关系证据来源：原图/属性固定关系、当前表示相似度、相似度分布/伪关系、学习度量/关系判别器、群体/结构距离；这些来源不能统一叫作一个“负样本质量分数”。
+3. 区分候选容量、每轮active负集合、直接产生损失的anchor集合和仅提供消息/结构的节点。E2Neg、ImGCL、AdNGCL、NegAmplify等改变的是不同集合/路径。
+4. 区分负样本权重、从分母mask、增加正匹配、转正、构造新负对象和替代比较目标；这些操作对分母、梯度和表示的作用不同。
+5. 多种比较目标的真实组织包括：不同负表示来源进入同一分母（LCN/GraphECL）、同一负集合满足不同参照要求（SUGRL/C2F）、节点关系角色变化（NCLA/RELGCL/IFL等）、非InfoNCE pairwise/signed/triplet/set目标（SGCL/NeRS/SimGRL/RELGCL/GALE/AGE等）、节点与社区/图/子图的多粒度任务（DPCAC/DCMSL/HCHSM等）。多个loss不自动构成互补。
+6. 动态变化至少区分候选身份、active数量、权重、正负角色、负对象本身、anchor集合和训练图；并区分当前模型反馈、一次性估计器、周期刷新与预设课程日程。ProGCL/AUGCL/PMGCL的一次性估计不能误称每epoch在线重拟合。
+7. 最终读出是完整学习过程的一部分。GraphECL、SGCL、M-Mix、SUGRL、NCLA、E2Neg、DPCAC、DCMSL、HCHSM、NeRS等最终使用的表示路径不同，不能默认都是投影头输出或拼接。
+8. 记录任务适配与证据风险：GDCL/ImGCL/GCNSS/NDSCL/HSAN有明确标签或真实类数边界；DPCAC的K配置与真实类别数相同，GRAIL的K设置独立性未认证，SAGCL真实K边界未核；DCMSL公开评价路径存在test指标参与NNI选择风险。部分方法/线索仍缺原文、完整分母、代码或冻结读出。
+
+### 新增工作产物
+[W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)：第一版统一学习过程地图。同步更新B方法目录增加地图入口，并更新STATE记录S3.1完成和S3.2接续任务。
+
+### 目标达成与质量
+- **完成**：建立了可追溯的第一版底图，覆盖B方向主要完整学习方式与关键证据边界，符合S3.1“先建工作底图，不先写最终综合”的目标。
+- **未完成**：尚未统一比较所有方法的公式/梯度、作者消融与Suitable项目正反证据；未形成B方向整体综合报告；没有新方法定稿或训练。
+- **质量判断**：主要增量是将负关系、候选/参与、对象构造、比较任务、动态反馈、共享编码器和最终读出连接到同一完整GCL坐标，而非再按历史专题/轮次复述。当前图仍有方法证据不对称和若干关键缺口，不能据此宣称文献穷尽或方向综合完成。
+
+### 下一步
+执行B-S3.2跨方法联系与实质差异比较，优先三组：
+1. ProGCL/AUGCL/Node Similarity/GRAPE/NML-GCL/AdaS/UGCL/DGCL-PU：关系估计如何转化为负权、mask、额外正与实际梯度；
+2. PNS/NegAmplify/AdNGCL/PHASES/GraphTP/E2Neg/GRAIL/B²：候选池、active预算、anchor/key身份和区域/难度参与；
+3. LCN/GraphECL/SUGRL/C2F/NCLA/SimGRL/RELGCL/NeRS/SGCL：多负来源、同负多要求、不同参照和非标准比较目标如何共同影响同一表示。
+按实际证据分多轮进行，受限论文按比较需要补核。仅B分支更新，待W005总协调吸收。
