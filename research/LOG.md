@@ -456,3 +456,9 @@
 ## 2026-11-28 — W005-B R9后困难负/假负专项覆盖复核（不新增实质轮次）
 
 用户质疑两个专题收集质量。核44入口、B STATE/R3覆盖复核、历史文献索引；定向外部搜索及核NML-GCL正式参考文献、PHASES作者稿、NeurIPS D&B2021 §3.3/Fig6。确认PHASES（TKDE2023）重要遗漏、统一图上HNM/DCL/HBNM/CNS对照未系统纳入、LocWGCL/GRAIL/B2/ConCur/CGDS/PUGCL等证据不充分；旧库已有ReGCL/PiGCL/G2CL/HEATS按任务边界利用，DGCL早期arXiv与ProGCL去重。详见[专项覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5bb1124c466c5b9a403efffd9444835ab5952e13/research/W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)。独立判断专项收集不够合格，不以44入口替代；保留前九轮证据，暂缓原B10综合，下一项B10-H困难负专项、之后B10-F假负专项，按引用链和学习机制补强。没有新增主文档或精读轮次、训练/选题；仅B更新，待总协调吸收。
+
+---
+
+## 2026-11-28 — W005-B 第10轮（B10-H1）：困难负渐进屏蔽与统一基准
+
+接续专项复核，实际核PHASES正式题录及作者预印本可读核心目标/日程/实验、NeurIPS D&B2021正文及补充负挖掘对照、PyGCL早期6a5c6dde与当前aa238b34固定源码、SIGNA历史C1-192作者稿和3436157静态主实现。新增3资产（1直接方法/1基准/1历史近邻），47入口（37本分支/10共享），不是专项充分覆盖数。PHASES预印本Eq17–18的正梯度比率在固定mask/logit时小于1，剩余负大于1；不外推共享参数/正式版。公开PyGCL部分负目标维度/计数/符号/掩码疑点不等于论文实验错误，确切实验实现未确认。SIGNA随机邻居转负不等于渐进难负屏蔽，保持原任务边界。联系ProGCL/AdaS作者对照及W001项目反例。ConCur/B2/GRAIL/LocWGCL/PUGCL等未核核心仍优先H2，B10-F假负专题后续，原综合暂缓。不新增训练/选题；仅B分支，待总协调吸收。[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1ff3cfa0df6a0deeb4a1037abf0d96c50f59adb5/research/W005_B10_H1_HARD_NEGATIVE_PROGRESSIVE_MASKING_AND_BENCHMARK_2026-11-28.md)。
