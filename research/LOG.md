@@ -579,3 +579,15 @@
 - 复用E分支MCGRL完整文档，不重复建档。对照其global/local节点表示、SIoU群体匹配与MP1/MP2真实节点负样本；同时保留K-means真实类别数和半监督评价边界。
 - 与LCN、MUX-GCL、h-GCL、C-AFGCL等F资产比较，区分跨层身份任务、node/local/global对象、prototype/cluster空间和邻居正样本选择。
 - C3增加分空间表示职责证据；C4区分prototype/cluster assignment与global/local node对象；C5补充邻居正样本选择候选；C6补充边级自适应增强候选。R25部分完成；未进入方法构思、整体综合、选题、实验或Suitable修改。下一项R26继续寻找项目约束下的多对象节点级GCL。
+
+
+## 2026-11-28 — F-R26：真实节点负样本下的逐节点关系组织、跨阶段表示与替代比较对象（部分完成）
+
+- 新增ML²-GCL（ICML2025）完整论文/公式/作者代码静态核查：单视图，k-hop邻居正样本由LLE闭式解赋权，其他真实节点作均匀负样本，冻结Logistic Regression评价。节点分类实验k=1。代码有负样本对角线未显式排除、零权重正候选落入负补集、best_loss未更新等实现边界。
+- 新增UGCL（IJCAI2025）完整论文/公式核查：同一pair uncertainty矩阵同时控制多尺度增强图的边保留和真实节点负样本权重；K-means簇数选择未说明，U_ij公式与解释文字的sigma索引不一致，增强邻接对称化待核；未找到作者代码。
+- 新增M3P-GCL（AAAI2025）完整论文与公开代码静态核查：priority/supporting两种节点表示通过同一节点身份InfoNCE对齐，保留同视图/跨视图真实节点负；但代码用真实标签计算edge homophily并选择view role，违反无标签预训练。
+- 新增SAGCL（AAAI2026）完整论文与不完整作者代码静态核查：TAG中NodeMoE逐节点专家融合、FT/FP/LLM阶段对齐、shuffle真实节点负，最终读出GNN FP表示；不是通用属性图方法，代码缺文件/硬编码路径，project_embeddings在forward内新建未注册Linear层。
+- 新增GRASS（IJCAI2025）完整论文、理论、实验与作者代码静态核查：node-attribute inclusion/non-inclusion自对比，理论上通过二部图两跳关系隐式关联节点，但没有传统node-node负；公开代码冻结拓扑/PPMI投影、decoder更新不影响get_emb读出，且随机负采样未排除已存在包含边，存在严重论文—代码差异。
+- 复用B分支SGCL和E分支NCLA主文档，不重复建档；复用C-AFGCL、h-GCL、GCL-GATH、MUX-GCL、LCN等F资产。
+- C3增加训练参照/最终读出不对称和节点/属性表示来源；C4区分priority/supporting、FT/FP/LLM及node-attribute对象；C5补充LLE正样本权重、pair uncertainty和NodeMoE节点级专家来源；C6补充同一不确定性跨视图构造与负样本损失的协同。
+- R26部分完成；未进行方法构思、整体综合、选题、实验或Suitable修改。下一项R27继续寻找真实节点负样本下的多对象节点级GCL，并查补项目约束。
