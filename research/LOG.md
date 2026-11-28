@@ -420,4 +420,4 @@ R26分支头记录：F分支phase2/w005-f-task-organization当前HEAD为a000aac9
 F分支R27部分完成并更新单篇方法资产、覆盖审查、STATE和LOG。新增SCGAT（2026）部分证据文档；复用E分支IGCL-CS、gCooL、DPCAC、GraphAD-CMCL、CCCL，不重复建档；复核cMLPs（F-R13筛查）完整论文。F报告明确区分node identity与node-community/community-community任务，以及真实节点负样本与群体负样本。IGCL-CS作者代码EMA方向与论文相反的新增发现已补回E分支唯一主文档，并更新main共同研究基础。F下一项R28；未开展方法构思、整体综合、实验或Suitable修改。
 
 
-R27分支头记录：F分支phase2/w005-f-task-organization当前HEAD为待最终确认；方法索引已更新至R27。
+R27分支头记录：F分支phase2/w005-f-task-organization当前HEAD为becd3b3fb4694d6b9f16935f55186bceaf6fc8e5（2026-11-28）；方法索引已更新至R27，固定README快照dd64fdfc75ab1657d6e0166ad0a23d58daacae45。
