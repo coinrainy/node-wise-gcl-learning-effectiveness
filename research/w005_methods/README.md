@@ -100,3 +100,5 @@
 主题一第二轮已形成[关系处置方式与梯度比较报告](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)，比较软降权、mask、额外正匹配、硬角色重分配及采样分布调整对分母、梯度、归一化和反馈路径的不同影响。随后完成[PU/伪簇、局部结构与群体关系证据覆盖检查](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)：补充分布级负质量去偏（DCL/HBNM跨域基础、MDGCL部分图上证据）与CGDS模糊关系渐进参与边界；确认DGCL-PU/GDCL/SAGCL、LocWGCL/PNS、UGCL/DPCAC/DCMSL主要提供不同关系来源或跨任务耦合，并未形成大量新的负处置家族。主题一已阶段性收束，下一步转入主题二“负样本集合如何形成、选择和组织”。
 
 **主题二第一轮已形成[候选集合、实际参与集合与Anchor/Key角色比较报告](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)**：比较PNS集合级选择、NegAmplify逐anchor难度分层与全局数量日程、AdNGCL v2固定候选池/全局组预算/跨epoch身份管理、E2Neg中心anchor/key缩减及训练图重构。明确anchor、key、active负集合和message source的区别，以及集合内部多样性、难度覆盖、跨epoch身份刷新和全局代表节点选择的差异。下一步开展主题二第二轮，比较PHASES、CGDS、ConCur的动态参与日程及GraphTP/GRAIL/B²-Sampling的区域/代表性组织（按证据等级定向核查）。
+
+**主题二第二轮已形成[动态参与日程、候选刷新与区域/代表性组织报告](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)**：比较PHASES逐步屏蔽hard negatives、CGDS正负集合扩展/fuzzy zone缩小、ConCur easy-to-hard memory bank、GraphTP原型条件过滤、GRAIL伪簇区域等量hard-negative与balanced loss、B²-Sampling代表性覆盖/高风险关系纠正。同步修订PHASES、CGDS、ConCur、GRAIL、B²单篇文档；下一步主题二第三轮研究多个负样本如何共同形成不同竞争要求。
