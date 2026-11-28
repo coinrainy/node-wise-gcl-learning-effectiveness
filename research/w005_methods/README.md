@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R26关联研究（R26补充局部正样本权重、不确定性协同、阶段表示及node-attribute比较对象；R26部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R27关联研究（R27补充节点身份与群体级目标的共同组织、群体负样本替代节点负样本的取舍及SCGAT部分证据；R27部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -62,6 +62,7 @@
 | [M3P-GCL](M3P_GCL.md) | F-R26；AAAI2025正式全文与公开训练/模型代码静态核查；priority/supporting节点表示、真实节点负；使用真实标签计算edge homophily并选择view role，不符合无标签预训练 |
 | [SAGCL（AAAI2026）](SAGCL_AAAI2026.md) | F-R26；AAAI2026正式全文及作者代码静态核查；TAG的NodeMoE逐节点专家融合和FT/FP/LLM阶段对齐、shuffle真实节点负；代码不完整且projection层实现有问题 |
 | [GRASS](GRASS.md) | F-R26；IJCAI2025正式全文、理论、实验及作者代码静态核查；node-attribute包含/不包含对比，无传统node-node负；公开代码训练/读出存在严重差异 |
+| [SCGAT（2026）](SCGAT_2026.md) | F-R27；出版社摘要/Highlights/引言与框架片段；节点跨视图InfoNCE、节点—社区中心CE和hub正则；K-means簇数、真实节点负池、完整公式/代码及冻结线性读出待核 |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
@@ -234,3 +235,19 @@
 - SGCL复用B分支主文档，NCLA复用E分支主文档；R26比较时不重复建档。
 
 [R26固定报告](../W005_F_R26_NODEWISE_RELATION_ORGANIZATION_AND_STAGE_AWARE_LEARNING_2026-11-28.md)：ML²-GCL补充直接逐节点正样本权重组织；UGCL补充不确定性对增强和负权的协同；M3P-GCL/SAGCL补充priority-supporting及阶段/专家来源职责；GRASS补充node-attribute替代比较对象。R26部分完成，未进入方法构思或整体综合。
+
+
+## R27 新增与跨方向复用资产（2026-11-28）
+
+| 主文档/来源 | 论文与证据状态 | 对 F 的定位 |
+|---|---|---|
+| [SCGAT](SCGAT_2026.md) | Chaos, Solitons & Fractals 2026；出版社摘要、Highlights、引言与框架片段；完整公式/作者代码未取得 | ICP/ICD节点InfoNCE、节点—社区中心CE、hub正则；K、真实负池与冻结线性读出待核 |
+| [IGCL-CS（E分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/IGCL_CS.md) | UAI2025正式全文及中型同配代码已核；F-R27补核出EMA方向与论文相反、loss广播/评价差异 | METIS分区比例避免真实类数；节点—群体成员对齐、群体间竞争；没有传统真实节点负样本 |
+| cMLPs（F-R13筛查复用） | Scientific Reports2025正式全文；本轮补清Eq14–20的目标语义 | edge/feature/node-shuffle三粒度共享MLP，但总目标含真实标签CE，node shuffle区分类内/类间，不是无监督GCL |
+| GraphAD-CMCL、CCCL（E分支主文档） | 复用E14-M6已有方法文档，不重复建档 | 分别是node-community/node-graph异常检测、node-graph/community-graph跨层视图对比；任务边界见E主文档 |
+
+**R27重要缩写/复用说明：**
+- IGCL-CS复用E分支唯一主文档；F仅在固定报告中记录其对节点负样本与群体负样本的取舍，不重复建档。
+- cMLPs已在F-R13筛查，本轮补充精确任务语义，仍不新建合规方法主文档。
+- gCooL、DPCAC、GraphAD-CMCL、CCCL等均复用E分支原文档；不把群体任务统一叫作community contrastive。
+- [R27固定报告](../W005_F_R27_NODE_AND_COMMUNITY_TASK_ORGANIZATION_2026-11-28.md)：SCGAT为新部分证据资产；IGCL-CS跨方向补核；cMLPs复核。R27部分完成，未进入方法构思或整体综合。
