@@ -36,7 +36,7 @@
 | [ImGCL](ImGCL.md) | B6；正式原文核心机制/实验，真实类别数及不均衡协议限制 |
 | [DPCAC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a88479277577710f6cd88dcbeee70b484ee4df63/research/w005_methods/DPCAC.md) | B6/E；共享E主文档，双同组降权与节点—社区目标、任务边界 |
 | [DCMSL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/536857ffd0f152ad8ef8990d2000e8c54d177c30/research/w005_methods/DCMSL.md) | B6/E/F；共享F主文档及E补充证据，实际delta<1与联合任务；重复归属待总协调 |
-| [RELGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/536857ffd0f152ad8ef8990d2000e8c54d177c30/research/w005_methods/RELGCL.md) | B6/F；共享F主文档，距离集合相对比较，源框架传统身份任务边界 |
+| [RELGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/536857ffd0f152ad8ef8990d2000e8c54d177c30/research/w005_methods/RELGCL.md) | B6/F；共享F主文档，距离集合相对比较，源框架标准节点实例对比任务边界 |
 | [HiTCo-GCL](HiTCo_GCL.md) | B7；正式预览/固定ZIP关键代码已核，论文全文/消融、入口与目标边界 |
 | [WLGCL](WLGCL.md) | B7；可读稿及固定7cd958dc实现，最终稿/实际依赖与真实类数输入边界 |
 | [GALE](GALE.md) | B7；正式身份/原文及固定b2fd32bf节点实现；原图关系目标非普通身份分母 |
@@ -68,7 +68,7 @@
 | [LAD](LAD.md) | B10-F3/主题三；正式摘要/引言已核：kNN与一阶邻居拟合局部分布生成视图，并对局部潜在假负施加加权惩罚；具体分母/权重公式和代码待核 |
 | [AD-RGCL](AD_RGCL.md) | B10-F3/主题三；正式摘要/引言已核：降低对抗视图学习信号，并估计负分布、提高真实负权重；具体正负项、分母和代码待核 |
 | [LCN](LCN.md) | R16；Neurocomputing2026原文核心目标/消融及官方主要训练代码已核；层内与跨层真实节点负共同进入同一分母，未运行 |
-| [HCHSM](HCHSM.md) | R15/R16；TNNLS2024论文及公开训练/模型/判别器代码已静态核；多层次任务与动态困难节点选择，但负样本为corrupted views，属邻近参考 |
+| [HCHSM](HCHSM.md) | R15/R16；TNNLS2024论文及公开训练/模型/判别器代码已静态核；多粒度任务与动态困难节点选择，但负样本为corrupted views，属邻近参考 |
 | [HSAN](HSAN.md) | R15；AAAI2023原文Eq3–11/Alg1及官方训练/模型/损失代码已核；每10 epoch动态更新正负pair权重，但真实类别数与标签checkpoint选择不符合项目约束 |
 | [DCGCL](DCGCL.md) | R15；Neural Networks2026 online摘要/章节预览，双通道生成负及后期动态注入；全文公式/代码/真实节点负边界待核 |
 | [DAENS](DAENS.md) | B-S3.2主题三；2024论文主张与官方训练代码已核；只使用跨视图其他真实节点负样本，不使用同视图负项，也未生成额外负key；作者test选择协议有问题 |
@@ -142,7 +142,7 @@
 **S3.2主题四第三轮已形成[作者消融、训练日程与最终冻结读出证据报告](W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)**：核查gCooL、GraphECL、LCN、SUGRL、C2F、NCLA等作者组合消融，ArieL/SP-AGCL/DNGCL/HCHSM等训练日程和最终读出。作者证据支持特定协议下的组合收益，但数据集依赖与论文—代码日程差异明显；尚无普遍多目标互补/冲突结论。下一轮主题四第四轮只补机制上真正不同的成熟多目标GCL框架并做覆盖检查。
 
 
-**S3.2主题四第四轮已形成[机制不同的成熟多目标GCL组织报告](W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)**：复用E/F已完成的MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM单篇研究，并补充S3-CL。新增组织类别包括不同表示来源的节点身份对比与融合（MUSE/ASP）、节点实例负与子图结构匹配（FOSSIL）、DPMM伪原型筛选真实节点负并与节点—原型语义目标联合（S3-CL）、共享encoder梯度协调（PARETOGNN，邻近参考）、独立任务训练后迁移性融合（GraphTCM，邻近参考）。不复制E/F文档、不新增重复论文资产。下一步主题四定向覆盖检查。
+**S3.2主题四第四轮已形成[机制不同的成熟多目标GCL组织报告](W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)**：复用E/F已完成的MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM单篇研究，并补充S3-CL。新增组织类别包括不同表示来源的节点实例对比与融合（MUSE/ASP）、节点实例负与子图结构匹配（FOSSIL）、DPMM伪原型筛选真实节点负并与节点—原型语义目标联合（S3-CL）、共享encoder梯度协调（PARETOGNN，邻近参考）、独立任务训练后迁移性融合（GraphTCM，邻近参考）。不复制E/F文档、不新增重复论文资产。下一步主题四定向覆盖检查。
 
 
 **S3.2主题四定向覆盖检查已完成并阶段性收束**：[覆盖检查报告](W005_B_S3_2_THEME4_TARGETED_COVERAGE_CHECK_2026-11-28.md)。对照B方法目录/R1–R16及E/F完整资产，确认已覆盖同类InfoNCE多视图、共同分母多负分区、同一负集合多参照、节点—社区/原型、节点—子图、不同表示来源比较与融合、online/EMA、辅助表示/稳定性目标、共享encoder梯度协调、任务级调度、独立任务训练后融合及代表节点参与。GTCA、COIN、GradGCL、E²GCL、ControlG、AutoSSL已归入既有类别或邻近参考，没有发现仍缺失的一整类高价值项目合规多目标组织方式。论文/代码/评价缺口继续保留，不以覆盖收束等同于全部证据完备。下一项进入B-S3.3作者证据与项目历史实验整合。

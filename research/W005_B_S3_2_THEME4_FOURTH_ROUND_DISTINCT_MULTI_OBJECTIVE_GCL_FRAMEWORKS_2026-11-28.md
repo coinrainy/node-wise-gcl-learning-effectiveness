@@ -138,9 +138,9 @@ PARETOGNN是一般图多任务自监督框架，共享一个GNN encoder，五项
 2. 边存在性预测；
 3. 表示去相关；
 4. 节点—图级互信息；
-5. 节点—子图级身份对比MI-NSG。
+5. 节点—子图级节点实例对比MI-NSG。
 
-其中只有MI-NSG是标准节点级身份对比：同一节点跨观察为正，其他真实节点在同视图和跨视图进入负样本矩阵。其余任务使用被遮蔽特征、真实边/采样非边、特征打乱corrupted nodes或协方差约束，不能统称为传统节点负样本任务。
+其中只有MI-NSG是标准节点级实例对比：同一节点跨观察为正，其他真实节点在同视图和跨视图进入负样本矩阵。其余任务使用被遮蔽特征、真实边/采样非边、特征打乱corrupted nodes或协方差约束，不能统称为传统节点负样本任务。
 
 ### 5.1 MGDA协调的实际对象
 
@@ -278,7 +278,7 @@ MERIT将两种比较目标共同训练：
 
 边界：固定代码的cross-view分母与论文Eq.(10)不等价；每轮只在连续索引裁剪的2000节点池内比较；公开evaluation按test accuracy选早停/结果，不符合项目严格测试隔离。作者Table2 Cora/CiteSeer/PubMed的GRACE→MERIT为80.0→83.1、71.7→74.0、79.5→80.1；Table3移除单个目标后的差异有限，不能说历史教师或双任务普遍带来大幅增益。
 
-### 12.2 Str-GCL：主身份InfoNCE + 训练专用规则表示自对比 + 主/辅分布匹配
+### 12.2 Str-GCL：主节点实例对比InfoNCE + 训练专用规则表示自对比 + 主/辅分布匹配
 
 来源：F分支[Str-GCL单篇文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/Str_GCL.md)，作者稿与固定代码commit \`ff89406d9e87ff4f405fdaaa19439cfaa2d75141\`已核。
 
@@ -322,6 +322,6 @@ HALO并不是另加一个centroid InfoNCE：
 - **MDGCL（Multiple Graph Diffusion Methods）**：PPR/Markov扩散把全局信息放进视图，训练仍是同ID跨视图正、其他真实节点负的local-local InfoNCE；不是独立global task。
 - **MHGCL-HA**：多个hop/head输出使用同一种节点实例对比InfoNCE，属于同一任务在多表示配对中重复，不是不同任务类型。
 - **CurGL**：在实例判别和聚类判别之间按节点动态分配任务，但节点可能退出实例负竞争，不符合持续保留传统真实节点负样本的要求。
-- **MGDRL**：node-subgraph/subgraph-subgraph对象任务值得保留，但没有独立node-node身份InfoNCE，不能作为完整保留传统节点负池的直接方案。
+- **MGDRL**：node-subgraph/subgraph-subgraph对象任务值得保留，但没有独立node-node节点实例对比InfoNCE，不能作为完整保留传统节点负池的直接方案。
 - **RGC/MHGC/RCLG/CGWD/DPCAC/IGCL-CS**：分别有未知K聚类、真实类别数、中心替代真实节点负、聚类评价或测试选择等边界，作为群体任务邻近参照，不计直接合规覆盖。
 
