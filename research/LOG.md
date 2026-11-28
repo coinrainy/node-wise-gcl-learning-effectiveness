@@ -433,3 +433,10 @@
 ## 2026-11-28 — W005-E R6：层次结构与多尺度学习任务
 
 恢复当前STATE、main/W005指导及三分支目录、历史MTGCL/结构熵线索。实核HPoolGCL正式HTML与公开ab39573训练/损失/评价代码、HCL ISWC2022正式稿与关键截图/消融、MTGCL2026正式HTML与历史机制补核；结构熵节点GCL全文仍受限，不推测机制。新增[HPoolGCL](w005_methods/HPoolGCL.md)、[HCL](w005_methods/HCL.md)、[MTGCL](w005_methods/MTGCL.md)，累计15份（证据不同）。核实HPoolGCL实际pool输出/fitness不进loss，仅离散索引、缺自定义池化实现，HiCR/训练态及test选择差异；HCL层内摘要BCE非传统节点负；MTGCL全局真实负与逐结构边任务、原文歧义/消融图差异，代码/最终读出待核。关联三者的实际层次职责，扩展CGCL及结构熵等线索；详见[R6报告](W005_E_R6_HIERARCHICAL_MULTISCALE_LEARNING_2026-11-28.md)（固定eb0fbe0）。无运行、新训练或选题。按用户要求不启动正式综合；下一项R7编码不同层与表示任务，复用F的ASPECT/MHGCL-HA并继续拓展，不关闭其他入口。仅更新本分支、共享成果待总协调；累计6轮。
+
+
+---
+
+## 2026-11-28 — W005-E R7：编码层与实际表示学习职责
+
+按STATE继续拓展，恢复历史A路线/属性结构研究及B/E/F资产。LCN正式原文与5639096普通/Wide、Str-GCL原文截图及ff89406规则/训练/评价、ASP-adaptive历史原文机制与a6db067现有代码/摘要；新增[LCN](w005_methods/LCN.md)、[Str-GCL](w005_methods/Str_GCL.md)、[ASP-adaptive](w005_methods/ASP_adaptive.md)三份主文档，累计18（非3篇新发现）。LCN Wide恒真条件导致所有图走单向真实节点loss，残差/作者对照边界；Str-GCL标量相消及实际匹配不保证逐成员对应、最终主GNN读出；ASP独立模块内任务/读出及代码权重/评价边界。复用F的MUL/ASPECT/MHGCL-HA/FB-GCL/HZ；定向扩展CGKS等题录，非精读。详见[R7报告](W005_E_R7_REPRESENTATION_LAYER_LEARNING_2026-11-28.md)（固定dd9750a）。2025 ASP全文/消融本轮未重获，代码均静态核查，未新训练或选题。E2/E5仍有明显覆盖缺口，下一项R8高阶成员与跨粒度交互，不提前正式综合。仅更新E分支，跨方向认识待总协调吸收。累计7轮。
