@@ -259,3 +259,69 @@ S3-CL补上了一种此前未被充分区分的组织方式：
 **伪原型关系同时影响传统节点负候选，并通过独立的节点—原型语义目标直接更新共享节点表示。**
 
 这比单纯在InfoNCE之外附加一个聚类loss更紧密：伪原型既影响结构目标中哪些真实节点承担负角色，也构成另一目标中的正/负比较对象。它是主题四覆盖检查中必须保留的直接机制，不因作者代码不一致而否定论文机制，但实现复现证据必须单独标记。
+
+
+## 12. 覆盖检查中发现的补充直接/邻近机制：MERIT、Str-GCL、POT与HALO
+
+本轮进一步对照F-R17、F-R29及其单篇文档，发现前三轮主题四地图还没有明确登记以下机制。它们不是MUSE/ASP/FOSSIL的重复，需补充到主题四覆盖地图。
+
+### 12.1 MERIT：EMA目标网络上的跨网络对比 + 当前网络跨视图对比
+
+来源：F分支[MERIT单篇文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MERIT.md)，固定作者代码commit \`f36e9a99915a3855cf01b9dbd52f17e3f336f8fb\`。
+
+MERIT将两种比较目标共同训练：
+- **Cross-network \(L_{cn}\)**：online predictor输出与另一观察的EMA target encoder/projector节点表示比较；同ID为正，其他真实节点target表示为负。
+- **Cross-view \(L_{cv}\)**：两个online predictor输出之间做同ID正样本比较，其他真实节点进入同视图/跨视图负项。
+- 总目标为 \(\beta L_{cv}+(1-\beta)L_{cn}\)，online encoder/projector/predictor接收梯度，target分支停止梯度并通过EMA更新。
+
+最终读出使用原图GCN与扩散图GCN的online pre-projector表示求和，不读取教师/投影头。它不是单纯多视图同类InfoNCE：一项使用EMA target作为正/负key，另一项在online表示之间竞争。传统真实节点负样本在两类任务中均保留。
+
+边界：固定代码的cross-view分母与论文Eq.(10)不等价；每轮只在连续索引裁剪的2000节点池内比较；公开evaluation按test accuracy选早停/结果，不符合项目严格测试隔离。作者Table2 Cora/CiteSeer/PubMed的GRACE→MERIT为80.0→83.1、71.7→74.0、79.5→80.1；Table3移除单个目标后的差异有限，不能说历史教师或双任务普遍带来大幅增益。
+
+### 12.2 Str-GCL：主身份InfoNCE + 训练专用规则表示自对比 + 主/辅分布匹配
+
+来源：F分支[Str-GCL单篇文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/Str_GCL.md)，作者稿与固定代码commit \`ff89406d9e87ff4f405fdaaa19439cfaa2d75141\`已核。
+
+作者组织：
+- 主分支：普通双视图节点身份InfoNCE，保留真实异节点负样本；
+- 辅助规则表示分支：根据无标签结构/属性规则分数产生辅助节点表示，在同视图内做自身正、其他真实节点负的辅助自对比；
+- 跨分支分布匹配：对两视图主/辅表示的均值与协方差做MSE匹配。
+
+三个目标共同更新主/辅表示模块，但辅助分支不进入最终分类；它通过共享投影和矩匹配影响主表示。这里的新增任务不是另一个正样本来源，而是训练专用辅助表示与主表示分布协调。
+
+代码边界：作者规则权重 \(q_i\) 在辅助自对比的归一化路径中可能相消，但仍通过矩匹配影响主表示；不能将其直接解释为节点loss权重。作者Table2在CiteSeer/Photo等数据上完整配方优于删项版本，但Cora只rule项低于基础；且没有匹配普通辅助MLP的强对照。最终读原图未投影GCN，辅助分支不直接读出。
+
+### 12.3 POT：基础节点InfoNCE + 正样本/平均真实负关系的最坏情形稳定性目标
+
+来源：F分支[POT单篇文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/POT.md)，复用此前integrated-review的完整历史机制报告及NeurIPS2023原文/作者GRACE代码核查。
+
+POT保留普通双视图身份正与真实异节点负的NCE，同时对每个节点构造 \(W_i=\mathrm{normalize}(z_i)-\mathrm{mean}_{j\ne i}\mathrm{normalize}(z_j)\)，用另一观察的anchor与 \(W_i\) 的关系形成worst-case lower-bound/compactness分数，再将两个方向的分数作为BCE logit与全1目标训练。总目标为 \((1-\kappa)L_{NCE}+\kappa L_{POT}\)。
+
+这不是新的负样本采样或困难负挖掘；它用同一个正样本和平均真实负集合形成的方向，额外约束另一个视图的节点表示。最终冻结读出仍为原图encoder。
+
+项目边界：理论最坏情形界限不等于实际增强下的严格认证；作者代码的传播界实现与论文公式有差异，且引文图评估split解包顺序存在问题。POT已有历史项目实验和理论核查，不应重复作为新论文资产；但它应进入主题四的“基础NCE+稳定性辅助目标”类别。
+
+### 12.4 HALO：群体分配关系改变节点级负项权重 + swapped assignment一致性
+
+来源：F分支[HALO单篇文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/HALO_IJAR2026.md)，固定作者代码commit \`dc73ac0f40fdeef86979787a2504986eca1ff907\`静态核查。
+
+HALO并不是另加一个centroid InfoNCE：
+- 节点级对比仍以同节点跨视图为正，其他真实节点全部进入分母；
+- 两视图cluster assignment差异与节点相似度结合，形成pairwise weight，改变不同真实节点负项对anchor的贡献；
+- 另有Sinkhorn/swapped assignment一致性目标训练cluster head和共享encoder。
+
+因此它提供一种“群体分配关系改变节点比较权重，但不替换真实节点负对象”的不同组织方式。与S3-CL按伪原型筛选负候选不同，HALO保留其他真实节点在分母中，通过pair weight改变其贡献。
+
+项目边界：公开代码按数据集类别数硬编码cluster数，且下游主要是聚类评价；不能作为本项目直接合规方法，但可作为关系权重与节点负竞争共同训练的邻近机制。
+
+### 12.5 其他R17–R29资产的定向边界
+
+- **C-AFGCL**：基础局部任务将一阶邻居作为正、其他真实节点为负；再增加global propagation instance-discriminative分支和attribute reconstruction分支。它不是保留GRACE同ID正样本的纯辅助任务配方；重建目标与完整负池/梯度路径缺少全文代码证据，不作直接候选。
+- **MS-CIA**：摘要确认subgraph-level、graph-level、node-level三粒度目标；二级分类出现InfoNCE node-instance与JS node-graph双任务线索，但原文公式、负池、联合梯度和冻结读出未核，保持部分证据。
+- **HyperGCL**：三个粒度任务共享节点视图，但论文包含真实标签交叉熵/监督分类，不满足无监督预训练约束。
+- **MDGCL（Multiple Graph Diffusion Methods）**：PPR/Markov扩散把全局信息放进视图，训练仍是同ID跨视图正、其他真实节点负的local-local InfoNCE；不是独立global task。
+- **MHGCL-HA**：多个hop/head输出使用同一种节点身份InfoNCE，属于同一任务在多表示配对中重复，不是不同任务类型。
+- **CurGL**：在实例判别和聚类判别之间按节点动态分配任务，但节点可能退出实例负竞争，不符合持续保留传统真实节点负样本的要求。
+- **MGDRL**：node-subgraph/subgraph-subgraph对象任务值得保留，但没有独立node-node身份InfoNCE，不能作为完整保留传统节点负池的直接方案。
+- **RGC/MHGC/RCLG/CGWD/DPCAC/IGCL-CS**：分别有未知K聚类、真实类别数、中心替代真实节点负、聚类评价或测试选择等边界，作为群体任务邻近参照，不计直接合规覆盖。
+
