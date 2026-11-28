@@ -4,7 +4,7 @@ Aravind Sankar, Junting Wang, Adit Krishnan, Hari Sundaram. ICDM 2020 pp.472–4
 
 ## 原文完整学习组织
 共享基模型GNN先生成节点表示。多个motif类型（有向结构等）各自有可重叠实例，每个中心节点可属于同类型多个实例。结构类型t的门控线性变换产生节点的类型相关表示，中心及成员向量经注意力池化得到每个实例向量；同中心的多个同类实例产生摘要。motif正/负任务通过类型专属判别器区别真实属性结构实例和属性被扰乱的相同拓扑实例；属于同一中心和同类模式的成员为共同摘要提供信号。作者Eq3/4、6–13以互信息判别正则表示不同motif结构学习，负例不是全部其他真实节点向量之间的传统实例竞争。各类型学习共享基础编码器参数。
-分类使用不同类型表示的节点敏感加权组合：跨motif注意力产生α_vt，辅助正则也根据节点具有哪些类型及其任务权重组织。另根据训练节点的注意力分布与平均分布的偏离程度设置novelty/样本权重。算法同时考虑监督节点分类和motif判别；辅助无标签学习并不意味着完整训练为无监督。最终监督分类器与编码器共同优化，非冻结后线性探针。真实类数用于分类头；无监督预训练任务不保留传统真实节点负。
+分类使用不同类型表示的节点敏感加权组合：跨motif注意力产生α_vt，辅助正则也根据节点具有哪些类型及其任务权重组织。另根据训练节点的注意力分布与平均分布的偏离程度设置novelty/样本权重。算法同时考虑监督节点分类和motif判别；辅助无标签学习并不意味着完整训练为无监督。最终监督分类器与编码器共同优化，非冻结后线性探针。真实类数用于分类头；无监督预训练任务不保留传统节点实例对比中的其他真实节点负样本。
 
 ## 会议版公开实现与期刊描述的边界
 [train.py](https://github.com/CrowdDynamicsLab/InfoMotif/blob/cca1ffa14cc94408a5c4c50b7b1707c608e3bc9b/train.py)、[models/model.py](https://github.com/CrowdDynamicsLab/InfoMotif/blob/cca1ffa14cc94408a5c4c50b7b1707c608e3bc9b/models/model.py)、[layers/dgi.py](https://github.com/CrowdDynamicsLab/InfoMotif/blob/cca1ffa14cc94408a5c4c50b7b1707c608e3bc9b/layers/dgi.py)、[attention.py](https://github.com/CrowdDynamicsLab/InfoMotif/blob/cca1ffa14cc94408a5c4c50b7b1707c608e3bc9b/layers/attention.py)、[encoder_attention.py](https://github.com/CrowdDynamicsLab/InfoMotif/blob/cca1ffa14cc94408a5c4c50b7b1707c608e3bc9b/layers/encoder_attention.py)、[readout.py](https://github.com/CrowdDynamicsLab/InfoMotif/blob/cca1ffa14cc94408a5c4c50b7b1707c608e3bc9b/layers/readout.py)、[utils/data_process.py](https://github.com/CrowdDynamicsLab/InfoMotif/blob/cca1ffa14cc94408a5c4c50b7b1707c608e3bc9b/utils/data_process.py)：
