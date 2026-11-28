@@ -545,3 +545,19 @@
 - HeGCL完整正文和G-Zoom作者代码仍未取得；MS-CIA仍只有部分证据。AdaGCL+只作为摘要级新线索，未判其负样本与标签协议。
 
 更新F单篇方法目录、C1–C6覆盖审查、STATE及main共享研究基础。R22显著补充跨层节点身份比较与三组跨尺度真实负关系证据，但C1/C2仍不能判覆盖充分；C3–C6仍开放。未训练、未构思、未选题、未整体综合。下一轮R23继续单图节点级跨尺度任务及真实负关系组织研究。
+
+
+---
+
+## 2026-11-28 — W005-F R23：逐节点样本/任务分配与训练动态组织拓展（部分完成）
+
+[R23固定报告](W005_F_R23_NODEWISE_TASK_ROUTING_AND_TRAINING_DYNAMICS_2026-11-28.md)。新增NHGMI、DiGCL、AdaGCL+三份单篇主文档；复用CurGL、AutoSSL、GraphTCM已有文档。
+
+- **NHGMI（KBS2024）**：异构图meta-path/schema多视图；每个节点按相似度矩阵选择top-num_pos正样本与sim<=0真实节点负候选，损失同时包含inter-view和intra-view项。它是逐节点样本集合选择，不是任务类型分配。get_hybrid_sim依赖缺失，rank_ratio/num_real_neg等代码参数未在当前主路径使用；最终只读meta-path聚合表示，schema分支只参与训练；validate使用test指标选择checkpoint，存在test leakage。
+- **CurGL（IJCAI2025，F-R4复用）**：按节点熵在身份判别和簇中心判别间分配任务；真实节点负样本只用于身份判别子集，后期可能全部切换到簇中心任务；k来源、代码和冻结线性读出仍未知。
+- **DiGCL（NeurIPS2021）**：有向图上按Laplacian perturbation强度在训练时间轴逐步切换同一节点InfoNCE任务；同一encoder顺序复用，不是逐节点任务分配。论文Eq12使用跨视图其他真实节点负样本；默认代码semi_loss实际使用同视图其他节点负样本，需区分论文与实现。
+- **AutoSSL（F-R16复用）**：共享encoder多任务，ES/元梯度依据伪同配性代理调整全局任务权重；不是逐节点任务分配或时间课程。
+- **GraphTCM（F-R15复用）**：独立任务表示之间估计迁移相关性，再训练后融合；不是共享encoder的联合多任务训练。
+- **AdaGCL+（TPAMI2025）**：正式摘要及作者SAINT/Cluster-GCN代码已核；代码使用真实标签构造正负mask并优化分类CE，loss变化调节edge-drop rate。属于监督动态增强，不是无监督任务调度。
+
+更新F方法索引、C1–C6覆盖审查、STATE和main共享研究基础。C5/C6得到实质补强，但普通同配属性图上同时满足无标签预训练、真实节点负样本和冻结线性评价的逐节点任务分配/动态组织方法仍不足；C3/C4也未完成。MS-CIA、DCLN、HeGCL全文仍未取得，AdaGCL+全文仍未取得。R23部分完成，未训练、未构思、未选题、未整体综合。下一轮R24继续逐节点任务组织并扩展C3/C4。
