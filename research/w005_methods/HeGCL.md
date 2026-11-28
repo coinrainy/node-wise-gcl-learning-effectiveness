@@ -1,6 +1,6 @@
 # HeGCL — Advance Self-Supervised Learning in Heterogeneous Graph-Level Representation
 
-*IEEE Transactions on Neural Networks and Learning Systems*, 35(10):13914–13925 (2024). [DOI: 10.1109/TNNLS.2023.3273255](https://doi.org/10.1109/TNNLS.2023.3273255)；[作者代码](https://github.com/shigen97/HeGCL)。
+Gen Shi, Yifan Zhu, Jian K. Liu, Xuesong Li. *IEEE Transactions on Neural Networks and Learning Systems*, 35(10):13914–13925 (2024). [DOI: 10.1109/TNNLS.2023.3273255](https://doi.org/10.1109/TNNLS.2023.3273255)；[作者代码](https://github.com/shigen97/HeGCL)。
 
 **证据状态：正式题录/摘要和作者公开代码的 ACM 节点分类、Molecule 图分类模型及训练路径已静态核查；完整正式论文正文未取得，未运行。以下任务对象以作者代码实现为主，并明确区分论文术语和代码计算。**
 
