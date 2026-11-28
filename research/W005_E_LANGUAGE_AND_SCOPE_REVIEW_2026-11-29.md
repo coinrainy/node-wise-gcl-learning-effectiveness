@@ -148,7 +148,6 @@ D不是多任务权重分配或训练调度的总称。它关注的是比较对�
 - `W005_E_STAGE3_SYNTHESIS_2026-11-28.md`：修订四主题、四入口、E×F边界和开放范围；
 - `W005_E_INTEGRATION_R1_UNIFIED_LEARNING_PROCESS_MAP_2026-11-28.md`：区分节点—群体中心/原型比较与群体—群体成员分配向量比较；
 - `W005_E_BRANCH_REVIEW_AND_CLEANUP_2026-11-29.md`：同步修订E内部A–D入口、B/C边界及与W005总体R2入口的区别；
-- `W005_E_BRANCH_REVIEW_AND_CLEANUP_2026-11-29.md`：同步更新四个入口的定义；
 - `w005_methods/README.md`：增加本报告导航及E/F范围说明；
 - `LOG.md`：记录语言范围复审及与W005总体R2接续状态的同步。
 
