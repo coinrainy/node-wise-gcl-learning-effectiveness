@@ -1,6 +1,6 @@
-# W005-E 单篇方法研究目录（E14-M7已完成；54份方法文档，含邻近/部分核查）
+# W005-E 单篇方法研究目录（E14-M8第一轮部分完成；55份方法文档，含邻近/部分核查）
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7 已研究资产；每篇唯一主文档。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8第一轮 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -57,6 +57,7 @@
 | [FCGL](FCGL.md) | E14-M7；Chaos, Solitons & Fractals 2026正式摘要/引言/框架片段；模糊成员矩阵、fuzzy Jaccard加权对比、成员感知增强和多任务；负池/K/代码/冻结读出未核，重叠社区检测任务 |
 | [Mazi](Mazi.md) | E14-M7；ECML-PKDD 2022全文核心目标/算法/实验；跨层parent表示、模块度与Skip-gram联合，细到粗/粗到细交替更新；非GCL、无属性输入、同层硬划分 |
 | [CL-OND](CL_OND.md) | E14-M7；Neurocomputing 2025正式全文Eq1–13及消融；相邻快照多正样本邻居对比、非邻居真实节点负；动态非重叠社区、类别数依赖、非冻结线性 |
+| [SPGCL](SPGCL.md) | E14-M8；ICML2026全文及作者同配代码静态核查；Dirichlet energy分工与低能量特征引导邻边Bernoulli正样本，其他真实节点为负；论文冻结线性/无类别数，代码评价与论文有差异；pair-level质量，非群体成员可靠性 |
 | [CAP](CAP.md) | E14-M5；Pattern Recognition 2026作者预印本核心机制/算法/消融已核；社区代表子图筛选节点正样本、异社区真实节点负；无标签预训练，但下游监督微调、非冻结线性；Eq8/anchor记号及代码待核 |
 | [MLGCL](MLGCL.md) | E14-M3；Neurocomputing2024正式题录/2021预印本全文，节点真实负＋图级腐化负联合；Eq4公式疑点/代码待核 |
 | [MSSGCL](MSSGCL.md) | E14-M3；IJCAI2023正式全文，图级local/global子图三种不同关系任务，非节点级直接方法 |
@@ -65,6 +66,13 @@
 | [MEDC](MEDC.md) | E14-M3/M4；Springer正式摘要/参考文献；Siamese＋deep clustering引导节点正负选择；引用MERIT/GDCL，正文/负池/类数/读出未核 |
 | [SLGGCL](SLGGCL.md) | E14-M3；EAAI2025摘要/引言，local subgraph+global diffusion的node分类邻近，公式/负池待核 |
 | [MERIT（F分支共享）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MERIT.md) | E14-M3复用；IJCAI2021节点级cross-network/cross-view，真实异节点负保留；F已有唯一主文档，不重复计数 |
+
+
+
+## E14-M8跨分支复用入口（不重复建档）
+- **HEATS（CVPR2024）**：复用[W001重叠成员关系研究§3.1](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/W001_OVERLAPPING_MEMBER_RELATION_DEVELOPMENT_2026-11-27.md)及[正式全文](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhuo_Improving_Graph_Contrastive_Learning_via_Adaptive_Positive_Sampling_CVPR_2024_paper.pdf)：全局自表达块矩阵、样本特异噪声E、交替更新；k搜索上界依赖真实类别数。
+- **GPS（TNNLS2025）、ASFS（Array2026）**：复用[main关系组织比较报告§3.2–3.4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE2_RELATION_ORGANIZATION_COMPARISON_2026-11-25.md)：GPS多指标counterpart选择、ASFS属性/结构/深度聚类自校正；目前均为摘要级，细节待核。
+- **HiTCo-GCL、HSAN、UGCL、ProGCL、B²-Sampling**：复用[B分支方法文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)，用于区分结构代表性、pair hardness、负不确定性和负可靠度，不重复建立E副本。
 
 
 关联研究：[E-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/490b7a23ce5b8d7c249db54214ee350e0c05ae48/research/W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md)。与F的共同/个体学习共享gCooL主文档；其他B/F资产从总指南查找。[E-R2固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ee5f5ecf7e62405d048f26adf8c4a34811a243d3/research/W005_E_R2_SUBGRAPH_MEMBER_COLEARNING_2026-11-28.md)。历史N2N作为对照直接调用[旧机制比较§2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/MECHANISM_COMPARISON.md)与[群体关系报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/GROUP_RELATION_REVIEW.md)，历史机制在R9补核并归入[N2N主文档](N2N.md)，保留实际旧代码类数及期刊复现边界。[E-R3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1b29333358475c2c722184c2b57bcc385ef34c3f/research/W005_E_R3_MULTILEVEL_REPRESENTATION_2026-11-28.md)。跨分支复用[F的FB-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/FB_GCL.md)及[H/Z项目资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/HZ_project_asset.md)，不重复建档。EA-MGCL、MGRD/GL-GCL原文缺口沿用历史，LS-GCL v1符号与读出待核，未据摘要建空档。[E-R4固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/cd25727bb58f38003dc5a0ed8a249e1112ecbd07/research/W005_E_R4_GROUP_FORMATION_AND_LEARNING_2026-11-28.md)；复用[F的STAR主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/STAR.md)（少样本评价边界）。DCMSL在F并行建档，待总协调合并唯一入口及互补证据，不重复计数。本分支9份方法主文档，证据状态不一，其他共享方法单列。用户反馈后暂缓E方向内综合，继续扩展关联成熟方法；下一项为R5节点、局部群体和更大范围结构学习。扩展入口、候选证据状态和接续见[STATE](../STATE.md)，不批量创建未经研究的主文档。当前9篇数量不是覆盖充分标准。
