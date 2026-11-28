@@ -155,4 +155,4 @@ D不是多任务权重分配或训练调度的总称。它关注的是比较对�
 
 E方向阶段3仍然完成；本次属于语言、研究范围和后续接续方式的质量修订，不新增论文研究轮次。
 
-当前E方向可作为W005总协调的知识输入。下一步应与B、F最新研究成果汇合，比较不同学习对象、节点关系和任务组织方式的真实联系；不能把E的四个观察入口直接当成四个正式方法候选，也不自动启动某一入口的实验或选题。
+E方向成果已纳入[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)。按总协调STATE，下一步先完成B-S3.4，再开展W005总体R3；届时继续比较不同学习对象、节点关系和任务组织方式的联系、证据及分岔。E的A–D是分支内部观察入口，不是跨方向方法候选，也不自动启动某一入口的实验或选题。
