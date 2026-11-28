@@ -2,6 +2,8 @@
 2026-11-28，W005总体路线A部分，E4首组与三轮轻量阶段检查。恢复main AGENTS/共同基础、W005路线及方法资产规范、本分支STATE和三个子分支资产目录；未重复建档。用户指令“继续”授权常规研究/记录，不授权训练和正式选题。
 本轮先恢复历史[EA-MGCL审查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/EA_MGCL_AUDIT_AND_DIRECTION_DECISION_2026-11-25.md)、[MGRD研究](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_MGRD_MECHANISM_REVIEW_2026-11-26.md)、[GL-GCL及LS-GCL发展脉络](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md)。EA-MGCL正式预览/SSRN仍仅能确认三层任务和encoder augmentation，未获可读关键全文；MGRD及GL-GCL历史证据同样部分，LS-GCL v1 hinge方向/冻结读出未确认。选择有真实对照价值的S3-CL与DCMSL，后者为CSGCL的相关发展（出版社预览+端到端公开代码可核，作者原文/消融仍有缺口）；另复用F分支FB-GCL与H/Z已有主文档作为不同表示形成方式的直接比较，不重新读全部论文。此选择不宣称EA-MGCL/MGRD/GL-GCL已完成，也不是排除。
 
+> **当前GCL术语说明（2026-11-29）：** 本报告保留当轮研究记录。涉及节点级跨视图同一实例匹配时，当前统一称“节点实例对比”；“其他真实节点负样本”不表示已知语义异类。多视图、多尺度、多粒度和层次化按具体对象与结构分别理解，统一规则见[GCL术语与研究内容全面复审](W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。
+
 ## 1. 主文档及新增证据
 - [S3-CL](w005_methods/S3_CL.md)（[固定版本09001f7](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/09001f77e05d3d125d98b231502d02524ab448c5/research/w005_methods/S3_CL.md)）：AAAI2023正式稿Eq2–12、Alg1/Table3与[实际代码9064e03f](https://github.com/kaize0409/S-3-CL/tree/9064e03f59ac06d077eb26ca9ce239f331e8538a)。PDF文本可读，截图调用DisabledError、arXiv PDF亦未取得；没有视觉复核或完整扩展附录。论文结构目标为多尺度真实节点对比（投影），语义目标为混合尺度H与在线推断原型，EMA辅助推断；最终投影前H。主脚本实际上只平均输入、同一投影向量self-contrast、固定KMeans，未调用另文件DPMM和EMA模型、没有完整冻结线性评价；不能称论文复现。动态簇数不是现有main.py实际能力。论文无真实标签/类数和真实节点负的框架成立；实际实现需另行匹配。
 - [DCMSL](w005_methods/DCMSL.md)（[固定版本64256bb](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/64256bb78a6a26467d163f5a862f1d6c1680a87a/research/w005_methods/DCMSL.md)）：[出版社预览](https://www.sciencedirect.com/science/article/pii/S0950705124011067)及[实际代码a8d7a1e](https://github.com/HanChen-HUST/DCMSL/tree/a8d7a1e62c9dfd29b056a31b1a725f5e23359164)。真实节点对比和成员均值形成的社区对比共同作用于投影、最终原图GCN；固定Leiden组数不依赖真实类数。代码delta实际Photo/.5、Computers/.3、CS/.1、WikiCS/.1；在固定logit下削弱跨社区负竞争质量（相对同配方delta=1），不是必然加强跨组排斥。均值社区梯度可微，区别gCooL code的detach成员key。发现dynamic_community_strength把enumerate的社区编号作为nodes计算统计，get_edge_weight用社区ID索引nc节点向量，均为静态索引疑点；未运行或证明效果。预计算pagerank_hub来源未核，作者主张的属性作用不能仅据文件名确认。eval内部val选择但随机划分重生成，NNI报告的是对应test accuracy；测试隔离须修订。原文公式/消融表不可得，不虚构作者数值或认定作者必用该代码。
@@ -11,7 +13,7 @@
 | 完整方法 | 表示形成 | 不同粒度的学习对象与梯度 | 最终读出 |
 |---|---|---|---|
 | gCooL（R1） | 共享GCN/投影 | 同投影实例对比+节点到社区，实际群体分配/中心key停止梯度 | 投影前GCN |
-| S3-CL论文 | 不同传播尺度共享编码，混合输入形成H | 投影节点身份任务；投影前H和在线原型的语义任务，直接训练最终H；原型更新交替 | 混合输入的编码H |
+| S3-CL论文 | 不同传播尺度共享编码，混合输入形成H | 投影节点实例对比任务；投影前H和在线原型的语义任务，直接训练最终H；原型更新交替 | 混合输入的编码H |
 | DCMSL代码 | 同一共享GCN/投影 | 同一h上的实例对比和社区-社区对比；c=mean(h_i)可微、成员共同受梯度 | 投影前GCN |
 | FOSSIL（R2代码） | 共享权属性/结构分量、自适应融合H及生成H' | 节点与子图共同训练实际融合H，门控独立优化而非受对比直接梯度 | 融合H |
 | FB-GCL（F已有资产） | 独立属性/拓扑编码、可学习融合 | 各分支学习其关系，融合本身学习原图关系及属性中心；梯度过attention | 训练过的融合表示 |
