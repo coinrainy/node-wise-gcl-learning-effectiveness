@@ -450,3 +450,9 @@
 ## 2026-11-28 — W005-B R9：多真实负对象的比较要求
 
 恢复main共同指导/主题/历史证据、总路线/STATE、B/E/F最新目录及B9任务。核SUGRL正式原文及固定367271f7小图训练/模型/参数/读出，GCL-GT 2026在线全文部分；复用E NCLA及F GraphECL/SimGRL/C2F/RELGCL完整已有记录。新增2主文档、登记4共享入口（RELGCL已登记），44入口（34本分支/10共享，含部分/邻近/跨域/不完全合规）。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0c5d7f1c1672c11e7a16417a7b9d20fdf2fdd9da/research/W005_B_R9_MULTI_NEGATIVE_COMPARISON_REQUIREMENTS_2026-11-28.md)。SUGRL同负不同参照及过远负上界，实际MLP后传播、非平方L2/stopgrad及不同归一尺度，Photo K1、原图聚合读出；固定距离要求不总相容，不能以多目标当不同负互补实证。NCLA多头真实竞争、GraphECL不同模型负分区、RELGCL真实集合相对任务、C2F同负关系目标，区别实际学习作用。联系W001同预算facility反例及历史读出/辅助控制。GCL-GT部分公式/结果协议，ConCur/CGDS/PUGCL等未得完整目标，CGEN混合及聚类/GRASS属性目标保留边界。B9达到可接续质量但真实负互补覆盖仍部分；下一项B10方向内综合并比较具体发展入口，必要有限补核，不自动收束、选题或训练。仅B更新，待总体吸收，无项目新实验/增益。
+
+---
+
+## 2026-11-28 — W005-B R9后困难负/假负专项覆盖复核（不新增实质轮次）
+
+用户质疑两个专题收集质量。核44入口、B STATE/R3覆盖复核、历史文献索引；定向外部搜索及核NML-GCL正式参考文献、PHASES作者稿、NeurIPS D&B2021 §3.3/Fig6。确认PHASES（TKDE2023）重要遗漏、统一图上HNM/DCL/HBNM/CNS对照未系统纳入、LocWGCL/GRAIL/B2/ConCur/CGDS/PUGCL等证据不充分；旧库已有ReGCL/PiGCL/G2CL/HEATS按任务边界利用，DGCL早期arXiv与ProGCL去重。详见[专项覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5bb1124c466c5b9a403efffd9444835ab5952e13/research/W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)。独立判断专项收集不够合格，不以44入口替代；保留前九轮证据，暂缓原B10综合，下一项B10-H困难负专项、之后B10-F假负专项，按引用链和学习机制补强。没有新增主文档或精读轮次、训练/选题；仅B更新，待总协调吸收。
