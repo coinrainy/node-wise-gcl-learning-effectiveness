@@ -500,3 +500,8 @@
 ## 2026-11-28 — W005-B 第16轮（R16）：不同负样本比较任务的协同
 
 用户要求补充“不同负样本比较任务的协同”。复用B/F/E已核的GraphECL、SUGRL、NCLA、C2F、RELGCL、SimGRL完整方法文档，补充并核实LCN（Neurocomputing2026）原文核心公式、层内/跨层真实节点负的共同分母、Table6消融及XiangluZhu/LCN主要训练代码；新增LCN完整主文档。进一步核HCHSM论文及作者代码，确认节点—图、节点—子图、节点—节点三层判别任务和动态嵌套困难节点选择，但负样本来自corrupted views，作为邻近参考并非传统真实节点负池。形成不同负来源共同分母、同一负集合承担不同比较要求、关系角色变化和多粒度任务四种协同方式；明确多个loss不自动意味着互补，必须分析负身份重叠、分母/目标归一、共享梯度及最终读出。形成[固定R16报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)。协同方式地图达到可接续方法研究质量，不代表穷尽或项目分类增益；无训练/正式选题。累计16轮实质研究，仅更新B分支；R15/R16待W005总协调吸收。
+
+
+### R15追加补证（2026-11-28）：HSAN与动态pair权重
+
+在R15报告固定后，继续补充HSAN（AAAI2023）作为动态负权/样本权重的图聚类邻近方法。核对AAAI原文Eq.(3)–(11)、Alg.1及作者yueliu1999/HSAN的train.py、model.py、utils.py、setup.py、opt.py：每10 epoch重新编码、K-means伪聚类、选择高置信节点并根据当前属性—结构相似度与伪关系更新pair权重；困难正对（同伪簇低相似）和困难负对（异伪簇高相似）均增权，容易pair降权，完整真实节点pair候选仍在InfoNCE中。关键不合规边界：代码由真实标签计算cluster_num，并每10 epoch用真实标签ACC/NMI/ARI/F1评估且以ACC更新最佳结果，因此不符合本项目无真实类别数/无标签checkpoint选择/冻结线性分类约束。新增[HSAN主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HSAN.md)，并修订R15报告和B目录。另记录HBSAN（IPM2025）出版社摘要：对不可靠hard-boundary pair动态调权/屏蔽，作为摘要级图聚类邻近线索，不升级完整机制。当前研究资产入口从66增至67（本分支57、共享10）；R15结论仍为动态机制地图可支持方法研究，但不代表全部直接合规或穷尽。
