@@ -1023,3 +1023,49 @@ DAENS原来已在lead目录计入研究资产，本轮只是建立符合单篇�
 
 ### 下一项
 先执行主题三**定向覆盖检查**：检查B分支方法目录、R1–R16及相关历史报告，找出是否还有真正改变节点级负对象身份、来源视图、表示形成或损失参与的高价值成熟方法尚未进入比较。区分完整直接机制、部分证据直接相关、图级/跨任务邻近及不适配方法。只补机制真正不同且证据可得的入口；不重复阅读已核方法或泛搜图级负图。若没有新的高价值完整直接机制，则主题三在保留LAD/AD-RGCL/DCGCL等证据缺口的前提下阶段性收束，转入主题四“多个比较目标如何共同影响节点表示”。不定稿方法、不启动训练。
+
+
+---
+
+## 2026-11-28 — W005-B 阶段3.2主题三定向覆盖检查：补入GROC与SP-AGCL并阶段性收束
+
+### 检查目标与材料
+按STATE对B分支方法目录、R1–R16关联报告、主题三前三轮报告进行针对性覆盖检查。重点检查是否仍有未纳入、且确实改变节点级负对象身份/来源视图/表示形成/损失参与的成熟GCL方法。没有以研究资产数量作为充分性依据。
+
+### 本轮新增核查
+1. **GROC — Towards Robust Graph Contrastive Learning**，arXiv:2102.13085v1。核对论文全文、Algorithm 1、Eq.(1)和节点分类评价段。GROC先随机mask特征，再根据对比损失梯度删除/添加边。对anchor节点，同一节点在两个视图中的表示为正，其他节点在同视图与跨视图中的表示为负。插入边不是负样本对象；GROC改变图视图与节点表示，但不改变节点身份正负规则。论文为早期preliminary工作，无作者代码已核。
+2. **SP-AGCL — Similarity-Preserving Adversarial Graph Contrastive Learning**，KDD2023。核对arXiv全文Eq.(1)–(6)、固定官方代码树SHA `e829366bfaec5306ab7b436d5c2d6feba194e47b` 的README、main.py、models/SPAGCL_node.py、embedder.py、utils/transforms.py。
+   - 普通两个增强视图之外，增加原始特征kNN相似性保持视图和对抗视图；
+   - 总目标包含普通视图对比、普通视图—对抗视图对比、普通视图—kNN视图对比；
+   - 每个视图对比目标均按节点身份定义正负：同节点为正，同视图/跨视图其他节点为负；
+   - kNN邻居没有被直接转成正样本；kNN图改变消息传递与节点表示；
+   - 对抗视图通过梯度选择边添加/删除和特征mask；
+   - 代码最终使用原图online encoder表示；验证准确率选择检查点，测试用于评价。
+未运行代码或训练。
+
+### 本轮覆盖判断
+主题三此前已覆盖ProGCL-mix、M-Mix、ID-MixGCL、HNGCL、WLGCL、HiTCo-GCL、DropMix、ArieL、ACGA、DNGCL、LAD、AD-RGCL、DCGCL、DAENS及图级CGC/CCGC/BalanceGCL。本轮补入GROC与SP-AGCL后，节点级负对象的身份/来源/角色类别已覆盖：
+- 跨视图真实节点负样本（DAENS）；
+- 对抗/生成视图中同节点为正、其他节点为负（GROC、ArieL、SP-AGCL；ACGA跨图triplet角色不同）；
+- 额外扰动视图节点表示作为负项（HiTCo-GCL）；
+- 混合/生成额外负key（ProGCL-mix、HNGCL、WLGCL）；
+- 局部潜在假负/真实负权重（LAD、AD-RGCL，部分证据）；
+- 训练后期生成负对象注入（DCGCL，粒度未知）。
+图级方法不计入节点级覆盖。LAD/AD-RGCL/DCGCL/HiTCo/ACGA/DAENS证据缺口保留，不补写未知公式。
+
+### 跨主题发现
+NeurIPS2023 **GraphACL: Simple and Asymmetric Graph Contrastive Learning without Augmentations**（Teng Xiao et al.）是节点级方法，非增强式邻居预测目标与uniformity负样本约束共同训练；它与TKDD2024图级GraphACL（对抗生成图级负样本库）不同。前者更适合主题四研究多种比较目标共同影响节点表示，不计作主题三负对象生成方法。AFANS同为图级负样本生成，排除节点级覆盖。
+
+### 新增方法文档与仓库更新
+新增：
+- `research/w005_methods/GROC.md`
+- `research/w005_methods/SP_AGCL.md`
+- [主题三定向覆盖检查报告](W005_B_S3_2_THEME3_TARGETED_COVERAGE_CHECK_2026-11-28.md)
+
+同步更新方法目录README、统一学习过程地图、阶段3整合计划、STATE和本LOG。新增两个独立研究资产，资产入口从73更新为75（本分支65、共享10）。main `SHARED_METHOD_DEVELOPMENT.md`将补入GROC/SP-AGCL和GraphACL主题四边界。仅B分支和main共享研究基础更新，没有修改E/F或Suitable。
+
+### 阶段判断
+**主题三达到阶段性收束条件。** 目前已覆盖主要节点级负对象身份、来源视图、正负角色、额外负项、负样本权重及动态注入方式。LAD/AD-RGCL/DCGCL/HiTCo/ACGA/DAENS的具体公式或实现缺口继续标记为部分证据，不伪装成已解决，但也不再以缺少完整代码为由阻塞后续主题。图级负样本方法保留为邻近参考，不计节点级覆盖。
+
+### 下一项
+转入主题四第一轮：不同比较目标如何共同影响节点表示。重点恢复NeurIPS2023 GraphACL、DNGCL、gCooL、GraphECL、RELGCL、HCHSM、LCN，以及SP-AGCL/ArieL完整训练方式，分析各目标的anchor/正/负对象、共享节点表示/投影头/编码器、梯度如何共同作用及最终冻结读出。不将多项loss并列称作“协同”，必须说明实际共享对象与梯度路径。无训练授权、无正式选题。
