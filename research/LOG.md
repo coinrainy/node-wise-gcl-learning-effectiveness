@@ -408,3 +408,9 @@
 ## 2026-11-28 — W005-F R4：训练任务组织（F4首轮），暂缓整体综合
 
 [关联报告](W005_F_R4_DYNAMIC_TASK_ORGANIZATION_2026-11-28.md)、[固定c2ca2847](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/c2ca28478547c6b834c366b0b9ed75f3087620b6/research/W005_F_R4_DYNAMIC_TASK_ORGANIZATION_2026-11-28.md)。用户明确继续但不急综合。新增[CaliGCL](w005_methods/CaliGCL.md)、[CurGL](w005_methods/CurGL.md)正式原文核心机制；作者代码ZIP无法读取/未定位官方代码，不伪称实核。与既有CoCLR、gCooL、FOSSIL、RGRL比较真实角色反馈、节点任务转换、参数交替及固定日程；CaliGCL线性F1与交替独立收益边界、CurGL聚类而非线性且后期退出真实身份负、公式实现歧义已记。恢复E最新DCMSL资产并直接检查四个作者param，delta均小于1，修正上一轮异社区负增强示例（已补正原主文档），F/E重复待总协调归并。F4首组完成、整体综合暂缓，无训练、无正式选题、未改其他分支。下一项F4第二轮训练状态与困难比较/任务变化，保持开放研究空间。
+
+---
+
+## 2026-11-28 — W005-F R5：相对困难判断与任务侧重（F4第二组）
+
+[关联报告](W005_F_R5_DIFFICULTY_AND_TASK_EMPHASIS_2026-11-28.md)、[固定28b16d08](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/28b16d08fe5004e490a6a8182b4064fb6eda55ca/research/W005_F_R5_DIFFICULTY_AND_TASK_EMPHASIS_2026-11-28.md)。恢复B/E/F最新目录及历史direction-3实际路径，复用ProGCL/AdNGCL及DIHCL/DoCL边界。新增跨域[WCL](w005_methods/WCL.md)原文两编码器不同职责和负权（源码/伪码边界待核）、[TS](w005_methods/Temperature_Schedules.md)原文/SimCLR主代码，保留普通真实实例竞争但预定全局温度改变有效竞争；作者图像结果不当GCL证据。区分判断依据、候选参与/竞争强度、实际任务转换，结合RGRL/W004及AdNGCL简单对照。F4第二组完成，5轮轻量检查，不急于整体综合；下一项拓宽不同任务的互补学习能力，保持其他入口。未训练、选题、修改其他分支；待总协调吸收。
