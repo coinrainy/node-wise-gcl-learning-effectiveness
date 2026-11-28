@@ -142,6 +142,10 @@
 | InfoGraph | T3：多图场景的local node patch—所属graph summary互信息 | 负对象是batch中其他真实图summary，不是单图中其他节点 | 图级表示用于图分类；原文和代码已核，数据任务与单图节点GCL不同 |
 | SUGAR | T3：子图—整图summary互信息；另有监督图分类和RL pooling | 负对象是其他图的子图summary；真实标签进入分类CE和pooling reward | 图级监督读出，不是无监督节点级GCL；原文和代码已核 |
 | GraphLoG | T3：graph-instance、node-centered subgraph-instance；T4：层次prototype语义比较 | 多图数据集上的层次对象任务与在线EM；不同层次负对象单位不同 | 下游微调GNN而非冻结节点线性；原文和代码已核，不是单图节点方法 |
+| MUX-GCL | T1：最终层节点表示与另一视图不同GNN层表示跨层比较 | 多层表示是同一节点身份任务的不同参照；C2按拓扑patch affinity软化真实节点负贡献 | 最终只读最后一层节点表示；原文、消融和代码静态核查已做，缺失依赖/配置及test-selection边界保留 |
+| h-GCL | T1/T3：node、local、global不同层次正向对应；online/target表示承担不同参照角色 | R-target；摘要/算法预览可见多层次目标和L_OC/L_MI，但不能从预览推断完整负池或梯度 | 最终读出和冻结协议待核；正式摘要/引言及算法预览级证据 |
+| UGT-GCL | T2：nearest-neighbor正样本构造与多尺度表示参与 | C1：邻居正样本选择；摘要未说明具体负对象单位、候选池或不同尺度是否构成独立任务 | 最终读出、标签/类别数与负池均待核；TKDE摘要级证据 |
+| USAF-GCL | T3：global/local语义来源形成结构正与邻居正；T6：pseudo-homology一致性 | 全局/局部语义表示共同参与；pseudo-homology的target究竟如何生成仍有标签措辞歧义 | 负池、真标签/类数边界和冻结读出未核；出版社摘要级证据 |
 
 ### 2.4 F-R23–R29：逐节点组织、跨层表示、群体任务与阶段组织
 
