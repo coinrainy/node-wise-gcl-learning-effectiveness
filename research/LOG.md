@@ -414,3 +414,9 @@
 ## 2026-11-28 — W005-F R5：相对困难判断与任务侧重（F4第二组）
 
 [关联报告](W005_F_R5_DIFFICULTY_AND_TASK_EMPHASIS_2026-11-28.md)、[固定28b16d08](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/28b16d08fe5004e490a6a8182b4064fb6eda55ca/research/W005_F_R5_DIFFICULTY_AND_TASK_EMPHASIS_2026-11-28.md)。恢复B/E/F最新目录及历史direction-3实际路径，复用ProGCL/AdNGCL及DIHCL/DoCL边界。新增跨域[WCL](w005_methods/WCL.md)原文两编码器不同职责和负权（源码/伪码边界待核）、[TS](w005_methods/Temperature_Schedules.md)原文/SimCLR主代码，保留普通真实实例竞争但预定全局温度改变有效竞争；作者图像结果不当GCL证据。区分判断依据、候选参与/竞争强度、实际任务转换，结合RGRL/W004及AdNGCL简单对照。F4第二组完成，5轮轻量检查，不急于整体综合；下一项拓宽不同任务的互补学习能力，保持其他入口。未训练、选题、修改其他分支；待总协调吸收。
+
+---
+
+## 2026-11-28 — W005-F R6：不同任务的互补判别能力
+
+[关联报告](W005_F_R6_COMPLEMENTARY_LEARNING_TASKS_2026-11-28.md)、[固定99bf5efe](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/99bf5efe0a18fd100e6bc2f26fa9f3114d01bbda/research/W005_F_R6_COMPLEMENTARY_LEARNING_TASKS_2026-11-28.md)。新增[ASPECT](w005_methods/ASPECT.md)（v2原文/消融，普通融合NCE和detach通道成本门控辅助；v1/可选ASPECT-S分开，源码/PDF未取得）及[MHGCL-HA](w005_methods/MHGCL_HA.md)（正式预览、固定bb86fc6c主代码；默认2V首尾、真实负与星形身份NCE、冻结拼接；全文/作者消融待核）。复用CoMM、GraphECL、FB-GCL、H/Z、W004反例；区分不同表示共享任务、表现指导融合及直接训练最终表示，不将多头/低loss当互补语义证据。首组完成、整体综合暂缓；下一项拓宽同一表示中特征选择与比较要求。未训练、选题、修改其他分支，待总协调吸收。
