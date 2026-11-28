@@ -61,12 +61,13 @@
 | [PNS / Probing Negative Sampling](Probing_Negative_Sampling.md) | B10-F3；复用main C1-209/W001 R25既有完整核查，正式归档至B；K-hop/Mixup正集合用于分布估计，最终仍为身份正项，DPP筛选剩余负并加权 |
 | [GCNSS](GCNSS.md) | B10-F3；Information Sciences2022作者代码已核；半监督CE+预测top-k筛负，明确不符合无监督约束 |
 | [NDSCL](NDSCL.md) | B10-F3；历史C1-179摘要资产，本轮补正式全文；监督伪标签，明确不符合无监督约束 |
-| [LAD](LAD.md) | B10-F3；部分已核：局部kNN/一阶邻居分布生成及潜在假负加权，全文目标/实现待核 |
-| [AD-RGCL](AD_RGCL.md) | B10-F3；部分已核：非对称对抗视图及加权去偏负，官方仓库无可核训练代码 |
+| [LAD](LAD.md) | B10-F3/主题三；正式摘要/引言已核：kNN与一阶邻居拟合局部分布生成视图，并对局部潜在假负施加加权惩罚；具体分母/权重公式和代码待核 |
+| [AD-RGCL](AD_RGCL.md) | B10-F3/主题三；正式摘要/引言已核：降低对抗视图学习信号，并估计负分布、提高真实负权重；具体正负项、分母和代码待核 |
 | [LCN](LCN.md) | R16；Neurocomputing2026原文核心目标/消融及官方主要训练代码已核；层内与跨层真实节点负共同进入同一分母，未运行 |
 | [HCHSM](HCHSM.md) | R15/R16；TNNLS2024论文及公开训练/模型/判别器代码已静态核；多层次任务与动态困难节点选择，但负样本为corrupted views，属邻近参考 |
 | [HSAN](HSAN.md) | R15；AAAI2023原文Eq3–11/Alg1及官方训练/模型/损失代码已核；每10 epoch动态更新正负pair权重，但真实类别数与标签checkpoint选择不符合项目约束 |
 | [DCGCL](DCGCL.md) | R15；Neural Networks2026 online摘要/章节预览，双通道生成负及后期动态注入；全文公式/代码/真实节点负边界待核 |
+| [DAENS](DAENS.md) | B-S3.2主题三；2024论文主张与官方训练代码已核；只使用跨视图其他真实节点负样本，不使用同视图负项，也未生成额外负key；作者test选择协议有问题 |
 | [ArieL](ArieL.md) | B-S3.2主题三；ACM TKDD2024论文与固定官方node代码已核；对抗视图作为第三视图，保留真实节点负样本并冻结线性评价 |
 | [ACGA](ACGA.md) | B-S3.2主题三；AAAI2025论文与官方节点代码已核；度辅助生成正/负图，但代码节点分类路径使用真实标签且目标与论文有差异 |
 | [DNGCL](DNGCL.md) | B-S3.2主题三；Fundamental Research2025全文已核，无代码；原始/增强节点差异与跨尺度MI，非传统节点—节点负样本机制 |
@@ -115,3 +116,5 @@
 
 
 **S3.2主题三第二轮已形成[非混合式图/特征扰动与生成视图比较报告](W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)**：新增ArieL、ACGA、DNGCL单篇文档，并补齐CGC、CCGC、BalanceGCL图级负样本文档。ArieL对抗视图作为第三个节点级视图，同节点为正、其他节点为负key，保留真实节点负样本；ACGA论文的负生成图中同一节点承担triplet负角色，intra-GCL按度辅助变量确定真实节点负，但公开节点分类代码使用真实标签且未直接实现论文Eq.(14)；DNGCL学习原始/增强节点差异并用特征行shuffle构造跨尺度MI负样本，不等于传统节点负池；CGC/CCGC/BalanceGCL均为图级负样本，不计节点级直接覆盖。主题三继续开放，下一轮定向补充真正改变节点级负对象/负样本表示而非仅改变正视图或图级负图的成熟方法。
+
+**主题三第三轮已形成[节点级负对象的身份与实际参与报告](W005_B_S3_2_THEME3_NODE_NEGATIVE_OBJECT_IDENTITY_AND_PARTICIPATION_2026-11-28.md)**：新增DAENS单篇方法文档，并更新LAD/AD-RGCL/DCGCL证据边界。DAENS官方代码只使用跨视图真实节点负样本，不使用同视图负项，也没有额外生成负key；其2D特征mask通过随机选择特征维度并对所选节点—特征位置逐元素mask实现。DAENS作者评价代码跨预训练epoch按test F1选最佳结果且评估划分变化，不符合项目测试隔离协议。LAD局部kNN/一阶邻居同时用于局部分布生成视图和潜在假负加权，但精确分母/权重形式未知；AD-RGCL联合对抗视图非对称处理和负分布去偏，但正负项/分母未核；DCGCL明确后期注入扰动生成困难负对象，但对象粒度与原真实负池关系仍未知。主题三下一步先做针对性覆盖检查，不立即泛搜。
