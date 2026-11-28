@@ -40,13 +40,13 @@ Kaihang Wei, Min Teng, Haotong Du, Songxin Wang, Jinhe Zhao, Chao Gao. CIKM 2025
 compute_contrastive_loss对全体节点或最多5000个节点计算表示相似度。超过5000时使用固定步长索引抽样，不是每轮随机抽样。
 
 - 社区one-hot向量两两点积大于0，得到同社区mask；
-- 去除对角线后，同社区其他真实节点为positive；
-- 不同社区真实节点为negative；
+- 去除对角线后，同社区其他真实节点表示为正向比较对象；
+- 不同社区真实节点表示为负向比较对象；
 - 节点投影表示经L2归一化，点积除以temperature得到logit；
 - 代码计算每个anchor的同社区平均正logit、异社区负logsumexp，组合为负正均值加负logsumexp；
 - 另加node_similarity_weight加权的同社区相似度项和L2正则，再乘contrastive_weight。
 
-这不是跨视图同身份正样本的GRACE式目标，也不是社区原型InfoNCE。公开代码没有target encoder或独立community-level对比损失。
+这不是GRACE式的同一节点跨视图正样本对，也不是社区原型InfoNCE。公开代码没有target encoder或独立community-level对比损失。
 
 ## 5. 完整训练目标与读出
 
