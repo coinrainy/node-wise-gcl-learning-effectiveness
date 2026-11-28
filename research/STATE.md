@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-29，W005子工作ACTIVE，已完成F-R1–R29关联研究及F-S3.1 R1–R3（统一学习任务地图、84份本地资产映射、反向压力审查）；F-S3.2 R1已完成，当前进行不同学习组织方式的实质比较，下一项为R2训练协调、梯度路径与最终读出。B/E共享资产按唯一主文档复用。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的W005 R1–R4为历史成果，不计入本子工作轮次。
+> 2026-11-29，W005子工作ACTIVE，已完成F-R1–R29关联研究及F-S3.1 R1–R3（统一学习任务地图、84份本地资产映射、反向压力审查）；F-S3.2 R1/R2均已完成，当前下一项为R3完整学习组织综合与作者/项目证据交叉判断。B/E共享资产按唯一主文档复用。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的W005 R1–R4为历史成果，不计入本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -302,18 +302,31 @@ R3使用MUL/COIN、DGI/MVGRL/G-Zoom、NHGMI/ML²-GCL/HALO、S3-CL/DCMSL/CGWD、A
 
 正式报告：[R1任务对象与关系控制比较](W005_F_S3_2_R1_TASK_OBJECTS_AND_RELATION_CONTROL_COMPARISON_2026-11-29.md)。
 
-本轮比较两类问题：同一身份目标在不同表示来源上执行，与真正增加node-neighborhood/node-subgraph/node-global/node-prototype等不同比较对象；群体关系分别作用于负候选、pair贡献、独立群体目标、逐节点任务路由或负对象替代。主要结论：
-- LCN、MHGCL-HA、MUX-GCL、MDGCL、Sp2GCL的表示来源不同，但核心仍可为同一节点身份比较；各自的候选、梯度和最终readout仍有实质差别。
-- G-Zoom的micro、meso、macro是真正不同的比较对象，但只有micro明确保留传统真实节点负，其他任务使用corruption negatives；DGI/MVGRL的node-global也不能与采样子图任务混同。
-- S3-CL过滤真实节点负候选并增加node-to-prototype目标；gCooL保留身份负并增加群体任务；DCMSL同时改变pair贡献和增加社区均值任务；HALO改变pair贡献并训练assignment consistency；CurGL逐节点切换任务；CGWD以centroid替代传统节点负。
-- 具体节点例子与作者实验、代码/论文差异和项目适配边界见报告。没有形成正式方法候选或选题。
+本轮比较同一身份目标跨表示执行与真正不同比较对象的多粒度任务，并区分群体关系改变候选集合、pair贡献、独立群体目标、逐节点任务路由或替代真实节点负对象。主要结论：
+- 多视图/多层/多编码器不自动等于多个独立任务；LCN、MHGCL-HA、MUX-GCL、MDGCL、Sp2GCL的身份比较核心相近，但分母、梯度与最终readout不同。
+- G-Zoom的micro/meso/macro对应节点、邻域、采样子图三种对象；只有micro明确保留传统真实节点负，meso/macro使用corruption negatives。
+- S3-CL过滤真实节点负候选并增加node-to-prototype目标；gCooL保留身份负并增加群体任务；DCMSL同时改变pair贡献并增加可微社区均值任务；HALO改变pair贡献并训练assignment consistency；CurGL逐节点切换任务；CGWD以centroid替代传统节点负。
+- 具体作者结果、代码/论文差异和项目适配边界见报告；没有形成正式方法候选或选题。
 
-**目标达成：F-S3.2第一轮完成。** 本轮不扩展论文池、不进行方法构思、不选题、不运行Suitable或训练。
+## F-S3.2 R2 已完成——训练协调、梯度路径与最终读出比较（2026-11-29）
 
-## 下一项：F-S3.2 R2——训练协调、梯度路径与最终读出比较
+正式报告：[R2训练协调、梯度路径与最终读出比较](W005_F_S3_2_R2_TRAINING_COORDINATION_GRADIENT_PATH_AND_READOUT_2026-11-29.md)。
 
-- 比较多任务同一步联合反传、交替更新、EMA/target参照、共享encoder梯度协调、分时block任务执行及独立任务预训练后融合。
-- 重点调用gCooL、S3-CL、DCMSL、MERIT、AutoSSL、PARETOGNN、ControlG、GraphTCM、LCN、MUX-GCL等已有主文档。
-- 分清loss权重、共享参数梯度协调、停止梯度参照和任务执行时间分配，不将它们统一称为动态多任务。
-- 检查辅助分支、中间层、teacher、群体中心是否进入最终冻结表示，以及作者消融是否支持其独立贡献。
-- 只对影响判断的梯度、optimizer、detach或readout缺口定向补核；不扩展论文池、不提出方法、不选题、不实验。
+本轮复用F/B/E已有单篇资产与Suitable历史结果，比较同一步联合更新、交替更新、EMA/target参照、全局任务权重、共享encoder梯度协调、block级时间调度及独立任务训练后融合。关键认识：
+- gCooL、DCMSL、S3-CL都包含节点与群体目标，但DeCA detach、可微社区均值、EMA原型/伪分配导致节点encoder的实际梯度路径不同。
+- MERIT的online/target结构保留真实节点负，online同时承担cross-network与cross-view目标；target不接收梯度而EMA更新，最终只读online GCN表示。
+- LCN/MUX-GCL主要是同一身份任务在不同层级表示上的组织；中间层作为训练参照不代表最终读出拼接。
+- CaliGCL、FOSSIL、MUSE的交替对象分别是关系判断器、融合门控、表示模块/融合控制器，不能统称为两个GCL任务交替。
+- AutoSSL改变全局loss权重，PARETOGNN按共享encoder梯度合成更新方向，ControlG分配任务block执行次数，三者控制位置不同；均为邻近多任务SSL机制参考，不是本项目直接底座。
+- GraphTCM独立训练各任务后测量线性迁移并融合固定表示，不存在共享encoder联合梯度。
+- 最终冻结读出可能是单一路径、融合且直接受对比约束的表示、分支分别训练后的求和，或独立任务表示的后融合；必须核对每项目标的直接/间接梯度与读出关系。
+- 作者消融支持具体配方，不支持多目标普遍互补；W004成员辅助与自身属性辅助仅差0.0864pp且CiteSeer低于GRACE H，W003关系条件目标虽改变梯度但与统一鲁棒方向高度相似、未建立独立分类收益。H/Z与上下文正目标的正面结果仍需保留，但不能将整套配方增益归给单一目标。
+
+**质量判断：** R2达到目标；训练协调类别、梯度路径与最终读出已能进行机制级比较，但作者/代码证据强度不均，若干邻近方法不符合项目任务边界。没有新增论文池、方法构思、正式选题、Suitable实验或训练。
+
+## 下一项：F-S3.2 R3——完整学习组织综合与作者/项目证据交叉判断
+
+- 将R1的学习对象/关系作用位置与R2的训练协调/梯度/readout放在一起，比较几种真正不同的完整学习组织：同一身份目标跨表示执行；身份目标与独立群体/上下文任务联合训练；关系估计反馈并改变后续节点比较；多任务梯度协调或时间调度；独立任务训练后融合。
+- 判断这些方式在比较对象、真实节点负样本保留、候选/分母、参数更新、训练参照及最终读出上的实质差别。
+- 交叉检查作者消融与Suitable历史正反证据：哪些支持具体配方，哪些仅是机制先例，哪些存在简单替代或跨图反例。
+- 形成F-S3.2综合比较与有证据的可发展入口；不新增论文池、不立即构思方法、不选题、不训练。正式方向由用户决定。
