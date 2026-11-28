@@ -1,6 +1,6 @@
-# W005-E 单篇方法研究目录（E14-M8第一轮部分完成；55份方法文档，含邻近/部分核查）
+# W005-E 单篇方法研究目录（E14-M8两轮完成、方向覆盖部分完成；56份方法文档，含邻近/部分核查）
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8第一轮 已研究资产；每篇唯一主文档。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -27,6 +27,7 @@
 | [PASCAL](PASCAL.md) | E5/E2/R8；普通图正式原文和作者实验已核，真实节点负保留，源码及严格评价待核 |
 | [N2N](N2N.md) | E1/E2/R9；会议/期刊含负版与URL/JL区分，原文及旧代码补核，真实类数不合规，预印本消融 |
 | [NCLA](NCLA.md) | E2/R9；普通图多头邻居对比，原文及固定主代码/消融已核，改变实例负关系边界 |
+| [Bayes-MIL](Bayes_MIL.md) | E14-M8；ICLR2023正式全文；概率化实例attention、model/data uncertainty分解、bag标签条件SDPR与空间CRF；跨域弱监督MIL，不是无监督GCL |
 | [QARe](QARe.md) | E2/R9；跨域视觉集合正则，原文/实际SimCLR及线性评价已核，非GCL实证 |
 | [StructComp](StructComp.md) | E3/R10；ICLR2024原文/GRACE固定代码已核；社区替代真实节点实例、原图推理与评价边界 |
 | [DKGCCL](DKGCCL.md) | E1/E3/R10；AAAI2026原文/扩展附录与同配主代码；个体群体核实际贡献、类数选参/蒸馏/test边界，非传统实例任务 |
@@ -73,6 +74,8 @@
 - **HEATS（CVPR2024）**：复用[W001重叠成员关系研究§3.1](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/W001_OVERLAPPING_MEMBER_RELATION_DEVELOPMENT_2026-11-27.md)及[正式全文](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhuo_Improving_Graph_Contrastive_Learning_via_Adaptive_Positive_Sampling_CVPR_2024_paper.pdf)：全局自表达块矩阵、样本特异噪声E、交替更新；k搜索上界依赖真实类别数。
 - **GPS（TNNLS2025）、ASFS（Array2026）**：复用[main关系组织比较报告§3.2–3.4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE2_RELATION_ORGANIZATION_COMPARISON_2026-11-25.md)：GPS多指标counterpart选择、ASFS属性/结构/深度聚类自校正；目前均为摘要级，细节待核。
 - **HiTCo-GCL、HSAN、UGCL、ProGCL、B²-Sampling**：复用[B分支方法文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)，用于区分结构代表性、pair hardness、负不确定性和负可靠度，不重复建立E副本。
+- **UAMIPL（Neurocomputing 2026）**：摘要级线索，global Bayesian uncertainty＋local evidential uncertainty校准attention；弱监督multi-instance partial-label任务，全文/代码未核。
+- **E2-MIL（Medical Image Analysis 2024）**：摘要/Highlights线索，instance-level uncertainty用于过滤attention产生的噪声伪标签；WSI监督任务，未建立完整方法文档。
 
 
 关联研究：[E-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/490b7a23ce5b8d7c249db54214ee350e0c05ae48/research/W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md)。与F的共同/个体学习共享gCooL主文档；其他B/F资产从总指南查找。[E-R2固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ee5f5ecf7e62405d048f26adf8c4a34811a243d3/research/W005_E_R2_SUBGRAPH_MEMBER_COLEARNING_2026-11-28.md)。历史N2N作为对照直接调用[旧机制比较§2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/MECHANISM_COMPARISON.md)与[群体关系报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/GROUP_RELATION_REVIEW.md)，历史机制在R9补核并归入[N2N主文档](N2N.md)，保留实际旧代码类数及期刊复现边界。[E-R3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1b29333358475c2c722184c2b57bcc385ef34c3f/research/W005_E_R3_MULTILEVEL_REPRESENTATION_2026-11-28.md)。跨分支复用[F的FB-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/FB_GCL.md)及[H/Z项目资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/HZ_project_asset.md)，不重复建档。EA-MGCL、MGRD/GL-GCL原文缺口沿用历史，LS-GCL v1符号与读出待核，未据摘要建空档。[E-R4固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/cd25727bb58f38003dc5a0ed8a249e1112ecbd07/research/W005_E_R4_GROUP_FORMATION_AND_LEARNING_2026-11-28.md)；复用[F的STAR主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/STAR.md)（少样本评价边界）。DCMSL在F并行建档，待总协调合并唯一入口及互补证据，不重复计数。本分支9份方法主文档，证据状态不一，其他共享方法单列。用户反馈后暂缓E方向内综合，继续扩展关联成熟方法；下一项为R5节点、局部群体和更大范围结构学习。扩展入口、候选证据状态和接续见[STATE](../STATE.md)，不批量创建未经研究的主文档。当前9篇数量不是覆盖充分标准。
@@ -122,3 +125,6 @@
 
 
 [E14-M7固定报告](W005_E14_M7_OVERLAPPING_HIERARCHICAL_AND_NONALIGNED_GROUP_LEARNING_2026-11-28.md)：第20轮，新增FCGL、Mazi、CL-OND三份主文档，分别覆盖同层模糊重叠成员、跨层嵌套硬社区、动态快照非对齐多正样本。成员可靠性不等于模糊归属度；当前仍缺少直接估计成员质量并用于静态节点级GCL的完整合规方法。当前54份文档，不进入正式综合；下一项E14-M8聚焦成员可靠性。
+
+
+[E14-M8固定报告](W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)：第21–22轮，新增SPGCL（ICML2026节点级GCL）与Bayes-MIL（ICLR2023跨域实例不确定性）两份主文档；复用HEATS/GPS/ASFS及B分支负关系方法。明确pair质量、成员贡献可靠性、结构代表性、pair困难度与负不确定性的边界。UAMIPL为摘要级近邻。当前56份文档，E14-M8两轮完成但方向覆盖仍部分完成；下一项E14-M9转向多个真实成员如何共同形成群体表示与判别任务。
