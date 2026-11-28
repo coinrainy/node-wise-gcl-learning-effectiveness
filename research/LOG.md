@@ -425,3 +425,10 @@
 ## 2026-11-28 — W005-B R5：负学习目标与困难响应
 
 恢复main、W005总路线/STATE、B/E/F目录、B覆盖复核及既有原文研究。读AdaS作者全文、SGCL v2及固定338e3646代码、NeRS作者全文、UGCL正式PDF主文，复用F固定536857ff CaliGCL独立主文档并复核原图示；PUGCL原文完整目标未得。新增AdaS/SGCL/NeRS/UGCL四份主文档，共享登记CaliGCL，累计21入口（18本分支/3共享，非完全合规/复现计数）。[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/299a77303e78aa2fff38f16a4f1e44ae41a4538e/research/W005_B_R5_NEGATIVE_OBJECTIVES_AND_DIFFICULTY_RESPONSE_2026-11-28.md)。区分非单调采样+极化反馈、平方相似目标、signed target额外排斥、分块比较与判别反馈、观察及负分母协调；直接核Suitable SGCL CiteSeer历史pilot70.5708（1encoder seed、10划分、历史test-guided）。记录作者消融、SGCL论文/实现差异、AdaS先验及NeRS融合/严格线性/UGCL K与读出及CaliGCL公式边界，不能推断项目增益。第五组达到可接续质量，不宣布全部B覆盖或选择方向。下一组B6多真实负竞争、区域均衡及参与，恢复E2Neg并按实际关联研究GRAIL/B2-Sampling/GraphTP及共享DPCAC/DCMSL等，B4/B5未核与B7开放。仅B更新，待总协调吸收；无训练、正式选题或新候选。
+
+
+---
+
+## 2026-11-28 — W005-B R6：多真实负竞争、区域均衡和参与
+
+恢复main、总路线、B/E/F最新方法目录与B6任务、历史E2Neg/项目负集合证据。核E2Neg原文及059c5baa固定主代码、GraphTP v1完整核心原文、ImGCL正式原文，取得原GRAIL迁移仓库ccxu0226/GRAIL@a1e1f24d（sel_pos/sel_neg空、bal_loss缺失及eval导入未定义），B2正式摘要/作者主页和会议报告描述（ACM/Drive全文代码未获）。新增E2Neg/GraphTP/ImGCL及部分已核GRAIL/B2五份方法记录；共享登记DPCAC、DCMSL、RELGCL，E/F重复DCMSL待总协调归并，B不新建。累计29入口（23本分支、6共享，含部分/不合规/邻近）。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3068cc44fb3d9f3887d193c5ad155e10bac89767/research/W005_B_R6_MULTI_NEGATIVE_COMPETITION_AND_REGIONAL_BALANCE_2026-11-28.md)。区分代表节点同时承担anchor/key与消息图、全图编码后的整体参与均衡、各anchor负区域等量采样、全局原型概率筛选和不同群体/实际集合任务；等量负节点不等于等梯度贡献。复核W001同预算R25反例，不把复杂采样或局部代码问题当方向否定。B6取得可接续质量，保留全文/源码/实际均衡等缺口。B7下一轮研究负关系形成、训练反馈及非混合式困难对象（WLGCL、HiTCo/DCGCL及真实相关近邻），之后阶段覆盖检查而非自动结束；B4/B5/B6仍可补。仅B更新，无新实验/选题，待总协调吸收。
