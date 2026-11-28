@@ -140,3 +140,6 @@
 
 
 **S3.2主题四第四轮已形成[机制不同的成熟多目标GCL组织报告](W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)**：复用E/F已完成的MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM单篇研究，并补充S3-CL。新增组织类别包括不同表示来源的节点身份对比与融合（MUSE/ASP）、节点实例负与子图结构匹配（FOSSIL）、DPMM伪原型筛选真实节点负并与节点—原型语义目标联合（S3-CL）、共享encoder梯度协调（PARETOGNN，邻近参考）、独立任务训练后迁移性融合（GraphTCM，邻近参考）。不复制E/F文档、不新增重复论文资产。下一步主题四定向覆盖检查。
+
+
+**S3.2主题四定向覆盖检查已完成并阶段性收束**：[覆盖检查报告](W005_B_S3_2_THEME4_TARGETED_COVERAGE_CHECK_2026-11-28.md)。对照B方法目录/R1–R16及E/F完整资产，确认已覆盖同类InfoNCE多视图、共同分母多负分区、同一负集合多参照、节点—社区/原型、节点—子图、不同表示来源比较与融合、online/EMA、辅助表示/稳定性目标、共享encoder梯度协调、任务级调度、独立任务训练后融合及代表节点参与。GTCA、COIN、GradGCL、E²GCL、ControlG、AutoSSL已归入既有类别或邻近参考，没有发现仍缺失的一整类高价值项目合规多目标组织方式。论文/代码/评价缺口继续保留，不以覆盖收束等同于全部证据完备。下一项进入B-S3.3作者证据与项目历史实验整合。
