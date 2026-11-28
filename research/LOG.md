@@ -385,3 +385,9 @@
 ## 2026-11-28 — W005-E R1：节点与群体学习协同
 
 恢复main共同指导、W005总体路线及E状态；建立E1–E4轻量关联研究地图。复用gCooL R4原文/代码，补核HomoGCL原文/固定代码a253ee1a及CSGCL训练/评估代码23a0236c（原文沿用已核历史），形成三种群体实际学习职责与反馈、真实负池、最终读出的关联比较。HomoGCL软分配/显著性可微、k-means中心detach；实际neg含跨视图身份项，与论文Eq9不同。结合W001/W004反例与作者消融，区分实际有效证据和待验证发展空间。详见[报告](W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md)（固定提交490b7a23）。首轮任务基本完成，E1非穷尽、E2–E4未完成、无全方向综合或新方法；CSGCL PDF直开受阻，代码只静态核查，未训练。下一项E2从FOSSIL与一项实质相关节点/子图学习方式切入，保留其他入口。更新本分支STATE及待总体整合成果，未改main/W005总分支/Suitable，未正式选题。累计1轮。
+
+
+---
+
+## 2026-11-28 — W005-E 单篇方法资产组织调整（不新增轮次）
+用户要求B/E/F均同步积累重要相关论文的完整方法文档。按[W005共同规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)，整理首轮gCooL、HomoGCL、CSGCL（3篇），见[固定资产目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/69b501d77eae20fed3d8e2ba87a76f19a6a47a8d/research/w005_methods/README.md)。复用既有报告/原文/代码证据，明确各文档完整机制与未核边界，不冒称新精读、复现、分类增益。关联报告加资产链接，STATE新增接续规则，既有研究轮次和下一项研究任务保持，未新训练、正式选题或修改全局任务。后续读取三个目录去重，主文档归属与共享证据由总协调按实际情况管理。
