@@ -103,3 +103,15 @@
 - **新近邻线索**：CAG（同作者团队、MCTS社区子图探索）、CCCL（节点级/社区级跨视图对比，社区价值预测）、GraphAD-CMCL（节点—社区/节点—全图多粒度异常对比）进入E14-M6待核；不计已完成覆盖。
 - 当前E分支47份方法主文档（46图相关＋1跨域视觉，含任务邻近/部分核查），不能据数量判定覆盖充分。B/C仍开放；CAP只证明存在一类成熟的社区引导节点对比方式，不排除其他成员、群体间或多尺度学习机制。
 详见[E14-M5固定报告](W005_E14_M5_SUBGRAPH_ROLES_AND_COMMUNITY_GUIDED_NODE_CONTRAST_2026-11-28.md)。
+
+
+## E14-M6补充（2026-11-28）
+本轮新增CAG、CCCL、GraphAD-CMCL、CAGCL四份方法文档；不改变原始六专题审查时点，也不宣布覆盖充分。
+
+- **CAG（IEEE TAI 2026）**：正式摘要/引言确认MCTS引导的Community Subgraph Explorer识别稠密代表子图，以增强全局特征提取；与CAP共享四位作者且均用MCTS代表子图，但CAG的具体搜索、正负对象、损失和读出未核，不能作为CAP的独立验证。
+- **CCCL（Neural Networks 2026）**：正式预览确认预定义社区、edge-dropped node-level graph view、graph-coarsened community-level view和cross-view contrastive loss；目标为社区价值预测。它补充跨层图表示对齐证据，但正负分母、是否有传统节点实例负及作者代码未核。
+- **GraphAD-CMCL（ESWA 2026）**：摘要/引言确认基于拓扑与节点特征发现社区，使用node-community和node-graph两个层级目标，并将synthetic anomalies作为负样本。任务为图异常检测，真实节点负池、精确损失和代码未核。
+- **CAGCL（CIKM 2025）**：正式会议摘要及作者公开代码静态核查确认同社区真实节点为正、异社区真实节点为负；社区one-hot同时进入编码器输入，且同社区边获得额外消息增强。公开实现通过DANMF结构表示＋KMeans(2)产生社区，二分类类别数依赖；完整训练联合真实标签CE和对比损失，非无监督预训练/冻结线性。代码按test accuracy选择五个seed中最佳结果。
+- **横向认识**：社区可以作为节点正负样本选择规则（CAP）、代表稠密子图的全局特征增强入口（CAG，具体细节未核）、输入/消息/节点对比共同条件（CAGCL）、粗化后的高层图视图（CCCL），或节点需要同时符合的局部/全局正常模式（GraphAD-CMCL）。不能把这些机制归为同一种社区对比。
+- 当前E分支51份方法主文档（50图相关＋1跨域视觉，含邻近/部分核查），不等于51个合规方法。CAP最接近无标签节点级真实负预训练，但下游监督微调；本轮其他方法存在任务、类别数、负样本或读出边界。E方向仍不宣布覆盖充分。
+详见[E14-M6固定报告](W005_E14_M6_CROSS_LEVEL_COMMUNITY_CONTRAST_AND_COMMUNITY_AWARE_GCL_2026-11-28.md)。
