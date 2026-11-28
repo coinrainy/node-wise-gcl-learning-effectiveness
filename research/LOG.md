@@ -397,3 +397,6 @@ R24分支头记录：F分支phase2/w005-f-task-organization当前HEAD为342bd4a5
 ## 2026-11-28 — W005-F R25状态汇合
 
 F分支R25部分完成并更新单篇方法资产、覆盖审查、STATE和LOG。新增MLG-CPC完整原文方法文档与GCL-GATH部分证据文档；复用E分支MCGRL，不重复建档。main共同研究基础已吸收分空间表示职责、prototype/cluster与global/local对象区分，以及邻居正样本选择和边级增强的证据边界。F下一项R26；未开展方法构思、整体综合、实验或Suitable修改。
+
+
+R25分支头记录：F分支phase2/w005-f-task-organization当前HEAD为b9582513bb705d2d4c8f2df26dcde4ea3b257346（2026-11-28）；方法索引已更新至R25。
