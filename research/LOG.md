@@ -432,3 +432,9 @@
 ## 2026-11-28 — W005-F R8：有限相对判别与真实节点关系比较
 
 [关联报告](W005_F_R8_RELATIVE_AND_RELATIONAL_COMPARISON_TASKS_2026-11-28.md)、[固定354d0112](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/354d0112e6a1e3dca4e60a21c2d1d2e5f7b81bc5/research/W005_F_R8_RELATIVE_AND_RELATIONAL_COMPARISON_TASKS_2026-11-28.md)。恢复B/E/F索引和相关RELGCL/RGRL/IFM、SGCL/NeRS、H/Z历史证据；新增[SimGRL](w005_methods/SimGRL.md)正式原文完整核心及triplet/真实负边界、[C2F](w005_methods/C2F.md)正式题录/作者稿完整核心、同一候选矩阵粗细目标、Eq12交叉熵方向与代码缺口。两篇均未取得可核源码，C2F正式全文失败；作者消融不等同匹配预算因果证据。区分有限比较完成条件、集合比例、行权与真实节点关系参照；结合历史RGRL及W004反例，不声称分类新收益。第八轮关联研究完成，整体综合暂缓；下一项回到同一编码链不同学习位置的职责和协作，复用LCN/Str-GCL等证据，避免局部margin变体。无训练、选题、其他分支改动，待总协调吸收。
+
+---
+
+## 2026-11-28 — 用户明确当前仍处于F方向论文拓展阶段（非新研究轮次）
+
+根据用户反馈校正STATE的当前任务：保持W005 A部分的开放式关联论文拓展，已有八轮研究组不是固定边界，不急于收敛、方法构思或整体综合。LCN/Str-GCL/ASP仅为下一轮可能入口，同时允许拓宽其他相关成熟GCL学习方式、沿既有研究脉络继续扩展。单篇完整机制核查与关联研究照常开展；不以提出候选或固定论文数量为目标。无新增论文核查、实验、选题或其他分支改动。
