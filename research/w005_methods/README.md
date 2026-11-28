@@ -133,3 +133,6 @@
 
 
 **S3.2主题四第一轮已形成[多个比较目标如何共同影响节点表示报告](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)**：恢复并比较GraphACL（NeurIPS2023）、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16已有SUGRL/C2F/NCLA。区分独立目标共享表示、多个负比较分区进入同一目标、多视图复用同一对比目标、同一负集合承担不同参照要求和替代目标。GraphACL以邻居预测和uniformity为核心，因项目不以预测任务为主而仅作邻近参照；gCooL的DeCA代码分支主要更新社区中心，社区对比和节点对比更新节点编码器；GraphECL在单一广义目标内整合不同负比较分区；LCN代码含层间与输入—浅层辅助对比；HCHSM的多层次BCE负对象不是传统真实节点负样本。主题四继续开放。
+
+
+**S3.2主题四第二轮已形成[比较目标之间的梯度相互作用与节点角色变化报告](W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)**：明确共同分母中的多比较项与独立loss相加的区别，比较GraphACL/GraphECL共同分母、gCooL/LCN/DNGCL/HCHSM独立目标、ArieL/SP-AGCL多视图损失、SUGRL/C2F同一负集合多参照，以及stop-gradient/EMA对节点编码器的实际梯度边界。主题四继续开放。
