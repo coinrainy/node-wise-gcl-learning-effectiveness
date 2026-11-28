@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R29关联研究，已启动F方向内部知识整合F-S3.1（R1地图骨架及代表方法压力测试完成，下一步全量资产映射）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；R29完成C1–C6阶段复核，当前转入F方向内部知识整合准备，C5/C6及部分方法证据缺口保留在地图中，不再默认开放式扩展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R29关联研究，已启动F方向内部知识整合F-S3.1（R1地图骨架及代表方法压力测试完成，下一步全量资产映射）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；R29完成C1–C6阶段复核；F-S3.1 R1已完成统一学习任务地图骨架和代表方法压力测试，C5/C6及部分方法证据缺口保留在地图中，不再默认开放式扩展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
