@@ -242,3 +242,8 @@ E2的机制覆盖因此得到实质补充，但最高优先缺口仍在：普通
 E2现有资产已能形成多种实质不同的学习组织地图：Community-CL以成员分配矩阵列向量作为群体对象，并保留node-level真实负；FOSSIL以子图成员运输匹配并增加节点InfoNCE；MGDRL以重叠ego-subgraph模糊聚合形成整体与成员/整体与整体任务；CueGCL以medoid伪类别提供群体自训练；NCLA/N2N代表逐成员比较和邻域聚合，STAR复用F分支集合表示。它们的对象单位、负样本及项目边界不同，不能统称为group contrast。
 
 项目适配交集仍然不足：Community-CL依赖真实类别数；FOSSIL负池/测试选择有实现边界；MGDRL无独立node-node InfoNCE；CueGCL的K与冻结读出未核。E2不再需要无边界找一般群体论文，已足以形成局部知识地图；尚未找到一个已核实同时满足未知类别数、传统node-node真实负、群体共同判别和冻结线性评价的完整方法。下一项按顺序转E4多层次表示与读出定向补强。详见[E14-M12第二轮报告](W005_E14_M12_R2_E2_MEMBER_OBJECT_COMPARISON_2026-11-28.md)。
+
+
+## E14-M12第三轮补充：E4多层次表示与读出（2026-11-28）
+
+E4补充MTGCL（2026开放全文）的负样本与读出分析，并新增GLPACO（ESWA2026）摘要级主文档。现有方法呈现不同学习组织：MTGCL全局node-node真实负＋局部非邻接结构负；G-Zoom micro真实节点负、meso/macro腐化负；MGDRL node-subgraph与subgraph-subgraph负样本但无独立node-node InfoNCE；GLPACO局部/全局表示与自适应loss calibration，负池尚未核。MTGCL局部多跳非邻接负可能在同配图上放大假负压力；原文树边定义、局部权重p_i及最终读出有待澄清。GLPACO摘要报告六数据集linear-probe、四个改善，Amazon-Computers低于部分基线；全文、真实负池、K、冻结协议与代码未核。E4机制覆盖足以进入方向内整合，未核缺口如实保留。详见[E14-M12第三轮报告](W005_E14_M12_R3_E4_MULTIGRANULAR_TASKS_2026-11-28.md)。
