@@ -128,3 +128,7 @@ CAP在现有研究图谱中的位置是：**社区关系用于组织节点级正
 CAP是本分支新增的直接相关成熟方法资产，值得与GDCL、gCooL、DPCAC、CSGCL、MEDC以及B分支负样本组织方法共同调用。它补强了“群体结构如何改变节点级正负关系”的研究证据，但没有解决严格冻结线性评价，也没有提供独立群体表示或群体间对比目标。
 
 未取得官方代码，未复现作者实验，未在Suitable训练，未据此选题。
+
+## E14-M6补充：同团队CAG关联（2026-11-28）
+
+新增关联论文[CAG](CAG.md)：*Community-Driven Contrastive Learning: Enhancing Global Representation in Graph Neural Networks*，Wenhao Zhou et al., IEEE TAI，2025-11-28在线、2026年卷期。与CAP有四位共同作者，均采用MCTS和代表性社区稠密子图。CAP的作者预印本先于CAG在线发表；但当前CAG全文/代码未得，只能确认其摘要强调代表子图增强全局特征提取，不能确认其MCTS搜索、正负样本和损失与CAP相同，也不能将两篇结果计作独立验证。CAP仍是本分支已完整核查的“代表子图筛选节点正样本”方法；CAG作为同团队、不同作用位置的待核关联论文保留。
