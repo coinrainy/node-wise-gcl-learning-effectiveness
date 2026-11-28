@@ -29,7 +29,7 @@ E不是单纯研究社区检测，也不是给GCL增加一个群体损失。它�
 | 主题 | 核心问题 | 进入GCL的主要方式 | 代表机制 |
 |---|---|---|---|
 | **一：群体形成与成员关系** | 谁和谁属于一个群体，关系从哪里来，如何更新？ | 固定社区、软成员、硬聚类、原型、medoid、局部重叠集合 | CAP、gCooL、HomoGCL、DPCAC、AUAR、CueGCL、Mazi |
-| **二：多个成员如何参与节点学习** | 多个成员怎样分别参与、聚合或作为集合参与学习？ | 逐成员比较、成员加权聚合、集合整体比较、内部结构匹配、群体池化特征比较、群体成员分配向量比较 | N2N、NCLA、GSC、FOSSIL、MGDRL、STAR、Community-CL |
+| **二：多个成员如何参与节点学习** | 多个成员怎样分别参与、聚合或作为集合参与学习？ | 逐成员比较、成员加权聚合、集合整体比较、内部结构匹配、群体池化特征比较、群体成员分配向量比较 | N2N、NCLA、GSC、FOSSIL、MGDRL、STAR、DCMSL、Community-CL |
 | **三：群体关系进入节点对比** | 群体关系怎样改变节点正负样本和真实负样本竞争？ | 改变正负身份、负权、候选、增加群体目标、调整候选分数 | CAP、HomoGCL、DPCAC、gCooL、GRAPE、GDCL、CSGCL |
 | **四：多层次表示与比较对象** | 节点、邻域、子图、群体、图摘要、原型及不同编码层的表示怎样形成、彼此怎样比较，并影响节点表示？ | node-node、node-neighborhood、node-subgraph、subgraph-subgraph、node-graph、node-prototype、跨层节点对比 | G-Zoom、MLGCL、LCN、S3-CL、MTGCL、HCL、HPoolGCL、Str-GCL |
 
