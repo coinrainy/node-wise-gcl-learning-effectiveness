@@ -103,6 +103,18 @@
 
 **可复用原则：** 比较多个目标时必须区分“同一分母内的多个负比较分区”与“多个独立损失相加”；追踪每项损失是否通过stop-gradient/EMA/离散分配直接更新节点编码器；明确最终冻结读出是否包含各任务直接更新的表示。共享编码器不等于每个任务都对同一节点表示产生直接梯度。
 
+### W005-B S3.2主题四第二轮：共同分母、独立目标与节点梯度路径
+
+来源：[B方向主题四第二轮报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)。
+
+- **共同分母中的多个比较项**：GraphECL将GNN内部与跨模型负比较分区放进一个广义对比目标；GraphACL将邻居预测正项与online节点uniformity负项放入一个联合分母。各比较项的归一化概率彼此耦合，不是多个独立loss梯度简单相加。
+- **多个独立目标共享编码器**：gCooL的node/community contrast更新编码器，但DeCA使用detach节点表示，主要更新社区中心；DNGCL多个目标共享GCN；HCHSM三个BCE判别目标共同更新两路GCN；LCN两个InfoNCE有独立分母，但共享浅层表示和decoder。
+- **EMA/stop-gradient边界**：GraphACL的target encoder不接收梯度、由EMA更新；gCooL DeCA不通过detach节点表示更新GCN；LCN辅助输入—浅层目标不直接使用深层输出。
+- **多视图配对重复同一目标**：ArieL/SP-AGCL分别对不同视图配对调用同一种节点级InfoNCE，各项有独立分母，梯度在共享编码器/投影头累积；这不是多个不同类型的比较目标。
+- **同一负样本集合承担多种要求**：SUGRL同一随机真实负集合同时参与多个triplet距离约束；C2F让同一真实负候选集参与coarse/fine目标分布，后者可给负候选非零目标质量。RELGCL Pair/List则是替代目标，不是同时相加。
+
+**可复用原则：** 必须区分共同分母中的logit竞争与独立loss在共享参数处的梯度累加；检查每项目标是否经stop-gradient/EMA/离散分配直接更新最终节点编码器；确认最终冻结读出是否就是各目标实际影响的分支。不能仅因论文写了多个loss，就断言这些目标共同改善同一节点表示。
+
 ### W005 R3 补充：对比任务与判别特征的可复用性
 
 [Which Features are Learnt by Contrastive Learning? ICML2023](https://proceedings.mlr.press/v202/xue23d.html) 与[IFM NeurIPS2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC9089441/) 的作者理论/受控任务显示简单解与比较难度可能影响类相关特征保留，非真实同配图普适结论。[gCooL WWW2022](https://par.nsf.gov/servlets/purl/10332505) §3.1–3.2/Eq6–17联合社区密度、真实节点实例对比、节点-社区对比；社区数量/代码任务边界未新核。[RELGCL IJCAI2025](https://ijcai.org/proceedings/2025/358) §3.1–3.3采用同一anchor相对不同hop集合的学习，不能等同多个节点共同承担判别。[PC-CLIP](https://arxiv.org/abs/2409.09721)对图像表示差与外部差异文本进行对比，作者报告属性排序/零样本分类收益，不可直接外推无标签图。前期[W001 support/query](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE5_DEEP_OPEN_EXPLORATION_SUPPORT_QUERY_CONTRAST_2026-11-26.md)已研究从部分节点形成可用于其他节点的判别方向，不应重新宣称发现该思想。[W005 R3](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_R3_REUSABLE_NEGATIVE_DISCRIMINATION_2026-11-28.md)发展实际负参考对与其他成员相对判别的具体任务组织，保留原节点真实负；未证独立贡献或分类增益。此次PDF部分截图403/502，以可读文本及历史报告为准，未运行作者代码或新训练。共同知识只保留成熟事实与前身入口，不将R3设为全局方向。
