@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R13关联研究，F-R13补深MERIT/SSD/IDEAL三份相关方法资产（证据边界各异）；整体综合暂缓，继续开放式论文拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R14关联研究，F-R14补深Contrast-Reg/POT/ControlG三份相关方法资产（两篇直接节点GCL插件、一篇邻近任务组织研究）；整体综合暂缓，继续开放式论文拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -38,6 +38,9 @@
 | [MERIT](MERIT.md) | R13；IJCAI2021完整原文+迁移后固定f36e9a99核心代码；跨网络及在线真实负，合并分母与论文差异、测试选择边界 |
 | [SSD](SSD.md) | R13；TKDE2026正式摘要、公开56e1da63主代码；共享教师学生、真实节点竞争及在线MSE，正式全文/消融和其他入口待核 |
 | [IDEAL](IDEAL.md) | R13；TKDE2024题录摘要与99c4b284转导主代码；共同边二元关系目标，结构重构型邻近，正式全文/消融及PPI待核 |
+| [Contrast-Reg](Contrast_Reg.md) | F-R14辅助判别；TMLR正式全文及作者消融已核，官方实现、具体基础方法集成和选参待核 |
+| [POT](POT.md) | F-R14稳定比较；NeurIPS正式全文、固定ad4910b9 GRACE代码及H/Z职责已核；理论下界和公开引文图val/test次序疑点，未复现 |
+| [ControlG](ControlG.md) | F-R14任务时间分配；ICML2026正式题录与作者稿全文/消融已核；最终正式版、代码未核，非传统节点身份负GCL |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
@@ -62,3 +65,5 @@
 [F-R12固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9bd66acaa9720f36390077a39cbba6bbefc9697b/research/W005_F_R12_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；[CDLG@0aba0703](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0aba07036e37fe3821cde9d3980a29bad891ae4c/research/w005_methods/CDLG.md)、[GTCA@31d9e474](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/31d9e474b7052ebc620aba87837f87a60e85dbed/research/w005_methods/GTCA.md)、[Local-GCL@9fa912bd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9fa912bd4342a3c945e1d2c47d42ef6688fede8d/research/w005_methods/Local_GCL.md)。GTCA历史C1-047补深、CDLG历史线索整理、Local-GCL本轮全文研究入口。C-AFGCL/GLPACO/SLGGCL/SSD仅预览或摘要；MTGCL/MDGCL已有E/B资产不重复。F当前27篇图学习/图对比相关文档（含邻近）+3篇跨域+H/Z内部资产，非全局去重计数；整体综合暂缓。
 
 [F-R13固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/57d0d50c184624e6c099a79b7620dc0e1a752e92/research/W005_F_R13_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；[MERIT@696ec827](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/696ec82779e3f449533fd14c8ad253ba81435cc8/research/w005_methods/MERIT.md)、[SSD@b04c58cd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b04c58cdfd06efbe7c5211d764831514eb2155a4/research/w005_methods/SSD.md)、[IDEAL@21027da8](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/21027da8e114988152d92f8e436521cf878cc88c/research/w005_methods/IDEAL.md)。轻量五轮覆盖质量检查，不作整体综合；F当前30篇图学习/图对比相关文档（含邻近）+3篇跨域+H/Z内部资产，非全局去重或严格合规计数。E新增CDLG与F既有文档重复，同LCN/Str-GCL/DCMSL待总协调归并。DAMR/TAG2M/cMLPs/GCFormer按证据边界保留，D&C复用历史记录。保持开放拓展。
+
+[F-R14固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b76d31c6329c8076cb43ec026ccb7e9e08f00a43/research/W005_F_R14_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；[Contrast-Reg@9d8cecdd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9d8cecddf2526ea821c412171e1981be3aec6cdc/research/w005_methods/Contrast_Reg.md)、[POT@023edae6](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/023edae6e89c5ee96ca84b1fe1c67f9376b8229d/research/w005_methods/POT.md)、[ControlG@8b5f6ca5](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/8b5f6ca563c77aa40e5e0a3d4977bf95983d5afc/research/w005_methods/ControlG.md)。两篇直接GCL插件与一篇邻近多目标SSL研究均复用历史C1入口，不计三篇全新发现；F当前33篇图学习/图对比相关文档（含邻近）、3篇跨域及H/Z内部资产。POT公开评价次序新证据、任务比较与任务时间分配均保留，不默认构思或收敛。
