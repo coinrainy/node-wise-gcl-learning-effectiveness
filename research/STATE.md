@@ -1,14 +1,16 @@
 # Current Research State — W005-B 负样本学习
 
-> 2026-11-29，W005子工作，已完成16轮实质关联研究；阶段3的S3.1统一学习过程地图、S3.2四主题比较与覆盖检查、S3.3作者证据与项目实验整合、S3.4纯文献整体知识综合均已完成。S3.4只综合B已有GCL论文、单篇方法资产及S3.1/S3.2研究成果，不使用项目实验、不形成发展入口或方法候选。B方向阶段3到此完成；后续安排等待用户决定。
+> 2026-11-29，W005子工作，已完成16轮实质关联研究；S3.1统一学习过程地图、S3.2四主题比较与覆盖检查、S3.3作者证据与Suitable历史实验整合、S3.4纯文献整体知识综合均已完成。**本次分支内部质量、术语与研究连续性终审也已完成。** B方向基础研究达到可暂停、可供W005总协调调用的质量；当前不进入方法发展、不启动实验、不自动开展B/E/F交叉综合，后续安排由用户决定。S3.4仍严格保持纯文献综合，不含项目实验、发展入口或方法候选。
 
 ## 研究定位及恢复入口
 - [W005整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断及其他子工作。
 - [main共同指导](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)、[共同研究基础](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)、[任务定义](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md) 始终读最新。
 - 本入口：假负识别与利用、有效困难负、多负对象竞争及参与组织。可独立或交叉，不将负学习强制转化为群体学习，不预设底座。始终服务真实同配属性图的完整无监督节点级GCL、真实节点负样本和冻结线性分类；训练不用真实标签/类别数。
 
-## 单篇方法研究资产（2026-11-28，当前生效）
-用户确认三个子工作同步采用[W005共同方法资产规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。恢复任务时先读[本分支单篇方法目录](w005_methods/README.md)及总指南的其他子分支最新目录；重要相关论文维护一份主文档，已存在则复用，证据缺口按研究价值补核。开展下一项关联研究时同步积累/修订单篇文档，关联报告引用主文档并比较完整学习方式；每轮更新目录、STATE、LOG。其他分支资产的新证据按归属提交待整合，不并发改写对方文件。
+## 单篇方法研究资产与索引口径（2026-11-29，当前生效）
+用户确认三个子工作同步采用[W005共同方法资产规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。恢复任务时先读[本分支单篇方法目录](w005_methods/README.md)及总指南的其他子分支最新目录；重要相关论文维护一份主文档，已存在则复用，证据缺口按研究价值补核。开展研究时同步积累/修订单篇文档，关联报告引用主文档并比较完整学习方式；每轮更新目录、STATE、LOG。其他分支资产的新证据按归属提交待整合，不并发改写对方文件。
+
+**当前资产计数（按实际仓库树与索引复核）：** 67项本地研究资产＝64份 `w005_methods/` 单篇方法/项目主文档＋3份仍有效的摘要/线索级研究记录（AGCL、ECLA、PUGCL）；另有10项跨分支共享方法资产，共77项唯一研究资产。DAENS线索文件已迁为完整方法文档的导航指针，不另计一项。完整文档、线索、共享资产和邻近/不合规证据不能混作同一证据等级。
 已整理首轮资产：[固定目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3dee571bfea6cb308522f54b7bd98530529a0aa1/research/w005_methods/README.md)，ProGCL、Node Similarity、AUGCL、GRAPE、NML-GCL（5篇）。本次复用首轮及既有原文/代码记录，保留未核部分，不新增文献研究轮次、训练或选题；本次组织调整不改变研究轮次。不是要求先整理全库再开始研究。
 第二轮已新增PNS、NegAmplify独立文档并登记[AdNGCL v2历史完整主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7943c98e6b2883c64dff2f4187be8ca58832d9aa/research/PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md)，现本目录有8个核心论文入口（7份本分支文件、1份共享既有专篇）。具体证据范围见索引及报告。
 第三轮新增M-Mix、ID-MixGCL、HNGCL独立主文档，登记共享DropMix主文档并复用ProGCL。R3时12个方法入口（本分支10份，共享2份，含DropMix邻近方法），证据状态不同，不将代码核查等同复现，不将邻近任务当合规实现。
@@ -29,8 +31,8 @@
 
 第10轮（B10-H1）新增PHASES独立资产、PyGCL困难负基准证据资产及SIGNA历史近邻资产；当前47入口（37本分支、10共享），非47篇直接困难负或假负论文，也非47篇完整合规/复现。
 
-## 当前部分及关联组进度
-总体路线第一部分A：分方向深入理解相互关联的成熟方法。已有main共同基础、W001负关系/负集合实验、W003/W004负样本研究、W005 R1/R3。轻量地图见[R1报告](W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §1。
+## 历史关联组研究地图（R1–R16的组织方式；不是当前待办）
+以下分组记录了前期关联研究的组织与覆盖范围，属于历史研究地图，不代表当前仍处于某一组，也不构成新的论文搜索队列。当前完成状态以本文件顶部及S3.1–S3.4完成记录为准。总体路线第一部分A曾围绕相互关联的成熟方法展开；已有main共同基础、W001负关系/负集合实验、W003/W004负样本研究及W005 R1–R16。轻量历史地图见[R1报告](W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §1。
 - 第一组（负关系适合性、困难程度及实际利用）：已完成首轮关联研究，见下节。其内部若干实现/原文仍可按方法发展需要补核。
 - 第二组（多负对象竞争与集合组织）：已完成首轮关联研究，PNS、NegAmplify、AdNGCL v2为主组；E2Neg仅作节点角色参照。
 - 第三组（负对象构造及实际学习作用）：已完成关联研究。ProGCL、M-Mix、ID-MixGCL、HNGCL及DropMix邻近实现覆盖附加负、改变query/身份目标、替换负与可学习负对象的不同组织；非全部成熟方法穷尽。
@@ -40,7 +42,7 @@
 - 第七组（关系形成/反馈/非混合负对象）：完成首轮，核HiTCo公开ZIP、WLGCL稿/代码、GALE原图关系比较及Hafidi GraphCL真实负采样；DCGCL仍为摘要证据。
 - 第八组（不确定关系的保留、暂缓及重新组织）：部分完成；CGDS预排序扩参与、AGE在线重排收缩、MDGCL去偏消除/缩放、FNC/IFND不同关系使用及日程；直接GCL全文与实际反馈缺口仍在。
 - 第九组（多真实负的不同判别要求）：SUGRL完整主路径、GCL-GT部分及NCLA/GraphECL/SimGRL/C2F/RELGCL共享比较；区分同负不同要求、不同表示/参照的负分区及真实负集合相对任务，实际多负互补机制仍需发展或补核。
-- 第十组（训练过程中的动态负样本调整，R15）：补充PHASES、AdNGCL、ConCur、CGDS、AdaS、GRAPE、IFL、ProGCL等动态变化机制；新增DCGCL部分证据、HCHSM多粒度选择及HSAN周期性pair权重更新。HSAN使用真实簇数和标签指标选checkpoint，作为图聚类邻近参考。区分候选身份、参与数量、权重、角色及负对象生成，区分当前模型反馈与预设课程日程。HSAN使用真实簇数和标签指标选checkpoint，作为图聚类邻近参考；ConCur/CGDS/DCGCL等关键实现仍待核。
+- 第十组（训练过程中的动态负样本调整，R15）：补充PHASES、AdNGCL、ConCur、CGDS、AdaS、GRAPE、IFL、ProGCL等动态变化机制；新增DCGCL部分证据、HCHSM多粒度选择及HSAN周期性pair权重更新。HSAN使用真实簇数和标签指标选checkpoint，作为图聚类邻近参考。区分候选身份、参与数量、权重、角色及负对象生成，区分当前模型反馈与预设课程日程；ConCur/CGDS/DCGCL等关键实现仍待核。
 - 第十一组（不同负样本比较任务协同，R16）：复用GraphECL、SUGRL、NCLA、C2F、RELGCL、SimGRL等共享资产，新增LCN直接节点级案例及HCHSM多层次邻近案例。区分多负来源共同分母、同一负集合承担不同要求、关系角色变化和多粒度任务。已形成可接续的协同方式地图，但不同论文的任务适配性不同。
 - B七轮后及R15/R16后均已进行覆盖检查：困难负/假负、动态调整、比较任务协同已有较广实质机制和代表证据，仍有原文/实现缺口；不将入口数视为穷尽，不默认选题或训练。
 
@@ -165,93 +167,95 @@
 
 **完成判断：** B方向阶段3的文献知识综合已完成。本轮不自动启动W005总体R3、方法发展或实验；后续安排由用户决定。
 
-## 待总体整合/共享成果
+## 历史跨分支知识同步记录（当时待总协调吸收；不是当前待办）
 
-B-S3.4纯文献整体知识综合已完成：[W005_B_STAGE3_SYNTHESIS_2026-11-29.md](W005_B_STAGE3_SYNTHESIS_2026-11-29.md)。该报告只综合B已有GCL论文、单篇方法文档、S3.1地图和S3.2四主题研究；不含项目实验、发展入口、方法候选或实验安排。它是B方向内部知识综合，不自动触发W005跨方向汇合。
+本节保留各轮结束时的来源报告及当时的跨分支同步状态。“当时待总协调吸收”不表示B方向研究尚未完成，也不要求把所有报告全文复制到main或W005总分支；后续只有在跨方向研究实际需要时，才检查main最新共同知识并选择性吸收，避免重复同步。B-S3.3已交W005总协调并同步共同知识；B-S3.4是纯文献内部综合，不自动触发跨方向汇合。
+
+B-S3.4纯文献整体知识综合已完成：[W005_B_STAGE3_SYNTHESIS_2026-11-29.md](W005_B_STAGE3_SYNTHESIS_2026-11-29.md)。该报告只综合B已有GCL论文、单篇方法文档、S3.1地图和S3.2四主题研究；不含项目实验、发展入口、方法候选或实验安排。
 
 
 已交W005总协调并同步main共同知识：[B-S3.3作者证据与Suitable历史实验交叉整合](W005_B_S3_3_AUTHOR_AND_SUITABLE_EVIDENCE_MAP_2026-11-29.md)。S3.3将作者证据与Suitable历史实验放回完整GCL过程，保留negative_effects/negative_updates/negative-routing、W001负集合/群体竞争、W003、W004和节点效用邻近诊断的具体实验边界。主要共同判断：关系来源不等于语义真值；候选、active、anchor/key、分母和负表示不同；复杂集合机制必须超过简单替代；正目标和负库用途不对称；负权/梯度变化不自动带来冻结分类收益。总协调吸收时应保留各实验的encoder seed、readout和test-guided边界，不跨协议排名。
 
-未整合：R1固定证据 [报告提交4819ef29](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §3.3–3.5、§4–6。GRAPE实际两种角色学习及软mask纠正、AUGCL图级/节点边界、NML学习反馈和适合性/困难性/实际作用的统一认识可供E/F与其他W调用。总协调按实际读取版本核实后写入共同知识；本轮仅写B分支，不并发修改main或W005总分支，不改Suitable。
+历史来源记录（当时待总协调吸收）：R1固定证据 [报告提交4819ef29](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §3.3–3.5、§4–6。GRAPE实际两种角色学习及软mask纠正、AUGCL图级/节点边界、NML学习反馈和适合性/困难性/实际作用的统一认识可供E/F与其他W调用。总协调按实际读取版本核实后写入共同知识；本轮仅写B分支，不并发修改main或W005总分支，不改Suitable。
 
-未整合：R2 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/d149f697879e6ed2cd7cbbf927ff2174d6fc5b2d/research/W005_B_R2_NEGATIVE_SET_ORGANIZATION_2026-11-28.md) §2–5，PNS的真实子图表示及集合多样性、NegAmplify的论文/实现差异、AdNGCL v2候选容量与实际参与/固定预算组内刷新、三种多样性及实际负梯度的区别。共享主文档AdNGCL位于历史整合分支，B仅登记，不修改其他分支；总协调按证据版本吸收。
+历史来源记录（当时待总协调吸收）：R2 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/d149f697879e6ed2cd7cbbf927ff2174d6fc5b2d/research/W005_B_R2_NEGATIVE_SET_ORGANIZATION_2026-11-28.md) §2–5，PNS的真实子图表示及集合多样性、NegAmplify的论文/实现差异、AdNGCL v2候选容量与实际参与/固定预算组内刷新、三种多样性及实际负梯度的区别。共享主文档AdNGCL位于历史整合分支，B仅登记，不修改其他分支；总协调按证据版本吸收。
 
-未整合：R3 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/37ce5242f1af24f89cecb56b7b26afe410d86e78/research/W005_B_R3_NEGATIVE_OBJECT_CONSTRUCTION_2026-11-28.md) 及[三轮阶段综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7a19d99003df402287f0201368626ef5f4ae8115/research/W005_B_PHASE_SYNTHESIS_2026-11-28.md)。M-Mix论文与节点实现区别、ID-MixGCL混合身份、HNGCL共享生成库和梯度/交替更新边界、DropMix邻近任务，以及三组间相互联系、W001/W003/W004反例与三个可发展入口。B前三组可作为部分成果，待W005总协调按最新覆盖复核读取并结合E/F研究吸收；本轮未写main、总分支、E/F或Suitable，不代替用户选择。
+历史来源记录（当时待总协调吸收）：R3 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/37ce5242f1af24f89cecb56b7b26afe410d86e78/research/W005_B_R3_NEGATIVE_OBJECT_CONSTRUCTION_2026-11-28.md) 及[三轮阶段综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7a19d99003df402287f0201368626ef5f4ae8115/research/W005_B_PHASE_SYNTHESIS_2026-11-28.md)。M-Mix论文与节点实现区别、ID-MixGCL混合身份、HNGCL共享生成库和梯度/交替更新边界、DropMix邻近任务，以及三组间相互联系、W001/W003/W004反例与三个可发展入口。B前三组可作为部分成果，待W005总协调按最新覆盖复核读取并结合E/F研究吸收；本轮未写main、总分支、E/F或Suitable，不代替用户选择。
 
-未整合：R3后[覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/713b9e7d55e21f969fc52de0696326dd1a710903/research/W005_B_COVERAGE_REASSESSMENT_2026-11-28.md)，当前B研究重新开放，前三组不是整体充分覆盖；总协调应读取本节最新判断，不沿用旧的默认收束建议。
+历史来源记录（当时待总协调吸收）：R3后[覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/713b9e7d55e21f969fc52de0696326dd1a710903/research/W005_B_COVERAGE_REASSESSMENT_2026-11-28.md)，当前B研究重新开放，前三组不是整体充分覆盖；总协调应读取本节最新判断，不沿用旧的默认收束建议。
 
-未整合：R4 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/59846150f0899c419c15b9b4802118753b93ee99/research/W005_B_R4_FALSE_NEGATIVE_ROLE_AND_RELATION_FEEDBACK_2026-11-28.md)及四份独立主文档。IFL额外匹配与竞争分母、方向缓存/评价差异，DGCL-PU原图与在线负作用，GDCL标签与测试选择不合规，FD4GCL中文/英文证据与阈值差异。B4不足仍开放；下一项B5，不把R4视为整体覆盖完成。仅B更新。
+历史来源记录（当时待总协调吸收）：R4 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/59846150f0899c419c15b9b4802118753b93ee99/research/W005_B_R4_FALSE_NEGATIVE_ROLE_AND_RELATION_FEEDBACK_2026-11-28.md)及四份独立主文档。IFL额外匹配与竞争分母、方向缓存/评价差异，DGCL-PU原图与在线负作用，GDCL标签与测试选择不合规，FD4GCL中文/英文证据与阈值差异。B4不足仍开放；下一项B5，不把R4视为整体覆盖完成。仅B更新。
 
-未整合：R5 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/299a77303e78aa2fff38f16a4f1e44ae41a4538e/research/W005_B_R5_NEGATIVE_OBJECTIVES_AND_DIFFICULTY_RESPONSE_2026-11-28.md)，AdaS/SGCL/NeRS/UGCL新主文档和CaliGCL F主文档共享登记。实际负梯度/目标/反馈区别、SGCL源码和项目历史pilot、NeRS signed目标及融合边界、UGCL观察/负权协调等可供总协调吸收。仅B分支更新。
+历史来源记录（当时待总协调吸收）：R5 [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/299a77303e78aa2fff38f16a4f1e44ae41a4538e/research/W005_B_R5_NEGATIVE_OBJECTIVES_AND_DIFFICULTY_RESPONSE_2026-11-28.md)，AdaS/SGCL/NeRS/UGCL新主文档和CaliGCL F主文档共享登记。实际负梯度/目标/反馈区别、SGCL源码和项目历史pilot、NeRS signed目标及融合边界、UGCL观察/负权协调等可供总协调吸收。仅B分支更新。
 
-未整合：R6 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3068cc44fb3d9f3887d193c5ad155e10bac89767/research/W005_B_R6_MULTI_NEGATIVE_COMPETITION_AND_REGIONAL_BALANCE_2026-11-28.md)，E2Neg实际节点参与/谱与增强代码边界、GraphTP原型相对筛选、GRAIL迁移地址及关键实现缺失、B2有限证据、ImGCL真实类数/不均衡协议、E/F成熟共享任务和区域贡献区别。仅B更新，待总协调吸收；DCMSL重复主文档待协调归并，不新建副本。
+历史来源记录（当时待总协调吸收）：R6 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3068cc44fb3d9f3887d193c5ad155e10bac89767/research/W005_B_R6_MULTI_NEGATIVE_COMPETITION_AND_REGIONAL_BALANCE_2026-11-28.md)，E2Neg实际节点参与/谱与增强代码边界、GraphTP原型相对筛选、GRAIL迁移地址及关键实现缺失、B2有限证据、ImGCL真实类数/不均衡协议、E/F成熟共享任务和区域贡献区别。仅B更新，待总协调吸收；DCMSL重复主文档待协调归并，不新建副本。
 
-未整合：R7 [固定关联报告及阶段覆盖检查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/f36750d7cc0530ce77ce59cb50606db5b93f90c8/research/W005_B_R7_RELATION_FORMATION_AND_NON_MIXED_NEGATIVES_2026-11-28.md)，HiTCo真实ZIP代码/原文边界、WLGCL异或与默认交集不生效/合成路径、GALE等价实际目标及Hafidi GraphCL成熟负关系采样；七组覆盖与B8任务。仅B更新，待总协调吸收。
+历史来源记录（当时待总协调吸收）：R7 [固定关联报告及阶段覆盖检查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/f36750d7cc0530ce77ce59cb50606db5b93f90c8/research/W005_B_R7_RELATION_FORMATION_AND_NON_MIXED_NEGATIVES_2026-11-28.md)，HiTCo真实ZIP代码/原文边界、WLGCL异或与默认交集不生效/合成路径、GALE等价实际目标及Hafidi GraphCL成熟负关系采样；七组覆盖与B8任务。仅B更新，待总协调吸收。
 
-未整合：R8 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/f31c989a53a8517c24928657b565bbe91d77cb8f/research/W005_B_R8_UNCERTAIN_NEGATIVE_ROLE_AND_REASSESSMENT_2026-11-28.md)，CGDS预排序边界、MDGCL条件化简/稿件边界、AGE邻近pair学习/FNC与IFND跨域实证及实际角色；共享C2F/CurGL/RGRL比较和B9接续。仅B分支更新，待总协调吸收。
+历史来源记录（当时待总协调吸收）：R8 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/f31c989a53a8517c24928657b565bbe91d77cb8f/research/W005_B_R8_UNCERTAIN_NEGATIVE_ROLE_AND_REASSESSMENT_2026-11-28.md)，CGDS预排序边界、MDGCL条件化简/稿件边界、AGE邻近pair学习/FNC与IFND跨域实证及实际角色；共享C2F/CurGL/RGRL比较和B9接续。仅B分支更新，待总协调吸收。
 
-未整合：R9 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0c5d7f1c1672c11e7a16417a7b9d20fdf2fdd9da/research/W005_B_R9_MULTI_NEGATIVE_COMPARISON_REQUIREMENTS_2026-11-28.md)，SUGRL原文/代码的不同要求、非平方距与stopgrad/归一及读出边界，GCL-GT部分证据，NCLA/GraphECL/SimGRL/C2F/RELGCL学习职责比较与B10方向内综合入口。仅B更新，待总体吸收。
+历史来源记录（当时待总协调吸收）：R9 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0c5d7f1c1672c11e7a16417a7b9d20fdf2fdd9da/research/W005_B_R9_MULTI_NEGATIVE_COMPARISON_REQUIREMENTS_2026-11-28.md)，SUGRL原文/代码的不同要求、非平方距与stopgrad/归一及读出边界，GCL-GT部分证据，NCLA/GraphECL/SimGRL/C2F/RELGCL学习职责比较与B10方向内综合入口。仅B更新，待总体吸收。
 
-未整合：R9后[困难负/假负专项覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5bb1124c466c5b9a403efffd9444835ab5952e13/research/W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)，暂缓原B10综合，先B10-H、后B10-F专项补强。PHASES、统一GCL负挖掘对照及直接候选缺口；不新增实质轮次/44入口计数。仅B更新，待总协调吸收。
+历史来源记录（当时待总协调吸收）：R9后[困难负/假负专项覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5bb1124c466c5b9a403efffd9444835ab5952e13/research/W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)，暂缓原B10综合，先B10-H、后B10-F专项补强。PHASES、统一GCL负挖掘对照及直接候选缺口；不新增实质轮次/44入口计数。仅B更新，待总协调吸收。
 
-未整合：B10-H1 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1ff3cfa0df6a0deeb4a1037abf0d96c50f59adb5/research/W005_B10_H1_HARD_NEGATIVE_PROGRESSIVE_MASKING_AND_BENCHMARK_2026-11-28.md)，PHASES渐进屏蔽与作者预印本梯度文字边界、PyGCL基准及静态代码可复现性边界、SIGNA历史近邻的随机角色转换。第10轮实质研究，专项继续H2，不据47入口判断覆盖充分；仅B更新，待总协调吸收。
+历史来源记录（当时待总协调吸收）：B10-H1 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1ff3cfa0df6a0deeb4a1037abf0d96c50f59adb5/research/W005_B10_H1_HARD_NEGATIVE_PROGRESSIVE_MASKING_AND_BENCHMARK_2026-11-28.md)，PHASES渐进屏蔽与作者预印本梯度文字边界、PyGCL基准及静态代码可复现性边界、SIGNA历史近邻的随机角色转换。第10轮实质研究，专项继续H2，不据47入口判断覆盖充分；仅B更新，待总协调吸收。
 
-未整合：B10-H2 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/248b805b88e7eba58a7049f29459203f507f02fc/research/W005_B10_H2_HARD_NEGATIVE_RELATION_AND_DYNAMIC_SELECTION_2026-11-28.md)，GRAPE全文与R1代码差异/真实标签oracle证据边界，LocWGCL作者后续局部机制的部分证据，ConCur与B2恢复路径；第11轮，先继续F1、H缺口保持开放。仅B更新，待总协调吸收。
+历史来源记录（当时待总协调吸收）：B10-H2 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/248b805b88e7eba58a7049f29459203f507f02fc/research/W005_B10_H2_HARD_NEGATIVE_RELATION_AND_DYNAMIC_SELECTION_2026-11-28.md)，GRAPE全文与R1代码差异/真实标签oracle证据边界，LocWGCL作者后续局部机制的部分证据，ConCur与B2恢复路径；第11轮，先继续F1、H缺口保持开放。仅B更新，待总协调吸收。
 
-未整合：B10-F1 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/360ca68757792082368fb7b215f16f0cb355380b/research/W005_B10_F1_FALSE_NEGATIVE_ROLE_AND_FINITE_COMPARISON_2026-11-28.md)。GraphRank有限排序及退化边界；Node Similarity作者主实现、早期稿/代码差异与评价隔离；PMGCL正式算法及同名匿名稿分层证据。第12轮，F2继续，H/F缺口开放，仅B更新。
+历史来源记录（当时待总协调吸收）：B10-F1 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/360ca68757792082368fb7b215f16f0cb355380b/research/W005_B10_F1_FALSE_NEGATIVE_ROLE_AND_FINITE_COMPARISON_2026-11-28.md)。GraphRank有限排序及退化边界；Node Similarity作者主实现、早期稿/代码差异与评价隔离；PMGCL正式算法及同名匿名稿分层证据。第12轮，F2继续，H/F缺口开放，仅B更新。
 
-未整合：B10-F2 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a2d6acbe63ab546f6ec6fd88d157f8fb8b46e483/research/W005_B10_F2_FALSE_NEGATIVE_DEBIASING_AND_STRUCTURE_FEEDBACK_2026-11-28.md)；DCL/HBNM整体去偏及可微权边界、GDCL直接后续结构自适应框架、FD4GCL/DGCL-PU协议补核。F2部分完成，F3定向补证与两专项覆盖复查。仅B更新。
+历史来源记录（当时待总协调吸收）：B10-F2 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a2d6acbe63ab546f6ec6fd88d157f8fb8b46e483/research/W005_B10_F2_FALSE_NEGATIVE_DEBIASING_AND_STRUCTURE_FEEDBACK_2026-11-28.md)；DCL/HBNM整体去偏及可微权边界、GDCL直接后续结构自适应框架、FD4GCL/DGCL-PU协议补核。F2部分完成，F3定向补证与两专项覆盖复查。仅B更新。
 
-未整合：B10-F3 [固定专项覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4824a14f295766a1e57799dd2a0ba5f22ccc9241/research/W005_B10_F3_FALSE_NEGATIVE_COVERAGE_REASSESSMENT_2026-11-28.md)。PNS既有W001 R25资产的B归档、AUGCL节点论文/图级代码差异、GCNSS/NDSCL半监督边界、NegAmplify反向观点、FD4GCL两编码器与损失不一致。F3完成；B核心证据足以进入开放方法发展但未穷尽，等待用户决定。仅B更新。
-
-
-未整合：R15 [动态负样本调整固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/8503b5dd007e2a1b06bec1489ca37c74bdddf264/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)，动态变化对象（候选身份、参与数量、权重、角色、生成）及反馈来源比较；DCGCL部分主文档、HCHSM邻近资产、ConCur主文档修订。仅B更新，待总协调吸收。
-
-未整合：R16 [不同负样本比较任务协同固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)，LCN新直接节点级负来源协同资产、HCHSM多粒度邻近任务、GraphECL/SUGRL/NCLA/C2F/RELGCL/SimGRL共享机制的统一比较。LCN文档新增于B，HCHSM为邻近参考；仅B更新，待总协调吸收。
+历史来源记录（当时待总协调吸收）：B10-F3 [固定专项覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4824a14f295766a1e57799dd2a0ba5f22ccc9241/research/W005_B10_F3_FALSE_NEGATIVE_COVERAGE_REASSESSMENT_2026-11-28.md)。PNS既有W001 R25资产的B归档、AUGCL节点论文/图级代码差异、GCNSS/NDSCL半监督边界、NegAmplify反向观点、FD4GCL两编码器与损失不一致。F3完成；B核心证据足以进入开放方法发展但未穷尽，等待用户决定。仅B更新。
 
 
-未整合：B-S3.1 [统一学习过程地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。该地图综合B单篇方法文档和R1–R16报告，记录完整GCL流程、方法交叉位置、任务适配/证据边界及S3.2比较入口。仅B分支工作底图，尚未进入main共同知识或W005跨方向整合。
+历史来源记录（当时待总协调吸收）：R15 [动态负样本调整固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/8503b5dd007e2a1b06bec1489ca37c74bdddf264/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)，动态变化对象（候选身份、参与数量、权重、角色、生成）及反馈来源比较；DCGCL部分主文档、HCHSM邻近资产、ConCur主文档修订。仅B更新，待总协调吸收。
+
+历史来源记录（当时待总协调吸收）：R16 [不同负样本比较任务协同固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)，LCN新直接节点级负来源协同资产、HCHSM多粒度邻近任务、GraphECL/SUGRL/NCLA/C2F/RELGCL/SimGRL共享机制的统一比较。LCN文档新增于B，HCHSM为邻近参考；仅B更新，待总协调吸收。
 
 
-未整合：B-S3.2主题一第一轮[关系证据与节点学习角色报告](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)。本轮将关系证据来源（固定属性/结构、相似度分布/不确定性、表示反馈、学习负度量）与实际作用（软权、mask、额外正匹配、角色重分配、采样分布）对应；仅B分支工作，待总协调评估后吸收。
-
-未整合：B-S3.2主题一第二轮[关系处置方式与梯度比较报告](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)。本报告区分软降权、mask、额外正匹配、硬角色重分配和采样分布改变对分母、logit梯度、归一化与反馈路径的影响；仅B分支更新，待总协调按实际复用需要吸收。
+历史来源记录（当时待总协调吸收）：B-S3.1 [统一学习过程地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。该地图综合B单篇方法文档和R1–R16报告，记录完整GCL流程、方法交叉位置、任务适配/证据边界及S3.2比较入口。仅B分支工作底图，尚未进入main共同知识或W005跨方向整合。
 
 
-未整合：主题一覆盖检查[固定报告](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)。确认PU/伪簇、局部结构/邻居、模型间差异和群体/社区关系主要提供新的关系证据来源或跨任务耦合；新增分布级负质量去偏与模糊关系渐进参与两个边界子类型。主题一阶段性收束，转入主题二。仅B分支更新，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：B-S3.2主题一第一轮[关系证据与节点学习角色报告](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)。本轮将关系证据来源（固定属性/结构、相似度分布/不确定性、表示反馈、学习负度量）与实际作用（软权、mask、额外正匹配、角色重分配、采样分布）对应；仅B分支工作，待总协调评估后吸收。
+
+历史来源记录（当时待总协调吸收）：B-S3.2主题一第二轮[关系处置方式与梯度比较报告](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)。本报告区分软降权、mask、额外正匹配、硬角色重分配和采样分布改变对分母、logit梯度、归一化与反馈路径的影响；仅B分支更新，待总协调按实际复用需要吸收。
 
 
-未整合：主题二第一轮[候选集合、实际参与集合与Anchor/Key角色比较](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)。明确PNS集合级选择、NegAmplify难度覆盖、AdNGCL v2候选容量/全局预算/跨epoch刷新、E2Neg全局中心anchor/key缩减的差异；仅B分支，待总协调后续吸收。
+历史来源记录（当时待总协调吸收）：主题一覆盖检查[固定报告](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)。确认PU/伪簇、局部结构/邻居、模型间差异和群体/社区关系主要提供新的关系证据来源或跨任务耦合；新增分布级负质量去偏与模糊关系渐进参与两个边界子类型。主题一阶段性收束，转入主题二。仅B分支更新，待W005总协调吸收。
 
 
-未整合：主题二第二轮[动态参与日程、候选刷新与区域/代表性组织](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)。比较PHASES动态屏蔽、CGDS正负集合课程扩边、ConCur有序memory bank、GraphTP原型条件过滤、GRAIL伪簇区域配额/平衡损失、B²代表性覆盖/关系纠正。补充修订PHASES、CGDS、ConCur、GRAIL、B²单篇资产。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题二第一轮[候选集合、实际参与集合与Anchor/Key角色比较](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)。明确PNS集合级选择、NegAmplify难度覆盖、AdNGCL v2候选容量/全局预算/跨epoch刷新、E2Neg全局中心anchor/key缩减的差异；仅B分支，待总协调后续吸收。
 
 
-未整合：主题二第三轮[多个负样本在对比损失中的组织与梯度作用](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)。明确共同InfoNCE分母的归一化耦合不等于负样本间直接对比；PNS DPP选择层与损失层边界、GRAIL balanced loss证据缺口、B² pair关系标记边界已写入报告。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二阶段性收束，转入主题三。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题二第二轮[动态参与日程、候选刷新与区域/代表性组织](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)。比较PHASES动态屏蔽、CGDS正负集合课程扩边、ConCur有序memory bank、GraphTP原型条件过滤、GRAIL伪簇区域配额/平衡损失、B²代表性覆盖/关系纠正。补充修订PHASES、CGDS、ConCur、GRAIL、B²单篇资产。仅B分支，待W005总协调吸收。
 
 
-未整合：主题三第一轮[负样本表示的构造方式及其在GCL中的实际角色](W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)。区分ProGCL-mix/HNGCL/WLGCL额外负样本key、M-Mix混合anchor、ID-MixGCL混合anchor与身份目标、HiTCo-GCL扰动输入后重新编码、DropMix节点—图摘要BCE及DCGCL对象粒度未知。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题二第三轮[多个负样本在对比损失中的组织与梯度作用](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)。明确共同InfoNCE分母的归一化耦合不等于负样本间直接对比；PNS DPP选择层与损失层边界、GRAIL balanced loss证据缺口、B² pair关系标记边界已写入报告。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二阶段性收束，转入主题三。仅B分支，待W005总协调吸收。
 
 
-未整合：主题三第二轮[非混合式图/特征扰动与生成视图的节点级学习作用](W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)。新增ArieL、ACGA、DNGCL、CGC、CCGC、BalanceGCL单篇文档；main共同研究基础同步ArieL/ACGA等可复用机制。主题三继续开放，转入第三轮节点级负对象实际参与比较。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题三第一轮[负样本表示的构造方式及其在GCL中的实际角色](W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)。区分ProGCL-mix/HNGCL/WLGCL额外负样本key、M-Mix混合anchor、ID-MixGCL混合anchor与身份目标、HiTCo-GCL扰动输入后重新编码、DropMix节点—图摘要BCE及DCGCL对象粒度未知。仅B分支，待W005总协调吸收。
 
 
-未整合：主题三第三轮[节点级负对象的身份与实际参与](W005_B_S3_2_THEME3_NODE_NEGATIVE_OBJECT_IDENTITY_AND_PARTICIPATION_2026-11-28.md)。DAENS单篇文档已建立，原lead文档改为指针；LAD、AD-RGCL、DCGCL单篇文档更新证据边界。DAENS只用跨视图真实节点负项；LAD/AD-RGCL具体分母未核；DCGCL对象粒度未核。下一步先做主题三覆盖检查，再决定是否转主题四。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题三第二轮[非混合式图/特征扰动与生成视图的节点级学习作用](W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)。新增ArieL、ACGA、DNGCL、CGC、CCGC、BalanceGCL单篇文档；main共同研究基础同步ArieL/ACGA等可复用机制。主题三继续开放，转入第三轮节点级负对象实际参与比较。仅B分支，待W005总协调吸收。
 
 
-未整合：主题三定向覆盖检查[报告](W005_B_S3_2_THEME3_TARGETED_COVERAGE_CHECK_2026-11-28.md)。补入GROC和SP-AGCL单篇文档；NeurIPS2023 GraphACL转入主题四入口。主题三阶段性收束，当前进入主题四第一轮。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题三第三轮[节点级负对象的身份与实际参与](W005_B_S3_2_THEME3_NODE_NEGATIVE_OBJECT_IDENTITY_AND_PARTICIPATION_2026-11-28.md)。DAENS单篇文档已建立，原lead文档改为指针；LAD、AD-RGCL、DCGCL单篇文档更新证据边界。DAENS只用跨视图真实节点负项；LAD/AD-RGCL具体分母未核；DCGCL对象粒度未核。下一步先做主题三覆盖检查，再决定是否转主题四。仅B分支，待W005总协调吸收。
 
 
-未整合：主题四第一轮[多个比较目标如何共同影响节点表示](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)。新增GraphACL_NeurIPS2023与gCooL单篇文档；主题四第二轮继续核查梯度相互作用和最终冻结读出。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题三定向覆盖检查[报告](W005_B_S3_2_THEME3_TARGETED_COVERAGE_CHECK_2026-11-28.md)。补入GROC和SP-AGCL单篇文档；NeurIPS2023 GraphACL转入主题四入口。主题三阶段性收束，当前进入主题四第一轮。仅B分支，待W005总协调吸收。
 
 
-未整合：主题四第二轮[比较目标之间的梯度相互作用与节点角色变化](W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)。形成目标—表示—梯度作用矩阵，下一轮检查作者消融、目标互补/冲突、训练日程和最终冻结读出。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题四第一轮[多个比较目标如何共同影响节点表示](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)。新增GraphACL_NeurIPS2023与gCooL单篇文档；主题四第二轮继续核查梯度相互作用和最终冻结读出。仅B分支，待W005总协调吸收。
 
 
-未整合：主题四第三轮[作者消融、训练日程与最终冻结读出证据](W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)及其数值补充。下一项主题四第四轮定向比较MUSE/ASP/FOSSIL/PARETOGNN/GraphTCM等跨分支完整资产，之后做主题四覆盖检查。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题四第二轮[比较目标之间的梯度相互作用与节点角色变化](W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)。形成目标—表示—梯度作用矩阵，下一轮检查作者消融、目标互补/冲突、训练日程和最终冻结读出。仅B分支，待W005总协调吸收。
 
 
-未整合：主题四第四轮[机制不同的成熟多目标GCL组织](W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)。复用E/F资产MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM，并补入S3-CL。下一项主题四定向覆盖检查。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题四第三轮[作者消融、训练日程与最终冻结读出证据](W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)及其数值补充。下一项主题四第四轮定向比较MUSE/ASP/FOSSIL/PARETOGNN/GraphTCM等跨分支完整资产，之后做主题四覆盖检查。仅B分支，待W005总协调吸收。
 
 
-未整合：主题四定向覆盖检查[报告](W005_B_S3_2_THEME4_TARGETED_COVERAGE_CHECK_2026-11-28.md)。结论为主题四主要组织类别已覆盖，阶段性收束；下一项进入B-S3.3作者证据与项目历史实验整合。仅B分支，待W005总协调吸收。
+历史来源记录（当时待总协调吸收）：主题四第四轮[机制不同的成熟多目标GCL组织](W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)。复用E/F资产MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM，并补入S3-CL。下一项主题四定向覆盖检查。仅B分支，待W005总协调吸收。
+
+
+历史来源记录（当时待总协调吸收）：主题四定向覆盖检查[报告](W005_B_S3_2_THEME4_TARGETED_COVERAGE_CHECK_2026-11-28.md)。结论为主题四主要组织类别已覆盖，阶段性收束；下一项进入B-S3.3作者证据与项目历史实验整合。仅B分支，待W005总协调吸收。
