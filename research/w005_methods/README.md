@@ -132,9 +132,9 @@
 | [InfoGraph](InfoGraph.md) | ICLR2020；完整原文与作者代码已核 | 多图 graph-level local-global MI；负样本是 batch 中其他图的 global summary，不是同图其他节点 |
 | [SUGAR](SUGAR.md) | WWW2021；完整原文与作者代码已核 | graph-level subgraph-global MI，但主任务和 RL reward 使用标签，整体是监督图分类，不能算无监督节点级 GCL |
 
-**跨分支复用：** [InfoMotif（E 分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/InfoMotif.md) 已记录 motif-specific MI/DGI 与监督节点分类的关系；R21 复用，不重复建档。
+**跨分支复用：** [InfoMotif（E 分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/InfoMotif.md) 已记录 motif-specific MI/DGI 与监督节点分类的关系；R21/R22复用，不重复建档。
 
-[R21 固定报告](../W005_F_R21_NODE_SUBGRAPH_GRAPHLEVEL_TASKS_2026-11-28.md)：重点区分真实节点负样本、corruption negatives、跨图 summary negatives、标签依赖的图级负样本；明确区分单图节点任务、多图 graph-level 任务、图级下游读出。R21新增6份 F 主文档，C1/C2仍未判充分；下一轮 R22 继续开放扩展，不进入整体综合。
+[R21 固定报告](../W005_F_R21_NODE_SUBGRAPH_GRAPHLEVEL_TASKS_2026-11-28.md)：重点区分真实节点负样本、corruption negatives、跨图 summary negatives、标签依赖的图级负样本；明确区分单图节点任务、多图 graph-level 任务、图级下游读出。R21新增6份 F 主文档，C1/C2仍未判充分；R22已在下方继续补强跨层节点任务与多图graph-level任务，仍未进入整体综合。
 
 
 ## R22 新增与补强单篇方法资产（2026-11-28）
