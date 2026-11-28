@@ -125,3 +125,32 @@ Multiple-Diffusion 论文使用 PPR/Markov diffusion 构造视图，随后保留
 - **EA-MGCL**：出版页面进一步确认 community-center matrix、density-based community contrastive 与 pooling community contrastive 设计；社区数、具体正负池、真实节点负样本、联合梯度及冻结读出仍未知。原有 E 方向审查为权威缺口记录，不将本轮出版页片段升级为完整机制核验。
 
 可复用的比较原则：区分 local/local-global 视图层级、节点实例/节点—图判别、子图集合对比及节点—社区/社区—社区任务。作者摘要确认的“多任务”不自动证明不同任务具有不同负样本单位，也不证明传统节点负样本在联合目标中保留。
+
+
+## W005-F R20：node-global、node-neighborhood 与 node-subgraph 任务证据（2026-11-28）
+
+### 1. Node-global 任务不自动保留传统节点负样本
+
+- **DGI（ICLR2019）**：节点patch与全图summary为正；单图transductive负patch通过保留邻接、逐行打乱节点属性生成。它是node-global InfoMax，不是传统其他真实节点embedding作为负样本的node-node InfoNCE。
+- **MVGRL（ICML2020）**：原图邻接视图与PPR/heat diffusion视图分别编码，跨视图node-global MI双向计算；单图node task负样本仍由feature corruption产生。最终节点表示相加，冻结LR评价。local-global是一个任务家族的对称方向，不应计为两个独立粒度任务。
+- **DIMP（AAAI2022）**：改造message passing，使消息由边两端节点逐元素交互产生，并有重叠社区EM解释；训练目标仍沿用DGI式node-global MI，不另设社区级目标。群体结构进入encoder，不等于显式community contrastive task。
+- **SPAN（ICLR2023）**：谱增强改变两个视图，但对比目标仍是对称跨视图node-global MI；作者代码以corrupted feature生成负patch，默认G2L+JSD路径。
+
+### 2. Local-neighborhood 与 node-subgraph 是不同学习对象
+
+- **GMI/GMI++（TPAMI2023）**：直接定义节点表示与其support graph之间的graphical MI，将其分解为中心节点与邻域特征之间的加权局部MI，再用结构MI约束权重；GMI++通过PPMI把更远距离的全局共现写入局部权重，不是新增全图summary任务。作者代码还包含邻接重构，MI负样本是特征边缘分布样本，不能当作传统节点embedding负池。
+- **DGSI（AAAI2023）**：联合node-global MI、node-neighborhood MI与structural MI；后者包含边预测/重构和局部结构分布约束。RMI负样本来自corrupted graph，不是干净其他节点表示。
+- **SubG-Con（ICDM2020）**：中心节点与自身PPR采样context-subgraph summary为正；与其他中心节点的子图摘要错配构造负node-subgraph pairs，使用margin ranking loss。下游取中心节点表示，不取子图summary。错配子图负对不是node-node InfoNCE。
+- **HCHSM（B分支主文档）**：node-graph、node-subgraph、node-node层次任务与hard sample mining已在B有完整资产；负样本仍来自corrupted views，F侧复用，不重复建档。
+
+### 3. 多任务共同更新及评价边界
+
+- **MVMI-FT（arXiv2021）**：feature/topology两个视图各有跨视图local-global MI，再增加common representation的local-global MI、邻接重构和disagreement regularization，最终平均三种节点表示。MI负样本来自corruption；非边节点对只服务于邻接重构。作者代码每epoch用test accuracy选择checkpoint，不能作为严格test-isolated线性评价证据。
+- **GMI公开代码**：含边重构，且分类器epoch由test指标选择；需区分论文自监督表示主张与公开代码评价实现。
+- **DGSI**：作者称先自监督表示学习再训练FC分类器；未取得作者实现，冻结与严格线性读出细节保留未知。
+
+### 4. 可复用的负关系边界
+
+后续论文比较必须分别记录：corruption/product-of-marginals负patch、错配node-subgraph负对、特征边缘分布负样本、非边重构负对、传统真实节点embedding负样本。它们的对象和梯度作用不同，不能只凭“negative samples”或“contrastive”字样判定满足传统节点级负样本要求。
+
+上述证据扩展了F对node-global、node-neighborhood、node-subgraph的研究覆盖，但本批方法大多未保留传统节点级干净负样本，且部分含结构重构目标；这只说明该文献簇的任务边界，不构成对整个跨尺度GCL方向的否定。
