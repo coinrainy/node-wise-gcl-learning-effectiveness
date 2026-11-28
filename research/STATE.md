@@ -1,13 +1,13 @@
 # Current Research State — W005-E 群体与成员关系、多层次表示
 
-> 2026-11-28，W005子工作，已完成30轮实质关联研究。当前正式进入**阶段3：方向内部知识整合**。S3.1统一学习过程地图、S3.2四个主题各两轮比较、S3.3作者实验与Suitable历史证据整合两轮、S3.4整体综合与发展入口均已完成。E方向阶段3达到整体综合质量，形成四种相互交叉、层级不同的研究观察入口及其作者/项目证据、反例和边界；四者不是互斥候选或优先级排名。当前待W005总协调与B/F最新成果汇合；不自动进入方法构思、正式选题或训练。此前E方向内部整合R1/R2保留为S3.1地图及早期端到端材料，不再作为阶段3已完成的依据。从W005共同快照建立；继承的W005 R1–R4不计为本子工作完成轮次。
+> 2026-11-29，W005子工作，已完成30轮实质关联研究。当前正式进入**阶段3：方向内部知识整合**。S3.1统一学习过程地图、S3.2四个主题各两轮比较、S3.3作者实验与Suitable历史证据整合两轮、S3.4整体综合与发展入口均已完成。E方向阶段3达到整体综合质量，形成四种相互交叉、层级不同的研究观察入口及其作者/项目证据、反例和边界；四者不是互斥候选或优先级排名。当前待W005总协调与B/F最新成果汇合；不自动进入方法构思、正式选题或训练。此前E方向内部整合R1/R2保留为S3.1地图及早期端到端材料，不再作为阶段3已完成的依据。从W005共同快照建立；继承的W005 R1–R4不计为本子工作完成轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
 - [main 共同指导](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)、[共同研究基础](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)、[任务定义](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md) 始终读最新，结合本分支 STATE 执行。
 - 本入口：群体形成与利用、成员共同学习、不同层次的节点表示形成及读出；保留正负关系、表示和任务等不同位置的研究空间，不默认群体竞争。不是固定论文题目。始终服务于完整无监督节点级 GCL 及冻结线性分类，遵守共同任务边界。
 
-## 单篇方法研究资产（2026-11-28，当前生效）
+## 单篇方法研究资产（2026-11-29，当前生效）
 用户确认三个子工作同步采用[W005共同方法资产规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。恢复任务时先读[本分支单篇方法目录](w005_methods/README.md)及总指南的其他子分支最新目录；重要相关论文维护一份主文档，已存在则复用，证据缺口按研究价值补核。开展下一项关联研究时同步积累/修订单篇文档，关联报告引用主文档并比较完整学习方式；每轮更新目录、STATE、LOG。其他分支资产的新证据按归属提交待整合，不并发改写对方文件。
 **资产历史与统计（当前口径）：** R1–R13、E14-M1–M10已建立E1–E5相关方法资产；E14-M11完成E1–E5专题覆盖复查；E14-M12完成E2多成员共同学习与E4多粒度任务的定向补强。新增及复用资产的逐篇证据状态以[方法目录](w005_methods/README.md)为准，不再在STATE顶部重复维护长篇论文清单。
 
