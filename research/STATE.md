@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005 子工作 ACTIVE，已完成第20轮实质关联研究（R20完成本轮节点—全局/子图文献簇补强）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
+> 2026-11-28，W005 子工作 ACTIVE，已完成第21轮实质关联研究（R21完成节点—邻域/子图、异构跨视图及多图图级任务拓展）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -174,6 +174,19 @@
 
 新增8份单篇方法文档：DGI、MVGRL、DIMP、DGSI、SPAN、MVMI-FT、GMI/GMI++、SubG-Con；HCHSM复用B分支主文档。补足 node-global、node-neighborhood、node-subgraph 三类对象及其不同训练组织。确认本批方法的负关系主要为 corruption/product-of-marginals、错配 node-subgraph pairs，或服务于 edge reconstruction 的非边节点对；不能把它们混称为传统节点级真实负样本。DGSI、MVMI-FT、GMI含重要结构重构项；GMI与MVMI-FT公开代码存在test-selection边界。R20完成本轮选定文献簇的补强，但F整体覆盖及C2仍未完成。未训练、未构思、未选题、未整体综合。
 
-## 下一项具体任务 — R21：继续扩展子图、全局与层次关系学习的文献覆盖
+## R21 已完成 — 节点—邻域/子图、多图 local-global 与层次任务拓展（2026-11-28）
 
-不重复深读R20已核实的方法。沿SubG-Con、InfoGraph、SUGAR等引用和后续研究脉络，核查G-Zoom、InfoMotif、HDMI、DCLN、HeGCL及其他重要节点—子图/图级对比方法；区分图级任务、单图节点任务和多图节点任务。同步寻找真正保留传统节点级负样本的跨尺度/局部—全局GCL，不因本轮方法多采用corruption就缩小方向。对每篇重要论文核对完整框架、实际anchor/positive/negative、损失与梯度、标签/类别数边界、最终节点读出和作者实验。C1、C3–C6仍开放，专题可随新证据调整。继续论文拓展，不进入整体综合、方法构思、选题或实验。
+报告：[W005_F_R21_NODE_SUBGRAPH_GRAPHLEVEL_TASKS_2026-11-28.md](W005_F_R21_NODE_SUBGRAPH_GRAPHLEVEL_TASKS_2026-11-28.md)。
+
+新增六份单篇方法文档：G-Zoom、HDMI、DCLN、HeGCL、InfoGraph、SUGAR；InfoMotif复用E分支既有主文档。核心发现：
+- G-Zoom将micro node-node、meso node-neighborhood、macro node-sampled-subgraph三项任务联合训练；仅micro使用真实节点负样本，meso/macro使用corruption。
+- DCLN代码呈现DGI node-global、节点级rank-selected真实节点负样本和特征维度对比三项训练信号；完整正文待补，代码存在平方cosine排序及高阶正关系未屏蔽边界。
+- HDMI使用extrinsic node-global、intrinsic node-feature、joint node-summary-feature三种MI目标，负样本均由corruption构造；multiplex版本另有层级和attention-fusion目标。
+- HeGCL的实际预训练是异构outline-node与meta-path-node匹配，负样本为其他真实节点错配；图级主要是下游sum-pooling。
+- InfoGraph是多图graph-level local-global MI，负对象是其他图summary；SUGAR虽含subgraph-global MI，但整体有监督分类和accuracy-driven RL pooling；InfoMotif也属于监督motif正则邻近参考。
+
+本轮明确区分单图节点级、多图graph-level、图级下游读出与真实节点负样本/腐化负样本/跨图summary负样本。R21完成本轮指定论文簇，C1/C2仍未判充分，C3–C6仍开放。未训练、未复现、未构思、未选题、未整体综合。
+
+## 下一项具体任务 — R22：继续扩展跨尺度节点任务与多图层次对比脉络
+
+继续搜索2023–2026单图节点级 node-neighborhood/node-subgraph/local-global 多任务方法，优先寻找保留真实节点负样本的工作；不因G-Zoom/DCLN已出现而收敛。扩展GraphLoG及较新的multi-scale subgraph contrast graph-level方法，严格区分多图graph-level与单图node-level。若有可获取来源，补核DCLN、HeGCL完整正文和G-Zoom作者代码；同时回查C3–C6尚未充分覆盖的学习方式。仍处于论文拓展阶段，不进入整体综合、方法构思、选题或实验。
