@@ -103,6 +103,6 @@
 
 **主题二第二轮已形成[动态参与日程、候选刷新与区域/代表性组织报告](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)**：比较PHASES逐步屏蔽hard negatives、CGDS正负集合扩展/fuzzy zone缩小、ConCur easy-to-hard memory bank、GraphTP原型条件过滤、GRAIL伪簇区域等量hard-negative与balanced loss、B²-Sampling代表性覆盖/高风险关系纠正。同步修订PHASES、CGDS、ConCur、GRAIL、B²单篇文档；下一步主题二第三轮研究多个负样本如何共同形成不同竞争要求。
 
-**主题三第一轮已形成[负样本表示的构造方式及其在GCL中的实际角色报告](W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)**：比较ProGCL-mix额外负样本key、M-Mix混合anchor、ID-MixGCL混合anchor与身份目标、HNGCL共享生成负样本集合、WLGCL关系不一致候选及插值负样本、HiTCo-GCL扰动特征后重新编码、DropMix节点—图摘要BCE及DCGCL对象粒度未知。明确混合/生成不都意味着新增负样本；需区分新表示承担anchor、正样本或负样本角色，以及原真实节点负样本是否保留、损失形式和梯度路径。下一步主题三第二轮补充非混合式负样本表示构造、图/特征扰动生成与反事实负样本。
-
 **主题二第三轮已形成[多个负样本在对比损失中的组织与梯度作用报告](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)**：区分负集合选择与对比损失本身。常见节点级InfoNCE中，各负样本分别与anchor计算相似度并共同进入分母，梯度通过共同分母归一化耦合，但不等于负样本之间直接对比。NegAmplify/AdNGCL按难度分组后仍使用共同分母；PNS的DPP作用于集合选择且核索引有疑点；GRAIL提出balanced contrastive loss但公式/实现缺失；B²修订正负pair关系不等于负样本间直接对比。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二已阶段性收束，下一步转入主题三“负样本对象如何构造与组合”。
+
+**主题三第一轮已形成[负样本表示的构造方式及其在GCL中的实际角色报告](W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)**：比较ProGCL-mix额外负样本key、M-Mix混合anchor、ID-MixGCL混合anchor与身份目标、HNGCL共享生成负样本集合、WLGCL关系不一致候选及插值负样本、HiTCo-GCL扰动特征后重新编码、DropMix节点—图摘要BCE及DCGCL对象粒度未知。明确混合/生成不都意味着新增负样本；需区分新表示承担anchor、正样本或负样本角色，以及原真实节点负样本是否保留、损失形式和梯度路径。下一步主题三第二轮补充非混合式负样本表示构造、图/特征扰动生成与反事实负样本。
