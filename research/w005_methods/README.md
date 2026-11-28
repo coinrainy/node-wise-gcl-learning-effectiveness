@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R29关联研究及F-S3.1 R1–R3（统一学习任务地图、84份本地资产映射与反向压力审查）；F-S3.2 R1–R3已完成，形成完整学习组织综合与四个有依据的发展入口；下一步交W005总协调开展B/E/F交叉综合。F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；R29完成C1–C6阶段复核。C5/C6及部分方法证据缺口仍保留，不宣称覆盖穷尽。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；F-R1–R29、F-S3.1 R1–R3、F-S3.2 R1–R3均已完成；F-S3.3已完成分支内部质量收尾与四个发展入口成熟度审查。当前目录有84份本地方法/项目Markdown资产，R2全量映射覆盖84项。用户明确要求暂时不开展B/E/F交叉综合；F分支保持独立，等待用户选择具体发展入口，不自动进入方法构思或训练。C5/C6及部分方法证据缺口仍保留，不宣称覆盖穷尽。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -101,7 +101,7 @@
 [R15 C1/C2专项补强](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4b4c5f7b075a563789a8a96360b7db19b6ea45e6/research/W005_F_R15_C1_C2_TASK_COVERAGE_2026-11-28.md)：三份主文档，复用B统一基准并补读对比对象/目标证据（不计新单篇）；36篇图相关资产（含邻近），3篇跨域及H/Z。C1/C2均未宣布覆盖充分，继续C2第二组，C1重要入口及C3–C6专项开放。
 [F-R16 C2任务协作补强](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2376290723f63bf6ccceadfc0b0d77c68f001fcb/research/W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)；[AutoSSL@97d009e6](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/97d009e66bd0cd0b3cb6b5feb58a4ef007eca3ae/research/w005_methods/AutoSSL.md)、[PARETOGNN@5ea1aa45](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5ea1aa45dfba809f797fe17109f7594597c972fe/research/w005_methods/PARETOGNN.md)。任务关系测量、全局代理权重、共享梯度协调与逐节点/时间调度的区别；当前38篇图相关资产（含邻近），非全部合规。C2继续补直接GCL协作证据，C1与C3–C6保留。
 
-[F-R17 C2直接GCL多任务协作](W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)（[固定ab4fe16b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ab4fe16b813e2ca3ae621e711c6c2a59b2d0aecb/research/W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)）；[C-AFGCL@34f119cc](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/34f119cc6054aef442a7a03f0904bddf60f6bf82/research/w005_methods/C_AFGCL.md)、[MS-CIA@a7ffcbcd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a7ffcbcd9714c5a128bb06561b79e31d5c7d6b91/research/w005_methods/MS_CIA.md)。复用E的EA-MGCL审查，新增出版页信息，不复制E文档。当前47篇图相关方法主文档（含邻近/部分核查），不等于47个合规基线。后续覆盖按实际研究问题继续维护，不以文档数量判断充分性。
+[F-R17 C2直接GCL多任务协作](../W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)（[固定ab4fe16b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ab4fe16b813e2ca3ae621e711c6c2a59b2d0aecb/research/W005_F_R17_C2_DIRECT_GCL_TASK_COLLABORATION_2026-11-28.md)）；[C-AFGCL@34f119cc](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/34f119cc6054aef442a7a03f0904bddf60f6bf82/research/w005_methods/C_AFGCL.md)、[MS-CIA@a7ffcbcd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a7ffcbcd9714c5a128bb06561b79e31d5c7d6b91/research/w005_methods/MS_CIA.md)。复用E的EA-MGCL审查，新增出版页信息，不复制E文档。当前47篇图相关方法主文档（含邻近/部分核查），不等于47个合规基线。后续覆盖按实际研究问题继续维护，不以文档数量判断充分性。
 
 
 ## R18 新增单篇方法资产（2026-11-28）
@@ -312,4 +312,4 @@ R1比较同一身份目标跨表示执行与真正不同对象任务，并区分
 
 R3形成四个有依据的发展入口：身份竞争与关系信息协同；身份与群体/上下文任务的梯度协作；多表示来源、任务职责与最终冻结表示；多任务协调与训练过程组织。它们不是互斥候选或正式选题。作者消融和Suitable历史正反证据共同说明，多任务互补与梯度变化必须结合真实负对象、参数更新、训练日程和最终readout判断。
 
-F-S3.1、F-S3.2 R1–R3完成；下一步由W005总协调开展B/E/F交叉综合。未授权方法构思、选题或实验。
+F-S3.1、F-S3.2 R1–R3完成；F-S3.3已完成分支内部质量收尾与入口成熟度审查，见[固定报告](../W005_F_S3_3_INTERNAL_QUALITY_AND_ENTRYPOINT_READINESS_AUDIT_2026-11-29.md)。用户明确暂停B/E/F交叉综合；F分支不再默认扩展论文池，当前等待用户选择具体入口。未授权方法构思、正式选题或训练。
