@@ -5,7 +5,7 @@
 状态：**R1完成：先比较同一身份任务跨表示执行与真正不同对象任务，再比较群体关系改变候选、pair贡献、独立任务、任务路由及负对象单位的差别。** 本轮不扩展论文池、不构思新方法、不选题、不训练。
 
 本轮使用：
-- [R2全量资产映射与任务—机制矩阵](W005_F_S3_1_R2_FULL_ASSET_MAPPING_2026-11-28.md)及[矩阵](W005_F_S3_1_R2_FULL_TASK_MECHANISM_MATRIX_2026-11-28.md)；
+- [R2全量任务—机制映射](W005_F_S3_1_R2_FULL_TASK_MECHANISM_MAP_2026-11-28.md)及[R2映射复核](W005_F_S3_1_R2_MAPPING_REVIEW_2026-11-28.md)；
 - [R3统一地图反向压力审查](W005_F_S3_1_R3_REVERSE_PRESSURE_AUDIT_2026-11-28.md)；
 - LCN、MHGCL-HA、MUX-GCL、MDGCL、Sp2GCL、GraphECL、G-Zoom、DGI/MVGRL、S3-CL、gCooL、DCMSL、HALO、CurGL、CGWD、RCLG等单篇方法主文档。
 
