@@ -405,3 +405,8 @@ R25分支头记录：F分支phase2/w005-f-task-organization当前HEAD为05522c86
 ## 2026-11-28 — W005总体整合第一轮：B/E/F完整GCL学习过程交叉地图（部分）
 
 新增[固定交叉整合报告](W005_INTEGRATION_R1_B_E_F_CROSS_PROCESS_MAP_2026-11-28.md)。读取B@2299cb4f、E@7130af8f、F@3f182655最新STATE；整合E方向R1/R2统一地图、B-S3.1及S3.2当前主题成果、F-R25任务组织与多粒度研究。形成B负样本候选/参与/负表示，E群体/成员/多层次对象，F任务协同/表示职责在完整GCL过程中的交叉坐标。当前是部分整合：E方向内部整合已完成，B主题三第二轮和F-R26仍在进行；未形成W005最终综合、方法候选或训练授权。
+
+
+## 2026-11-28 — W005-F R26状态汇合
+
+F分支R26部分完成并更新单篇方法资产、覆盖审查、STATE和LOG。新增ML²-GCL、UGCL IJCAI2025、M3P-GCL、SAGCL AAAI2026、GRASS五份单篇文档；复用B分支SGCL和E分支NCLA，不重复建档。main共同研究基础已吸收逐节点正样本权重、不确定性跨增强/负损失协同、priority/supporting阶段表示、NodeMoE节点级来源路由及node-attribute替代比较对象的证据边界。F下一项R27；未开展方法构思、整体综合、实验或Suitable修改。
