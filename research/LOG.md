@@ -438,3 +438,9 @@
 ## 2026-11-28 — W005-B R7：负关系形成、比较职责及非混合负对象；阶段覆盖检查
 
 恢复main共同指导、总路线、B6状态及三个子分支最新方法目录；核HiTCo出版社预览及固定9bbfc049 ZIP实际解压文件（CRC32/长度验证，未执行pickle），WLGCL可读稿及固定7cd958dc训练/目标、GALE ICML2025论文及b2fd32bf节点代码、Hafidi GraphCL Signal Processing 2022作者稿方法与表3截图。新增四份主文档，累计33入口（27本分支、6共享，含部分/邻近/不合规）。[固定关联报告及阶段覆盖检查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/f36750d7cc0530ce77ce59cb50606db5b93f90c8/research/W005_B_R7_RELATION_FORMATION_AND_NON_MIXED_NEGATIVES_2026-11-28.md)。HiTCo额外负与邻居位置关联、非标准多正分母及1/2入口差异；WLGCL默认交集正不进入loss、XOR供detach混合负且原负池仍在，真实类数/依赖shape/正式稿未证；GALE原图独立关系判别及真实负，Hafidi固定真实负关系采样与原文公式边界。DCGCL及AGCL/AD-RGCL仍是部分线索。联系W001/W003真实反例，区分关系证据与不同学习要求、梯度与最终H。七轮覆盖显著扩展，暂缓/重新组织、多负职责及近年非混合机制仍有缺口；不宣布B整体充分或自动转选题。下一轮B8研究不确定关系的保留、暂缓及后续重组织，针对可获完整证据的成熟方法，必要时跨领域假负取消比较；保留B6/B7其它入口。仅B更新，待总协调吸收；无训练/新方法定稿/新效果。
+
+---
+
+## 2026-11-28 — W005-B R8：不确定关系的保留、暂缓与重新组织
+
+恢复main、总路线/STATE、B/E/F最新目录、历史B4/B5/R7证据。CGDS可见预览（预排序/动态边界）部分核；MDGCL匿名审稿稿Eq6–10/Alg1及表，正式发表和源码未证；AGE KDD2020原文与f5ee4195主代码，FNC WACV2022原文与adf5da5d objective实现，IFND ICLR2022原文及Table6（代码入口404）。新增5份主文档，累计38入口（32本分支/6共享，含部分/审稿稿/邻近/视觉SSL）。[固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/f31c989a53a8517c24928657b565bbe91d77cb8f/research/W005_B_R8_UNCERTAIN_NEGATIVE_ROLE_AND_REASSESSMENT_2026-11-28.md)。区别直接pair暂缓与保留普通负职责/延迟采用伪关系、消除负与额外匹配；MDGCL按Eq10选中比例代入Eq9条件下化简为删除选中负及缩放剩余；AGE在线重排缩两端、独立BCE logits及聚类K边界；FNC公开attraction+multi-crop与原文消融不同；IFND作者视觉渐进消除74.0/吸引70.2/原71.5，K100，不当图增益。联系IFL/GRAPE等及F C2F/CurGL/RGRL和历史项目反例。R8部分达成，CGDS/LocWGCL/PMGCL/LAD/PUGCL/AGCL仍缺直接完整目标/实现；保留后续按需补核。B9转回多真实负的互补判别学习，优先SUGRL及关联NCLA等（仅核题录/原文/源码入口，未精读），复用成熟不同任务和W001反例，不预设底座/机械扩论文。仅B分支更新，待总协调吸收，无训练、选题或新效果。
