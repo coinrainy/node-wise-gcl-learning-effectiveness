@@ -1,6 +1,8 @@
 # W005-E R4 — 群体形成方式与实际学习用途
 2026-11-28，W005总体路线A部分，E3首组。恢复main共同指导/共享基础、W005路线和资产规范、E STATE、三个子分支最新目录及[旧EA-MGCL审查§2.3/2.5](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/EA_MGCL_AUDIT_AND_DIRECTION_DECISION_2026-11-25.md)。按已记录任务选择DPCAC与IGCL-CS，不另做大规模搜索；同时利用F已经研究的STAR补充重叠集合形成方式，非新增主文档。未获新训练/正式选题授权。
 
+> **当前GCL术语说明（2026-11-29）：** 本报告保留当轮研究记录。涉及节点级跨视图同一实例匹配时，当前统一称“节点实例对比”；“其他真实节点负样本”不表示已知语义异类。多视图、多尺度、多粒度和层次化按具体对象与结构分别理解，统一规则见[GCL术语与研究内容全面复审](W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。
+
 ## 1. 本轮资产与证据
 - [DPCAC主文档](w005_methods/DPCAC.md)（[固定40655b5](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/40655b558eeab6d5e4e35ede3b16214fbea05d36/research/w005_methods/DPCAC.md)）：KBS 2025 [正式预览](https://www.sciencedirect.com/science/article/pii/S0950705125012882)确认双视角聚类和多尺度自适应负学习的作者动机；全文与数值消融仍不可得。[固定作者代码1073eddb](https://github.com/elianafang/DPCAC_CSC/tree/1073eddb08e7871cf38e51f4d7a0c2d18079af40) README指定main_new39.py、model_new39.py、functional.py、eval_new.py、四数据集配置已实核。
 - [IGCL-CS主文档](w005_methods/IGCL_CS.md)（[固定4868c0e](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4868c0e990feaabbcec13278ebe55e3e212b912c/research/w005_methods/IGCL_CS.md)）：UAI2025 [正式题录](https://proceedings.mlr.press/v286/chen25a.html)、[原文可读版](https://openreview.net/pdf/aa9ac4d13602d35a2ee199cd0a8f5d444b513f4b.pdf)§3 Eq3–7/Alg1/§4 Table5/Fig3–4/App.B.2；PMLR PDF下载链接content-type不支持，OpenReview正文可读、截图索引3/5/6均触发验证；未视觉核表。[固定作者代码829891c](https://github.com/chenx-hi/IGCL-CS/tree/829891cade83063650770bdb9b0b369beb790e39)中型同配主路径实核。
