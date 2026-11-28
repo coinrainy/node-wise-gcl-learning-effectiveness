@@ -4,7 +4,7 @@
 
 **术语说明：** 本目录中的“多成员参与学习”是对逐成员比较、成员聚合、集合比较、成员匹配和成员分配向量比较等机制的统称，不表示所有成员都被设为正样本；“多粒度”与“多尺度/层次化”不互换；每个任务的真实节点负样本、腐化负对象和群体/子图负对象分别记录。具体规则见[GCL术语与研究内容全面复审](../W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。
 
-主题二第一轮：[多个成员如何参与节点表示学习](../W005_E_S3_2_THEME2_MEMBER_COLEARNING_R1_2026-11-28.md)；第二轮：[成员差异、成员贡献与集合内部关系](../W005_E_S3_2_THEME2_MEMBER_DIFFERENCES_CONTRIBUTION_AND_INTERNAL_RELATIONS_R2_2026-11-28.md)。主题三第一轮：[群体关系怎样改变节点正负样本学习](../W005_E_S3_2_THEME3_GROUP_RELATIONS_IN_NODE_CONTRAST_R1_2026-11-28.md)。主题三第二轮：[群体关系与其他真实节点负样本怎样共同作用](../W005_E_S3_2_THEME3_GROUP_NEGATIVE_INTERACTION_R2_2026-11-28.md)。主题四第一轮：[不同粒度对象、跨层表示与最终节点读出怎样影响节点表示](../W005_E_S3_2_THEME4_MULTIGRANULAR_TASKS_AND_NODE_READOUT_R1_2026-11-28.md)；第二轮：[多粒度比较任务的梯度路径、最终读出与作者消融](../W005_E_S3_2_THEME4_GRADIENT_READOUT_ABLATION_R2_2026-11-28.md)。主题四两轮完成。S3.3第一轮：[作者实验与Suitable历史证据对照](../W005_E_S3_3_AUTHOR_AND_SUITABLE_EVIDENCE_MAP_R1_2026-11-28.md)。S3.3第二轮：[作者消融归因复核与Suitable历史结果逐项映射](../W005_E_S3_3_AUTHOR_ABLATION_ATTRIBUTION_AND_PROJECT_MAPPING_R2_2026-11-28.md)。S3.4整体综合：[E方向整体综合与发展入口](../W005_E_STAGE3_SYNTHESIS_2026-11-28.md)。E方向阶段3已完成，待W005总协调汇合。
+主题二第一轮：[多个成员如何参与节点表示学习](../W005_E_S3_2_THEME2_MEMBER_COLEARNING_R1_2026-11-28.md)；第二轮：[成员差异、成员贡献与集合内部关系](../W005_E_S3_2_THEME2_MEMBER_DIFFERENCES_CONTRIBUTION_AND_INTERNAL_RELATIONS_R2_2026-11-28.md)。主题三第一轮：[群体关系怎样改变节点正负样本学习](../W005_E_S3_2_THEME3_GROUP_RELATIONS_IN_NODE_CONTRAST_R1_2026-11-28.md)。主题三第二轮：[群体关系与其他真实节点负样本怎样共同作用](../W005_E_S3_2_THEME3_GROUP_NEGATIVE_INTERACTION_R2_2026-11-28.md)。主题四第一轮：[不同粒度对象、跨层表示与最终节点读出怎样影响节点表示](../W005_E_S3_2_THEME4_MULTIGRANULAR_TASKS_AND_NODE_READOUT_R1_2026-11-28.md)；第二轮：[多粒度对象与跨层表示的梯度路径、最终读出与作者消融](../W005_E_S3_2_THEME4_GRADIENT_READOUT_ABLATION_R2_2026-11-28.md)。主题四两轮完成。S3.3第一轮：[作者实验与Suitable历史证据对照](../W005_E_S3_3_AUTHOR_AND_SUITABLE_EVIDENCE_MAP_R1_2026-11-28.md)。S3.3第二轮：[作者消融归因复核与Suitable历史结果逐项映射](../W005_E_S3_3_AUTHOR_ABLATION_ATTRIBUTION_AND_PROJECT_MAPPING_R2_2026-11-28.md)。S3.4整体综合：[E方向整体综合与发展入口](../W005_E_STAGE3_SYNTHESIS_2026-11-28.md)。E方向阶段3已完成，待W005总协调汇合。
 
 统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前E1–E5、R1–R13及E14-M1–M12相关研究资产均已登记；E14-M11为专题覆盖复查，E14-M12完成E2/E4定向补强。每篇论文保留唯一主文档；跨分支复用入口只链接原主文档，不重复计入本地文件数。
 
@@ -48,7 +48,7 @@
 | [InfoMotif](InfoMotif.md) | E5/R12；ICDM2020/KAIS2022邻近半监督，期刊正文与会议代码核查，类型/成员摘要及权重梯度差异 |
 | [ROSEN](ROSEN.md) | E2/E5/R12；WWW2024原文及关键截图，ego整体关系与实际局部正负，真类数搜索及源码/读出缺口 |
 
-| [ASP2023](ASP_2023.md) | E4/R13；AAAI2023原文/固定代码，三项真实节点对比、两模块协调、实际读出及消融边界 |
+| [ASP2023](ASP_2023.md) | E4/R13；AAAI2023原文/固定代码，三项节点实例对比、两模块协调、实际读出及消融边界 |
 | [AMPGCL](AMPGCL.md) | E4/R13；2024正式HTML及固定代码，三任务及关系重叠辅助、MSE广播和测试选择边界 |
 | [CAMEL](CAMEL.md) | E2/E4/R13；IJCAI2025原生多视图邻近，主文核心已核；实际负、附录/源码和最终读出边界 |
 
