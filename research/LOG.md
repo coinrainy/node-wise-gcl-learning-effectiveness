@@ -661,14 +661,3 @@
 - 发现F/E间DCMSL、LCN、Str-GCL、SubG-Con等文档存在重复或共享归属，待W005总协调确认唯一主文档；本轮未改动E/B分支。
 
 R2目标完成。没有新增论文、实验、方法候选或正式选题。下一项F-S3.1 R3：选取不同机制的代表资产反向压力审查统一地图，检查任务/条件/控制/表示来源、负对象、梯度路径及读出是否误分类；仅对影响判断的具体缺口定向补核。
-
-
-## 2026-11-28 — W005-F F-S3.1 R2：全量已有资产映射与反向审查完成
-
-- 恢复main共同指导/共同研究基础、W005整体路线与总协调STATE、F分支STATE、R1地图及任务—机制矩阵、C1–C6覆盖审查和F单篇资产目录。
-- 完成F本地84份方法/项目主文档的任务—机制映射，新增[全量资产映射报告](W005_F_S3_1_R2_FULL_ASSET_MAPPING_2026-11-28.md)与[全量任务—机制矩阵](W005_F_S3_1_R2_FULL_TASK_MECHANISM_MATRIX_2026-11-28.md)。84份包含H/Z项目内部资产及直接GCL、邻近/跨域、部分证据方法；未重新映射literature历史题录池。
-- 复用B/E唯一主文档，重点调用B的ProGCL/PNS/Node Similarity/NegAmplify/E2Neg/CGDS/HCHSM/SGCL/NeRS/SUGRL/ImGCL，以及E的gCooL/S3-CL/HomoGCL/CSGCL/DPCAC/IGCL-CS/LS-GCL/MLGCL/MSSGCL/MTGCL/NCLA/FOSSIL/MCGRL/Community-CL/InfoMotif等，不复制建档。
-- 反向压力审查确认R1七环节骨架可覆盖现有主要方法；补强节点anchor/key/context角色、目标来源及梯度路径、任务间耦合形式三个显式维度。
-- 形成重要区分：多视图/多层不自动是多任务；候选过滤、pair贡献加权、独立比较目标、逐节点任务路由不同；代表anchor选择与key池选择不同；corruption、错配子图、graph summary、centroid和真实节点负不能混称。
-- 目标达成：完成资产映射与初步反向审查；C1–C6仍不宣称穷尽，C5/C6直接项目合规实例较少，部分资产证据仍不完整。无新论文、方法构思、选题、Suitable实验或训练。
-- 下一项F-S3.2：比较不同完整学习组织方式如何共同影响节点表示，重点考察目标/候选/梯度/参与/时间/readout之间的实际联系。
