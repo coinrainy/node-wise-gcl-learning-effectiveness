@@ -7,6 +7,6 @@ Shuai An, Binsheng Hong, Zhaori Guo, Shunzhi Zhu, Kaibiao Lin, Fan Yang. Enginee
 - local views：通过edge perturbation及attribute masking生成subgraphs；
 - global views：使用graph diffusion生成。
 然后采用multi-level contrastive learning，作者摘要/引言明确说最大化local-local之间以及local-global之间的互信息。作者报告多个真实数据集，Cora相对最优基线提升1.01%。
-当前没有完整公式和实验表，不能确认local-local/ local-global的具体anchor、正负对象、是否保留真实节点负样本、是否采用InfoNCE或MI估计器、最终节点表示融合及冻结线性读出。摘要明确使用augmentation，属于相邻方法而非本轮默认创新方向。
+当前没有完整公式和实验表，不能确认local-local/ local-global的具体anchor、正负对象、是否保留其他真实节点负样本、是否采用InfoNCE或MI估计器、最终节点表示融合及冻结线性读出。摘要明确使用augmentation，属于相邻方法而非本轮默认创新方向。
 ## 对E14-M3的作用
 这是M3SGCL同一作者团队在多尺度节点学习上的相邻研究。它表明该团队在2025年同时探索了local/global subgraph views和multi-scale Siamese subgraph views；可以帮助追踪研究脉络，但未核实二者的具体机制演变。它是否存在独立成员集合对比仍未知，不能当作M3SGCL的代码或公式替代。
