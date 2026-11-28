@@ -482,3 +482,8 @@
 ## 2026-11-28 — W005-E R13：跨来源表示与关系学习协调
 
 恢复共同指导、三分支目录及E ASP-adaptive、F FB-GCL/MUL/GTCA/ASPECT。新增[ASP2023](w005_methods/ASP_2023.md)（正式PDF/63ef805代码补核）、[AMPGCL](w005_methods/AMPGCL.md)（2024正式HTML/f90ca32主代码）、[CAMEL](w005_methods/CAMEL.md)（IJCAI2025正式主文，原生多视图邻近，附录/代码待核）；更新[ASP-adaptive2025](w005_methods/ASP_adaptive.md)（正式正文文字镜像、原PDF图表缺口）。修正两代ASP演变：已有属性先组合，2025改自适应/多尺度并去跨模块；AMPGCL辅助关系重叠MSE广播成全局拟合、实际test-max；CAMEL各来源关系分别进入任务，传统身份负及最终读出边界。GCLPS/LineGCL只得预览，保留。详见[R13关联报告](W005_E_R13_CROSS_SOURCE_REPRESENTATION_COORDINATION_2026-11-28.md)固定af13837。累计36份（非全合规），R9–R13轻量进展检查但不进入正式综合。下一项R14群体语义形成与个体区别协同，优先真实普通图完整方法，聚类等仅邻近对照。无运行/新训练/选题，仅E分支更新。累计13轮。
+
+
+## 2026-11-28 — R13 后专项覆盖审查（非实质研究轮次）
+
+用户要求参照负样本分支进行专题覆盖检查。核对E的36份主文档、R1–R13报告、历史文献索引（210行含200条C1编号记录）、机制索引、B/F共享目录与专项覆盖复核，定向外部检索并核核心引用链。建立[六专题覆盖审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9f2ba70fb86d3b8d0a21a65e950d251c6f9be10d/research/W005_E_TOPIC_COVERAGE_AUDIT_2026-11-28.md)，区分学习问题、证据深度与任务适配。MUSE为已审查目录中未登记的实际遗漏，已核部分原文及FOSSIL比较关系；M3SGCL为新增待核线索；GSCL、EA-MGCL、CGKS、AUAR、GLPACO等有不同程度的旧缺口，GGD等邻近任务不充当真实群体语义竞争证据。判定多成员共同学习、群体间关系最需补强；其余专题仍开放。原R14暂缓但保留为后续A/E语义协同专项；下一项E14-M1，按原文、实际机制和消融补强，不机械扩论文数量。此次不新增实质轮次及方法主文档，仍为13轮/36份，仅修改E分支报告、STATE、LOG和目录导航，不做正式综合、选题或实验。
