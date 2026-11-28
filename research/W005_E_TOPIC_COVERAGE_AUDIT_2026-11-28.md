@@ -79,3 +79,14 @@
 - 更正研究脉络：MERIT与M3SGCL很可能有直接引用关系（M3SGCL引言写“MEIRT (Jin et al., 2021)”），但完整参考文献表未得；MSSGCL是独立IJCAI2023图级方法，不能称为M3SGCL直接前身。M3SGCL与SLGGCL共享作者团队，但不能据此推断相同损失。
 - 更新后B/C仍为高优先缺口：MLGCL节点实例+图级整体任务不是成员集合；MSSGCL图级子图对象不适配节点任务；M3SGCL/GCL-CCSE/MEDC的关键损失和负池未核。D多尺度有了图级与节点+全图目标两个新对照，仍缺多尺度真实成员集合的完整节点级合规证据。F中MERIT、E中MUSE等只作多表示任务对照。
 - 详见[E14-M3报告](W005_E14_M3_MULTISCALE_SUBGRAPH_AND_COMMUNITY_METHODS_2026-11-28.md)。E分支累计46份方法主文档（含邻近/部分核查，不等于46个合规方法）；专题仍不宣布覆盖充分。
+
+
+## E14-M4补充（2026-11-28）
+本次继续核查MEDC、GCL-CCSE、M3SGCL，并复用GSC全文/代码作为子图层级对照；不改变六专题的覆盖判断。
+
+- **MEDC**：Springer正式摘要确认Siamese＋deep clustering layer，潜在community结构指导节点positive/negative选择；参考文献列出MERIT和GDCL。正文、样本选择公式、真实节点负池、类别数与冻结读出仍未核。MERIT（F）与GDCL（B）已是完整跨分支资产，不重复建档。
+- **GCL-CCSE**：官方作者主页和IJCNN目录确认题录/页码；EurekaMag二手摘要称community partitioning和subgraph sampling参与正负样本生成，并引入node/community/subgraph信息。全文与作者代码未得，不能将其写成三个独立目标或声称保留传统节点负。
+- **M3SGCL**：正式摘要/引言确认high-order/global subgraph views、sampled subgraph sets、online/target及subgraph-level multi-path loss；实际负池、视图生成、类别数与冻结读出未核。交叉核查MERIT发现Siamese与真实节点负可并存；MPGCL公开摘要/部分代码显示全局相似性引导正样本及节点对比，但其训练脚本导入缺失bgrl源文件。
+- **GSC**已在E2有完整全文与代码主文档，本轮复用，不新增副本。其局部子图正负对比和WD/GWD可解释子图整体关系，但没有传统节点级InfoNCE负样本；公开代码还存在只配置Cora、按测试集选checkpoint等评价边界。
+- **覆盖判断**：MEDC/GCL-CCSE/M3SGCL均未完成全文机制核查；GSC不满足真实节点负约束；GDCL/MERIT/MPGCL提供不同的交叉参照，但不等于community-subgraph联合学习已被充分覆盖。B/C仍是高优先缺口，E方向不进入正式综合。下一轮E14-M5沿Graph-CoRe、SaaN 2L-GRL、SOLA-GCL等子图引用链继续扩展，先核任务层级和完整学习对象。
+详见[E14-M4固定报告](W005_E14_M4_COMMUNITY_GUIDED_NODE_SELECTION_AND_SUBGRAPH_CONTRAST_2026-11-28.md)。
