@@ -1,8 +1,10 @@
 # W005-E 单篇方法研究目录（阶段3已完成；66份本地方法主文档，另有3项跨分支复用入口）
 
-阶段3安排：[W005-E阶段3工作计划](../W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md)；S3.2四主题、S3.3两轮、S3.4整体综合均已完成，E方向阶段3已结束，成果已纳入[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)；按总协调STATE，当前待B-S3.4完成后开展W005总体R3。当前本分支有66份本地方法主文档（64份图相关、2份跨领域；含邻近任务、图级/超图、半监督和部分核查，不等于66个合规GCL方法）。目录表格另列3项跨分支复用入口（G-Zoom、GL-GCL历史机制报告、MERIT），不计入本地数量。质量复审与整理记录：[E分支质量复审](../W005_E_BRANCH_REVIEW_AND_CLEANUP_2026-11-29.md)；语言与后续研究范围复审：[E分支语言与研究范围复审](../W005_E_LANGUAGE_AND_SCOPE_REVIEW_2026-11-29.md)。E主要研究群体/成员关系和不同粒度表示对象如何参与节点学习；F主要研究多个任务如何分配职责、共享参数、协调梯度、安排训练过程并影响最终读出。E1–E5是前期论文覆盖关联组；E分支内部A–D是S3.4发展观察入口；W005总协调R2中的A–D是跨方向发展入口，三套编号不能互换；E内部入口B（节点—群体代表比较）也不是W005-B负样本学习子工作。
+阶段3安排：[W005-E阶段3工作计划](../W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md)；S3.2四主题、S3.3两轮、S3.4整体综合均已完成，E方向阶段3已结束，成果已纳入[W005总体整合R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)；按总协调STATE，当前待B-S3.4完成后开展W005总体R3。当前本分支有66份本地方法主文档（64份图相关、2份跨领域；含邻近任务、图级/超图、半监督和部分核查，不等于66个合规GCL方法）。目录表格另列3项跨分支复用入口（G-Zoom、GL-GCL历史机制报告、MERIT），不计入本地数量。质量复审与整理记录：[E分支质量复审](../W005_E_BRANCH_REVIEW_AND_CLEANUP_2026-11-29.md)；语言与后续研究范围复审：[E分支语言与研究范围复审](../W005_E_LANGUAGE_AND_SCOPE_REVIEW_2026-11-29.md)；当前GCL术语约定：[GCL术语与研究内容全面复审](../W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。E主要研究群体/成员关系和不同粒度表示对象如何参与节点学习；F主要研究多个任务如何分配职责、共享参数、协调梯度、安排训练过程并影响最终读出。E1–E5是前期论文覆盖关联组；E分支内部A–D是S3.4发展观察入口；W005总协调R2中的A–D是跨方向发展入口，三套编号不能互换；E内部入口B（节点—群体代表比较）也不是W005-B负样本学习子工作。
 
-主题二第一轮：[多个成员如何共同参与学习](../W005_E_S3_2_THEME2_MEMBER_COLEARNING_R1_2026-11-28.md)；第二轮：[成员差异、成员贡献与集合内部关系](../W005_E_S3_2_THEME2_MEMBER_DIFFERENCES_CONTRIBUTION_AND_INTERNAL_RELATIONS_R2_2026-11-28.md)。主题三第一轮：[群体关系怎样改变节点正负样本学习](../W005_E_S3_2_THEME3_GROUP_RELATIONS_IN_NODE_CONTRAST_R1_2026-11-28.md)。主题三第二轮：[群体关系与节点真实负样本怎样共同作用](../W005_E_S3_2_THEME3_GROUP_NEGATIVE_INTERACTION_R2_2026-11-28.md)。主题四第一轮：[不同层次的表示和比较对象怎样影响节点表示](../W005_E_S3_2_THEME4_MULTIGRANULAR_TASKS_AND_NODE_READOUT_R1_2026-11-28.md)；第二轮：[多粒度比较任务的梯度路径、最终读出与作者消融](../W005_E_S3_2_THEME4_GRADIENT_READOUT_ABLATION_R2_2026-11-28.md)。主题四两轮完成。S3.3第一轮：[作者实验与Suitable历史证据对照](../W005_E_S3_3_AUTHOR_AND_SUITABLE_EVIDENCE_MAP_R1_2026-11-28.md)。S3.3第二轮：[作者消融归因复核与Suitable历史结果逐项映射](../W005_E_S3_3_AUTHOR_ABLATION_ATTRIBUTION_AND_PROJECT_MAPPING_R2_2026-11-28.md)。S3.4整体综合：[E方向整体综合与发展入口](../W005_E_STAGE3_SYNTHESIS_2026-11-28.md)。E方向阶段3已完成，待W005总协调汇合。
+**术语说明：** 本目录中的“多成员参与学习”是对逐成员比较、成员聚合、集合比较、成员匹配和成员分配向量比较等机制的统称，不表示所有成员都被设为正样本；“多粒度”与“多尺度/层次化”不互换；每个任务的真实节点负样本、腐化负对象和群体/子图负对象分别记录。具体规则见[GCL术语与研究内容全面复审](../W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。
+
+主题二第一轮：[多个成员如何参与节点表示学习](../W005_E_S3_2_THEME2_MEMBER_COLEARNING_R1_2026-11-28.md)；第二轮：[成员差异、成员贡献与集合内部关系](../W005_E_S3_2_THEME2_MEMBER_DIFFERENCES_CONTRIBUTION_AND_INTERNAL_RELATIONS_R2_2026-11-28.md)。主题三第一轮：[群体关系怎样改变节点正负样本学习](../W005_E_S3_2_THEME3_GROUP_RELATIONS_IN_NODE_CONTRAST_R1_2026-11-28.md)。主题三第二轮：[群体关系与其他真实节点负样本怎样共同作用](../W005_E_S3_2_THEME3_GROUP_NEGATIVE_INTERACTION_R2_2026-11-28.md)。主题四第一轮：[不同粒度的表示和比较对象怎样影响节点表示](../W005_E_S3_2_THEME4_MULTIGRANULAR_TASKS_AND_NODE_READOUT_R1_2026-11-28.md)；第二轮：[多粒度比较任务的梯度路径、最终读出与作者消融](../W005_E_S3_2_THEME4_GRADIENT_READOUT_ABLATION_R2_2026-11-28.md)。主题四两轮完成。S3.3第一轮：[作者实验与Suitable历史证据对照](../W005_E_S3_3_AUTHOR_AND_SUITABLE_EVIDENCE_MAP_R1_2026-11-28.md)。S3.3第二轮：[作者消融归因复核与Suitable历史结果逐项映射](../W005_E_S3_3_AUTHOR_ABLATION_ATTRIBUTION_AND_PROJECT_MAPPING_R2_2026-11-28.md)。S3.4整体综合：[E方向整体综合与发展入口](../W005_E_STAGE3_SYNTHESIS_2026-11-28.md)。E方向阶段3已完成，待W005总协调汇合。
 
 统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前E1–E5、R1–R13及E14-M1–M12相关研究资产均已登记；E14-M11为专题覆盖复查，E14-M12完成E2/E4定向补强。每篇论文保留唯一主文档；跨分支复用入口只链接原主文档，不重复计入本地文件数。
 
@@ -51,14 +53,14 @@
 | [CAMEL](CAMEL.md) | E2/E4/R13；IJCAI2025原生多视图邻近，主文核心已核；实际负、附录/源码和最终读出边界 |
 
 | [Community-CL](Community_CL.md) | E14-M1；Entropy2023正式全文、成员分配列对比；社区检测/真实类数/重构边界，非直接合规节点方法 |
-| [MUSE](MUSE.md) | E14-M1/F；CIKM2023题录+预印本原文、三项真实节点身份对比及融合控制器，与FOSSIL实际引用和比较；正式全文/源码待核 |
+| [MUSE](MUSE.md) | E14-M1/F；CIKM2023题录+预印本原文、三项节点实例对比及融合控制器，与FOSSIL实际引用和比较；正式全文/源码待核 |
 
 | [GGD](GGD.md) | E14-M2；NeurIPS2022正式全文及官方citation代码；原/腐化来源组BCE，不是语义成员集合，无真实节点负 |
 | [DGD](DGD.md) | E14-M2；Neurocomputing2024摘要/引言部分核；partial corruption、多hop及BCE组判别，loss/代码/读出待核 |
 
 | [CAG](CAG.md) | E14-M6；IEEE摘要/引言；MCTS Community Subgraph Explorer筛选稠密代表子图以增强全局特征；contrastive loss对象、负池、训练/读出未核；与CAP同团队关联，非独立验证 |
 | [CCCL](CCCL.md) | E14-M6；Neural Networks 2026正式预览；edge-dropped节点图与coarsened社区图跨视图对比；预定义社区、社区价值回归；配对/负池/代码未核 |
-| [GraphAD-CMCL](GraphAD_CMCL.md) | E14-M6；ESWA 2026摘要/引言；node-community与node-graph双层目标，synthetic anomalies为负；异常检测，真实节点负池/公式/代码未核 |
+| [GraphAD-CMCL](GraphAD_CMCL.md) | E14-M6；ESWA 2026摘要/引言；node-community与node-global summary双层目标，synthetic anomalies为负；异常检测，真实节点负池/公式/代码未核 |
 | [CAGCL](CAGCL.md) | E14-M6；CIKM2025正式摘要＋作者代码静态核查；同社区真实节点正、异社区真实节点负及社区消息增强；监督bot检测、K=2类别数依赖、test-max seed边界 |
 | [FCGL](FCGL.md) | E14-M7；Chaos, Solitons & Fractals 2026正式摘要/引言/框架片段；模糊成员矩阵、fuzzy Jaccard加权对比、成员感知增强和多任务；负池/K/代码/冻结读出未核，重叠社区检测任务 |
 | [Mazi](Mazi.md) | E14-M7；ECML-PKDD 2022全文核心目标/算法/实验；跨层parent表示、模块度与Skip-gram联合，细到粗/粗到细交替更新；非GCL、无属性输入、同层硬划分 |
