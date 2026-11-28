@@ -572,3 +572,8 @@
 ## 2026-11-28 — E14-M12第一轮：MGDRL重叠成员集合与跨粒度对比（第28轮，部分完成）
 
 新增[MGDRL主文档](w005_methods/MGDRL.md)及[固定研究报告](W005_E14_M12_R1_MGDRL_OVERLAPPING_SUBGRAPH_LEARNING_2026-11-28.md)。读取OpenReview ICLR2026匿名审稿稿主要方法/损失/实验：三视图解耦、fuzzy self-attention成员权重、重叠ego-subgraph表示、node-subgraph与subgraph-subgraph联合对比；预训练不使用标签，K=3是视图数，作者用无监督embedding+L2逻辑回归、20个随机划分评价。与NCLA逐成员、N2N聚合、GSC/FOSSIL运输匹配有实质区别。node-subgraph中子图外真实节点为负，但无独立node-node InfoNCE；另发现子图交集图与原图邻接等价的说法及Eq6正样本定义存在不一致。未找到作者官方代码，未运行。E2/E4机制覆盖得到补充，但E2仍需寻找保留传统node-node真实负的完整共同学习方法。当前64份方法文档；无训练或选题。下一项E14-M12第二轮继续E2定向补强。
+
+
+## 2026-11-28 — E14-M12第二轮：E2多成员共同学习方式比较（第29轮）
+
+新增[固定比较报告](W005_E14_M12_R2_E2_MEMBER_OBJECT_COMPARISON_2026-11-28.md)，复用Community-CL、FOSSIL/GSC、MGDRL、CueGCL、NCLA/N2N、STAR及高阶结构资产，比较成员分配列向量、子图成员运输、重叠ego-subgraph模糊聚合、medoid伪监督、逐成员/邻域任务和集合表示。结论：E2机制覆盖已足以形成方向内地图并停止无边界搜索；但没有已核实方法同时满足未知类别数、传统node-node真实负、群体共同判别及冻结线性评价。筛查generic hierarchical GCL审稿稿、GADREMC、CL-GCL、HAUL和M3SGCL现有摘要，未新增资产。下一项转E4多层次表示与读出定向补强。无训练或选题。
