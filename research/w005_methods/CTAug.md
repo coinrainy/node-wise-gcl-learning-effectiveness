@@ -4,7 +4,7 @@ WWW 2024, DOI [10.1145/3589334.3645470](https://doi.org/10.1145/3589334.3645470)
 
 ## 完整学习组织
 作者主要研究图级GCL中的凝聚子图结构保留，同时验证在普通属性图节点级GCL中的适用性。k-core要求子图节点度至少k；k-truss要求子图边参与至少k−2个三角形。由原图最高阶及其邻近层次的凝聚子图统计节点/边的参与程度，形成固定结构重要性。它们可以嵌套、重叠，不是互斥的语义类别。原文§3.1 Eq3–8在原始增强策略基础上按凝聚程度降低删除概率（节点分数由参与高阶结构次数归一，边由两端分数形成），另有扩散增强和结构标识的编码器。图级路径与节点级插件需分别判断。
-节点路径继承GRACE/GCA：两次删边及属性mask，共享GCN和投影，双向同节点跨视图正，其他真实节点同/跨视图负；没有新增子图身份、成员关系判别或群体竞争目标。结构先验改变观察，普通实例目标直接训练节点编码器。最终取原图未投影节点表示；可选不同凝聚类型分别训练再拼接，并非一个联合群体损失。
+节点路径继承GRACE/GCA：两次删边及属性mask，共享GCN和投影，双向同节点跨视图正，其他真实节点在同视图和跨视图下作为负样本；没有新增子图实例对比目标、成员关系判别或群体竞争目标。结构先验改变观察，普通实例目标直接训练节点编码器。最终取原图未投影节点表示；可选不同凝聚类型分别训练再拼接，并非一个联合群体损失。
 
 ## 固定节点实现的实际行为
 [CTAug_node.py](https://github.com/wuyucheng2002/CTAug/blob/00c5fe11a4b2e370587a54afdc2fa443c89ab145/CTAug/methods/node_cls/CTAug_node.py)、[utils_ctaug.py](https://github.com/wuyucheng2002/CTAug/blob/00c5fe11a4b2e370587a54afdc2fa443c89ab145/CTAug/methods/node_cls/utils_ctaug.py)、[pGRACE/model.py](https://github.com/wuyucheng2002/CTAug/blob/00c5fe11a4b2e370587a54afdc2fa443c89ab145/CTAug/methods/node_cls/pGRACE/model.py)、[pGRACE/eval.py](https://github.com/wuyucheng2002/CTAug/blob/00c5fe11a4b2e370587a54afdc2fa443c89ab145/CTAug/methods/node_cls/pGRACE/eval.py)：
