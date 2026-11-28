@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R10关联研究，F-R10补深E²GCL/GCL-LRR并增加SMHCL半监督邻近资产；整体综合暂缓，继续开放式论文拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R11关联研究，F-R11补深GradGCL/DNGCL/HAGCL并拓展MASS多标签邻近资产；整体综合暂缓，继续开放式论文拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -28,6 +28,10 @@
 | [E²GCL](E2GCL.md) | F-R10代表节点与任务覆盖；正式全文与作者消融，实际负池/权重实现、补充报告待核 |
 | [GCL-LRR](GCL_LRR.md) | F-R10实例/原型/整体约束与读出；UAI题录、arXiv v2及固定公开代码差异已核；正式全文、联合实现及类数待核 |
 | [SMHCL](SMHCL.md) | F-R10多跳观察的随机中心比较；原文已核，半监督邻近方法，不计无监督合规证据 |
+| [GradGCL](GradGCL.md) | F-R11；正式全文及节点消融/比较已核，表示梯度可微路径、Eq.19正项及实际代码待核 |
+| [DNGCL](DNGCL.md) | F-R11；可检索正文片段/消融/算法，正式全文入口及代码缺口，腐化负邻近 |
+| [HAGCL](HAGCL.md) | F-R11；正式预览和固定403da187转导主代码；全文/作者主表待核，默认高阶边与辅助掩码更新边界 |
+| [MASS](MASS.md) | F-R11；IJCAI2026全文与固定d109bc8a核心代码；真类数、非线性probe及KL实现差异，多标签邻近 |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
@@ -46,3 +50,5 @@
 [F-R9固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a0ad7dd09abd61ab7c6a0dc407d2f53958fec3e3/research/W005_F_R9_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；历史C1-038/050/126补深，不计三篇全新发现；GCL-LRR、HAGCL、MHVGCL、SLGGCL、MTGCL、E²GCL六项相关入口的证据等级分别见报告，未建立完整机制主文档，不计已深读论文。下一轮保持开放。
 
 [F-R10固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/196c5c82ca1f11d336cfa5b359b2b79b6353447f/research/W005_F_R10_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；E²GCL（旧C1-070）、GCL-LRR（旧C1-042）补深，纠正R9 GCL-LRR历史题名未确认状态；SMHCL半监督邻近。其他七项关联入口按证据层次保留，不算全文深读，保持开放。
+
+[F-R11固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/495d0a415cebc653d9113ee7c7507dac04436458/research/W005_F_R11_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；旧C1-027/117/098补深、MASS新增关联入口；共四份主文档，证据层次不同，不计四篇全新论文或全部合规基线。24篇图学习/图对比相关文档（含邻近）+3篇跨域+H/Z内部资产。F/E的LCN、Str-GCL及DCMSL重复记录待总协调归并，不并发改对方分支。保持开放拓展。
