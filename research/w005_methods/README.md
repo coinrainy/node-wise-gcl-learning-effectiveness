@@ -1,4 +1,4 @@
-# W005-E 单篇方法研究目录（E14-M12第一轮部分完成；64份方法文档，含邻近/部分核查）
+# W005-E 单篇方法研究目录（E14-M12第三轮部分完成；65份方法文档，含邻近/部分核查）
 
 统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9前三轮/M10第一轮 已研究资产；每篇唯一主文档。
 
@@ -150,3 +150,4 @@
 
 | [CueGCL（v2；v1题名 CEGCL）](CueGCL.md) | E14-M10第二轮；arXiv:2311.11073v2；medoid伪监督＋DEC式聚类空间对齐＋节点级对比；正文公式/作者代码/K设定/冻结线性协议未核，部分机制来自架构图及二手说明 |
 | [MGDRL](MGDRL.md) | E14-M12第一轮；ICLR 2026匿名审稿稿；三视图解耦＋模糊成员聚合＋node-subgraph/subgraph-subgraph对比；有非成员真实节点负与冻结LR评价，但无独立node-node InfoNCE；子图重叠图定义待澄清，无作者代码 |
+| [GLPACO](GLPACO.md) | E14-M12第三轮；ESWA2026出版社摘要；多通道子图扰动、三通道表示、local/global提取、自适应loss calibration、linear-probe节点分类；正文/负池/K/冻结协议/代码未核 |
