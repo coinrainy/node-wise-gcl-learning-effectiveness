@@ -49,9 +49,9 @@ PAE使用Node2Vec或VGAE产生仅包含拓扑信息的节点嵌入，再对k-hop
 
 公开算法预览显示，h-GCL先利用结构扩散和特征KNN形成homophily-enhanced adjacency A_h，再初始化online encoder和target encoder。训练中分别计算H^theta和H^xi，利用target分支及predictor形成参照；算法最终返回H^theta。
 
-算法明确列出node-level、local-level、global-level positive sample构造，并优化L_MCL、L_GC以及L_OC、L_MI两个附加正则项。其结构可补充C3的训练/读出职责差异，以及C4的多层次学习组织；target参数更新则提供C6的训练状态线索。
+算法明确列出node-level、local-level、global-level positive sample构造，并优化L_MCL、L_GC以及L_OC、L_MI两个附加正则项。出版社附录公开了L_OC=||Z^T Z-I||_F^2的正交约束，以及L_MI=-I(Hbar^theta,X_s)-I(Hbar^xi,X_s)的互信息最大化形式；它们是防止维度退化/约束表示的正则项，不应另算成node/local/global语义任务。其结构可补充C3的训练/读出职责差异，以及C4的多层次学习组织；target参数更新则提供C6的训练状态线索。
 
-但当前公开算法只列出正样本构造，没有暴露各层目标的完整分母、负样本单位和负样本来源。一般GCL介绍中提到正负样本，不足以证明本方法保留传统真实节点负样本。作者代码仓库当前只有README待发布说明。
+但当前公开算法只列出正样本构造，没有暴露各层目标的完整分母、负样本单位和负样本来源；X_s的完整构造及核心L_MCL/L_GC方程也未在预览中公开。一般GCL介绍中提到正负样本，不足以证明本方法保留传统真实节点负样本。作者代码仓库当前只有README待发布说明。
 
 **本轮判断：** h-GCL是有价值的C3/C4/C6候选，但尚不能计入满足项目约束的直接方法。需要取得完整损失和可执行代码后再判断真实负样本、标签/类数使用及冻结线性评价。
 
