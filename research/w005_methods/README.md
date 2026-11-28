@@ -1,6 +1,6 @@
 # W005-E 单篇方法资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11、E3/R4/R6/R10、E5/R8/R12 已研究资产；每篇唯一主文档。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -40,6 +40,10 @@
 | [InfoMotif](InfoMotif.md) | E5/R12；ICDM2020/KAIS2022邻近半监督，期刊正文与会议代码核查，类型/成员摘要及权重梯度差异 |
 | [ROSEN](ROSEN.md) | E2/E5/R12；WWW2024原文及关键截图，ego整体关系与实际局部正负，真类数搜索及源码/读出缺口 |
 
+| [ASP2023](ASP_2023.md) | E4/R13；AAAI2023原文/固定代码，三项真实节点对比、两模块协调、实际读出及消融边界 |
+| [AMPGCL](AMPGCL.md) | E4/R13；2024正式HTML及固定代码，三任务及关系重叠辅助、MSE广播和测试选择边界 |
+| [CAMEL](CAMEL.md) | E2/E4/R13；IJCAI2025原生多视图邻近，主文核心已核；实际负、附录/源码和最终读出边界 |
+
 
 关联研究：[E-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/490b7a23ce5b8d7c249db54214ee350e0c05ae48/research/W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md)。与F的共同/个体学习共享gCooL主文档；其他B/F资产从总指南查找。[E-R2固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ee5f5ecf7e62405d048f26adf8c4a34811a243d3/research/W005_E_R2_SUBGRAPH_MEMBER_COLEARNING_2026-11-28.md)。历史N2N作为对照直接调用[旧机制比较§2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/MECHANISM_COMPARISON.md)与[群体关系报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/GROUP_RELATION_REVIEW.md)，历史机制在R9补核并归入[N2N主文档](N2N.md)，保留实际旧代码类数及期刊复现边界。[E-R3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1b29333358475c2c722184c2b57bcc385ef34c3f/research/W005_E_R3_MULTILEVEL_REPRESENTATION_2026-11-28.md)。跨分支复用[F的FB-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/FB_GCL.md)及[H/Z项目资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/HZ_project_asset.md)，不重复建档。EA-MGCL、MGRD/GL-GCL原文缺口沿用历史，LS-GCL v1符号与读出待核，未据摘要建空档。[E-R4固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/cd25727bb58f38003dc5a0ed8a249e1112ecbd07/research/W005_E_R4_GROUP_FORMATION_AND_LEARNING_2026-11-28.md)；复用[F的STAR主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/STAR.md)（少样本评价边界）。DCMSL在F并行建档，待总协调合并唯一入口及互补证据，不重复计数。本分支9份方法主文档，证据状态不一，其他共享方法单列。用户反馈后暂缓E方向内综合，继续扩展关联成熟方法；下一项为R5节点、局部群体和更大范围结构学习。扩展入口、候选证据状态和接续见[STATE](../STATE.md)，不批量创建未经研究的主文档。当前9篇数量不是覆盖充分标准。
 
@@ -60,3 +64,6 @@
 
 
 [E-R12固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2987026ae7e27be7a41357c32a25d148d444d42a/research/W005_E_R12_STRUCTURAL_PATTERNS_AND_MEMBER_TASKS_2026-11-28.md)：新增CTAug、InfoMotif、ROSEN，累计33份主文档（含半监督/图级/超图/跨域邻近及部分核查）。GCHL/MHGCL正文未得，保留入口。F近期CDLG重复归属待总体协调。R13跨来源表示与关系学习的协调，暂不正式综合。
+
+
+[E-R13固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/af13837ad0e3a03b6f1348ae0f7d6f3f44c52d62/research/W005_E_R13_CROSS_SOURCE_REPRESENTATION_COORDINATION_2026-11-28.md)：新增ASP2023、AMPGCL、CAMEL三份，补核ASP-adaptive2025正文；累计36份主文档（非全部合规）。GCLPS/LineGCL全文机制仍待核。下一项R14群体语义形成与个体区别协同；继续拓展，暂不正式综合。
