@@ -522,3 +522,8 @@
 ## 2026-11-28 — E14-M7：重叠成员、层次群体与非对齐多成员学习（第20轮）
 
 新增[FCGL](w005_methods/FCGL.md)、[Mazi](w005_methods/Mazi.md)、[CL-OND](w005_methods/CL_OND.md)三份方法主文档及[E14-M7固定报告](W005_E14_M7_OVERLAPPING_HIERARCHICAL_AND_NONALIGNED_GROUP_LEARNING_2026-11-28.md)。FCGL正式摘要/引言/框架片段确认模糊成员矩阵、fuzzy Jaccard加权对比、成员感知双视图和聚类/拓扑重构多任务；全文公式、负池、K、代码、冻结读出未核。Mazi全文确认层次硬社区与节点表示通过Skip-gram邻居正负、节点-parent相似和模块度交替更新；每层不重叠，非GCL、无属性输入。CL-OND全文确认相邻快照作为视图，身份/邻居为多正样本、非邻居真实节点为负，并联合社区结构目标；动态非重叠社区检测，K使用真实类别数。比较NCLA逐成员比较、N2N邻域聚合、CL-OND动态非对齐邻居正样本；明确模糊归属度不等于成员可靠性。当前54份方法主文档（53图相关＋1跨域视觉）；无代码运行、复现、训练、正式综合或选题。下一项E14-M8聚焦显式成员质量/可靠性进入多成员学习的成熟方法。
+
+
+## 2026-11-28 — E14-M8第一轮：成员可靠性与正样本关系质量（第21轮，部分完成）
+
+新增[SPGCL](w005_methods/SPGCL.md)及[E14-M8第一轮固定报告](W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)。ICML2026全文确认pre-alignment effect、Dirichlet energy特征分工、低能量特征引导原图边Bernoulli正样本，其他真实节点为负，论文使用冻结线性评价；作者同配代码静态核查发现能量计算、逐epoch重采样/warm-up、额外feature mask、Cora numhop和probe协议差异，未运行。复用HEATS（W001）、GPS/ASFS（main摘要级）及B分支HiTCo-GCL/HSAN/UGCL/ProGCL/B²-Sampling，区分pair质量、成员归属、结构代表性、pair困难度和负关系不确定性。判断：正样本pair质量已有多种直接先例，但群体成员贡献/实例质量仍未被本轮已核方法完整解决。累计55份主文档；无代码运行、复现、训练、正式综合或选题。下一轮继续E14-M8第二轮，重点寻找显式成员贡献/实例质量用于集合表示或多成员对比的成熟方法，并争取获取ASFS/GPS全文或作者实现。
