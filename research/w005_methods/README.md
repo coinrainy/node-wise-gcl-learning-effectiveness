@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R15关联研究，F-R15补强C1/C2（Architecture Matters/UGCL2022/GraphTCM及共享基准补充证据）；整体综合暂缓，按专项查漏与开放拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R16关联研究；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近）；整体综合暂缓，按专项查漏与开放拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -44,6 +44,8 @@
 | [Architecture Matters](Architecture_Matters.md) | F-R15/C1/C3；正式原文、GRACE核心代码/配置/评估已核，真实类数初始化与消融配置边界 |
 | [UGCL(ICDM2022)](UGCL_2022.md) | F-R15/C1；正式题录及作者稿v1、固定训练/读出代码，IEEE最终全文与测试隔离未认证；区别B的UGCL |
 | [GraphTCM](GraphTCM.md) | F-R15/C2；正式题录及作者稿、代码静态核查，邻近图SSL，组合目标与默认评价差异 |
+| [AutoSSL](AutoSSL.md) | F-R16/C2；ICLR2022正式全文与固定a136cfdd代码；全局伪同配代理任务权重搜索，非传统节点身份负GCL |
+| [PARETOGNN](PARETOGNN.md) | F-R16/C2；ICLR2023正式全文与固定e6092b0a代码；每步共享encoder梯度MGDA，五任务中仅MI-NSG有真实节点负，含重建/预测 |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
@@ -74,3 +76,4 @@
 [R14后F专项覆盖初步复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ea4a7ec211294640288edc4b4b1d4593a3cdae1b/research/W005_F_COVERAGE_AUDIT_2026-11-28.md)：按C1–C6六个可交叉学习问题审查当前资产；GraphTCM、AutoSSL、PARETOGNN、WAS等仅为相关入口，Architecture Matters/InfoGCL等历史及B/E共享研究按实际需要调用；没有新增单篇主文档或研究轮次。下一项按专项检查、补强真实节点级GCL证据，整体综合暂缓。
 
 [R15 C1/C2专项补强](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4b4c5f7b075a563789a8a96360b7db19b6ea45e6/research/W005_F_R15_C1_C2_TASK_COVERAGE_2026-11-28.md)：三份主文档，复用B统一基准并补读对比对象/目标证据（不计新单篇）；36篇图相关资产（含邻近），3篇跨域及H/Z。C1/C2均未宣布覆盖充分，继续C2第二组，C1重要入口及C3–C6专项开放。
+[F-R16 C2任务协作补强](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2376290723f63bf6ccceadfc0b0d77c68f001fcb/research/W005_F_R16_C2_TASK_COLLABORATION_2026-11-28.md)；[AutoSSL@2a9314be](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/2a9314be7de3e6e68e4117bdc7bbe6f3e7146e19/research/w005_methods/AutoSSL.md)、[PARETOGNN@5ea1aa45](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5ea1aa45dfba809f797fe17109f7594597c972fe/research/w005_methods/PARETOGNN.md)。任务关系测量、全局代理权重、共享梯度协调与逐节点/时间调度的区别；当前38篇图相关资产（含邻近），非全部合规。C2继续补直接GCL协作证据，C1与C3–C6保留。
