@@ -1,5 +1,9 @@
 # Current Research State
 
+> **2026-11-28 整体整合（当前生效）**：从成熟完整 GCL 和已有效学习方式发展方法，不预设 GRACE、H/Z 或其他默认开发底座。共同证据、方法资产及跨 W 协作见 [main 共同研究基础](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)，已同步 AGENTS。历史状态、建议及候选保留，旧默认底座/旧下一步不自动恢复；本轮未新增实验授权。
+
+W001 已完成25轮及两次实验；本次不新增轮次，不重新打开R21/R24/R25。按共同知识入口恢复研究，利用历史有效完整配方、GraphECL等成熟方法及其他W的实际实验，选择有依据的不同学习方式；GraphECL只是例子，不是指定下一方案。
+
 > 工作分支：`phase2/integrated-review`  
 > 最近更新：2026-11-28  
 > **唯一当前状态入口。** 历史过程见 [LOG](LOG.md)，知识与案例见 [RESEARCH_GUIDE](RESEARCH_GUIDE.md)。
