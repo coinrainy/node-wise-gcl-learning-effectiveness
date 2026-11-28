@@ -93,3 +93,5 @@
 **R15动态负样本调整补充：** [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e153e40bb2393a67b504469088fa453f86fb3c77/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)。将动态变化区分为候选身份、参与数量、权重、角色和负对象生成；补充HCHSM/DCGCL/HSAN，修订ConCur证据边界；HSAN的pair权重机制有代码证据，但使用真实簇数及测试标签选checkpoint，属邻近方法。足以形成动态机制地图，不等于论文穷尽。
 
 **R16不同负比较任务协同补充：** [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)。新增LCN直接方法资产，比较LCN/GraphECL/SUGRL/C2F/NCLA/RELGCL/HCHSM等不同协同形式；足以支持后续完整方法构思，但不同方法的任务适配与证据等级仍需区分。
+
+**阶段3.1统一学习过程地图：** [W005-B阶段3.1工作底图](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。以单篇论文文档为机制事实入口、R1–R16关联报告为比较入口，将关系证据、候选池/实际参与、负对象构造、比较目标、动态更新、共同优化和最终读出放回完整GCL过程。此为第一版地图，尚非B方向最终综合。
