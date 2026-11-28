@@ -557,3 +557,8 @@
 ## 2026-11-28 — E14-M10第一轮：群体分配与节点表示的反馈路径比较（第26轮，部分完成）
 
 新增[AUAR](w005_methods/AUAR.md)独立主文档及[E14-M10第一轮固定报告](W005_E14_M10_R1_CLUSTER_ASSIGNMENT_NODE_REPRESENTATION_FEEDBACK_2026-11-28.md)。AUAR（WSDM2024）复用main历史C1-068，补充完整正文机制：K-means初始化centroids，centroids被描述为反向传播更新；距离生成软P，argmax形成硬Q；Q控制AGSF低/高频信号混合；节点和centroid参与alignment/uniformity。重要纠正：论文称without negative sampling，但Eq17 inter-alignment分母对所有真实节点表示求和，其他节点是隐式负候选，不能称完全negative-free。C是否依赖真实类数、KL聚类loss是否纳入Eq20总目标、Eq16负号与文字解释、冻结读出仍待核；未找到确认作者代码。复用gCooL/HomoGCL/DPCAC/MCGRL主文档，比较硬重聚类、可微soft assignment、learnable centroid、hard pseudo-label gating、消息过滤、群体目标及节点负权重路径。当前62份方法主文档（60图相关＋2跨域），无代码运行、无训练、无正式综合或选题。下一项E14-M10第二轮优先研究CEGCL完整方法，继续核实群体形成与节点表示协同；EA-MGCL不重复访问旧受限入口。
+
+
+## 2026-11-28 — E14-M10第二轮：CEGCL / CueGCL群体伪监督与节点表示反馈（第27轮，部分完成）
+
+新增[CueGCL主文档](w005_methods/CueGCL.md)及[E14-M10第二轮固定报告](W005_E14_M10_R2_CEGCL_CUEGCL_MECHANISM_2026-11-28.md)。纠正arXiv:2311.11073版本关系：v1为CEGCL，v2改题CueGCL，同一论文版本链。恢复v2架构图与可访问机制说明：基础节点对比保留，PeST周期性选择真实medoid并增量引入群体伪监督，AGC通过聚类与对齐目标协调群体伪监督空间和聚类空间。与gCooL/HomoGCL/DPCAC/MCGRL/AUAR的群体作用位置作了比较，新增“群体身份作为伪监督来源”的学习组织认识。由于v2正文PDF和作者代码未取得，精确公式、K选择、负池、冻结线性协议仍待核；本轮部分完成，不把二手转述当作论文事实，不宣称满足项目硬约束。当前63份方法主文档；无代码运行、复现、训练、正式选题。下一项E14-M11重新检查E1–E5专题覆盖与证据质量，决定定向补充或方向内整合。
