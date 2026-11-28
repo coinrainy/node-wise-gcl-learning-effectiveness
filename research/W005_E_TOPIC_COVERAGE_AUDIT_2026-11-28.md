@@ -192,3 +192,14 @@
 - **覆盖判断**：M9三轮已形成多个不同的跨粒度/成员关系组织实例，但多数直接方法证据仍部分或任务不匹配；DCL-GFD的完整机制依赖标签，不能满足无监督约束。E2/E4仍有缺口，不进入正式方向综合。
 - 当前E分支61份方法主文档（59图相关＋2跨域，含任务邻近/部分核查），不等于61个合规方法。下一项E14-M10返回E3/E1群体形成与节点表示反馈，复用AUAR/EA-MGCL/DPCAC/MCGRL/gCooL，继续核实固定/在线/软群体、可微成员分配及其对最终节点表示的作用。
 详见[E14-M9第三轮固定报告](W005_E14_M9_THIRD_ROUND_NODE_SUBGRAPH_GUIDED_NEIGHBOR_GROUPING_2026-11-28.md)。
+
+
+## E14-M10第一轮补充（2026-11-28）
+本轮围绕群体分配与节点表示之间的反馈路径，复用gCooL/HomoGCL/DPCAC/MCGRL已有机制，补充AUAR的完整方法资产；不改变原始六专题审查时点，也不宣布覆盖充分。
+
+- **AUAR（WSDM2024）**：新增[AUAR主文档](w005_methods/AUAR.md)，复用main历史C1-068及[实验—文献交叉整合报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md)。完整正文确认K-means初始化C个centroids，centroids被描述为反向传播更新；软分配P由node-centroid距离得到，argmax产生硬Q；Q决定AGSF低/高频信号混合比例；alignment/uniformity作用于节点和centroids。论文称without negative sampling，但Eq17 inter-alignment分母对所有真实节点表示求和，其他真实节点仍为隐式负候选，故AUAR不是完全negative-free。
+- **待核边界**：C是否独立于真实类别数、Eq9 KL聚类目标是否纳入最终Eq20总目标、Eq16抽取文本中的负号与正文“缩小距离”解释是否一致、作者代码和冻结线性读出均未确认。
+- **与既有方法的区别**：gCooL的硬分配输入detach、DeCA更新中心并重算成员；HomoGCL的K-means中心不训练但soft assignment可微并回传至原图表示；DPCAC双分配关系用于真实节点负权及节点—社区目标，社区loss早期退场而关系仍重算；MCGRL每拓扑K-means、跨拓扑SIoU群体匹配及图修订，真实类数直接用于K。AUAR的独特可核机制是learnable centroids＋soft P/硬Q＋Q控制频率信号混合。
+- **独立判断**：群体分配反馈至少有梯度型软关系、硬成员重算、可学习中心和硬关系控制消息等不同路径。是否可微不是单独的优劣判断；需要同时核实节点表示如何改变后续分组、群体如何进入目标/消息，以及最终哪些参数和成员收到梯度。EA-MGCL全文/代码缺口沿用历史，不据摘要扩写。
+- 当前E分支62份方法主文档（60图相关＋2跨域，含任务邻近/部分核查），不等于62个合规方法。下一轮E14-M10第二轮优先研究CEGCL完整方法及其群体形成—节点表示协同，必要时再补新来源的EA-MGCL。
+详见[E14-M10第一轮固定报告](W005_E14_M10_R1_CLUSTER_ASSIGNMENT_NODE_REPRESENTATION_FEEDBACK_2026-11-28.md)。
