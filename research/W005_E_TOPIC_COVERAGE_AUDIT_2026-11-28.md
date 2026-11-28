@@ -252,3 +252,21 @@ E4补充MTGCL（2026开放全文）的负样本与读出分析，并新增GLPACO
 ## E14-M12第三轮补充：E4多层次表示与任务对象（2026-11-28）
 
 E4第一版学习对象地图见[第30轮固定报告](W005_E14_M12_R3_MULTILEVEL_TASKS_AND_READOUT_2026-11-28.md)。本轮重点复用F分支G-Zoom并对照MLGCL、LS-GCL、S3-CL、tree-guided MTGCL、MGDRL等完整资产，区分：node-node、node-neighborhood、node-sampled-subgraph、node-graph summary、local-center/local-subgraph/global-node三角关系、multi-hop node views、node-prototype、subgraph-subgraph。不同方法的负对象并不相同：G-Zoom只有micro使用真实节点负，S3-CL在结构InfoNCE中使用其他真实节点并按伪簇过滤，MLGCL node-level保留真实负而graph-level使用腐化图，tree-guided MTGCL的全局/局部路径都使用真实节点负但局部树边定义存在歧义。层次池化和最终读出尚需下一轮比较，不宣布E4覆盖完成。
+
+
+## E14-M12第三轮最终状态：E4达到有边界整合条件（2026-11-28）
+
+在原[E14-M12第三轮报告](W005_E14_M12_R3_E4_MULTIGRANULAR_TASKS_2026-11-28.md)基础上，补充[G-Zoom、MLGCL、S3-CL与tree-guided MTGCL任务单位比较](W005_E14_M12_R3_MULTILEVEL_TASKS_AND_READOUT_2026-11-28.md)。本补充不新增研究轮次。
+
+E4现有证据已覆盖node-node、node-neighborhood、node-subgraph、node-graph summary、subgraph-subgraph、多跳node views、node-prototype、局部结构node-node及层次池化等实质不同学习组织。不同方法的真实节点负/腐化负/子图负和最终读出差异已经足以形成方向内部地图。层次池化梯度、跨层任务与最终节点读出仍有不确定性，但应作为统一地图中的开放证据缺口，不再自动触发第四轮无边界搜索。
+
+**当前阶段：** E1–E5已达到有边界的方向内部知识整合条件。下一项进入E方向内部知识整合，形成统一学习过程地图；不构思新方法、不启动训练、不宣称文献穷尽。
+
+
+## E14-M12第三轮最终状态：E4达到有边界整合条件（2026-11-28）
+
+在原[E14-M12第三轮报告](W005_E14_M12_R3_E4_MULTIGRANULAR_TASKS_2026-11-28.md)基础上，补充[G-Zoom、MLGCL、S3-CL与tree-guided MTGCL任务单位比较](W005_E14_M12_R3_MULTILEVEL_TASKS_AND_READOUT_2026-11-28.md)。本补充不新增研究轮次。
+
+E4现有证据已覆盖node-node、node-neighborhood、node-subgraph、node-graph summary、subgraph-subgraph、多跳node views、node-prototype、局部结构node-node及层次池化等实质不同学习组织。不同方法的真实节点负/腐化负/子图负和最终读出差异已经足以形成方向内部地图。层次池化梯度、跨层任务与最终节点读出仍有不确定性，但应作为统一地图中的开放证据缺口，不再自动触发第四轮无边界搜索。
+
+**当前阶段：** E1–E5已达到有边界的方向内部知识整合条件。下一项进入E方向内部知识整合，形成统一学习过程地图；不构思新方法、不启动训练、不宣称文献穷尽。
