@@ -1,6 +1,6 @@
 # Current Research State — W005-B 负样本学习
 
-> 2026-11-28，W005子工作，已完成16轮实质关联研究（R3初步综合后重新开放；第14轮为B10-F3，第15轮补充训练动态负样本调整，第16轮补充不同负比较任务协同）。B方向已具备进入阶段3“方向内部知识整合”的条件。阶段3工作安排已建立，当前尚未开始实质综合；下一项先执行B-S3.1，利用单篇方法文档和R1–R16报告建立统一学习过程地图。困难负/假负及两个补充专题已有足以支撑综合的代表性证据，但并非穷尽；ConCur、CGDS、DCGCL、B2、GRAIL等仍有原文/实现缺口，按综合需要定向补核。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
+> 2026-11-28，W005子工作，已完成16轮实质关联研究（R3初步综合后重新开放；第14轮为B10-F3，第15轮补充训练动态负样本调整，第16轮补充不同负比较任务协同）。已进入阶段3“方向内部知识整合”；B-S3.1第一版统一学习过程地图已完成，当前进入B-S3.2跨方法联系与实质差异比较。S3.1以单篇方法文档为机制事实入口、R1–R16报告为比较基础，并把关系依据、候选池/实际参与、负对象构造、比较目标、动态更新、共享优化和最终读出放回完整GCL过程。该地图是工作底图，不是最终综合；ConCur、CGDS、DCGCL、B2、GRAIL等仍有原文/实现缺口，按具体比较结论需要定向补核。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
 
 ## 研究定位及恢复入口
 - [W005整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断及其他子工作。
@@ -136,14 +136,20 @@
 ## 第16轮成果与质量（R16：不同负样本比较任务的协同，2026-11-28）
 [固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)。复用GraphECL、SUGRL、NCLA、C2F、RELGCL、SimGRL完整共享方法资产；新增LCN（Neurocomputing2026）论文核心目标、作者消融及官方主要训练代码核查。LCN以浅/深层表示为视图，层内与跨层真实节点负进入同一分母；作者消融在Cora/CiteSeer/DBLP支持完整双来源版本，在PubMed有反例。新增HCHSM邻近主文档，说明其节点—图/子图/节点三层BCE任务与动态嵌套选择，但corrupted负并非真实节点负。建立共同分母的多负来源、同一负集合的多比较要求、不同关系角色切换、多粒度任务四类组织方式；明确多loss不自动等于互补，需看负身份重叠、归一化、实际梯度及最终读出。协同方式地图达到可接续方法研究的质量，不代表文献穷尽或项目分类收益；未训练、未正式选题。
 
-## 当前下一步：启动阶段3方向内部知识整合
-[阶段3工作安排](W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)已建立，当前状态为“已安排，尚未开始实质综合”。
+## B-S3.1 已完成：统一学习过程地图（2026-11-28）
+[第一版工作底图](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。恢复main共同指导、任务定义、SHARED_METHOD_DEVELOPMENT、W005总路线/STATE、B STATE/阶段3计划、B单篇方法目录及R1–R16报告。以单篇方法文档核具体机制，以关联报告恢复方法间联系；对关键共享资产（GraphECL、SUGRL、NCLA、C2F、RELGCL、CaliGCL、DPCAC、DCMSL、AdNGCL等）按原归属读取，未修改其他分支。
 
-下一项首先执行 **B-S3.1：建立B方向统一学习过程地图**。以本分支[单篇方法文档目录](w005_methods/README.md)为主要机制证据，以R1–R16关联研究报告为跨论文比较依据，并调用main共同研究基础和Suitable历史实验。先提取各重要方法在完整GCL中的关系依据、负对象/候选池、实际参与、比较目标与角色、动态更新、共同优化、最终读出和作者证据；明确直接适配、部分证据、邻近/不合规边界。产出工作底图，不先写最终综合结论、不提出定稿方法、不启动实验。
+地图把方法放回完整GCL过程，当前覆盖：关系证据与负角色、候选池/anchor参与、负对象构造、比较目标与任务协同、动态更新、共享参数优化及最终冻结读出；同时区分直接节点级机制、部分证据、邻近/跨域/不合规方法与基准资产。特别明确候选容量、active负集合、直接学习anchor集合和消息提供者不是同一个集合；可靠性、困难程度、权重和实际梯度不是同一量；多个loss不自动构成互补任务。地图还记录了DPCAC/GRAIL/SAGCL的真实K独立性缺口、DCMSL测试选择风险及其他论文代码/读出边界。
 
-后续依次开展：S3.2跨方法联系与实质差异比较；S3.3整合作者消融和项目历史正反证据；S3.4形成B方向整体综合报告与多个有依据的发展入口。允许按实际发现调整轮次；关键事实缺口按需定向补核，不重读全库、不以文献穷尽为前提。
+**目标达成：完成第一版可核对底图；尚未完成方向内知识综合。** 仍未统一比较各方法的公式/梯度、作者消融与Suitable正反证据；不对67个入口做同等深读，不声称文献穷尽，不提出新方法或启动训练。
 
-**本分支不自动定题、不自动启动训练**。R15/R16及阶段3成果待W005总协调吸收。
+## 当前下一步：B-S3.2 跨方法联系与实质差异比较
+依据[阶段3工作安排](W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)及[学习过程地图](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)，先选真实联系清晰、证据较充分的代表方法开展深度比较，而非重述整张地图。建议分三组，可多轮完成：
+1. **关系估计如何变成实际负作用**：ProGCL、AUGCL、Node Similarity、GRAPE、NML-GCL、AdaS、UGCL、DGCL-PU；比较关系依据、负可靠性/不确定性/困难度、权/掩码/额外正、分母与实际梯度、估计器更新和最终H。
+2. **候选集合与实际参与如何共同组织**：PNS、NegAmplify、AdNGCL、PHASES、GraphTP、E2Neg、GRAIL/B²；比较anchor/key身份、候选容量、active预算、代表节点、区域/难度分组、刷新日程和最终读出。
+3. **多个比较要求如何共同作用于同一表示**：LCN、GraphECL、SUGRL、C2F、NCLA、SimGRL、RELGCL、NeRS/SGCL；比较共用分母、同一负集合多要求、不同表示来源、关系角色变化、独立目标/共享参数及读出。
+
+这些是交叉比较入口，不是互斥分类；一个方法可以跨组。优先从完整机制和作者证据较清楚的论文开始，受限/部分论文仅在影响结论时定向补核。S3.2结束后再进入S3.3作者实验与项目历史正反证据统一分析。**本分支不自动定题、不自动启动训练**；阶段3成果待W005总协调吸收。
 
 ## 待总体整合/共享成果
 未整合：R1固定证据 [报告提交4819ef29](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md) §3.3–3.5、§4–6。GRAPE实际两种角色学习及软mask纠正、AUGCL图级/节点边界、NML学习反馈和适合性/困难性/实际作用的统一认识可供E/F与其他W调用。总协调按实际读取版本核实后写入共同知识；本轮仅写B分支，不并发修改main或W005总分支，不改Suitable。
@@ -182,3 +188,6 @@
 未整合：R15 [动态负样本调整固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/8503b5dd007e2a1b06bec1489ca37c74bdddf264/research/W005_B_R15_DYNAMIC_NEGATIVE_ADJUSTMENT_2026-11-28.md)，动态变化对象（候选身份、参与数量、权重、角色、生成）及反馈来源比较；DCGCL部分主文档、HCHSM邻近资产、ConCur主文档修订。仅B更新，待总协调吸收。
 
 未整合：R16 [不同负样本比较任务协同固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)，LCN新直接节点级负来源协同资产、HCHSM多粒度邻近任务、GraphECL/SUGRL/NCLA/C2F/RELGCL/SimGRL共享机制的统一比较。LCN文档新增于B，HCHSM为邻近参考；仅B更新，待总协调吸收。
+
+
+未整合：B-S3.1 [统一学习过程地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。该地图综合B单篇方法文档和R1–R16报告，记录完整GCL流程、方法交叉位置、任务适配/证据边界及S3.2比较入口。仅B分支工作底图，尚未进入main共同知识或W005跨方向整合。
