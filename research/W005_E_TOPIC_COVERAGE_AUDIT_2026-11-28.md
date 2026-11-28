@@ -247,3 +247,8 @@ E2现有资产已能形成多种实质不同的学习组织地图：Community-CL
 ## E14-M12第三轮补充：E4多层次表示与读出（2026-11-28）
 
 E4补充MTGCL（2026开放全文）的负样本与读出分析，并新增GLPACO（ESWA2026）摘要级主文档。现有方法呈现不同学习组织：MTGCL全局node-node真实负＋局部非邻接结构负；G-Zoom micro真实节点负、meso/macro腐化负；MGDRL node-subgraph与subgraph-subgraph负样本但无独立node-node InfoNCE；GLPACO局部/全局表示与自适应loss calibration，负池尚未核。MTGCL局部多跳非邻接负可能在同配图上放大假负压力；原文树边定义、局部权重p_i及最终读出有待澄清。GLPACO摘要报告六数据集linear-probe、四个改善，Amazon-Computers低于部分基线；全文、真实负池、K、冻结协议与代码未核。E4机制覆盖足以进入方向内整合，未核缺口如实保留。详见[E14-M12第三轮报告](W005_E14_M12_R3_E4_MULTIGRANULAR_TASKS_2026-11-28.md)。
+
+
+## E14-M12第三轮补充：E4多层次表示与任务对象（2026-11-28）
+
+E4第一版学习对象地图见[第30轮固定报告](W005_E14_M12_R3_MULTILEVEL_TASKS_AND_READOUT_2026-11-28.md)。本轮重点复用F分支G-Zoom并对照MLGCL、LS-GCL、S3-CL、tree-guided MTGCL、MGDRL等完整资产，区分：node-node、node-neighborhood、node-sampled-subgraph、node-graph summary、local-center/local-subgraph/global-node三角关系、multi-hop node views、node-prototype、subgraph-subgraph。不同方法的负对象并不相同：G-Zoom只有micro使用真实节点负，S3-CL在结构InfoNCE中使用其他真实节点并按伪簇过滤，MLGCL node-level保留真实负而graph-level使用腐化图，tree-guided MTGCL的全局/局部路径都使用真实节点负但局部树边定义存在歧义。层次池化和最终读出尚需下一轮比较，不宣布E4覆盖完成。
