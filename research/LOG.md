@@ -520,3 +520,10 @@
 ## 2026-11-28 — W005-F R20：节点—全局、节点—邻域与节点—子图任务拓展
 
 [关联报告](W005_F_R20_NODE_GLOBAL_SUBGRAPH_TASKS_2026-11-28.md)。新增DGI、MVGRL、DIMP、DGSI、SPAN、MVMI-FT、GMI/GMI++、SubG-Con八份F主文档；HCHSM复用B分支既有主文档，不重复建档。核查DGI单图corruption负patch、MVGRL双视图对称node-global MI、DIMP沿用DGI目标但改message passing、DGSI的global/local-neighborhood/structural三组目标、SPAN的谱增强node-global目标、MVMI-FT多视图/common local-global与结构重构、GMI/GMI++的node-support-graph细粒度MI及PPMI扩展、SubG-Con中心节点—context-subgraph错配比较。明确区分corruption/product-of-marginals负样本、错配node-subgraph负对、非边重构负对与传统真实节点InfoNCE负样本。本批大多数方法不保留传统节点级干净负样本；DGSI/MVMI-FT/GMI含重要结构重构项；GMI和MVMI-FT公开代码存在test-selection边界。R20完成本轮选定文献簇的补强，但F整体覆盖和C2仍未完成。更新方法索引、C2覆盖地图、STATE及main共享研究基础。未训练、未构思、未选题、未整体综合。下一轮R21继续扩展子图、全局与层次关系学习，并寻找保留真实节点负样本的跨尺度GCL。
+
+
+---
+
+## 2026-11-28 — W005-F R21：节点—邻域/子图、多图 local-global 与层次任务拓展
+
+[关联报告](W005_F_R21_NODE_SUBGRAPH_GRAPHLEVEL_TASKS_2026-11-28.md)。新增G-Zoom、HDMI、DCLN、HeGCL、InfoGraph、SUGAR六份F单篇文档；InfoMotif复用E分支主文档。G-Zoom三尺度任务中仅micro保留真实节点负样本，meso/macro使用corruption；DCLN代码含DGI node-global、rank-selected真实节点负样本和feature-dimension对比，完整论文正文待补，发现平方cosine排序与高阶正关系未屏蔽的实现边界；HDMI三种MI目标均使用corruption；HeGCL实际预训练是outline-node与meta-path-node跨视图匹配，负样本为其他真实节点错配，graph-level是下游readout；InfoGraph为多图graph-level local-global MI，负对象是其他图summary；SUGAR和InfoMotif包含监督训练/标签依赖，不计严格无监督方法。更新F单篇目录、literature索引、C1–C6覆盖审查、STATE及main共享研究基础。R21完成指定文献簇，不宣称C1/C2覆盖充分；未训练、未构思、未选题、未整体综合。下一轮R22继续扩展跨尺度节点任务与多图层次对比脉络。
