@@ -577,3 +577,8 @@
 ## 2026-11-28 — E14-M12第二轮：E2多成员共同学习方式比较（第29轮）
 
 新增[固定比较报告](W005_E14_M12_R2_E2_MEMBER_OBJECT_COMPARISON_2026-11-28.md)，复用Community-CL、FOSSIL/GSC、MGDRL、CueGCL、NCLA/N2N、STAR及高阶结构资产，比较成员分配列向量、子图成员运输、重叠ego-subgraph模糊聚合、medoid伪监督、逐成员/邻域任务和集合表示。结论：E2机制覆盖已足以形成方向内地图并停止无边界搜索；但没有已核实方法同时满足未知类别数、传统node-node真实负、群体共同判别及冻结线性评价。筛查generic hierarchical GCL审稿稿、GADREMC、CL-GCL、HAUL和M3SGCL现有摘要，未新增资产。下一项转E4多层次表示与读出定向补强。无训练或选题。
+
+
+## 2026-11-28 — E14-M12第三轮：E4多层次表示与读出研究（第30轮，部分完成）
+
+新增[GLPACO主文档](w005_methods/GLPACO.md)，补充[MTGCL主文档](w005_methods/MTGCL.md)，并形成[E4固定研究报告](W005_E14_M12_R3_E4_MULTIGRANULAR_TASKS_2026-11-28.md)。比较MTGCL全局node-node＋局部结构判别、G-Zoom micro/meso/macro、MGDRL node-subgraph/subgraph-subgraph、LS/GL-GCL多视角目标及GLPACO local/global adaptive calibration。MTGCL保留真实node-node负，但局部非邻居负可能在同配图上形成假负；G-Zoom只有micro使用真实节点负；MGDRL没有独立node-node InfoNCE；GLPACO仅摘要级。判断E4机制覆盖已足以整合，不再无边界搜索多尺度论文；保留负池/读出缺口。当前65份方法文档；无训练/选题。下一项进入E方向内部知识整合，之后返回W005总协调。
