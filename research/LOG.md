@@ -723,3 +723,54 @@
 
 ### 下一项
 执行B-S3.2主题二第二轮：优先PHASES、CGDS、ConCur，比较动态参与日程、候选重排、渐进mask/模糊关系纳入；再按原文/实现证据评估GraphTP、GRAIL、B²-Sampling的区域配额、代表节点或集合组织。继续追踪候选身份、active预算、累计key曝光、anchor/key/message-source与实际梯度。完成后再判断主题二是否达到阶段性收束条件。无训练授权、无正式选题。
+
+
+---
+
+## 2026-11-28 — W005-B 阶段3.2主题二第二轮：动态参与日程、候选刷新与区域/代表性组织
+
+### 本轮目标
+按B STATE执行主题二第二轮，比较动态参与日程、候选刷新、渐进mask、区域/代表性组织如何改变每个anchor的active候选、正负集合及实际竞争。未启动训练、未提出正式方法候选。
+
+### 恢复与核查材料
+恢复main AGENTS/RESEARCH_TOPIC/SHARED_METHOD_DEVELOPMENT、W005路线、B STATE/阶段3计划/统一地图、主题二第一轮报告。重读B单篇PHASES、CGDS、ConCur、GraphTP、GRAIL、B²-Sampling文档；复用AdNGCL v2、NegAmplify的完整参与比较及历史报告。
+外部定向核查：
+- PHASES作者预印本可读全文，复核hard-negative排序、K_t/p mask、五种日程、梯度分析和K_max参数讨论；正式期刊全文及作者代码仍未取得。
+- CGDS出版社可见全文预览补充了正/负/fuzzy zone、结构/特征关系、预处理排序及课程扩边描述；完整公式/代码/损失未取得。
+- ConCur出版社摘要/引言预览确认triplet network接收原图和不同增强视图、easy-to-hard negative memory bank；难度函数/预算/刷新/损失未取得。
+- GraphTP出版社预览与单篇文档共同支持原型条件负筛选；GRAIL出版社正式文章预览补充多头anchor-candidate/centroid相似度、伪簇等量hard-negative、WL+feature正采样及balanced loss；B²以KDD官方论文集摘要和作者项目主页核查拓扑距离覆盖与balanced/biased迭代，GCA代码仍未取得。
+
+### 主要比较结果
+1. **PHASES——动态退出困难负：** 所有节点继续作为anchor；每轮依据当前表示重排每个anchor的高相似真实负，取前K_t候选并以概率p mask，K_t按预设日程逐渐扩大。它不是逐渐增加active负样本，而是逐步扩大hard-negative屏蔽范围。固定mask/logit时，被mask负直接梯度为0；保留负单项梯度因分母变小可能增大，但负项总梯度质量和正logit吸引梯度幅度均下降。作者对K_max的经验解释把范围与平均每类节点数联系；这不证明实际调参一定使用真实类别数，但项目不能照搬按真实类均值设K_max的启发。
+2. **CGDS——正负集合共同纳入：** 出版社预览明确每个anchor的候选按结构/特征关系预排序，划分positive、negative、fuzzy zone；先选少量最有希望的正负候选，再逐步扩展两侧，fuzzy zone缩小，并按easy-to-difficult课程平滑。它与PHASES不同：CGDS同时扩展正负参与，PHASES只在其已核目标中屏蔽部分负项。模糊区是否从所有分母/辅助目标排除、扩边公式、真实标签边界、最终读出仍未核。
+3. **ConCur——有序提供负候选：** 出版社预览确认Graph Augmentations与Curriculum Contrastive Training两阶段；triplet network接收原始图和不同增强视图；负样本按easy-to-hard排序存入negative memory bank并顺序提供给统一对比目标。它与NegAmplify同时覆盖E/M/H不同，与AdNGCL固定候选容量/全局组预算/周期刷新也不同。难度函数、bank身份/表示、刷新、pacing、每阶段预算和三路参数共享未核，不能补写为在线每epoch重排。
+4. **GraphTP——原型条件候选过滤：** 所有节点仍作anchor；warm-up后聚类当前表示，按候选与anchor原型的相对关系概率决定是否保留为真实负。没有证据表明它按原型区域等量配额或使用原型作为负key；作者指出拓扑增强对整体结果贡献更大，不能把方法收益归给负筛选。
+5. **GRAIL——伪簇区域配额与balanced loss：** 出版社预览明确增强视图聚类得伪标签，多头相似度结合anchor-candidate与candidate-centroid关系，从每个非anchor伪簇等量选择hard negatives；另以WL子图结构相似度与特征相似度选多正，并提出balanced contrastive loss以平衡不同负类别梯度。等量抽样不自动保证梯度相等，loss公式和核心选择代码仍缺；Computers公开默认K=10与真实类别数相同，不能认证标签独立调参。
+6. **B²-Sampling——代表性覆盖与关系纠正迭代：** KDD官方摘要确认balanced sampling基于拓扑和embedding diversity选择代表负对，biased sampling学习并纠正高风险负pair关系，二者迭代应用。作者主页说明最短路距离用于覆盖局部至全局拓扑多样性，并展示GCA同质图敏感性/收敛分析；可见代码入口是HeCo+B²异构实现，不能据此补写GCA节点级实现或认证其标签/类别数边界。
+
+### 形成的关键区分
+- **动态退出**（PHASES）、**动态纳入**（CGDS）、**有序提供**（ConCur）、**原型条件过滤**（GraphTP）、**伪簇区域配额**（GRAIL）、**代表性覆盖+关系纠正迭代**（B²）不是同一种动态负采样。
+- PHASES与AdNGCL/NegAmplify的参与数量变化方向相反：前者扩大hard-mask范围，后两者逐步增加active负样本。
+- CGDS同时扩展正负集合；PHASES只移除部分负项。
+- GRAIL等量区域采样与balanced loss是两个不同环节；B²的拓扑/embedding覆盖也不同于PNS单次DPP集合选择。
+- 参与变化会改变正负目标归一化、梯度总量和候选曝光，不能只用负样本数量解释。
+
+### 作者证据与项目边界
+PHASES的K_max平均类规模启发存在类别数独立性边界；CGDS/ConCur预览不能认证完整损失和冻结线性协议；GraphTP整体效果主要受拓扑增强影响；GRAIL关键balanced loss代码缺失且K独立性未确认；B²仅有GCA同质图结果展示、缺完整GCA实现。所有作者结果均不是本项目复现，不跨论文排名。
+
+### 新增产物与单篇资产修订
+新增[主题二第二轮报告](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)。修订：
+- PHASES.md：增加K_max与平均类规模启发的项目适配边界；
+- CGDS.md：补充出版社预览中的正负/fuzzy zone与动态扩边；
+- ConCur.md：补充原图+增强视图triplet network及有序negative memory bank；
+- GRAIL.md：补充多头相似度、伪簇等量hard-negative、WL+feature正采样与balanced loss；
+- B2_Sampling.md：补充作者主页关于最短路径局部至全局覆盖、GCA同质图分析及HeCo代码边界。
+同步更新统一学习过程地图、阶段3计划、STATE、方法目录README和本LOG。仅修改B分支，没有修改main、W005总分支、E/F或Suitable。
+
+### 完成度与质量判断
+**本轮完成：** 主题二第二轮六种动态/区域组织方式比较完成；补充了CGDS、ConCur、GRAIL、B²的可见原文/作者项目证据，修订PHASES参数合规边界。
+**尚未完成：** CGDS/ConCur核心损失、GRAIL balanced loss和核心选择实现、B² GCA代码与biased更新规则仍缺；主题二还未比较多个负样本如何共同形成不同竞争要求。
+**质量判断：** 本轮从候选池/active集合继续推进到参与日程、正负边界、区域配额与代表性纠正，取得实质差异；但若干论文仍是部分证据，不能用摘要/预览补写精确梯度或项目合规，也不能据此判断冻结分类收益。
+
+### 下一项
+执行主题二第三轮：研究多个负样本如何共同形成不同竞争要求。优先回到GRAIL balanced loss、B² balanced/biased迭代、PNS集合内部关系、AdNGCL/NegAmplify多难度组共同分母；区分单一InfoNCE中的多负竞争、区域独立/平衡目标、集合内部相互作用和跨任务比较。关键证据不足则明确保留，不补公式；不启动训练、不正式选题。
