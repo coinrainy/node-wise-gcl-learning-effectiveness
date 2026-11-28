@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R29关联研究及F-S3.1 R1–R3（统一学习任务地图、84份本地资产映射与反向压力审查）；F-S3.2 R1/R2已完成，下一项为R3完整学习组织综合与作者/项目证据交叉判断。F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；R29完成C1–C6阶段复核。C5/C6及部分方法证据缺口仍保留，不宣称覆盖穷尽。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R29关联研究及F-S3.1 R1–R3（统一学习任务地图、84份本地资产映射与反向压力审查）；F-S3.2 R1–R3已完成，形成完整学习组织综合与四个有依据的发展入口；下一步交W005总协调开展B/E/F交叉综合。F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；R29完成C1–C6阶段复核。C5/C6及部分方法证据缺口仍保留，不宣称覆盖穷尽。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -302,3 +302,14 @@ R3确认R1七环节地图和R2的T1–T8/C1–C6索引可以描述现有主要�
 R1比较同一身份目标跨表示执行与真正不同对象任务，并区分群体关系改变负候选、pair贡献、独立目标、逐节点任务路由或负对象替代。R2进一步比较独立loss联合反传、共同分母、E/M交替、EMA/target、全局任务权重、共享encoder梯度协调、block级时间分配、独立任务训练后融合，以及这些机制如何进入最终冻结readout。
 
 主要复用LCN、MUX-GCL、gCooL、S3-CL、DCMSL、MERIT、CaliGCL、FOSSIL、MUSE、ASP、AutoSSL、PARETOGNN、ControlG、GraphTCM等已有主文档及B/E分支相关资产，不重复建档。下一项F-S3.2 R3：完整学习组织综合与作者/项目证据交叉判断；不扩展论文池、不立即构思方法、不选题或实验。
+
+
+## F-S3.2 方向内完整学习组织综合（2026-11-29）
+
+- [R1：学习对象与关系信息作用位置比较](../W005_F_S3_2_R1_TASK_OBJECTS_AND_RELATION_CONTROL_COMPARISON_2026-11-29.md)
+- [R2：训练协调、梯度路径与最终读出比较](../W005_F_S3_2_R2_TRAINING_COORDINATION_GRADIENT_PATH_AND_READOUT_2026-11-29.md)
+- [R3：完整学习组织综合与作者/项目证据交叉判断](../W005_F_S3_2_R3_INTEGRATED_LEARNING_ORGANIZATION_AND_EVIDENCE_2026-11-29.md)
+
+R3形成四个有依据的发展入口：身份竞争与关系信息协同；身份与群体/上下文任务的梯度协作；多表示来源、任务职责与最终冻结表示；多任务协调与训练过程组织。它们不是互斥候选或正式选题。作者消融和Suitable历史正反证据共同说明，多任务互补与梯度变化必须结合真实负对象、参数更新、训练日程和最终readout判断。
+
+F-S3.1、F-S3.2 R1–R3完成；下一步由W005总协调开展B/E/F交叉综合。未授权方法构思、选题或实验。
