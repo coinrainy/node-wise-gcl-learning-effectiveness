@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前已完成F1及F2首轮。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前已完成F1–F3首轮。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -10,5 +10,9 @@
 | [H/Z](HZ_project_asset.md) | F1/F2；项目内部配方，非外部论文 |
 | [RGRL](RGRL.md) | F2；完整原文/同配图主代码已核，KL方向与代码评价模式边界、项目教师反例 |
 | [RELGCL](RELGCL.md) | F2；完整原文核心目标/消融已核，官方代码及实际选参待核 |
+| [STAR](STAR.md) | F3；原文、核心代码和少样本评价已核，任务适配/读出边界 |
+| [DCMSL](DCMSL.md) | F3；正式预览、完整核心训练代码已核；全文及消融待核 |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
+
+[F-R3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/31fa56757467a32fc1e6f3a69fa81cbd252c623d/research/W005_F_R3_COMMON_INDIVIDUAL_TASK_COORDINATION_2026-11-28.md)；gCooL/HomoGCL/CSGCL/GSC/FOSSIL复用E主文档，非F新建。
