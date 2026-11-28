@@ -398,3 +398,10 @@
 ## 2026-11-28 — W005-E R2：成员集合共同学习（GSC→FOSSIL）
 
 恢复main指导、W005路线/资产规范、三分支目录及旧direction-2有关记录；未找到旧FOSSIL专篇。选择FOSSIL原文明确前身GSC开展关联研究，补核两篇原文、固定作者代码与实验表格。新增[GSC](w005_methods/GSC.md)、[FOSSIL](w005_methods/FOSSIL.md)主文档及目录，形成[关联报告](W005_E_R2_SUBGRAPH_MEMBER_COLEARNING_2026-11-28.md)（固定ee5f5ec）。核实GSC共享T及实际GWD用WD计划、缺传统节点负/测试选encoder；FOSSIL保留子图比较并加入真实节点对比、融合gate两步独立更新、代码cost/邻接差异、LRE取最高test；Table3缺同架构node-only、pooling在部分图不弱。关联E1与历史反例，保留重叠群体成员任务及多层读出发展空间，不定新方法。E2首组基本完成，未覆盖其他全部成员组织；部分PDF截图验证受限，用arXiv补核，未运行代码或训练。下一项横向进入E4多层表示形成与读出，E3保留；R3后轻量检查方向覆盖。仅改本分支，待总体整合写STATE，不改main/W005总分支/Suitable。累计2轮。
+
+
+---
+
+## 2026-11-28 — W005-E R3：多层表示与最终读出，三轮阶段检查
+
+恢复main/W005/三分支资产索引及历史EA-MGCL、MGRD、GL-GCL/LS-GCL记录；EA-MGCL关键全文仍未得。研究S3-CL正式原文和公开主脚本9064e03f、DCMSL出版社预览及端到端代码a8d7a1e；新增[S3-CL](w005_methods/S3_CL.md)、[DCMSL](w005_methods/DCMSL.md)主文档（证据不对称），目录累计7篇；复用F的FB-GCL/H/Z。核实S3-CL原文多尺度投影和H原型任务/动态推断，公开main仅平均输入、自对比、固定KMeans、无EMA实际路径及线性评估；DCMSL可微社区mean+真实节点负、实际delta<1削弱跨组竞争、静态预处理索引疑点及NNI test边界。关联学习对象粒度、表示计算、任务位置与最终读出，结合历史实际证据。详见[R3报告](W005_E_R3_MULTILEVEL_REPRESENTATION_2026-11-28.md)（固定1b29333）。E4首组基本完成，PDF截图/全文部分受限、未运行代码或训练；三轮检查E1/E2/E4首组有实质进展、E3尚待独立研究。下轮E3从DPCAC/IGCL-CS等实际群体形成及任务用途切入，随后按质量进行E内综合。仅本分支，待总协调共享写STATE，未改main/W005总分支/Suitable、未定题。累计3轮。
