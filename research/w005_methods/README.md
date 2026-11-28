@@ -102,3 +102,5 @@
 **主题二第一轮已形成[候选集合、实际参与集合与Anchor/Key角色比较报告](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)**：比较PNS集合级选择、NegAmplify逐anchor难度分层与全局数量日程、AdNGCL v2固定候选池/全局组预算/跨epoch身份管理、E2Neg中心anchor/key缩减及训练图重构。明确anchor、key、active负集合和message source的区别，以及集合内部多样性、难度覆盖、跨epoch身份刷新和全局代表节点选择的差异。下一步开展主题二第二轮，比较PHASES、CGDS、ConCur的动态参与日程及GraphTP/GRAIL/B²-Sampling的区域/代表性组织（按证据等级定向核查）。
 
 **主题二第二轮已形成[动态参与日程、候选刷新与区域/代表性组织报告](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)**：比较PHASES逐步屏蔽hard negatives、CGDS正负集合扩展/fuzzy zone缩小、ConCur easy-to-hard memory bank、GraphTP原型条件过滤、GRAIL伪簇区域等量hard-negative与balanced loss、B²-Sampling代表性覆盖/高风险关系纠正。同步修订PHASES、CGDS、ConCur、GRAIL、B²单篇文档；下一步主题二第三轮研究多个负样本如何共同形成不同竞争要求。
+
+**主题二第三轮已形成[多个负样本在对比损失中的组织与梯度作用报告](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)**：区分负集合选择与对比损失本身。常见节点级InfoNCE中，各负样本分别与anchor计算相似度并共同进入分母，梯度通过共同分母归一化耦合，但不等于负样本之间直接对比。NegAmplify/AdNGCL按难度分组后仍使用共同分母；PNS的DPP作用于集合选择且核索引有疑点；GRAIL提出balanced contrastive loss但公式/实现缺失；B²修订正负pair关系不等于负样本间直接对比。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二已阶段性收束，下一步转入主题三“负样本对象如何构造与组合”。
