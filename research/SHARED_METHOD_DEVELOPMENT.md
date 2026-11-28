@@ -759,3 +759,34 @@ F完成84份本地方法/项目资产映射并对统一地图进行反向审查�
 5. **R3补充的负对象边界继续生效：** N-real、N-group、N-context（注明node-subgraph/node-global/graph-summary）、N-corrupt、N-mismatch，并保留N-edge与N-feature子类。边重建中的非边负、特征维度竞争与真实节点embedding负不可互换。
 
 这些是任务地图和跨方向比较的共同检查点，不构成新的方法路线、正式选题或实验授权。
+
+
+## W005-F S3.2 R2：训练协调、梯度路径与最终冻结读出的共同检查点（2026-11-29）
+
+来源：[F-S3.2 R2详细比较报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R2_TRAINING_COORDINATION_GRADIENT_PATH_AND_READOUT_2026-11-29.md)。本节吸收可跨B/E复用的机制认识；B分支主题四已有独立loss、共同分母、梯度路径和消融报告，具体原始证据仍留在各分支主文档。
+
+### 1. 训练协调机制不能合并为“多任务动态调整”
+
+1. **同一步独立loss联合反传：** 每项loss各自归一化，梯度在共享参数处相加。与多个比较项共用同一InfoNCE分母不同，后者通过softmax归一化发生耦合，不是独立loss梯度简单相加。
+2. **交替参数更新：** CaliGCL交替更新节点编码器和关系判断器；FOSSIL交替更新编码器/生成器与融合门控；MUSE交替更新表示模块与融合控制器。交替的参数组、每一步实际计算的目标及stop-gradient不同，不能只按“两个阶段”归类。
+3. **EMA/target参照：** MERIT的online分支接收cross-network与cross-view损失，target停止梯度并由EMA更新；S3-CL在E/M过程中使用动量表示推断原型，M-step仍联合优化结构和语义目标。target提供后续训练参照，但不自动成为最终节点读出。
+4. **全局任务权重：** AutoSSL根据伪同配性代理搜索/更新loss权重；权重不是逐节点任务路由，也不是任务执行次数。其任务池不是标准节点身份负样本GCL。
+5. **共享encoder梯度协调：** PARETOGNN按每个任务在共享encoder上的梯度求最小范数组合；最优权重可能为零，且其任务池含预测/重建，作为邻近机制参考。
+6. **block级时间分配：** ControlG每个block只执行一个任务，按计划份额和累计执行次数选择任务；它改变任务获得的更新次数，不等于loss权重，也不能保证消除跨block干扰。
+7. **独立任务训练后融合：** GraphTCM先分别训练任务表示，再测量冻结表示间的线性迁移关系并融合；它不测共享encoder梯度兼容性。
+
+### 2. 共享encoder与最终readout之间必须追踪实际路径
+
+- gCooL的DeCA输入detach，主要更新社区中心；community key也detach，节点编码器主要从anchor侧community contrast接收梯度。DCMSL的社区均值可微，群体损失通过均值路径回传到成员。二者的“节点+群体任务”不是同一种梯度职责。
+- S3-CL的结构/语义目标共同更新online encoder，动量原型是训练参照；MERIT的target是正负key参照，最终读出仍来自online encoder。
+- LCN/MUX-GCL的中间层可参与训练而不进入最终readout；是否进入readout和是否通过共享/相连参数影响最终节点表示是两个问题。
+- MUSE/FOSSIL的融合表示进入节点对比目标，但融合控制器在独立阶段更新；ASP最终求和读出由各分支目标塑造，却没有直接对最终求和张量再做一次对比。
+- GraphECL最终只读MLP属性分支，GNN分支提供训练参照；GraphTCM融合的是独立训练的任务表示。不能仅凭某分支出现在训练图中，就说它直接成为最终节点表示。
+
+### 3. 作者消融与Suitable历史的解释边界
+
+- gCooL、S3-CL等作者消融支持各自完整配方中的组合收益，但不能证明每个目标全程都直接更新同一节点表示。
+- LCN作者消融在PubMed出现反向结果；MERIT作者消融差异有限；PARETOGNN节点分类相较普通加权和仅有较小平均rank变化且存在单图反例。多任务收益依赖具体任务、图和读出。
+- Suitable W004成员辅助Cora 85.0000%相对自身属性辅助84.9136%仅+0.0864pp，配对方向不一致；CiteSeer成员方案70.9639%低于GRACE H 71.2851%。W003条件关系目标虽改变梯度，但与统一鲁棒方向高度相似，未建立独立分类收益。H/Z及上下文正目标仍保留其正面结果，但完整配方增益不能归因于单一任务。
+
+这些共同检查点不意味着偏好某一种更新策略，也不构成新方法方向或实验授权。判断任务是否互补，仍需同时检查比较对象、实际负池、共享参数梯度、更新顺序、最终读出和匹配作者/项目对照。
