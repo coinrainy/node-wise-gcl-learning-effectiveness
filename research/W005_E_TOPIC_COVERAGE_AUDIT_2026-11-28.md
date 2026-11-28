@@ -182,3 +182,13 @@
 - **项目适配**：GCLPS比SAMCL更接近本项目的普通节点级GCL与真实节点负要求，但全文、类数、读出和代码证据仍不足；SAMCL仅作为非对齐子图与节点—子图机制的GAD邻近参考。
 - 当前E分支60份方法主文档（58图相关＋2跨域，含任务邻近/部分核查），不等于60个合规方法。下一轮E14-M9第三轮优先补核GCLPS全文/代码新来源及寻找更直接的普通属性图node-subgraph/subgraph-subgraph方法。
 详见[E14-M9第二轮固定报告](W005_E14_M9_SECOND_ROUND_SUBGRAPH_ALIGNMENT_AND_KERNEL_GUIDED_POSITIVES_2026-11-28.md)。
+
+
+## E14-M9第三轮补充（2026-11-28）
+本轮补充完整核查DCL-GFD，研究node-subgraph关系如何从对比目标进一步影响邻居成员组织；不改变原始六专题审查时点，也不宣布覆盖充分。
+
+- **DCL-GFD（AAAI2025）**：新增[DCL-GFD主文档](w005_methods/DCL_GFD.md)。完整原文Eq2–13确认RWR采样局部子图、mask目标节点特征、GCN编码和mean pooling，目标节点经FFN，cosine相似度作为benign/fraud异常倾向；label-aware node-subgraph contrastive objective使用部分标注的benign/fraud集合，倾向分数再将邻居分为benign-like与fraud-like两路分别聚合，最后与ego表示拼接；联合监督weighted BCE。四个fraud数据集，4:2:4划分、5次运行。它是部分监督fraud detection，不是无监督GCL，标签直接进入训练目标。
+- **与SAMCL/GCLPS/GL-GCL的区别**：SAMCL node-subgraph/EMD是GAD评分任务；GCLPS子图核只负责node-node正样本筛选；LS/GL-GCL把node-subgraph/subgraph-subgraph作为多粒度对比对象；DCL-GFD把node-subgraph相似度转为成员角色评分，直接改变邻居消息聚合。相似术语对应不同作用位置。
+- **覆盖判断**：M9三轮已形成多个不同的跨粒度/成员关系组织实例，但多数直接方法证据仍部分或任务不匹配；DCL-GFD的完整机制依赖标签，不能满足无监督约束。E2/E4仍有缺口，不进入正式方向综合。
+- 当前E分支61份方法主文档（59图相关＋2跨域，含任务邻近/部分核查），不等于61个合规方法。下一项E14-M10返回E3/E1群体形成与节点表示反馈，复用AUAR/EA-MGCL/DPCAC/MCGRL/gCooL，继续核实固定/在线/软群体、可微成员分配及其对最终节点表示的作用。
+详见[E14-M9第三轮固定报告](W005_E14_M9_THIRD_ROUND_NODE_SUBGRAPH_GUIDED_NEIGHBOR_GROUPING_2026-11-28.md)。
