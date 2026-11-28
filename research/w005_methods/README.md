@@ -178,7 +178,7 @@
 | 主文档 | 论文与证据状态 | 对 F 的定位 |
 |---|---|---|
 | [MUX-GCL](MUX_GCL.md) | Electronics2025；正式全文、消融和作者代码静态核查；代码缺失依赖/配置，默认权重及test-selection存在边界 | 最终层与所有中间层跨视图比较；真实节点负样本按拓扑patch affinity软加权；中间层只承担训练职责 |
-| [h-GCL](h_GCL.md) | IJMLC2026；正式摘要/引言及算法预览，代码未公开 | node/local/global正样本任务，online/target参照；负池、读出和正则项完整公式待核 |
+| [h-GCL](h_GCL.md) | IJMLC2026；正式摘要/引言及算法预览，代码未公开 | node/local/global正样本任务，online/target参照；L_OC/L_MI正则公式可见，核心负池和读出待核 |
 | [UGT-GCL](UGT_GCL.md) | TKDE2024；摘要级，未取得全文/作者代码 | augmentation-free Graph Transformer、nearest-neighbor正样本、多尺度表示；C3/C5候选 |
 | [USAF-GCL](USAF_GCL.md) | Pattern Recognition2024；摘要级，未取得全文/作者代码 | global/local语义视图与pseudo-homology；真实标签含义和负池待核 |
 
