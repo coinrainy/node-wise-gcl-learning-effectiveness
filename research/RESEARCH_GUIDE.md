@@ -4,3 +4,5 @@
 - [W005当前状态](STATE.md) 与 [日志](LOG.md)。
 - [R1困难负对象的群体构造](W005_R1_NEGATIVE_GROUP_MIXING_2026-11-28.md)：ProGCL-mix与M-Mix原文机制、作者证据、同群成员构造额外负对象的完整发展与简单参照。不是已验证方法；允许独立发展其他学习兴趣。
 - [W001详细历史及机制入口](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/RESEARCH_GUIDE.md)：避免重复成员支持、组均值、局部难负、负集合等候选。
+
+- [R2竞争节点共同对比任务](W005_R2_SHARED_COMPETITOR_TASKS_2026-11-28.md)：历史H/Z真实代码及匹配正面结果；i-Mix软身份与M-Mix混合anchor的具体差别；H组合关系目标/Z份额身份的完整候选及退化边界。R1不默认续接，R2亦非已确认方向。
