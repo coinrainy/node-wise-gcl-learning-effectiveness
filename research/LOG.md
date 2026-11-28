@@ -547,3 +547,8 @@
 ## 2026-11-28 — E14-M9第二轮：子图对齐与子图核引导的节点关系学习（第24轮，部分完成）
 
 新增[SAMCL](w005_methods/SAMCL.md)、[GCLPS](w005_methods/GCLPS.md)两份主文档及[E14-M9第二轮固定报告](W005_E14_M9_SECOND_ROUND_SUBGRAPH_ALIGNMENT_AND_KERNEL_GUIDED_POSITIVES_2026-11-28.md)。SAMCL（IEEE TNNLS2025）摘要与论文链接代码静态核查：两种局部子图视图，节点—子图CoLa判别，使用target-conditioned marginals及拓扑距离重标定的Sinkhorn/EMD对齐非对齐子图，另有masked target reconstruction；任务为GAD，负对象为batch子图，代码存在transport plan detach、负分数detach和排序选低相似负等疑点，未运行。GCLPS（Applied Soft Computing2026）出版社摘要/方法片段确认原图一跳邻居与k-hop子图核语义正样本取交集，剩余node pairs为负；它仍是node-node对比，子图核只是正关系评分器，全文/代码/冻结读出未核。补充ArieL的graph-level定义：多个独立图实例作为super-node，不等同单图内子图任务。当前60份方法文档（58图相关＋2跨域），无代码运行、无复现、无训练、无正式综合或选题。下一项E14-M9第三轮优先补核GCLPS新全文/代码来源及更直接的普通属性图node-subgraph/subgraph-subgraph方法。
+
+
+## 2026-11-28 — E14-M9第三轮：node-subgraph关系驱动邻居成员分组（第25轮，部分完成）
+
+新增[DCL-GFD](w005_methods/DCL_GFD.md)及[E14-M9第三轮固定报告](W005_E14_M9_THIRD_ROUND_NODE_SUBGRAPH_GUIDED_NEIGHBOR_GROUPING_2026-11-28.md)。AAAI2025完整原文Eq2–13及作者实验已核：RWR子图mask目标特征、GCN+mean pooling形成subgraph embedding，目标node经FFN，cosine node-subgraph similarity估计benign/fraud倾向；部分标签进入label-aware node-subgraph contrastive loss，倾向分数再将邻居分成benign-like/fraud-like两路分别聚合，联合监督weighted BCE。该方法不是无监督GCL，标签直接进入损失，作为成员角色估计影响邻居消息的邻近参照。独立认识：node-subgraph关系可以是独立对比目标（LS/GL-GCL、SAMCL）、node-node正关系评分器（GCLPS）或成员角色/消息控制信号（DCL-GFD）。当前61份方法主文档（59图相关＋2跨域）；无代码运行、无训练、无正式综合或选题。M9三轮后暂时转向E14-M10群体形成与节点表示反馈，保持M9缺口开放。
