@@ -385,3 +385,9 @@
 ## 2026-11-28 — W005-B R1：负关系适合性、困难程度及实际利用
 
 恢复main共同指导、W005总体路线和本分支0轮STATE，形成轻量地图并完成第一组关联研究。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md)。调用既有ProGCL/Node Similarity原文记录，新核AUGCL v2方法/节点实验与图级实现、GRAPE官方四个代码文件（原文403）、NML正式PDF/Alg1/消融；直接读取Suitable W001负集合与W003固定报告的有关反例。实质增量：区分负可靠性、困难性、真实负梯度/角色、学习反馈；更正GRAPE连续软mask及weight正项仍含原负竞争；AUGCL公开图级代码不认证节点实现；NML反馈不保证语义正确。作者实验与项目结果、推断、假设分别保留。本轮目标达到可接续程度，未穷尽近邻，GRAPE作者原文/消融、AUGCL节点实现、Node Similarity正式实现及NML源码等仍有缺口；未做新训练、定稿或正式选题。累计1轮。下一组研究多负对象竞争及负集合组织，以PNS、NegAmplify、AdNGCL等真实学习联系及W001反例为基础；保留本组深核及其他入口。仅更新B分支，报告固定提交4819ef29015c0f2407ccb4c31e794acf03d2b6d2，待总协调吸收共享成果。
+
+
+---
+
+## 2026-11-28 — W005-B 单篇方法资产组织调整（不新增轮次）
+用户要求B/E/F均同步积累重要相关论文的完整方法文档。按[W005共同规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)，整理首轮ProGCL、Node Similarity、AUGCL、GRAPE、NML-GCL（5篇），见[固定资产目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3dee571bfea6cb308522f54b7bd98530529a0aa1/research/w005_methods/README.md)。复用既有报告/原文/代码证据，明确各文档完整机制与未核边界，不冒称新精读、复现、分类增益。关联报告加资产链接，STATE新增接续规则，既有研究轮次和下一项研究任务保持，未新训练、正式选题或修改全局任务。后续读取三个目录去重，主文档归属与共享证据由总协调按实际情况管理。
