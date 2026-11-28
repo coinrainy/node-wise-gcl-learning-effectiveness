@@ -461,3 +461,10 @@
 ## 2026-11-28 — W005-E R10：群体与个体双粒度共同学习
 
 恢复main指导、共享经验、总体路线及B/E/F目录。CGKS、结构熵编码树GCL、TKDE多尺度注入只核题录/摘要，全文访问受限，按实际证据选择StructComp、DKGCCL及CL-GCL。新增[StructComp](w005_methods/StructComp.md)（ICLR2024全文/fa5d0954 GRACE主代码）、[DKGCCL](w005_methods/DKGCCL.md)（AAAI2026原文/附录/992ba40a同配主代码）、[CL-GCL](w005_methods/CL_GCL.md)（ICML2026正式摘要/4d5ccef5同名公开实现，全文与官方最终对应待核）。区分社区替代实例、真实成员核与群体核共同作用、社区锚点对多个成员；更正DKGCCL简单社区负概括，真实成员贡献并非传统实例任务；实际类数选参、蒸馏与test-max边界。CL-GCL成员标量自归一化恒1、社区正和/负均值，非全部作者实验证明。详见[R10关联报告](W005_E_R10_NODE_GROUP_GRANULARITY_LEARNING_2026-11-28.md)固定26324d1。累计27份（26图相关＋1视觉），未运行、无训练/选题。嵌套跨尺度入口保留，R11拓宽潜在语义因素与多表示分工；不提前正式综合，不恢复D001。仅更新E分支，跨方向认识待总协调。累计10轮。
+
+
+---
+
+## 2026-11-28 — W005-E R11：潜在语义因素与多表示分工
+
+恢复STATE、main共同基础、三分支最新目录及历史A路线机制索引。新增[CDLG](w005_methods/CDLG.md)（IEEE CYBER2023预印本及32b1c1f主代码补核）、[SMDGCL](w005_methods/SMDGCL.md)（软件学报2026-09-18在线正式全文/关键截图新核）、[DGCL图级](w005_methods/DGCL_graph.md)（NeurIPS2021原文/作者消融，邻近图任务）。CDLG实际CI循环仅最后跨通道项并混入最后节点负，仍有CI梯度而非完整设计；SMDGCL各通道共用匹配关系、部分传统负变正，作者分类与低相关代理非一致，GCLPS错引/源码及冻结边界；DGCL实例条件因素学习与F的ASPECT融合指导不同。复用COIN/E²GCL及旧MGRD（原文仍未得），不重复建档。详见[R11关联报告](W005_E_R11_LATENT_FACTORS_AND_REPRESENTATION_ROLES_2026-11-28.md)固定4ad4dc3。累计30份主文档（非全合规），无运行、实验或选题。下一项R12结构模式的成员群体及实际学习任务，核CTAug节点路径/GCHL等，MHGCL先核任务；保留其他开放入口，不提前正式综合。仅E分支更新，共享证据待总协调。累计11轮。
