@@ -86,6 +86,7 @@ Pattern Recognition 2024的摘要称，该方法通过graph learner和后处理�
 
 ### F分支已有方法
 
+- [LCN](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/LCN.md)已在F-R9研究，本轮不重复建档。LCN在原图上对浅层与深层表示进行比较，并在实现中保留输入特征辅助项；MUX-GCL则在两种增强视图之间让最终层与所有尺度表示比较，并通过patch affinity软加权真实节点负样本。二者共同支持“中间表示可承担训练参照、最终深层表示负责读出”，但不是相同的学习组织。
 - [DAMR](https://doi.org/10.1016/j.knosys.2025.114482)已在F-R13登记为部分证据。本轮重新确认其“global”主要指通过图重构动态调整全局结构，local部分通过mutual rectification估计邻居对anchor的贡献；不能将其直接称为node-to-global-representation任务。全文、精确负池、读出及代码仍待核，不重复建档。
 - LCN、DGI、MVGRL、DIMP、DGSI、G-Zoom、DCLN、HDMI、GraphLoG、LS-GCL、MSSGCL及其他F既有资产按原文档复用。
 
