@@ -505,3 +505,14 @@
 ### R15追加补证（2026-11-28）：HSAN与动态pair权重
 
 在R15报告固定后，继续补充HSAN（AAAI2023）作为动态负权/样本权重的图聚类邻近方法。核对AAAI原文Eq.(3)–(11)、Alg.1及作者yueliu1999/HSAN的train.py、model.py、utils.py、setup.py、opt.py：每10 epoch重新编码、K-means伪聚类、选择高置信节点并根据当前属性—结构相似度与伪关系更新pair权重；困难正对（同伪簇低相似）和困难负对（异伪簇高相似）均增权，容易pair降权，完整真实节点pair候选仍在InfoNCE中。关键不合规边界：代码由真实标签计算cluster_num，并每10 epoch用真实标签ACC/NMI/ARI/F1评估且以ACC更新最佳结果，因此不符合本项目无真实类别数/无标签checkpoint选择/冻结线性分类约束。新增[HSAN主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HSAN.md)，并修订R15报告和B目录。另记录HBSAN（IPM2025）出版社摘要：对不可靠hard-boundary pair动态调权/屏蔽，作为摘要级图聚类邻近线索，不升级完整机制；UDGCL（Engineering Applications of AI2026）摘要称以temporal contrast uncertainty调节时间窗口和多尺度负权，属于动态图任务，暂作邻近线索。当前研究资产入口从66增至67（本分支57、共享10）；R15结论仍为动态机制地图可支持方法研究，但不代表全部直接合规或穷尽。
+
+
+---
+
+## 2026-11-28 — W005-B 阶段3工作安排（非实质研究轮次）
+
+用户询问B分支是否可以进入阶段3、如何开始、是否应结合单篇论文文档以及下一步任务安排。恢复main最新AGENTS/RESEARCH_TOPIC/SHARED_METHOD_DEVELOPMENT、W005整体路线及B最新STATE、R15/R16报告和单篇方法资产规范。确认B已经完成16轮关联研究及两个补充专题，具备开展方向内部知识整合的条件；但尚未进行阶段3实质综合。
+
+建立[W005-B阶段3工作安排](W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)，明确以单篇方法文档作为具体机制事实入口、R1–R16关联报告作为跨论文比较基础、main共同研究基础和Suitable历史实验作为项目级证据。阶段3分为：S3.1统一学习过程地图；S3.2跨方法联系与实质差异比较；S3.3整合作者消融和项目历史正反证据；S3.4形成B方向整体综合报告及多个发展入口。明确不逐篇重写、不重新精读全库、不把67个资产入口视为同等证据、不要求文献穷尽，不在本阶段定稿方法或启动训练。
+
+当前第一项任务明确为B-S3.1：从完整GCL训练过程提取方法的关系依据、负对象/候选池、实际参与、比较目标与角色、动态更新、共同优化、最终读出和作者证据，形成可追溯工作底图。阶段3计划已写入B分支STATE；本次仅为工作安排，不新增实质研究轮次、方法候选、选题或实验授权。
