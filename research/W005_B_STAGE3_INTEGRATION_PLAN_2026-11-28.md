@@ -2,7 +2,7 @@
 
 日期：2026-11-28  
 分支：`phase2/w005-b-negative-learning`  
-状态：**执行中；S3.1第一版地图已完成，S3.2四主题结构已确定，主题一、主题二均已阶段性收束，主题三第一轮已完成并继续开放**  
+状态：**执行中；S3.1第一版地图已完成，S3.2四主题结构已确定，主题一、主题二均已阶段性收束，主题三两轮比较已完成并继续开放**  
 依据：main 最新 `AGENTS.md`、`RESEARCH_TOPIC.md`、W005 `W005_RESEARCH_ROADMAP.md`、B 最新 `STATE.md`、`w005_methods/README.md` 及 W005 单篇方法资产规范。
 
 ## 1. 阶段3的目标
@@ -169,4 +169,4 @@ S3.2采用**四个比较主题 + 三个贯穿观察维度**。四个主题用于
 
 ## 6. 当前接续指令
 
-**B-S3.1已完成第一版工作底图**：[W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。B-S3.2采用四个比较主题与三个贯穿维度。主题一已完成两轮比较及关系证据覆盖检查，现已阶段性收束。主题二已完成三轮比较并阶段性收束。主题三第一轮已形成[负样本表示的构造方式及其在GCL中的实际角色报告](W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)，比较ProGCL-mix额外负样本key、M-Mix混合anchor、ID-MixGCL混合anchor与身份目标、HNGCL共享生成负样本集合、WLGCL关系不一致候选及插值负样本、HiTCo-GCL扰动特征后重新编码、DropMix节点—图摘要BCE及DCGCL证据受限的双通道生成。核心认识：混合/生成不一定是在原InfoNCE分母中增加负样本；需要分别判断新表示承担anchor、正样本还是负样本角色，以及原真实节点负样本是否保留、损失形式和梯度路径是否改变。M-Mix论文与代码、DropMix论文与代码有重要差异；ID-MixGCL改变正样本身份目标；DCGCL对象粒度仍未知。主题三未收束，下一轮补充非混合式负样本表示构造、图/特征扰动生成及反事实负样本，优先HiTCo-GCL、DCGCL和CGC/CCGC等尚未充分核实的工作。继续按论文/代码证据区分对象单位、正负集合、分母和梯度路径。S3.2不写最终综合报告、不定稿方法、不启动训练。
+**B-S3.1已完成第一版工作底图**：[W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。B-S3.2采用四个比较主题与三个贯穿维度。主题一已完成两轮比较及关系证据覆盖检查，现已阶段性收束。主题二已完成三轮比较并阶段性收束。主题三已完成两轮比较但继续开放：第一轮[负样本表示的构造方式及其在GCL中的实际角色报告](W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)比较额外负样本key、混合anchor、身份目标调整、扰动输入再编码及节点—图摘要判别；第二轮[非混合式图/特征扰动与生成视图的节点级学习作用报告](W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)补充ArieL、ACGA、DNGCL及CGC/CCGC/BalanceGCL图级负图。核心认识：ArieL对抗视图作为第三个节点级视图，同节点为正、其他节点为负key；ACGA论文中的负生成图同节点表示承担triplet负角色，但官方节点分类代码使用真实标签且与论文目标不一致；DNGCL是原始/增强节点差异学习与跨尺度MI，不等于传统节点负池；CGC/CCGC/BalanceGCL是图级负样本，不计节点级覆盖。下一轮主题三第三轮，围绕真正改变节点级负对象/负样本表示而非仅改变正视图或图级负图的成熟方法做定向覆盖补充，优先复用ArieL、HiTCo、ACGA、LAD、AD-RGCL、DAENS及DCGCL已有证据，核对对象身份、原真实负样本保留、分母、梯度路径和最终冻结读出。S3.2不写最终综合报告、不定稿方法、不启动训练。
