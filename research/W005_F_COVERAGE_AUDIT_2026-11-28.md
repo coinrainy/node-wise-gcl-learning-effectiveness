@@ -463,3 +463,39 @@ ML²-GCL是R26最接近项目约束的直接方法；UGCL也是直接候选，�
 ### 下一项R28
 
 继续寻找普通同配属性图中，群体数量不依赖真实类别数、同时保留传统节点级负样本并有独立node-community/community-community目标的GCL。优先查找无标签分区比例、非参数原型、自组织聚类及层次群体方法；继续补核SCGAT的负池和K规则，若无新来源则保留部分证据。仍不进入方法构思、整体综合或实验。
+
+
+---
+
+## R28补充：未知K、真实节点负样本与多层次对象任务（2026-11-28）
+
+[R28固定报告](W005_F_R28_UNKNOWN_K_AND_MULTILEVEL_NODE_CONTRAST_2026-11-28.md)。
+
+### C3/C4/C5：本轮最重要的新增与复用认识
+
+- **S3-CL（E分支复用）**：DPMM从节点表示推断未知原型数量；结构对比保留真实节点embedding负样本，但正式论文§4.1明确负候选仅从不同伪原型的节点中选；语义项以所属原型为正、所有原型为竞争对象，直接更新共享encoder。论文使用独立Logistic Regression进行linear evaluation。它是当前最接近R28交叉条件的论文级完整方法；但E分支已有代码审计显示公开main脚本未执行论文的完整DPMM/跨尺度结构对比路径。
+- **RGC（F新增）**：RL从有界K∈[2,10]中选择群体数；节点InfoNCE的负样本是其他真实节点embedding；cluster KL更新encoder，node/cluster state与群体紧凑/分离reward训练Q网络。它不是独立node-to-prototype contrastive loss，且作者代码按NMI选择best K，只有聚类评价。
+- **MHGC（F新增）**：node-node、node-subgraph、subgraph-subgraph三个不同对象层次的对比任务共享模型；BMM和伪簇关系调节pair权重。代码cluster_num直接取真实标签唯一值数量，最终聚类指标每epoch按ACC选择，不符合无真实类别数/冻结线性协议。
+- **RCLG（F新增）**：节点InfoNCE保留真实节点负；cluster centers主要作为global attention的key/value上下文，而非独立原型对比目标。作者代码K直接来自真实标签类别数，且将邻接关系写成BCE邻接重建，不能作为项目合规方法。
+- **MSCH/HALO/CGEN（部分线索）**：近年出现cluster-aware hard mining、graph-to-node/node-to-node、双层cluster/instance hardness等多粒度任务；完整真实节点负池、K规则和冻结读出尚未核实，不计完整直接方法。
+
+### 关键比较
+
+| 方法 | 未知K | 真实节点负样本 | 群体/多层次学习角色 | 项目边界 |
+|---|---|---|---|---|
+| S3-CL | DPMM推断 | 保留，按不同伪原型筛选 | node-to-prototype语义softmax | 论文linear evaluation；公开主代码不忠实 |
+| RGC | RL在2–10范围选择 | 保留 | cluster KL + 群体状态/奖励选择K | 聚类评价；NMI选择best K |
+| MHGC | 否，K取真实类别数 | 保留 | node-node/node-subgraph/subgraph-subgraph | 聚类评价、测试选择 |
+| RCLG | 否，代码K取真实类别数 | 保留 | prototype attention上下文 + cluster KL | 邻接BCE、聚类评价 |
+| IGCL-CS | 是，METIS比例×N | 不保留，改群体中心负 | node-community成员对齐及群体竞争 | 群体负替代节点负 |
+
+**R27结论修正：** “未知K与真实节点负样本同时出现尚无已核方法”是由于没有调用E分支S3-CL交叉资产造成的过宽判断。S3-CL论文已经提供这一组合，并有node-to-prototype独立语义目标。R28已将其纳入F交叉地图。不能把已研究过的论文重新包装成新发现，也不能忽略它的代码/评价边界。
+
+### 当前覆盖判断
+
+- C3/C4进一步补充了群体原型作为对比目标（S3-CL）、群体状态与奖励（RGC）、局部子图对象任务（MHGC）、原型注意力上下文（RCLG）四种不同作用。
+- C5明确了未知K与真实节点负样本可共存；真实节点负也可以由伪原型关系筛选，而非全部其他节点均匀采样。
+- C6补充了RL式K选择与训练期伪原型重估，但不能将它们与epoch-level对比任务课程混同。
+- 当前仍没有完成项目级实现/评价审查：S3-CL作者代码与论文不一致；RGC缺冻结线性评价且test-NMI参与K选择；其他新增方法有真类数或预测/聚类任务边界。
+
+下一轮继续沿S3-CL、RGC、MSCH、HALO等引用链补足“不同群体关系如何改变真实节点负池、不同对象任务如何直接更新最终节点表示”的研究证据；不再把未知K+真实节点负这一宽泛组合当作研究空白。仍不进入方法构思、整体综合或实验。
