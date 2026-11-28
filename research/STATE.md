@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005子工作ACTIVE，已完成R1–R29关联研究；F-S3.1 R1/R2已完成（统一学习任务地图、代表方法压力测试、F本地84份方法/项目资产全量映射与反向审查）；B/E共享资产按唯一主文档复用；当前下一步为F-S3.1 R3统一地图反向压力审查。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的R1–R4为W005历史成果，不计入本子工作轮次。
+> 2026-11-28，W005子工作ACTIVE，已完成R1–R29关联研究；F-S3.1 R1/R2/R3均已完成（统一学习任务地图、84份本地资产映射、反向压力审查）；B/E共享资产按唯一主文档复用；当前下一步为F-S3.2不同学习组织方式的实质比较。C1–C6不宣称覆盖充分，尤其C5/C6直接满足项目全部约束的实例仍较少；无训练授权、未选题。继承的R1–R4为W005历史成果，不计入本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
