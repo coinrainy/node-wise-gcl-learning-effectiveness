@@ -1,7 +1,7 @@
 # W005-E：GCL术语与研究内容全面复审
 
 日期：2026-11-29  
-分支：\`phase2/w005-e-group-learning\`  
+分支：`phase2/w005-e-group-learning`  
 状态：**本轮术语与内容复审完成；已修订核心高层报告和导航。**  
 范围：E分支自身，不开展B/E/F交叉综合，不新增论文、不构思方法、不启动实验。
 
@@ -42,7 +42,7 @@
 
 ### 3.1 节点级实例对比，而不是笼统的“节点身份对比”
 
-高层文档统一使用**节点级实例对比（node-instance contrastive learning）**或**节点级实例对比任务**。
+高层文档统一使用**节点级实例对比（node-level instance discrimination / node-level contrastive learning）**或**节点级实例对比任务**。
 
 在典型跨视图节点级InfoNCE中：
 - 同一节点在不同视图/观察中的表示构成正样本对；
