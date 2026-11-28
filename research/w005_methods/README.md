@@ -136,3 +136,6 @@
 
 
 **S3.2主题四第二轮已形成[比较目标之间的梯度相互作用与节点角色变化报告](W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)**：明确共同分母中的多比较项与独立loss相加的区别，比较GraphACL/GraphECL共同分母、gCooL/LCN/DNGCL/HCHSM独立目标、ArieL/SP-AGCL多视图损失、SUGRL/C2F同一负集合多参照，以及stop-gradient/EMA对节点编码器的实际梯度边界。主题四继续开放。
+
+
+**S3.2主题四第三轮已形成[作者消融、训练日程与最终冻结读出证据报告](W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)**：核查gCooL、GraphECL、LCN、SUGRL、C2F、NCLA等作者组合消融，ArieL/SP-AGCL/DNGCL/HCHSM等训练日程和最终读出。作者证据支持特定协议下的组合收益，但数据集依赖与论文—代码日程差异明显；尚无普遍多目标互补/冲突结论。下一轮主题四第四轮只补机制上真正不同的成熟多目标GCL框架并做覆盖检查。
