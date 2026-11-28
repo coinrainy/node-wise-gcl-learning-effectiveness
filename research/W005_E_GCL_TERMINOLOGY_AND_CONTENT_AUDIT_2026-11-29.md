@@ -209,3 +209,16 @@ corruption negatives建议写为“腐化节点/图表示”或“由特征打�
 - 复核后的66份本地方法/项目文档数量未改变，README仍对应66份本地资产及3项跨分支复用入口。
 
 上述修改只修复导航和术语接续，不改变论文证据等级、作者实验结论或E5部分覆盖判断。
+
+### 4.9 单篇方法资产的二次术语校对
+
+在高层报告修订后，又对66份本地方法文档逐篇扫描“身份、真实负样本、负样本池、负样本分母、腐化对象”等表述，并回看命中的上下文，避免把群体伪身份、图/图像实例身份或社区列对应误改为节点实例对比。
+
+按具体机制补充修订了多份单篇资产，包括：AMPGCL、ASP_2023、ASP_adaptive、Bayes_MIL、CAG、CAGCL、CAMEL、CAP、CCCL、CDLG、CL_GCL、CL_OND、CSGCL、CTAug、Community-CL、CueGCL、DCMSL、DKGCCL、FCGL、FOSSIL、GCL_CCSE、GGD、GLPACO、GSC、HCL、HPoolGCL、HomoGCL、IGCL_CS、InfoMotif、LCN、LS_GCL、Mazi、MCGRL、MEDC、MGDRL、MLGCL、MUSE、MSSGCL、MTGCL、N2N、NCLA、PASCAL、QARe、ROSEN、S3-CL、SMDGCL、SPGCL、Str-GCL、SUBG-CON、StructComp、TriCL和gCooL。
+
+这轮修改遵循三条边界：
+- 同一节点跨视图/跨层的对应关系，统一解释为节点实例对应或节点实例对比；不再用含义容易歧义的“节点身份对比”代替。
+- 其他真实节点作为负样本时，明确其是其他节点表示，不是已确认的语义异类；对于图级、图像级或跨领域方法，则按其真实对象写成其他图/图像实例，不误套成节点负样本。
+- 群体身份伪监督、社区成员分配列的跨视图对应、图实例身份等原文概念继续保留，不与节点实例对比混为一谈。
+
+此外修复了二次替换中发现的少量重复表述（例如“其他其他真实节点负样本”及CueGCL中重复说明负样本的句子），并复核了修改后的上下文。未对原文机制、公式、代码行为或证据等级作任何升级。
