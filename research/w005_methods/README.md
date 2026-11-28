@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R19关联研究（R19部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据；整体综合暂缓，按专项查漏与开放拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R20关联研究（R20完成本轮节点—全局/子图文献簇补强）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务；整体综合暂缓，按专项查漏与开放拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -98,4 +98,22 @@
 - SMHCL 原文训练标签使用的内部矛盾已补入 [SMHCL.md](SMHCL.md)；当前不将其计作严格无监督合规方法。
 
 
-[R19固定报告](../W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)：补充SLGGCL的local-local/local-global MI任务主张、M3SGCL的online/target多路径子图对比、MS-CIA的InfoNCE+JS二级分类线索、EA-MGCL社区中心与density/pooling任务片段，以及SDCL正式题录。均按证据等级区分，未核实的anchor/positive/negative、真实节点负池、共享梯度和冻结读出不补写。R19部分完成，C2仍未判充分。下一轮R20开放扩展节点—图/子图判别及多粒度任务脉络，不进入整体综合。
+[R19固定报告](../W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)：补充SLGGCL的local-local/local-global MI任务主张、M3SGCL的online/target多路径子图对比、MS-CIA的InfoNCE+JS二级分类线索、EA-MGCL社区中心与density/pooling任务片段，以及SDCL正式题录。均按证据等级区分，未核实的anchor/positive/negative、真实节点负池、共享梯度和冻结读出不补写。R19部分完成，C2仍未判充分。下一轮R21继续扩展子图、全局与层次关系研究及真实节点负样本交集，不进入整体综合。
+
+
+## R20 新增单篇方法资产（2026-11-28）
+
+| 主文档 | 论文与证据状态 | 对 F 的定位 |
+|---|---|---|
+| [DGI](DGI.md) | ICLR2019；完整原文与作者代码 | 单一 node-global MI；单图负样本为特征行打乱后的 patch，不是其他真实节点 embedding |
+| [MVGRL](MVGRL.md) | ICML2020；完整原文与作者 node 代码 | 双视图对称 local-global MI；node task 负样本来自 corruption；最终节点表示为两视图相加 |
+| [DIMP](DIMP.md) | AAAI2022；完整原文与公开实现部分核 | 编码器采用互动式、通道差异消息传递；训练目标仍为 DGI 式 node-global，不另设社区任务 |
+| [DGSI](DGSI.md) | AAAI2023；完整原文，作者代码未取得 | global MI + local-neighborhood MI + structural MI；含边预测/重构，不是传统节点负样本方法 |
+| [SPAN](SPAN.md) | ICLR2023；完整原文与作者代码 | 谱增强视图上的对称 node-global MI；代码负样本来自 corruption，主要贡献是视图增强 |
+| [MVMI-FT](MVMI_FT.md) | arXiv2021；完整预印本与作者代码 | 多视图 local-global、common local-global、重构和差异约束；代码 test-selection 有问题 |
+| [GMI / GMI++](GMI.md) | TPAMI2023；完整原文与 GMI-mean 代码 | node-support graph 的细粒度 MI；GMI++用PPMI将全局共现写入局部权重；含结构重构 |
+| [SubG-Con](SubG_Con.md) | ICDM2020；完整原文与作者代码 | 中心节点—context subgraph 对比；负关系是错配 node-subgraph pair，不是 node-node InfoNCE |
+
+**跨分支复用：** [HCHSM（B 分支主文档）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HCHSM.md) 已完整记录 node-graph、node-subgraph、node-node 层次任务及 hard sample mining；R20 只复用，不在 F 重复建档。
+
+[R20 固定报告](../W005_F_R20_NODE_GLOBAL_SUBGRAPH_TASKS_2026-11-28.md)：系统区分 node-global、node-neighborhood、node-subgraph 三类对象，以及 corruption negatives、错配 node-subgraph negatives、非边重构 negatives。R20新增8份F主文档，C2仍未判充分；下一轮R21继续扩展子图、全局与层次关系研究及真实节点负样本交集。
