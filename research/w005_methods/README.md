@@ -21,7 +21,7 @@
 | [MTGCL](MTGCL.md) | E3/E1/R6；历史机制补核正式原文与作者实验，保留真实跨视图负，树边/代码及读出待核 |
 | [LCN](LCN.md) | E4/R7；历史机制及正式原文、普通/Wide主代码补核，Wide恒真条件与评价重复边界 |
 | [Str-GCL](Str_GCL.md) | E4/R7；原文、主代码/规则/实际读出已核，整体匹配与节点对应区别 |
-| [ASP-adaptive](ASP_adaptive.md) | E4/R7；2025历史全文核查＋本轮固定主要代码/摘要，全文消融未重获，评价/任务权重差异 |
+| [ASP-adaptive](ASP_adaptive.md) | E4/R7/R13；正式正文文字镜像及固定主要代码已核，原PDF精确消融图值待核，评价/任务权重差异 |
 | [TriCL](TriCL.md) | E5/R8；正式原文及固定主代码补核，原生超图三类任务/实际负置换，邻近参照 |
 | [H²CL](H2CL.md) | E5/R8；历史完整主代码及本轮关键核验，正式摘要，全文/数值消融未得，超图邻近参照 |
 | [PASCAL](PASCAL.md) | E5/E2/R8；普通图正式原文和作者实验已核，真实节点负保留，源码及严格评价待核 |
@@ -67,3 +67,7 @@
 
 
 [E-R13固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/af13837ad0e3a03b6f1348ae0f7d6f3f44c52d62/research/W005_E_R13_CROSS_SOURCE_REPRESENTATION_COORDINATION_2026-11-28.md)：新增ASP2023、AMPGCL、CAMEL三份，补核ASP-adaptive2025正文；累计36份主文档（非全部合规）。GCLPS/LineGCL全文机制仍待核。下一项R14群体语义形成与个体区别协同；继续拓展，暂不正式综合。
+
+### R13 后专项覆盖审查（2026-11-28）
+
+[六专题覆盖审查报告（固定版本）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9f2ba70fb86d3b8d0a21a65e950d251c6f9be10d/research/W005_E_TOPIC_COVERAGE_AUDIT_2026-11-28.md)。在原 E1–E5 关联入口基础上，按群体形成与利用、多成员共同学习、群体间关系与共同竞争、多尺度与层级、群体语义与个体判别、共同/个体语义与多来源表示分工六个学习问题作交叉审查。多成员/群体间关系优先补强，下一项 E14-M1。MUSE（已核部分原文，待独立主文档）、M3SGCL（待全文）、GSCL、EA-MGCL、CGKS、AUAR 等详细证据等级、引用链、旧记录和待核来源见审查报告。此次仅覆盖复核，仍为36份本地主文档，不把新增题录或部分证据算作完整方法，不自动进入综合。原 R14 保留在后续群体语义专项。
