@@ -1,6 +1,6 @@
-# W005-E 单篇方法研究目录（E方向内部整合完成，待W005总协调吸收；65份方法文档，含邻近/部分核查）
+# W005-E 单篇方法研究目录（阶段3方向内部知识整合进行中；65份方法文档，含邻近/部分核查）
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9前三轮/M10第一轮 已研究资产；每篇唯一主文档。
+阶段3安排：[W005-E阶段3工作计划](../W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md)；当前S3.2主题一第一轮已完成，进入成员质量/稳定性与群体粒度第二轮。\n\n统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9前三轮/M10第一轮 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
