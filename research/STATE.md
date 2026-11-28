@@ -23,8 +23,8 @@
 | 工作 | 分支与独立状态入口 | 当前任务与质量 |
 |---|---|---|
 | W005-B：负样本学习 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/STATE.md) | 已完成16轮；S3.1地图完成，S3.2主题一至四阶段性收束；下一项B-S3.3作者证据与Suitable历史实验整合。 |
-| W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成30轮；S3.1统一地图、S3.2四主题各两轮、S3.3作者实验与Suitable证据两轮、S3.4整体综合全部完成，形成四个发展入口；待W005总协调与B/F最新成果汇合，不自动进入方法构思、正式选题或训练。 |
-| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成R1–R29关联研究；F-S3.1 R1/R2/R3及F-S3.2 R1/R2/R3全部完成，形成四个有依据的发展入口与作者/项目证据综合；下一步进入W005总协调的B/E/F交叉综合。 |
+| W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成30轮；S3.1–S3.4全部完成并形成四个发展入口；R2已将其成果与B/F最新研究交叉整合。 |
+| W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成R1–R29关联研究；F-S3.1与F-S3.2全部完成，形成四个有依据的发展入口与作者/项目证据综合；R2已将其成果与B/E交叉整合。 |
 
 各入口持续独立维护本分支；每轮记录目标、实际成果、质量、遗留问题、下一步及待总体整合的证据。不固定阅读名单、轮次或论文数量。上述摘要是最近一次协调快照；实时进展必须读取各子分支最新STATE，不能从本表推断。子分支不是新的W或固定论文题目。
 
