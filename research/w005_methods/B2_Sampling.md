@@ -9,4 +9,4 @@ Mengyue Liu, Yun Lin, Jun Liu, Bohao Liu, Qinghua Zheng, Jin Song Dong. KDD 2023
 与PNS负间集合多样性、NegAmplify难度覆盖、AdNGCL时间刷新、E2Neg代表性实际节点参加、GRAIL分簇均衡均有直接联系，但这里还将负对的代表性与错误关系纠正迭代结合。值得在取得全文后研究覆盖方式是否真正改变判别职责及反馈而非仅组合两个采样器；现有W001同预算质量/简单多样性/facility反例要求同条件比较，不直接反驳作者框架。与R4不确定关系利用自然关联，不当作新颖性证明，也不因访问受限而关闭方向。
 
 ## B10-H2 访问补核
-定位到[作者高校个人主页PDF入口](https://linyun.info/publications/kdd23a.pdf)，主页确列论文，但当前PDF连接超时；ACM DOI及PDF仍403；DDST入口超时，项目HeCo代码数据入口仍未取到可验证的完整实现。已核正式摘要、作者项目主页和现有说明，不重复增计新论文或全文精读；保持上述机制与任务缺口。未用HeCo异构任务推断GCA同质节点负目标。
+定位到[作者高校个人主页PDF入口](https://linyun.info/publications/kdd23a.pdf)，主页确列论文，但当前PDF连接超时；ACM DOI及PDF仍403；DDST入口超时。进一步打开[作者B²-Sampling项目主页](https://sites.google.com/view/b2-sampling/home)：主页明确说明最短路径距离用于采样不同距离的负样本，覆盖从局部到全局的拓扑多样性；同时展示GCA+B²同质图敏感性/收敛分析。主页可见的代码入口仍是HeCo+B²-Sampling，并明确说明该代码是在官方HeCo代码上添加B²模块；未提供可验证的GCA+B²完整实现。因此可以确认作者在GCA同质图上做过实验性展示，但不能据此恢复同质节点级GCA实现细节或推断HeCo代码中的模块与GCA损失完全相同。保持biased sampling更新规则、核心公式、GCA实现、标签/类别数边界及最终冻结读出未核。未用HeCo异构任务推断GCA同质节点负目标。
