@@ -154,3 +154,17 @@ Multiple-Diffusion 论文使用 PPR/Markov diffusion 构造视图，随后保留
 后续论文比较必须分别记录：corruption/product-of-marginals负patch、错配node-subgraph负对、特征边缘分布负样本、非边重构负对、传统真实节点embedding负样本。它们的对象和梯度作用不同，不能只凭“negative samples”或“contrastive”字样判定满足传统节点级负样本要求。
 
 上述证据扩展了F对node-global、node-neighborhood、node-subgraph的研究覆盖，但本批方法大多未保留传统节点级干净负样本，且部分含结构重构目标；这只说明该文献簇的任务边界，不构成对整个跨尺度GCL方向的否定。
+
+
+## 2026-11-28 W005-E14-M8：正样本关系质量与群体成员可靠性必须分开
+
+[E14-M8第一轮报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E14_M8_MEMBER_RELIABILITY_AND_POSITIVE_SAMPLE_QUALITY_2026-11-28.md)新增ICML2026 **SPGCL**完整论文/作者同配代码静态核查。其EAP将高Dirichlet-energy特征送入GCN、低能量特征送入MLP；EPS用低能量特征相似度在原图边上进行Bernoulli正样本采样，剩余真实节点仍作负样本。它保留真实节点负并报告冻结线性评价，但公开代码与论文在能量计算、逐epoch采样/warm-up、特征mask、Cora额外传播及probe协议上存在差异，未运行。它估计的是**pair-level正关系质量**，不是群体成员贡献或节点全局可靠度。
+
+本轮同时复用HEATS（W001）与GPS/ASFS（main既有摘要级记录），以及B分支HiTCo-GCL、HSAN、UGCL、ProGCL等。共同区分：
+- 成员归属程度不等于成员可靠性；
+- pair相似度/正关系质量不等于成员对某群体的贡献；
+- 结构代表性不等于语义正确性；
+- pair hardness不等于关系可信度；
+- 负关系不确定性不等于正成员可靠性。
+
+SPGCL补充了一个可复用完整GCL方法，但不自动重启图信号传播—对比协同路线；当前只复用其关系选择与表示学习职责分离的机制事实。E14-M8仍部分完成，下一轮继续寻找显式群体成员贡献/实例质量进入集合表示或多成员对比的成熟方法。
