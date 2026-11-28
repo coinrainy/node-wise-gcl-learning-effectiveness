@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005 子工作 ACTIVE，已完成第28轮实质关联研究（R28补充未知K、真实节点负样本与多层次对象任务的交叉证据；R28部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
+> 2026-11-28，W005 子工作 ACTIVE，已完成第29轮实质关联研究（R29补强cluster-aware节点pair weighting、node/cluster双层对比及graph-to-node/node-to-node阶段组织；重新判断F进入方向内部整合准备阶段；R29部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；R14后已完成C1–C6专项覆盖地图与多轮补强；当前从开放式论文拓展转入F方向内部知识整合，不宣布C1–C6覆盖充分。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -224,10 +224,36 @@ R28最重要的判断：R27“未知K与真实节点负样本尚无已核方法�
 
 R28部分完成，C3/C4/C5/C6均有实质补充，但C1–C6仍不宣布覆盖充分；未进入方法构思、整体综合、选题或实验。
 
-## 下一项具体任务 — R29：沿不同群体作用路径继续拓展
+## R29 已完成（部分）——定向覆盖补强与阶段重新评估（2026-11-28）
 
-- 沿S3-CL、RGC、MSCH、HALO的引用链继续寻找更具体的学习组织，不再重复搜索“未知K+真实节点负样本”这一宽泛组合。
-- 重点核查群体关系如何改变真实节点负样本候选、群体原型是否作为独立对比目标、节点/子图/群体对象是否共同更新共享encoder，以及这些任务是否直接影响最终节点表示。
-- 继续寻找以节点分类或冻结线性评价为目标的多层次节点GCL；聚类专用方法继续作为邻近参考，严格记录评价差异。
-- 对MSCH、HALO、CGEN仅在获得新全文/代码入口时补核，不重复访问受限页面；必要时拓展其他不同机制，不把研究范围锁定在这三篇。
-- 仍以论文拓展为主，不进入方法构思、整体综合或实验，除非用户另行决定。
+固定报告：[W005_F_R29_TARGETED_COVERAGE_AND_STAGE_REASSESSMENT_2026-11-28.md](W005_F_R29_TARGETED_COVERAGE_AND_STAGE_REASSESSMENT_2026-11-28.md)。
+
+新增单篇方法资产：
+- [HALO（IJAR2026）](w005_methods/HALO_IJAR2026.md)：cluster assignment关系调节node-level pair logits，其他真实节点仍进入跨视图负样本分母；另有Sinkhorn swapped-assignment consistency。K按数据集类别数预设，聚类评价。
+- [CGWD（KBS2026）](w005_methods/CGWD_KBS2026.md)：node-level same-node positive/other-cluster centroid negatives + cluster-level centroid contrast；没有传统其他真实节点负样本。K按数据集类别数预设，聚类评价；公开代码high-confidence索引存在严重静态疑点。
+- [MSCH（ASOC2026）](w005_methods/MSCH_ASOC2026.md)：graph-to-node与node-to-node任务、伪簇hard mining，先graph-to-node后加入node-to-node与self-supervised clustering；完整分母、K、冻结读出待核，部分证据资产。
+
+R29的关键认识：
+- HALO展示群体关系可以改变传统节点负样本pair contribution，而不替换节点负对象。
+- CGWD展示节点与群体中心可分别承担node-level和cluster-level对比任务，但其节点负对象已被群体centroid替代。
+- MSCH展示不同粒度任务可按训练阶段逐步加入；当前仍不能确认其真实节点负池。
+- 三者不能统一叫作“群体对比”或“多尺度融合”，需要按anchor、positive、negative、denominator、共享encoder、梯度路径和readout区分。
+
+### F当前阶段重新判断
+
+F已完成R1–R29关联研究，R14后建立C1–C6覆盖地图并持续补强。当前仍处于W005整体路线A部分（分方向成熟方法研究），**尚未完成F方向内部知识整合**，更未进入W005跨方向整体整合、具体方法选题或实验。
+
+但F已不适合继续无限期开放式论文搜索。C1–C6均已有多种可追溯学习方式，足以启动F方向内部整合；部分专题的直接合规证据仍薄弱，必须作为整合地图中的证据缺口保留，而不是宣称覆盖充分。尤其C5/C6需明确“有机制先例”与“符合项目全部约束”之间的差别。
+
+## 下一阶段：F方向内部知识整合
+
+**下一项具体任务 — F-S3.1：建立统一学习任务地图。**
+
+- 不按论文名称或网络模块罗列，而按真实学习行为组织：节点身份与比较要求、正负候选及实际参与、节点/邻域/子图/群体/全局对象、不同表示职责、任务共享与梯度路径、训练过程中的任务加入/退出/交替，以及最终节点读出。
+- 对每一种方式标明anchor、positive、negative、分母、参与的编码器/表示、梯度更新对象、最终readout；未核实处明确保留未知。
+- 将C1–C6映射到统一任务地图，标明直接完整证据、部分证据、邻近方法、实现反例和项目历史结果。
+- 比较任务间的互补、重复、潜在冲突和实际作者消融证据；不因任务数量多就认为方法更好。
+- 整合中若发现关键机制缺口，再做有针对性的原文/代码补核；不再默认广泛新增论文。
+- 本轮不提出新方法、不选择方向、不启动实验。F-S3.1之后再进行不同学习方式比较及发展空间整理，最终判断是否达到W005总协调汇合质量。
+
+R29部分完成。未进行方法构思、整体选题、Suitable实验或训练。
