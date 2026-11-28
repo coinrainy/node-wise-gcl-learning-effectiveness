@@ -1,6 +1,6 @@
 # W005-B 单篇方法资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。以下为B前五组实核成果；每篇一份主文档，后续修订原文件，关联报告保留。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。以下为B前六组实核成果（含明确部分已核）；每篇一份主文档，后续修订原文件，关联报告保留。
 
 | 方法 | 证据状态与关联组 |
 |---|---|
@@ -25,7 +25,15 @@
 | [NeRS](NeRS.md) | B5；作者全文signed目标/双关系任务，融合更新/严格线性待核 |
 | [UGCL](UGCL.md) | B5；正式主文及消融，附录/源码/K/读出待核 |
 | [CaliGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/536857ffd0f152ad8ef8990d2000e8c54d177c30/research/w005_methods/CaliGCL.md) | B5/F；复用F主文档，原文核心已核，公式/实现边界，B比较见R5 |
+| [E2Neg](E2Neg.md) | B6；复用历史、原文与059c5baa主代码；训练图/中心身份、谱和增强alias边界 |
+| [GraphTP](GraphTP.md) | B6；v1完整核心机制/作者实验，正式全文与源码/读出待核 |
+| [GRAIL](GRAIL.md) | B6；部分已核：出版社预览及迁移仓库a1e1f24d外围框架，核心选择及balanced loss缺失 |
+| [B2-Sampling](B2_Sampling.md) | B6；部分已核：正式摘要、作者主页/报告文字，全文与完整算法/实现未得 |
+| [ImGCL](ImGCL.md) | B6；正式原文核心机制/实验，真实类别数及不均衡协议限制 |
+| [DPCAC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a88479277577710f6cd88dcbeee70b484ee4df63/research/w005_methods/DPCAC.md) | B6/E；共享E主文档，双同组降权与节点—社区目标、任务边界 |
+| [DCMSL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/536857ffd0f152ad8ef8990d2000e8c54d177c30/research/w005_methods/DCMSL.md) | B6/E/F；共享F主文档及E补充证据，实际delta<1与联合任务；重复归属待总协调 |
+| [RELGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/536857ffd0f152ad8ef8990d2000e8c54d177c30/research/w005_methods/RELGCL.md) | B6/F；共享F主文档，距离集合相对比较，源框架传统身份任务边界 |
 
-关联研究：[B-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md)。E/F资产及共享去重规则见总指南。[B-R2固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/d149f697879e6ed2cd7cbbf927ff2174d6fc5b2d/research/W005_B_R2_NEGATIVE_SET_ORGANIZATION_2026-11-28.md)；AdNGCL新复核及关联分析在R2报告，未重复创建同论文文件。[B-R3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/37ce5242f1af24f89cecb56b7b26afe410d86e78/research/W005_B_R3_NEGATIVE_OBJECT_CONSTRUCTION_2026-11-28.md)；[B方向三轮阶段综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7a19d99003df402287f0201368626ef5f4ae8115/research/W005_B_PHASE_SYNTHESIS_2026-11-28.md)。[B-R4固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/59846150f0899c419c15b9b4802118753b93ee99/research/W005_B_R4_FALSE_NEGATIVE_ROLE_AND_RELATION_FEEDBACK_2026-11-28.md)。[B-R5固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/299a77303e78aa2fff38f16a4f1e44ae41a4538e/research/W005_B_R5_NEGATIVE_OBJECTIVES_AND_DIFFICULTY_RESPONSE_2026-11-28.md)。目前21个方法入口（本分支18份、共享3份；含DropMix邻近方法及部分核实/不完全合规实现），不重复计ProGCL。各证据层级及待核项见主文档；按实际研究需求继续维护，不机械扩充。
+关联研究：[B-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md)。E/F资产及共享去重规则见总指南。[B-R2固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/d149f697879e6ed2cd7cbbf927ff2174d6fc5b2d/research/W005_B_R2_NEGATIVE_SET_ORGANIZATION_2026-11-28.md)；AdNGCL新复核及关联分析在R2报告，未重复创建同论文文件。[B-R3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/37ce5242f1af24f89cecb56b7b26afe410d86e78/research/W005_B_R3_NEGATIVE_OBJECT_CONSTRUCTION_2026-11-28.md)；[B方向三轮阶段综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7a19d99003df402287f0201368626ef5f4ae8115/research/W005_B_PHASE_SYNTHESIS_2026-11-28.md)。[B-R4固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/59846150f0899c419c15b9b4802118753b93ee99/research/W005_B_R4_FALSE_NEGATIVE_ROLE_AND_RELATION_FEEDBACK_2026-11-28.md)。[B-R5固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/299a77303e78aa2fff38f16a4f1e44ae41a4538e/research/W005_B_R5_NEGATIVE_OBJECTIVES_AND_DIFFICULTY_RESPONSE_2026-11-28.md)。[B-R6固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3068cc44fb3d9f3887d193c5ad155e10bac89767/research/W005_B_R6_MULTI_NEGATIVE_COMPETITION_AND_REGIONAL_BALANCE_2026-11-28.md)。目前29个方法入口（本分支23份、共享6份；含DropMix邻近方法及部分核实/不完全合规实现，DCMSL只计一次），不重复计ProGCL。各证据层级及待核项见主文档；按实际研究需求继续维护，不机械扩充。
 
-**当前覆盖补充入口：** [R3后覆盖复核与后续关联研究任务](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/713b9e7d55e21f969fc52de0696326dd1a710903/research/W005_B_COVERAGE_REASSESSMENT_2026-11-28.md)。R3时已建主文档12个入口；R4新增4个，R5新增4份并共享登记1份，历史已核但未充分纳入/仍需核实的方法另按证据状态管理，不把候选表计为主文档或精读成果。
+**当前覆盖补充入口：** [R3后覆盖复核与后续关联研究任务](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/713b9e7d55e21f969fc52de0696326dd1a710903/research/W005_B_COVERAGE_REASSESSMENT_2026-11-28.md)。R3时已建主文档12个入口；R4新增4个，R5新增4份并共享登记1份，R6新增5份并共享登记3份（两份新文档部分已核），历史已核但未充分纳入/仍需核实的方法另按证据状态管理，不把候选表计为主文档或精读成果。
