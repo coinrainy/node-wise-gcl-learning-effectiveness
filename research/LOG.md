@@ -389,3 +389,6 @@
 ## 2026-11-28 — W005-F R24状态汇合
 
 F分支完成R24部分论文拓展并更新单篇方法目录、覆盖审查、STATE和LOG。新增MUX-GCL完整核查及h-GCL/UGT-GCL/USAF-GCL部分证据；复用E分支多层次/群体方法和B分支CGDS，未重复建档。main共同研究基础已同步记录可复用的跨层表示职责、node/local/global任务及证据边界。F下一项R25；未开展方法构思、整体综合、实验或Suitable修改。
+
+
+R24分支头记录：F分支phase2/w005-f-task-organization当前HEAD为342bd4a5e1202b1971d642a261f257c7e4790a4f（2026-11-28）；固定方法索引链接指向该分支最新README。
