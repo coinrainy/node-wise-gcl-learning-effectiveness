@@ -1,6 +1,6 @@
-# W005-E 单篇方法研究目录（E14-M9第一轮部分完成；58份方法文档，含邻近/部分核查）
+# W005-E 单篇方法研究目录（E14-M9第二轮部分完成；60份方法文档，含邻近/部分核查）
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9第一轮 已研究资产；每篇唯一主文档。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4/M5/M6/M7/M8/M9第一、二轮 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -63,6 +63,8 @@
 | [MLGCL](MLGCL.md) | E14-M3；Neurocomputing2024正式题录/2021预印本全文，节点真实负＋图级腐化负联合；Eq4公式疑点/代码待核 |
 | [MSSGCL](MSSGCL.md) | E14-M3；IJCAI2023正式全文，图级local/global子图三种不同关系任务，非节点级直接方法 |
 | [GL-GCL（复用历史机制报告）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_GLGCL_MECHANISM_REVIEW_2026-11-26.md) | E14-M9复用；Physica A 2025预览及LS-GCL v1发展脉络已在历史报告核查；不重复建立副本。全文/负池/冻结读出仍未核 |
+| [SAMCL](SAMCL.md) | E14-M9；IEEE TNNLS2025摘要＋论文链接代码静态核查；非对齐子图EMD/Sinkhorn、节点—子图判别及masked reconstruction；GAD任务，子图负而非完整节点负，重构核心，代码存在梯度/负筛选疑点，未运行 |
+| [GCLPS](GCLPS.md) | E14-M9；Applied Soft Computing2026出版社摘要/方法片段；原图一跳邻居与k-hop子图核语义正样本取交集，剩余节点对为负；node-node目标而非subgraph contrast，全文/分母/类数/冻结读出/代码未核 |
 | [CGKS](CGKS.md) | E14-M9；KDD2023官方会议/作者摘要；graph pyramid、拓扑感知coarsening扩展Laplacian Eigenmaps、粗图视图pairwise synergy；ACM全文/代码、任务单位、节点负池及读出未核 |
 | [Injective Multi-Scale GCL](Injective_MultiScale_GCL.md) | E14-M9；TKDE2024 IEEE摘要；injective node augmentation、node-induced subgraphs、subgraph/node/graph三粒度目标；全文、公式、负池、代码及冻结读出未核 |
 | [M3SGCL](M3SGCL.md) | E14-M3/M4；正式摘要/引言及部分章节；high-order/global subgraph、online-target多路径；负池/采样/冻结读出未核；补MERIT/MPGCL引用链 |
@@ -134,3 +136,6 @@
 
 
 [E14-M9第一轮固定报告](W005_E14_M9_CROSS_GRANULARITY_NODE_SUBGRAPH_GRAPH_LEARNING_2026-11-28.md)：复用GL-GCL历史机制报告，新增CGKS、TKDE Injective Multi-Scale GCL两份部分核查主文档，分别覆盖两层图视图中的node/node-subgraph/subgraph-subgraph任务、粗化图金字塔跨尺度view-to-view synergy、injective节点增强下的三粒度任务。GSCL/RELGCL已由E14-M1研究，本轮不重复。两篇新增方法的完整负池/冻结读出均未核；GL-GCL缺口沿用历史报告，当前仅为机制入口。累计58份主文档，E14-M9第一轮部分完成；下一轮优先补新来源与普通同配属性图直接证据。
+
+
+[E14-M9第二轮固定报告](W005_E14_M9_SECOND_ROUND_SUBGRAPH_ALIGNMENT_AND_KERNEL_GUIDED_POSITIVES_2026-11-28.md)：新增SAMCL（GAD邻近，EMD对齐非对齐子图并做节点—子图任务）与GCLPS（子图核仅用于node-node正样本筛选）两份方法主文档；补充ArieL图实例级目标边界。当前60份方法文档，M9两轮均部分完成，仍未进入正式方向综合。
