@@ -49,6 +49,11 @@
 | [C-AFGCL](C_AFGCL.md) | F-R17/C2；正式出版页摘要/引言/框架片段；局部邻居正/真实节点负、全局传播补全、属性重建；全文公式/代码/冻结读出待核 |
 | [MS-CIA](MS_CIA.md) | F-R17/R19-C2；作者摘要/正式题录；子图/图/节点三粒度；二级survey同时列InfoNCE节点实例与JS节点—图判别线索，原文公式/负池/代码/冻结读出待核 |
 
+| [MUX-GCL](MUX_GCL.md) | F-R24；Electronics2025正式全文、实验/消融与作者代码静态核查；代码快照缺失依赖/配置，默认权重与test-selection存在复现边界 |
+| [h-GCL](h_GCL.md) | F-R24；2026正式摘要/引言与算法预览；node/local/global任务及online/target职责可见，负池/冻结读出/可执行代码待核 |
+| [UGT-GCL](UGT_GCL.md) | F-R24；TKDE2024摘要级；augmentation-free、nearest-neighbor正样本、多尺度表示，负池/读出/标签协议待核；与UGCL(ICDM2022)区分 |
+| [USAF-GCL](USAF_GCL.md) | F-R24；Pattern Recognition2024摘要级；global/local语义视图与pseudo-homology，真实标签歧义、负池及读出待核 |
+
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
 [F-R3固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/31fa56757467a32fc1e6f3a69fa81cbd252c623d/research/W005_F_R3_COMMON_INDIVIDUAL_TASK_COORDINATION_2026-11-28.md)；gCooL/HomoGCL/CSGCL/GSC/FOSSIL复用E主文档，非F新建。
@@ -166,3 +171,20 @@
 - [GraphTCM](GraphTCM.md)：先独立训练多任务，再估计任务迁移关系并后融合，不是共享encoder的联合多任务训练。
 
 [R23 固定报告](../W005_F_R23_NODEWISE_TASK_ROUTING_AND_TRAINING_DYNAMICS_2026-11-28.md)：区分逐节点样本选择、逐节点任务分配、epoch级任务课程、全局任务权重、训练后任务相关性组合和动态增强参数。R23部分完成，C5/C6获得实质补强，但C1–C6仍未宣布覆盖充分；下一轮R24继续开放扩展。
+
+
+## R24 新增单篇方法资产（2026-11-28）
+
+| 主文档 | 论文与证据状态 | 对 F 的定位 |
+|---|---|---|
+| [MUX-GCL](MUX_GCL.md) | Electronics2025；正式全文、消融和作者代码静态核查；代码缺失依赖/配置，默认权重及test-selection存在边界 | 最终层与所有中间层跨视图比较；真实节点负样本按拓扑patch affinity软加权；中间层只承担训练职责 |
+| [h-GCL](h_GCL.md) | IJMLC2026；正式摘要/引言及算法预览，代码未公开 | node/local/global正样本任务，online/target参照；负池、读出和正则项完整公式待核 |
+| [UGT-GCL](UGT_GCL.md) | TKDE2024；摘要级，未取得全文/作者代码 | augmentation-free Graph Transformer、nearest-neighbor正样本、多尺度表示；C3/C5候选 |
+| [USAF-GCL](USAF_GCL.md) | Pattern Recognition2024；摘要级，未取得全文/作者代码 | global/local语义视图与pseudo-homology；真实标签含义和负池待核 |
+
+**跨分支复用：**
+- E分支Community-CL、MLGCL、DPCAC、MTGCL、M3SGCL及Injective Multi-Scale GCL复用E主文档，不重复建档。
+- B分支CGDS复用[CGDS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/CGDS.md)，其动态变化是逐节点样本集合边界/课程，不等同CurGL式逐节点任务分配。
+- DAMR已在F-R13按部分证据登记，本轮不重复建档；其global指图结构动态重构，不是node-global representation task。
+
+[R24固定报告](../W005_F_R24_CROSS_SCALE_REPRESENTATION_AND_MULTILEVEL_TASKS_2026-11-28.md)：C3补充跨层训练参照与最终读出职责，C4补充隐式k-hop patch和node/local/global候选；C5/C6保持开放。R24部分完成，未进入方法构思或整体综合。
