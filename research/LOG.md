@@ -475,3 +475,10 @@
 ## 2026-11-28 — W005-E R12：结构模式与成员共同学习
 
 恢复STATE/main及三分支目录，复用PASCAL/FOSSIL/Local-GCL/GTCA等。新增[CTAug](w005_methods/CTAug.md)（WWW2024原文HTML、00c5fe1节点路径）、[InfoMotif](w005_methods/InfoMotif.md)（ICDM2020/KAIS2022期刊正文及cca1ffa会议版公开代码，半监督邻近）、[ROSEN](w005_methods/ROSEN.md)（WWW2024原文及关键页截图，无可确认源码）。CTAug群体先验不直接参与群体对比，实际GRACE uniform绕过权重、外层test选择；InfoMotif成员类型辅助任务，代码批次摘要与期刊中心内部实例区别、权重detach及监督阶段；ROSEN ego成员整体关系推断、两环节作者消融、真类数搜索及实际负池/冻结缺口。GCHL/MHGCL全文受限，调整后者研究对象并保留线索。F新增CDLG重复主文档及CI实际证据待总协调处理。详见[R12关联报告](W005_E_R12_STRUCTURAL_PATTERNS_AND_MEMBER_TASKS_2026-11-28.md)固定2987026。累计33份（非全合规），未运行代码或训练，无新题。下一项R13跨来源表示和关系学习协调，不提前正式综合；仅E分支更新。累计12轮。
+
+
+---
+
+## 2026-11-28 — W005-E R13：跨来源表示与关系学习协调
+
+恢复共同指导、三分支目录及E ASP-adaptive、F FB-GCL/MUL/GTCA/ASPECT。新增[ASP2023](w005_methods/ASP_2023.md)（正式PDF/63ef805代码补核）、[AMPGCL](w005_methods/AMPGCL.md)（2024正式HTML/f90ca32主代码）、[CAMEL](w005_methods/CAMEL.md)（IJCAI2025正式主文，原生多视图邻近，附录/代码待核）；更新[ASP-adaptive2025](w005_methods/ASP_adaptive.md)（正式正文文字镜像、原PDF图表缺口）。修正两代ASP演变：已有属性先组合，2025改自适应/多尺度并去跨模块；AMPGCL辅助关系重叠MSE广播成全局拟合、实际test-max；CAMEL各来源关系分别进入任务，传统身份负及最终读出边界。GCLPS/LineGCL只得预览，保留。详见[R13关联报告](W005_E_R13_CROSS_SOURCE_REPRESENTATION_COORDINATION_2026-11-28.md)固定af13837。累计36份（非全合规），R9–R13轻量进展检查但不进入正式综合。下一项R14群体语义形成与个体区别协同，优先真实普通图完整方法，聚类等仅邻近对照。无运行/新训练/选题，仅E分支更新。累计13轮。
