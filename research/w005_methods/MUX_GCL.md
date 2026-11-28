@@ -139,3 +139,13 @@ Limitations that must remain visible:
 - The paper's reported gains and ablations do not establish that the same behavior will transfer to every homophilous attributed graph.
 
 **Current judgment:** MUX-GCL is a strong, directly relevant C3/C4 literature asset. It should be compared with LCN and existing node-global/node-community methods without being mislabeled as a node-to-graph or independent group-task method.
+
+
+## 9. Comparison with the existing F asset LCN
+
+LCN is already documented in F-R9 and is not a new R24 paper. The two methods share the idea that shallow/intermediate representations can act as training references while the final deep representation is used downstream, but their learning organizations differ:
+
+- **LCN:** contrasts shallow and deep representations on the original graph, with an auxiliary input-feature reconstruction component in the inspected implementation; it does not rely on the same two-view GRACE-style augmentation path as MUX-GCL.
+- **MUX-GCL:** uses two augmented views and compares the final layer with every encoder scale. It additionally estimates effective-patch positional affinity and weights the real-node negative contributions.
+
+Thus, MUX-GCL is not simply another name for LCN or a duplicate of its two-level comparison. Both support C3, while MUX-GCL adds a broader scale-wise comparison and explicit soft weighting of negative nodes. Neither method assigns different semantic tasks to different nodes or creates a separate community-level readout.
