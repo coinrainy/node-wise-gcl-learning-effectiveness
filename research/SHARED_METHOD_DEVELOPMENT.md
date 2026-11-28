@@ -115,3 +115,13 @@ Multiple-Diffusion 论文使用 PPR/Markov diffusion 构造视图，随后保留
 - 是否采用冻结表示线性评价。
 
 不要因“local/global/multi-scale”词语相似而把不同训练目标合并，也不要因同一缩写而合并不同论文。
+
+
+## W005-F R19：多粒度节点任务的证据边界（2026-11-28）
+
+- **SLGGCL（E分支单篇资产）**：出版社页面确认 local-local 与 local-global 两种 MI 学习关系；局部视图来自子图扰动，global view 来自图扩散。但具体 anchor/positive/negative、MI estimator、逐节点真实负池和冻结读出未核实。不能仅凭 local/global 断言其使用 InfoNCE 或保留标准节点负样本。
+- **M3SGCL（E分支单篇资产）**：确认 online/target Siamese、多结构视图、采样子图集合及 multi-path subgraph-level loss。作者同时称减少 negative pairs 依赖并构造 positive/negative pairs，不能称为 negative-free；真实负池和目标更新仍未知。作者强调非同质数据上的表现，不直接作为同配属性图的性能证据。
+- **MS-CIA（F分支单篇资产）**：作者摘要确认 subgraph/graph/node 三粒度目标；二级survey将其列为 node-instance InfoNCE 和 node-graph JS 两种判别类型。该分类提示混合目标，但不能替代原文公式，也不能把两种估计器映射到具体损失项。
+- **EA-MGCL**：出版页面进一步确认 community-center matrix、density-based community contrastive 与 pooling community contrastive 设计；社区数、具体正负池、真实节点负样本、联合梯度及冻结读出仍未知。原有 E 方向审查为权威缺口记录，不将本轮出版页片段升级为完整机制核验。
+
+可复用的比较原则：区分 local/local-global 视图层级、节点实例/节点—图判别、子图集合对比及节点—社区/社区—社区任务。作者摘要确认的“多任务”不自动证明不同任务具有不同负样本单位，也不证明传统节点负样本在联合目标中保留。
