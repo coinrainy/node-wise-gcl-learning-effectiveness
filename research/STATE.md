@@ -1,6 +1,6 @@
 # Current Research State — W005-B 负样本学习
 
-> 2026-11-28，W005子工作，已完成16轮实质关联研究（R3初步综合后重新开放；第14轮为B10-F3，第15轮补充训练动态负样本调整，第16轮补充不同负比较任务协同）。已进入阶段3“方向内部知识整合”；B-S3.1第一版统一学习过程地图已完成，B-S3.2主题一已阶段性收束，主题二第一轮候选集合与实际参与比较已完成，当前继续主题二第二轮。S3.2采用四个比较主题（关系证据与学习角色；负样本集合形成/选择/组织；负样本对象构造/组合；比较目标与任务共同形成表示）及三个贯穿维度（训练动态与反馈、目标相互作用、节点表示与最终读出）。主题二第一轮比较PNS集合级选择、NegAmplify逐anchor难度分层与全局数量日程、AdNGCL v2固定候选池/全局组预算/跨epoch身份管理，以及E2Neg同时缩小anchor/key集合并重构训练图。已明确anchor、key、active负集合和message source的区别，以及集合内部多样性、难度覆盖、跨epoch身份刷新、全局代表节点选择的区别。下一项比较动态参与日程、候选刷新、渐进mask及区域/代表性组织，优先PHASES、CGDS、ConCur，并按证据评估GraphTP、GRAIL、B²-Sampling。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
+> 2026-11-28，W005子工作，已完成16轮实质关联研究（R3初步综合后重新开放；第14轮为B10-F3，第15轮补充训练动态负样本调整，第16轮补充不同负比较任务协同）。已进入阶段3“方向内部知识整合”；B-S3.1第一版统一学习过程地图已完成，B-S3.2主题一已阶段性收束，主题二两轮比较已完成，当前继续主题二第三轮。主题二第一轮区分PNS集合级选择、NegAmplify逐anchor难度分层、AdNGCL v2候选池/全局预算/跨epoch刷新、E2Neg anchor/key集合缩减；第二轮比较PHASES逐步屏蔽hard negatives、CGDS扩展正负集合并缩小fuzzy zone、ConCur easy-to-hard memory bank、GraphTP原型条件过滤、GRAIL伪簇区域配额与balanced loss、B²代表性覆盖/高风险关系纠正。已明确动态退出、动态纳入、有序提供、原型条件过滤、区域配额和代表性覆盖/关系纠正之间的差别；PHASES K_max经验解释、CGDS/ConCur完整损失、GRAIL核心代码和B² GCA实现仍有证据边界。下一项比较多个负样本如何共同形成不同竞争要求，优先GRAIL balanced loss、B² balanced/biased迭代、PNS集合内部关系、AdNGCL/NegAmplify多难度组共同分母。从W005共同快照50fb6de6d738c8fcf6787e6767039d5c2f78202c建立；继承的W005 R1–R4为历史成果，不计本子工作。无训练授权、未正式选题。
 
 ## 研究定位及恢复入口
 - [W005整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断及其他子工作。
@@ -143,32 +143,28 @@
 
 **目标达成：完成第一版可核对底图；尚未完成方向内知识综合。** 仍未统一比较各方法的公式/梯度、作者消融与Suitable正反证据；不对67个入口做同等深读，不声称文献穷尽，不提出新方法或启动训练。
 
-## 当前下一步：B-S3.2 主题二第二轮——动态参与日程、候选刷新与区域/代表性组织
+## 当前下一步：B-S3.2 主题二第三轮——多个负样本如何共同形成不同竞争要求
 
 [阶段3整合计划](W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)、[统一学习过程地图](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)采用四个比较主题与三个贯穿维度。
 
 **主题一已阶段性收束：**
-- 第一轮[关系证据与节点学习角色报告](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)；
-- 第二轮[关系处置方式与梯度比较报告](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)；
-- [主题一关系证据覆盖检查](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)。
-主要关系来源及其软权、候选排除、分布级负质量去偏、正目标修改、角色重分配和参与日程已有代表性机制；未核证据保留边界。
+- [关系证据与节点学习角色](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)；
+- [关系处置方式与梯度作用](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)；
+- [关系证据覆盖检查](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)。
 
-**主题二第一轮已完成：** [候选集合、实际参与集合与Anchor/Key角色比较报告](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)比较：
-- PNS：关系过滤后对单次负集合做DPP联合选择；
-- NegAmplify：全节点anchor，逐anchor难度分层、全局数量日程；
-- AdNGCL v2：全节点anchor、固定K=256候选池、全图共享组预算、候选重评和active身份刷新；
-- E2Neg：中心节点同时作为anchor和key，其他节点可能只作消息来源，训练图也被重构。
-本轮明确候选池容量、active负集合、anchor集合、key集合、message source与累计key曝光的区别；区分集合内部多样性、难度覆盖、跨epoch身份刷新和全局代表节点选择。未据机制比较判断分类优劣。
+**主题二第一轮已完成：** [候选集合、实际参与集合与Anchor/Key角色比较](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)。比较PNS集合级选择、NegAmplify逐anchor难度分层与全局数量日程、AdNGCL v2固定候选容量/全局组预算/跨epoch身份管理、E2Neg全局中心anchor/key缩减。
 
-**下一轮：主题二第二轮——动态参与日程、候选刷新与区域/代表性组织。**
-优先比较：
-1. **PHASES**：当前表示重排高相似负样本、逐步扩大mask，重点分析被屏蔽候选与保留负的梯度变化及K/p日程；
-2. **CGDS**：预排序正/负/模糊区域和课程扩边，定向补核模糊区实际分母、纳入规则和anchor/key是否变化；
-3. **ConCur**：核查关系/难度分组与动态参与的实际对象、预算和刷新方式；
-4. **GraphTP、GRAIL、B²-Sampling**：只在原文/代码证据足以支持时，比较代表节点、区域/组别配额和候选集合组织，不依据摘要补写。
-同时回看AdNGCL v2与NegAmplify的预算日程、身份刷新和门控信号，比较数量轨迹、累计key曝光与实际梯度质量。PHASES/CGDS可与主题一交叉调用，但本轮不重新展开关系证据来源本身。
+**主题二第二轮已完成：** [动态参与日程、候选刷新与区域/代表性组织](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)。比较PHASES动态屏蔽hard negatives、CGDS正负集合扩展与fuzzy zone缩小、ConCur有序提供负样本、GraphTP原型条件过滤、GRAIL伪簇区域等量hard-negative与balanced loss、B²代表性覆盖/高风险关系纠正。关键认识：动态退出、动态纳入、有序提供、原型条件过滤、区域配额和代表性覆盖/关系纠正不是同一种“动态负采样”。PHASES K_max类规模启发、CGDS/ConCur损失、GRAIL核心代码、B² GCA实现等保留证据边界。
 
-**预期产出：** 动态参与与区域/代表性组织的跨方法比较记录，明确固定/渐进/周期刷新/在线重排的区别，以及active预算、身份轨迹、anchor/key/message-source如何变化。完成后再判断主题二是否还需补充其他候选集合机制；不提前进入主题三、不定稿方法、不启动训练。
+**下一项：主题二第三轮——多个负样本如何共同形成不同竞争要求。**
+优先回到：
+1. **GRAIL**：非anchor伪簇等量hard-negative与balanced loss。重点确认balanced loss是否直接均衡区域梯度质量，而不只是等量采样；精确公式/代码缺失时保留未知。
+2. **B²-Sampling**：balanced sampling的拓扑/embedding覆盖如何与biased sampling的高风险pair关系纠正迭代交互；不从HeCo代码补写GCA节点目标。
+3. **PNS**：DPP如何约束同一次比较中的负样本之间关系；与逐候选质量筛选/难度权重分开。
+4. **AdNGCL/NegAmplify**：多个难度组是否只是共同进入一个分母，组内/组间是否存在独立目标或不同职责；分析难度组数量、负指数质量和实际梯度的关系。
+5. **ConCur/CGDS**：有序/渐进参与是否只改变候选曝光，还是形成阶段间不同的负比较要求；损失未知时不推断。
+
+本轮不把“选出一组负样本”直接当成“多个负样本共同学习”。目标是区分单一InfoNCE分母中的多负竞争、区域独立/平衡目标、集合内部相互作用以及跨任务比较。只在关键机制影响判断时补核。完成后判断主题二是否达到阶段性收束条件；主题三负对象构造和主题四多任务共同形成表示继续独立保留，不提前混合或启动实验。
 
 **本分支不自动定题、不自动启动训练**；B方向阶段3成果待W005总协调吸收。
 ## 待总体整合/共享成果
@@ -222,3 +218,6 @@
 
 
 未整合：主题二第一轮[候选集合、实际参与集合与Anchor/Key角色比较](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)。明确PNS集合级选择、NegAmplify难度覆盖、AdNGCL v2候选容量/全局预算/跨epoch刷新、E2Neg全局中心anchor/key缩减的差异；仅B分支，待总协调后续吸收。
+
+
+未整合：主题二第二轮[动态参与日程、候选刷新与区域/代表性组织](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)。比较PHASES动态屏蔽、CGDS正负集合课程扩边、ConCur有序memory bank、GraphTP原型条件过滤、GRAIL伪簇区域配额/平衡损失、B²代表性覆盖/关系纠正。补充修订PHASES、CGDS、ConCur、GRAIL、B²单篇资产。仅B分支，待W005总协调吸收。
