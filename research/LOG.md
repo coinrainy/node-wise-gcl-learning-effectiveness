@@ -481,3 +481,9 @@
 ## 2026-11-28 — W005-F R14后专项覆盖初步复核（非新精读轮次）
 
 根据用户询问是否仿照困难负/假负专项复核，恢复B专项报告、F/B/E最新目录及历史索引，进行定向外部检索。[覆盖审查](W005_F_COVERAGE_AUDIT_2026-11-28.md)（[固定ea4a7ec2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/ea4a7ec211294640288edc4b4b1d4593a3cdae1b/research/W005_F_COVERAGE_AUDIT_2026-11-28.md)）。独立判断33份图相关资产不能证明核心主题充分覆盖，建立C1–C6可交叉专项地图，发现任务关系、节点任务分配及训练组织的真实证据缺口；记录GraphTCM/AutoSSL/PARETOGNN/WAS等相关脉络及其任务边界，WAS为fine-tuning邻近；补接Architecture Matters/InfoGCL/UGCL2022等历史入口及B统一基准、E ASP2023/2025共享证据，纠正GraphSculptor粒度。未新增单篇文档或精读轮次，不宣布穷尽。将下一项从泛化开放拓展改为按核心主题专项覆盖补强（先C1/C2，其他专题保留可调整），仍在论文研究阶段。不进入综合、构思、正式选题或训练；仅F更新，待总协调按需吸收。
+
+---
+
+## 2026-11-28 — W005-F R15：C1/C2专项补强第一组
+
+恢复共同规范、专项覆盖审查及B/E/F目录；补核PyGCL统一基准Table4a、目标与对象的比较（B资产复用，F报告记录补充），新增Architecture Matters（正式原文/固定612131e6核心代码）、UGCL ICDM2022（作者稿/406840a1训练读出）、GraphTCM（作者稿/e742bda7任务关系与融合代码）三个主文档。[关联报告](W005_F_R15_C1_C2_TASK_COVERAGE_2026-11-28.md)（[固定4b4c5f7b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4b4c5f7b075a563789a8a96360b7db19b6ea45e6/research/W005_F_R15_C1_C2_TASK_COVERAGE_2026-11-28.md)）。实际增量为架构隐式职责、真实范围参照及定向任务迁移能力/表示组合的区别；保留作者对照预算、代码实现与论文评价差异、真实类数初始化及最终IEEE全文缺口，未运行。均有历史/上轮入口，不称三篇首次发现。专项覆盖报告追加R15，C1/C2仍未充分；下一轮重点C2第二组，追GraphTCM/ControlG脉络补AutoSSL/ParetoGNN及直接GCL协作证据，C1待核及C3–C6保留。现36篇图相关论文（含邻近）、3篇跨域、1份H/Z。未训练、构思、选题、整体综合；仅F更新。
