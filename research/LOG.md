@@ -426,3 +426,10 @@
 ## 2026-11-28 — W005-E R5：节点、局部群体与全图、多拓扑联合学习
 
 按R4后用户反馈继续扩展，未进入正式综合。恢复共同指导及三分支资产、历史LS/GL-GCL；定向检索近期及经典关联论文，核SUBG-CON原文/固定代码8b66f25、LS-GCL v1原文与正式预览（代码404）、MCGRL 2026正式原文及消融（代码/附录未得）。新增[SUBG-CON](w005_methods/SUBG_CON.md)、[LS-GCL](w005_methods/LS_GCL.md)、[MCGRL](w005_methods/MCGRL.md)主文档，LS复用历史核查，累计12份。核SUBG-CON中心/摘要负及实际margin/读出差异；LS三种对象、真实异节点及公式疑点；MCGRL不同拓扑群体SIoU匹配、局部/全局融合、保留真实节点负但预训练真实类数依赖及作者消融。比较完整学习组织，扩展相关论文线索并区分证据层级，详见[R5报告](W005_E_R5_LOCAL_GLOBAL_MULTIGRANULAR_LEARNING_2026-11-28.md)（固定10f676b）。未运行代码、未训练或选题，未覆盖N2N完整期刊版/其他多层学习。下一项R6继续多尺度/层次结构与成员关系，保留其他入口，不将组/轮次/篇数作为正式综合条件。仅更新本分支STATE/LOG/目录及报告，待总协调共享，未改main/总分支/Suitable。累计5轮。
+
+
+---
+
+## 2026-11-28 — W005-E R6：层次结构与多尺度学习任务
+
+恢复当前STATE、main/W005指导及三分支目录、历史MTGCL/结构熵线索。实核HPoolGCL正式HTML与公开ab39573训练/损失/评价代码、HCL ISWC2022正式稿与关键截图/消融、MTGCL2026正式HTML与历史机制补核；结构熵节点GCL全文仍受限，不推测机制。新增[HPoolGCL](w005_methods/HPoolGCL.md)、[HCL](w005_methods/HCL.md)、[MTGCL](w005_methods/MTGCL.md)，累计15份（证据不同）。核实HPoolGCL实际pool输出/fitness不进loss，仅离散索引、缺自定义池化实现，HiCR/训练态及test选择差异；HCL层内摘要BCE非传统节点负；MTGCL全局真实负与逐结构边任务、原文歧义/消融图差异，代码/最终读出待核。关联三者的实际层次职责，扩展CGCL及结构熵等线索；详见[R6报告](W005_E_R6_HIERARCHICAL_MULTISCALE_LEARNING_2026-11-28.md)（固定eb0fbe0）。无运行、新训练或选题。按用户要求不启动正式综合；下一项R7编码不同层与表示任务，复用F的ASPECT/MHGCL-HA并继续拓展，不关闭其他入口。仅更新本分支、共享成果待总协调；累计6轮。
