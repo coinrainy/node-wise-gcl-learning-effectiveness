@@ -9,7 +9,7 @@ GGD重审DGI/MVGRL中summary向量经sigmoid后接近常数的问题，并提出
 ## 2. 完整训练及目标
 输入普通属性图G=(X,A)。可选GraphCL式edge/feature augmentation得到(Ghat,Xhat)；再对Xhat的节点行做随机置换得到Xtilde，与图结构共同形成corrupted view。共享Siamese GNN encoder与projector分别处理正、腐化分支，得到H+和H−。每个节点向量经相同aggregation映射为标量ŷ_i，正分支样本标签1、腐化分支样本标签0：
 L_GD=-(1/(2N)) sum_{i=1}^{2N}[y_i log sigmoid(ŷ_i)+(1-y_i)log(1-sigmoid(ŷ_i))].
-原文Eq3是BCE分类，作者证明该组别分布判别对应分离P_pos与P_neg的Jensen–Shannon divergence。负样本不是图中其他真实节点，而是**节点特征被重新分配到错误拓扑位置后形成的腐化样本**。该损失通过两组样本共同更新共享encoder及projector，不存在节点身份正对、传统真实异节点负库或组内/组间成员相似度竞争。
+原文Eq3是BCE分类，作者证明该组别分布判别对应分离P_pos与P_neg的Jensen–Shannon divergence。负样本不是图中其他真实节点，而是**节点特征被重新分配到错误拓扑位置后形成的腐化样本**。该损失通过两组样本共同更新共享encoder及projector，不存在同一节点跨视图正样本对、传统节点实例对比中的其他真实节点负样本池或组内/组间成员相似度竞争。
 作者称augmentation可选，主要用于增加任务难度；与传统GCL用增强构造同语义两视图的动机不同。该目标关注正确拓扑来源与错误拓扑来源的区分，而不是识别语义社区或多个真实成员之间的关系。
 
 ## 3. 推理与节点表示
