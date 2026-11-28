@@ -1,6 +1,6 @@
 # Current Research State — W005-E 群体与成员关系、多层次表示
 
-> 2026-11-28，W005 子工作，已完成四轮实质关联研究（4轮），四组首轮均有进展，按用户反馈继续拓展关联研究，暂不进入正式方向内综合。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作的完成轮次。
+> 2026-11-28，W005 子工作，已完成五轮实质关联研究（5轮），四组首轮均有进展，按用户反馈继续拓展关联研究，暂不进入正式方向内综合。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作的完成轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -9,13 +9,13 @@
 
 ## 单篇方法研究资产（2026-11-28，当前生效）
 用户确认三个子工作同步采用[W005共同方法资产规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。恢复任务时先读[本分支单篇方法目录](w005_methods/README.md)及总指南的其他子分支最新目录；重要相关论文维护一份主文档，已存在则复用，证据缺口按研究价值补核。开展下一项关联研究时同步积累/修订单篇文档，关联报告引用主文档并比较完整学习方式；每轮更新目录、STATE、LOG。其他分支资产的新证据按归属提交待整合，不并发改写对方文件。
-首轮资产：[固定目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/69b501d77eae20fed3d8e2ba87a76f19a6a47a8d/research/w005_methods/README.md)，gCooL、HomoGCL、CSGCL（3篇）。本次复用首轮及既有原文/代码记录，保留未核部分，不新增文献研究轮次、训练或选题；原下一项实际研究任务与开放入口保持。不是要求先整理全库再开始研究。R2新增[GSC](w005_methods/GSC.md)和[FOSSIL](w005_methods/FOSSIL.md)两篇完整方法主文档；R3新增[S3-CL](w005_methods/S3_CL.md)、[DCMSL](w005_methods/DCMSL.md)，R4新增[DPCAC](w005_methods/DPCAC.md)、[IGCL-CS](w005_methods/IGCL_CS.md)，当前本分支9份方法主文档（证据状态不同），另复用旧N2N记录和F分支FB-GCL/H/Z/STAR主文档。发现F R3也建DCMSL主文档，同一论文不重复计数，保留互补证据待总协调确认唯一入口，不并发改对方文件。
+首轮资产：[固定目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/69b501d77eae20fed3d8e2ba87a76f19a6a47a8d/research/w005_methods/README.md)，gCooL、HomoGCL、CSGCL（3篇）。本次复用首轮及既有原文/代码记录，保留未核部分，不新增文献研究轮次、训练或选题；原下一项实际研究任务与开放入口保持。不是要求先整理全库再开始研究。R2新增[GSC](w005_methods/GSC.md)和[FOSSIL](w005_methods/FOSSIL.md)两篇完整方法主文档；R3新增[S3-CL](w005_methods/S3_CL.md)、[DCMSL](w005_methods/DCMSL.md)，R4新增[DPCAC](w005_methods/DPCAC.md)、[IGCL-CS](w005_methods/IGCL_CS.md)，R5新增[SUBG-CON](w005_methods/SUBG_CON.md)、[LS-GCL](w005_methods/LS_GCL.md)、[MCGRL](w005_methods/MCGRL.md)，当前本分支12份方法主文档（证据状态不同），另复用旧N2N记录和F分支FB-GCL/H/Z/STAR主文档。发现F R3也建DCMSL主文档，同一论文不重复计数，保留互补证据待总协调确认唯一入口，不并发改对方文件。
 
 ## 当前部分及研究地图
 总体路线 A：分方向深入理解相互关联的成熟方法。W005 R4 已研究 gCooL 完整机制及代码边界；W001/W004 有成员学习、群体竞争、多粒度表示的实际成果及重要反例。
 | 关联组 | 内容和研究入口 | 当前进度 |
 |---|---|---|
-| E1 节点与群体学习协同 | gCooL/HomoGCL/CSGCL 三种学习职责；DCMSL等可交叉 | 首组实质进展，非全部覆盖 |
+| E1 节点与群体学习协同 | gCooL/HomoGCL/CSGCL；R5 SUBG-CON/LS-GCL/MCGRL局部、全图和多拓扑组织；DCMSL等交叉 | 两组实质进展，仍开放 |
 | E2 成员共同学习 | GSC→FOSSIL直接方法谱系、历史N2N及共同判别；STAR等仍保留，GroupCL是图级邻近思想 | 首组基本完成，非穷尽 |
 | E3 群体形成与利用 | 固定/在线/重叠群体对照；DPCAC双聚类、IGCL-CS群体压缩训练/个体读出，与STAR关联 | 首组基本完成，证据边界保留 |
 | E4 多层次表示与读出 | S3-CL、DCMSL与FOSSIL/FB-GCL/H/Z已有资产关联；EA-MGCL仍待核 | 首组基本完成，证据不对称 |
@@ -67,10 +67,18 @@ E1节点—群体协同、E2成员共同任务、E4多层次表示已分别取�
 
 此次覆盖复查参考[历史机制索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/LEARNING_MECHANISM_INDEX.md)、[第三阶段扩展记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_B_CANDIDATE_EXPANSION_2026-11-25.md)，并定向公开检索核对部分2024–2026论文题录/摘要（如MCGRL、MTGCL、LCN、HPoolGCL、结构熵编码树、TKDE多尺度注入、MHGCL-HA）；没有重新阅读全文、核实现或宣布这些论文均满足任务。已有完整主文档直接复用，部分机制、仅题录线索和原文缺口明确区分。此表非穷尽，后续继续寻找此前遗漏的近期/成熟论文，不限于上述名称及E1–E5。不批量建立空文档，不重复历史无效大综述。
 
-## 下一项具体任务 — R5 继续扩大关联研究：节点、局部群体和更大范围结构的学习
-**目的：** 补足非社区式局部/全局及跨粒度学习的实际研究脉络，同时扩大尚未覆盖的重要论文入口。不是正式综合。
-**实施：** 先利用上述历史索引、已有报告和B/E/F最新资产目录，定向检索2023–2026（必要时更早经典）普通同配属性图无监督节点级GCL的多对象、跨粒度、层次表示方法，沿参考文献、明确前身/后续发展补近邻，并将证据较充分的论文归入可持续关联研究组。优先N2N负样本版、SUBG-CON、LS-GCL及近期MCGRL、TKDE多尺度注入等，按真实学习组织选择其中一组少量方法深入，必要时分轮开展；不强制读完本表或一轮完成大量全文。恢复已有完整核查，补最关键原文/代码/作者消融/最终读出/真实负与无真实类数边界。历史N2N/NF-N2N严格区分；其他只保留子图负或监督/预测任务的工作作邻近思想。研究报告要说明完整学习方式之间的实际联系和可以怎样发展，不缩成节点正样本或增强的变体研究。
-**预期成果：** 更新扩展入口及优先级/证据状态，推进一组新的实质关联研究、维护重要单篇主文档并更新STATE/LOG；若扩展工作较多则保留具体下轮深入任务，而非假称精读完成。后续可继续进入层次群体、编码层间表示、成员共同任务及其他新发现关联组，根据实际证据动态推进。每约3–5轮检查是否有实质认识增量和真实重要缺口，不以轮次/组数作为正式综合触发条件；正式方向内综合需用户判断。无新增训练、正式选题或整体路线变更授权。
+## R5 已完成工作及质量
+[关联报告](W005_E_R5_LOCAL_GLOBAL_MULTIGRANULAR_LEARNING_2026-11-28.md)（[固定版本10f676b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/10f676b80701ae6bec356ff12db9bc1915f7477f/research/W005_E_R5_LOCAL_GLOBAL_MULTIGRANULAR_LEARNING_2026-11-28.md)）；[SUBG-CON](w005_methods/SUBG_CON.md)、[LS-GCL](w005_methods/LS_GCL.md)、[MCGRL](w005_methods/MCGRL.md)。按用户要求扩展非社区式局部/全图学习组织，选择SUBG-CON和有原文比较依据的LS-GCL，以及相关近期MCGRL（非已证LS-GCL直接后继）。恢复历史LS/GL报告，重核原文/必要代码；当前12份主文档不代表充分覆盖。
+- SUBG-CON：固定PPR子图，中心与群体摘要margin对比、共享GNN、最终各子图中心H。公开代码8b66f25的PPR有限步/度归一、无论文skip、margin=.5（论文.75），实际MarginRankingLoss方向与印刷公式区别；固定摘要比较不同中心，负摘要不等同传统节点负；验证决定停止/记录，同时周期打印test。邻近学习方式而非合规底座。
+- LS-GCL：v1原图节点、局部中心、子图摘要三种对象两两对比，L_NG含真实异节点；共享编码器；截图确认margin方向疑点、正式全文/作者仓库404及fine-tune表述使严格冻结读出仍待核。复用既有研究并补正，不算从零读过未见全文。
+- MCGRL：正式2026论文三个拓扑、全局H/聚类细化局部Htilde及实际融合Z，MP1对EMA全局目标、MP2同/跨拓扑真实负分开分母，SIoU跨分区匹配成员重叠最大群体并在原H上对比；不同于DPCAC交集负权、DCMSL同分组群体对比。作者Table3去SGNN与SIoU/仅去SIoU/完整 Cora83.5/83.8/84.6，CiteSeer74.1/74.6/75.2，PubMed81.4/81.8/82.5。§4.2明确预训练K-means使用真实类别数；原方法不合规。代码/附录与精确聚合、dist定义和冻结/选参未核，截图核实主文，不夸大作者增益。
+- 扩展线索见R5§4：N2N负样本版本及TKDE多尺度注入、GL-GCL/SLGGCL、MHVGCL（已有线索复核）、SR-CLIB 2026、多粒度MLP 2025、MLG-CPC IJCAI2023及GBGCL TPAMI2026（后两者邻近任务）等，证据分层，不批量建空文档。未完成N2N期刊版及其他层次/跨层表示研究。与历史实际反例、FOSSIL/STAR及H/Z相关，实际学习职责与最终读出要同时研究，不缩成复杂分组或正样本变体。
+质量：本轮关联研究有新核完整机制和实质扩展，三个主文档证据不对称，未运行作者代码、未训练，非正式方向综合/新候选。R4后用户反馈继续生效：不因5轮/12篇或组数直接综合；继续拓展，正式综合由用户判断。
+
+## 下一项具体任务 — R6 扩展多尺度/层次结构与成员关系研究
+**目的：** 在R5局部/全图比较之外研究群体之间的层次、不同尺度结构单元及跨粒度关系如何组织实际节点级学习，扩大成熟方法研究宽度。
+**实施：** 优先恢复历史MTGCL、结构熵编码树GCL、HPoolGCL记录，查看B/E/F最新方法目录去重；沿明确相关论文及近邻补2023–2026文献，选有证据且实质不同的一组方法深入。重点理解不同层次结构如何形成/更新、群体及成员实际承担的比较任务、真实节点负及其保留、共享/独立表示、实际梯度、最终读出、作者消融、无类数及验证测试边界。若核心原文/代码受阻，按价值换可靠关联方法，不从摘要构造。层次方法中不满足传统真实节点负、超图/异构/图聚类专用、以预测/重建或传播为核心者，只在学习思想有实质参考价值时纳入邻近研究，不作为合规框架、不恢复D001或把增强作为主线。
+**预期成果：** 新一组实质关联方法、完整主文档及扩展线索/证据边界；关联已有学习组织而不进行正式方向综合。保留N2N负样本期刊版/TKDE多尺度、LCN/ASP等层间表示、多对象共同学习、E5高阶成员关系等入口，不将R6设为末轮。后续根据真实覆盖与用户反馈推进；无新训练、正式选题或整体路线变更授权。
 
 ## 待总体整合/共享成果
 未整合（由总协调记录版本）。固定报告 [W005-E R1@490b7a23](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/490b7a23ce5b8d7c249db54214ee350e0c05ae48/research/W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md) §2–4：
@@ -89,4 +97,8 @@ E1节点—群体协同、E2成员共同任务、E4多层次表示已分别取�
 - IGCL-CS成员与群体关系、训练/推理不同计算、Table5及实际(m,1)+(m,)广播分母和粗图关系差异，Cora lambda=0、单encoder/20线性头与测试选择边界；无传统真实节点负，只作邻近成熟思想，非重启传播研究。
 - STAR复用F主文档，不新建；并行DCMSL重复文档：建议以[E固定主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/64256bb78a6a26467d163f5a862f1d6c1680a87a/research/w005_methods/DCMSL.md)为入口吸收[F文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/DCMSL.md)互补证据，由总协调确认归属并统一导航，不并发修改其他分支。
 - E1/E2/E3/E4四组首轮均已研究，可供总体协调部分吸收；用户要求继续拓展，不据此启动E方向综合。
+新增R5待整合（固定报告[10f676b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/10f676b80701ae6bec356ff12db9bc1915f7477f/research/W005_E_R5_LOCAL_GLOBAL_MULTIGRANULAR_LEARNING_2026-11-28.md) §1–5）：
+- SUBG-CON/LS-GCL区域子图、中心、全图节点任务的实际联系；SUBG-CON原文margin与实际实现区别、负摘要边界、中心读出；LS-GCL v1真实节点负、公式疑点/冻结未核，不误报合规。
+- MCGRL原文多拓扑群体匹配及成员局部表示、真实节点MP1/MP2、实际群体目标作用于H和类数依赖、作者消融及读出/代码边界；与DPCAC/DCMSL及F表示任务有可共享价值，不设为新默认方案。
+- 继续扩展近期与历史线索（R5§4），12份本地主文档非全面覆盖。用户要求暂缓正式方向内综合，下一轮继续成熟方法关联研究。
 并行期间仅写本分支 STATE、LOG、相关报告/索引；通过总协调同步跨方向及跨W共享认识，不并发写 main 或 W005 总分支；不自行开实验或正式选题。
