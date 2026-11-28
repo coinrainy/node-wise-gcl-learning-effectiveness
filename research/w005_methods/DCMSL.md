@@ -14,3 +14,7 @@ Han Chen, Yuhua Li, Philip S. Yu, Yixiong Zou, Ruixuan Li. Knowledge-Based Syste
 ## 证据及可发展思想
 出版预览称七数据集三任务有积极结果，未取得具体作者表/消融数值，故不填数字；不把整体收益归于社区辅助或delta一项。旧报告已有Leiden、节点/社区并行、真实负的证据，本轮新增固定代码的精确任务耦合、梯度路径、实际评价与增强索引边界；不是新发现多尺度对比。
 可继承：同一群体关系进入节点竞争与群体任务，同一共享表示接受两者；不同于CSGCL候选全局偏置、gCooL节点-社区、STAR集合读出。相比历史W004成员辅助及自身属性强替代，关注共同任务是否实质改变节点学习，而非仅加均值/额外头；简单组间负权和普通社区NCE是成熟比较资产。全图真实负及群体间关系协同有研究空间，不将已有机制等同新贡献，也不因其已有否定宽泛方向。未新训练。
+
+## F-R4 证据补正及跨分支归属（2026-11-28）
+重新读取E分支最新[DCMSL文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DCMSL.md)（blob 2fbd6b86），确认并行期间出现同论文重复主文档。本F原文档为已存在的历史主记录，保留其固定证据，不再另建副本；建议以F既有主文档及E新增证据合并为一个共享入口，最终归属由总协调处理（不直接删除/覆盖E文件）。
+本轮直接读取固定a8d7a1e6的[param/amazon_photo.json](https://github.com/HanChen-HUST/DCMSL/blob/a8d7a1e62c9dfd29b056a31b1a725f5e23359164/param/amazon_photo.json)、[Computers](https://github.com/HanChen-HUST/DCMSL/blob/a8d7a1e62c9dfd29b056a31b1a725f5e23359164/param/amazon_computers.json)、[Coauthor-CS](https://github.com/HanChen-HUST/DCMSL/blob/a8d7a1e62c9dfd29b056a31b1a725f5e23359164/param/coauthor_cs.json)、[WikiCS](https://github.com/HanChen-HUST/DCMSL/blob/a8d7a1e62c9dfd29b056a31b1a725f5e23359164/param/wikics.json)，实际delta依次0.5/0.3/0.1/0.1，gamma1.5/1.5/1.1/1.1，均非默认delta=1.5。**修正F-R3对用户示例中的“异社区负权更大”**：该方向仅在delta>1成立；公开四配方均减弱异社区节点的指数分数，相对提高同组候选的分母质量，仍保留所有真实异节点负。以固定logit的异组负质量D、其他有效质量B（含正）为例，实际异组份额delta D/(B+delta D)随delta增加；不能由静态比值直接推出整体训练效果。F-R3主文档正文原有delta>1条件正确，但历史关联报告示例需读此补正。不能据此声称论文表格使用默认delta、证明实际收益或否定方法；真正可继承的是固定群体关系同时进入两个学习任务，以及可微共享池化。原文全文仍待核。
