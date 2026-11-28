@@ -20,7 +20,7 @@
 | F3 共同与个体学习 | 首轮完成；STAR、DCMSL及E共享gCooL/HomoGCL/CSGCL/FOSSIL等，DCMSL原文消融待核。 |
 | F4 训练过程组织 | 两组完成；CaliGCL/CurGL、WCL/TS及既有GCL资产关联，代码缺口保留。 |
 | 互补能力、特征与比较要求 | 三组完成；ASPECT/MHGCL-HA、IFM/MUL、SimGRL/C2F，复用Xue、RELGCL/RGRL、SGCL/NeRS及历史H/Z。保留近邻拓展入口。 |
-| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；F-R11补深GradGCL/DNGCL/HAGCL，新增MASS多标签邻近研究；F-R12拓展CDLG/GTCA/Local-GCL；F-R13补深MERIT/SSD/IDEAL，完成轻量覆盖检查；F-R14补深Contrast-Reg/POT及邻近ControlG；F-R15补强C1/C2基础任务比较与任务迁移；F-R16补深AutoSSL/PARETOGNN的全局任务权重和共享梯度协调；F-R17补强C-AFGCL/MS-CIA/EA-MGCL多粒度任务证据；F-R18补充HyperGCL、MDGCL-Multiple Diffusion、MHVGCL、UniGCL及同组多跳研究线，并纠正SMHCL标签使用矛盾；其余入口按各自证据等级保留，不固定下一轮范围。 |
+| 开放式关联论文拓展 | F-R9补深LCN/Str-GCL/COIN；F-R10补深E²GCL/GCL-LRR，新增SMHCL半监督邻近研究；F-R11补深GradGCL/DNGCL/HAGCL，新增MASS多标签邻近研究；F-R12拓展CDLG/GTCA/Local-GCL；F-R13补深MERIT/SSD/IDEAL，完成轻量覆盖检查；F-R14补深Contrast-Reg/POT及邻近ControlG；F-R15补强C1/C2基础任务比较与任务迁移；F-R16补深AutoSSL/PARETOGNN的全局任务权重和共享梯度协调；F-R17补强C-AFGCL/MS-CIA/EA-MGCL多粒度任务证据；F-R18补充HyperGCL、MDGCL-Multiple Diffusion、MHVGCL、UniGCL及同组多跳研究线，并纠正SMHCL标签使用矛盾；F-R19补充SLGGCL、M3SGCL、MS-CIA、EA-MGCL多粒度任务证据和SDCL题录，关键负池/梯度/读出仍待核；其余入口按各自证据等级保留，不固定下一轮范围。 |
 组可调整、交叉、增加或先发展其中特定研究思想，不是固定论文列表与顺序。
 
 ## 已完成 F-R1 与质量
@@ -160,12 +160,12 @@
 - 对照既有MUSE、ASP、AMPGCL、MERIT、Str-GCL、Contrast-Reg、POT、HAGCL、CurGL、MHGCL-HA：区分同ID多视图、多粒度不同对象、主对比+辅助任务、逐节点任务切换及梯度/时间协调。尤其MHGCL-HA默认是同一身份InfoNCE跨多个头，不应称多种独立任务；CurGL聚类任务可能不再保留传统实例负。
 - C2仍未充分：直接GCL已有多种任务组织先例，但C-AFGCL/MS-CIA/EA-MGCL多粒度任务的负池、类数和冻结评价证据不完整；不能据摘要宣布适配，也不能因其存在就关闭任务协作方向。未训练、未复现、未选题、未提出新候选、未整体综合。当前40篇图相关方法主文档（含邻近/部分核查）、3篇跨域及H/Z内部资产，非40篇合规基线。
 
-## R18 已完成 — 局部/全局/多尺度任务组织关联拓展（2026-11-28）
+## R19 已完成（部分）— 直接多粒度 GCL 任务对象与负池补证（2026-11-28）
 
-报告：[W005_F_R18_LOCAL_GLOBAL_MULTISCALE_TASKS_2026-11-28.md](W005_F_R18_LOCAL_GLOBAL_MULTISCALE_TASKS_2026-11-28.md)。
+报告：[W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md](W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)。
 
-新增四份单篇文档：HyperGCL、MDGCL（Multiple Graph Diffusion）、MHVGCL、Topology-Preserving Hypergraph GCL；更新 SMHCL 的标签使用矛盾；更新单篇目录和 C2 覆盖地图。明确区分“多种视图 + 单一节点身份任务”与“多个跨视图节点级任务”，并记录 HyperGCL 的监督训练限制。C2 仍未判充分；SLGGCL、M3SGCL、MS-CIA、EA-MGCL 的完整正负样本对象与训练协议仍有证据缺口。未进入整体综合、方法构思、选题或实验。
+本轮补充 SLGGCL 出版页的 local-local/local-global MI 任务主张；M3SGCL 的多结构/采样子图视图、online/target、multi-path subgraph-level loss；MS-CIA 的 InfoNCE 节点实例与 JS node-graph 双类型二级分类线索；EA-MGCL 的 community center matrix、density-based 与 pooling community contrastive tasks；SDCL 的正式题录。更新 MS-CIA 主文档、方法目录和 C2 覆盖地图。未取得上述方法的完整损失/作者代码或关键负池证据，不补写 anchor/positive/negative、共享梯度或冻结读出。R19部分完成，C2仍未判充分。未进入整体综合、方法构思、选题或实验。
 
-## 下一项具体任务 — R19：直接多粒度 GCL 的完整任务对象与负池补证
+## 下一项具体任务 — R20：继续拓展节点—图/子图判别及多粒度任务脉络
 
-优先取得 SLGGCL、M3SGCL 的完整原文或官方实现，核查 local/local-global/subgraph 任务的 anchor、positive、negative 对象；继续核查 MS-CIA、EA-MGCL 的各粒度损失、社区数、标签使用、真实节点负样本、共享梯度和冻结读出；追查 SDCL 全文/代码。若来源无法取得，明确标记缺口，不从摘要或标题推断。保持论文拓展，不进入方法设计、综合、选题或实验。
+不把 R20 限定为重复追索本轮五篇论文。优先复用并补充 DGI、MVGRL、DIMP、DGSI、SPAN、MVMI-FT、HCHSM 等节点—图/节点—子图判别入口，选择可取得完整原文/代码的直接 GCL 代表，核对其学习对象、正负样本池、标签/类别数边界、共享梯度和冻结节点读出；同时保持对其他新成熟 GCL 学习组织方式的开放搜索。对 SLGGCL、M3SGCL、MS-CIA、EA-MGCL、SDCL 的缺口，若出现可获取的新来源再定向补核。仍处于论文拓展阶段，不进入整体综合、方法构思、选题或实验。
