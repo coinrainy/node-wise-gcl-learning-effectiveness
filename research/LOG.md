@@ -396,3 +396,9 @@
 ## 2026-11-28 — W005-F R2：关系与比较任务（F2）
 
 [关联报告](W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)、[固定提交 3f73a17b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)。[RGRL](w005_methods/RGRL.md)、[RELGCL](w005_methods/RELGCL.md)按W005资产规范新增独立主文档，核B/E/F索引去重。RGRL原文§4–6与fdff4262核心代码已核：全局/局部参照分布、EMA、online读出、实际KL方向及静态评价模式问题；复核Suitable clean教师反例，稳定及KL改善不等于分类增益。RELGCL原文Eq8–14、Fig4/6、Table1/5已核，真实节点集合不同任务中角色变化，Pair/List为独立实现，阈值及集合数量边界；未取得可核实作者代码。结合F1 GraphECL/HZ比较不同范围/角色/学习位置，形成可发展入口，不重新提W005 R3，不构造新候选。F2首轮完成，F整体尚未综合；未运行代码或新训练。下一项F3共同与个体任务协同，优先复用E资产，保留F4及补核入口。待总协调整合，未写其他分支/main/Suitable。
+
+---
+
+## 2026-11-28 — W005-F R3：共同与个体学习任务（F3）及三轮检查
+
+[关联报告](W005_F_R3_COMMON_INDIVIDUAL_TASK_COORDINATION_2026-11-28.md)、[固定31fa5675](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/31fa56757467a32fc1e6f3a69fa81cbd252c623d/research/W005_F_R3_COMMON_INDIVIDUAL_TASK_COORDINATION_2026-11-28.md)。核B/E/F最新索引，新增[STAR](w005_methods/STAR.md)原文与核心代码/少样本边界、[DCMSL](w005_methods/DCMSL.md)固定a8d7a1e6核心训练代码及作者预览（全文403，消融未核）；不重复E五篇资产。STAR个体/集合任务、最终H||S、代码验证H与测试OT读出不同；DCMSL同一固定社区组织异组节点权和可微社区NCE，保留真实传统负、最终H，实际索引及NNI评价边界。重读W004固定报告，成员vs自身原属性辅助仅+0.0864pp、新关系−0.0864，不能证明成员特异性。F3首轮完成，三轮具备局部汇合质量但F4尚未研究；下一项F4训练过程组织，之后方向内综合，可提前按用户选择汇合/发展。未训练、未选题、不关闭宽泛方向，只更新F分支，待总协调吸收。
