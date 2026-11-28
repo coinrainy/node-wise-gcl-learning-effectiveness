@@ -11,5 +11,5 @@ Yanbei Liu, Yu Zhao, Xiao Wang, Lei Geng, Zhitao Xiao. IJCAI 2023, pp.2215–222
 总目标min Lgg+λ1Lgl+λ2Lll。训练是双层交替/对抗式优化：更新regressor区分同源与异源local pair，再更新encoder兼顾global-global、global-local及local-local目标。这里的“群体/子图”是整张图内部抽取的图级子图，不是节点级社区成员集；其他真实图的图表示是负对象，不是同一大图内其他真实节点负。
 
 ## 2. 作者实验与边界
-八个图分类数据集（四分子图、四社交网络），无监督图分类10-fold CV、5次重复、GIN+sum pooling、SVM评价。Table2 ACC% NCI1 81.45±.48、PROTEINS75.49±.70、DD79.73±.44、MUTAG89.68±.57、COLLAB73.48±.83、REDDIT-B91.08±.78、REDDIT-M5K56.17±.18、IMDB-B73.14±.38，平均77.52。无节点级冻结线性分类，也没有节点真实负样本。
+八个图分类数据集（四分子图、四社交网络），无监督图分类10-fold CV、5次重复、GIN+sum pooling、SVM评价。Table2 ACC% NCI1 81.45±.48、PROTEINS75.49±.70、DD79.73±.44、MUTAG89.68±.57、COLLAB73.48±.83、REDDIT-B91.08±.78、REDDIT-M5K56.17±.18、IMDB-B73.14±.38，平均77.52。无节点级冻结线性分类，也没有节点级其他真实节点负样本机制。
 作者的关键贡献是**根据不同尺度视图的语义关联设置不同任务**，特别是同一图两个局部子图不一定为正样本；local-local的判别器和encoder方向相反，且global-local又保持局部—全局关联。它不是普通的多尺度一致性约束。可作为M3SGCL研究中“尺度不同，关系任务不能一律相同”的源方法参照，但不能直接证明节点级子图成员学习有效。
