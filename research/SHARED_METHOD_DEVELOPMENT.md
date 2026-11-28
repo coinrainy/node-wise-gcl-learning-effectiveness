@@ -88,3 +88,30 @@ Codex收到研究目的、可继承机制、最小可判断比较及评价边界
 
 ## 6. 目前结论
 现有证据不足以确立已完成的任何 W 原型为最终论文方法；也没有证明已确认研究兴趣失效。下一阶段重点是从真实有效的完整学习方式继续发展有实际意义的方法，而非另立阶段、选全局强基线、重开候选筛选或启动新实验。各W历史记录与独立空间保留，Suitable本轮只读。
+
+
+## W005-F R18：局部/全局任务组织的跨分支可复用证据（2026-11-28）
+
+### 1. MDGCL（Multiple Graph Diffusion Methods）与缩写冲突
+
+*Graph Contrastive Learning Framework with Multiple Graph Diffusion Methods*（Neural Processing Letters, 2024, DOI: 10.1007/s11063-024-11672-3）与 B 分支记录的 *Debiased Graph Contrastive Learning with Knowledge of Model Discrepancy* 是两篇不同论文，恰好使用相同缩写 MDGCL。跨分支讨论必须用完整标题区分。
+
+Multiple-Diffusion 论文使用 PPR/Markov diffusion 构造视图，随后保留同一节点跨视图为正、其他真实节点为负的 local-local InfoNCE；全局结构进入扩散视图，并没有新增独立 global loss。它采用无监督预训练及冻结表示后的 L2 Logistic Regression。该方法可作为 B/E/F 共同的成熟参照，但其 FeatureDrop/EdgeDrop 仍属于视图增强方案。
+
+### 2. HyperGCL：三项跨视图节点任务，但训练使用标签
+
+*HyperGCL: Multi-Modal Graph Contrastive Learning via Learnable Hypergraph Views*（IJCNN 2025, arXiv:2502.13277）构造属性、局部结构、全局结构三种超图视图，并设置 attribute-local、global-local、attribute-global 三项节点级对比损失。三项任务共用 NetCL 的拓扑多正样本/真实节点负样本规则，损失直接相加；每个视图参与两项任务，形成多任务梯度共同更新。
+
+但总训练目标还包含真实标签交叉熵，实验采用 10% 训练标签，因此不能计为严格无监督节点级 GCL 的合规方法。它的价值在于展示“多视图—多项节点级任务”的具体组织方式，而不是作为当前目标下的直接性能证据。
+
+### 3. 跨分支可复用的区分
+
+后续比较方法时，应分别记录：
+- 全局/多跳信息是否只是进入视图和编码器；
+- 是否真的新增了独立对比任务；
+- 各任务比较的是同身份节点、关系正样本，还是节点—社区/子图等不同对象；
+- 真实节点负样本是否保留；
+- 任务是否使用标签、重建或预测辅助项；
+- 是否采用冻结表示线性评价。
+
+不要因“local/global/multi-scale”词语相似而把不同训练目标合并，也不要因同一缩写而合并不同论文。
