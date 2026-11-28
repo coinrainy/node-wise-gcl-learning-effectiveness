@@ -512,3 +512,8 @@
 ## 2026-11-28 — E14-M5：子图角色与社区引导节点对比（第18轮）
 
 沿E14-M4安排核查Graph-CoRe、SaaN 2L-GRL、SOLA-GCL，区分子图作为监督替换对象、两层GRL计算/结构抽象单元、图级增强策略单元；均不作为严格无监督节点级GCL底座。新增[CAP](w005_methods/CAP.md)：Pattern Recognition 2026作者预印本核心方法/算法/实验已核，Louvain/LPA社区划分、MCTS代表性子图筛选、同社区真实节点正样本、异社区真实节点负样本、单编码器InfoNCE。CAP满足无标签节点级预训练并保留真实节点负，但下游监督微调而非冻结线性；Eq8全局求和形式/anchor记号未解决，官方代码未找到。比较CAP与GDCL/gCooL/DPCAC/CSGCL/Community-CL/MEDC，明确CAP没有独立群体表示或群体级损失，社区通过节点正负采样影响表示。发现同作者团队CAG、社区价值预测CCCL、异常检测GraphAD-CMCL等后续入口。新增1份方法主文档，累计47份；无代码运行、复现、训练、正式综合或选题。详见[E14-M5报告](W005_E14_M5_SUBGRAPH_ROLES_AND_COMMUNITY_GUIDED_NODE_CONTRAST_2026-11-28.md)。下一项E14-M6优先核CAG完整机制与CAP关系，再核CCCL/GraphAD-CMCL跨层级对象，同时保持开放。
+
+
+## 2026-11-28 — E14-M6：跨层级社区对比与多粒度节点学习（第19轮）
+
+新增[CAG](w005_methods/CAG.md)、[CCCL](w005_methods/CCCL.md)、[GraphAD-CMCL](w005_methods/GraphAD_CMCL.md)、[CAGCL](w005_methods/CAGCL.md)四份主文档及[E14-M6固定报告](W005_E14_M6_CROSS_LEVEL_COMMUNITY_CONTRAST_AND_COMMUNITY_AWARE_GCL_2026-11-28.md)。CAG摘要/引言确认MCTS Community Subgraph Explorer选择稠密代表子图以增强全局特征，和CAP有四位共同作者但完整机制未核；不算独立验证。CCCL正式预览确认edge-dropped node graph与coarsened community graph跨视图对比，目标为社区价值回归；具体配对/负池/代码未核。GraphAD-CMCL摘要确认node-community、node-graph双层目标及synthetic anomalies负样本，任务为异常检测。CAGCL新增作者代码静态核查：DANMF结构表示+KMeans(2)，同社区真实节点正、异社区真实节点负，社区one-hot进入输入且同社区边额外增强；总目标是监督CE+对比，K=2依赖二分类类别数，公开脚本按test挑5个seed中最佳，不符合项目约束。当前新增4份方法文档，累计51份；无代码运行、复现、训练、正式综合或选题。下一项E14-M7转向群体成员可靠性、重叠/层次群体和多群体共同学习，保持普通图节点级方法开放。
