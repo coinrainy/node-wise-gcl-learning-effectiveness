@@ -552,3 +552,8 @@
 ## 2026-11-28 — E14-M9第三轮：node-subgraph关系驱动邻居成员分组（第25轮，部分完成）
 
 新增[DCL-GFD](w005_methods/DCL_GFD.md)及[E14-M9第三轮固定报告](W005_E14_M9_THIRD_ROUND_NODE_SUBGRAPH_GUIDED_NEIGHBOR_GROUPING_2026-11-28.md)。AAAI2025完整原文Eq2–13及作者实验已核：RWR子图mask目标特征、GCN+mean pooling形成subgraph embedding，目标node经FFN，cosine node-subgraph similarity估计benign/fraud倾向；部分标签进入label-aware node-subgraph contrastive loss，倾向分数再将邻居分成benign-like/fraud-like两路分别聚合，联合监督weighted BCE。该方法不是无监督GCL，标签直接进入损失，作为成员角色估计影响邻居消息的邻近参照。独立认识：node-subgraph关系可以是独立对比目标（LS/GL-GCL、SAMCL）、node-node正关系评分器（GCLPS）或成员角色/消息控制信号（DCL-GFD）。当前61份方法主文档（59图相关＋2跨域）；无代码运行、无训练、无正式综合或选题。M9三轮后暂时转向E14-M10群体形成与节点表示反馈，保持M9缺口开放。
+
+
+## 2026-11-28 — E14-M10第一轮：群体分配与节点表示的反馈路径比较（第26轮，部分完成）
+
+新增[AUAR](w005_methods/AUAR.md)独立主文档及[E14-M10第一轮固定报告](W005_E14_M10_R1_CLUSTER_ASSIGNMENT_NODE_REPRESENTATION_FEEDBACK_2026-11-28.md)。AUAR（WSDM2024）复用main历史C1-068，补充完整正文机制：K-means初始化centroids，centroids被描述为反向传播更新；距离生成软P，argmax形成硬Q；Q控制AGSF低/高频信号混合；节点和centroid参与alignment/uniformity。重要纠正：论文称without negative sampling，但Eq17 inter-alignment分母对所有真实节点表示求和，其他节点是隐式负候选，不能称完全negative-free。C是否依赖真实类数、KL聚类loss是否纳入Eq20总目标、Eq16负号与文字解释、冻结读出仍待核；未找到确认作者代码。复用gCooL/HomoGCL/DPCAC/MCGRL主文档，比较硬重聚类、可微soft assignment、learnable centroid、hard pseudo-label gating、消息过滤、群体目标及节点负权重路径。当前62份方法主文档（60图相关＋2跨域），无代码运行、无训练、无正式综合或选题。下一项E14-M10第二轮优先研究CEGCL完整方法，继续核实群体形成与节点表示协同；EA-MGCL不重复访问旧受限入口。
