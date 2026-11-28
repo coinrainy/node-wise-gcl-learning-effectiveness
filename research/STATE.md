@@ -21,15 +21,15 @@
 
 总体路线A：分方向深入理解相互关联的成熟方法。R1–R13、E14-M1–M12已形成E1–E5关联研究基础。现正式按[阶段3工作安排](W005_E_STAGE3_INTEGRATION_PLAN_2026-11-28.md)开展方向内部知识整合：S3.1复用已有[统一学习过程地图](W005_E_INTEGRATION_R1_UNIFIED_LEARNING_PROCESS_MAP_2026-11-28.md)；S3.2开展四主题跨方法比较；S3.3整合作者实验与Suitable历史证据；S3.4形成整体认识和发展入口。此前[R2端到端比较](W005_E_INTEGRATION_R2_END_TO_END_FRAMEWORK_COMPARISON_2026-11-28.md)作为S3.2初步材料，不视为四主题比较已完成。
 
-| 关联组 | 已有主要学习方式 | 当前覆盖判断与下一步 |
+| 关联组 | 已有主要学习方式 | 当前覆盖判断与证据边界 |
 |---|---|---|
 | E1 节点与群体学习协同 | gCooL/HomoGCL/CSGCL；DPCAC/DCMSL/MCGRL/AUAR；CAP/CAGCL；CueGCL群体伪监督 | 机制覆盖较广；不再无边界搜索社区对比变体。重点比较不同群体作用位置、真实负池、反馈与最终读出 |
-| E2 成员共同学习 | Community-CL成员分配列向量对比；GSC/FOSSIL子图运输；N2N/NCLA逐成员/邻域；MGDRL重叠ego-subgraph模糊聚合；CueGCL medoid伪监督；STAR集合表示；PASCAL/ROSEN高阶结构 | 机制覆盖已足以形成局部地图；严格项目适配仍弱。暂止无边界扩展，局部整合时比较K、负样本单位、成员对象和读出 |
-| E3 群体形成与利用 | 固定、在线硬分配、软成员、可学习中心、双视角群体、跨拓扑匹配、重叠/层次群体、medoid伪监督 | 形成方式较广；K独立性、错误反馈、群体间真实比较仍未充分。已有资产可先做局部整合 |
-| E4 多层次表示与读出 | MTGCL全局node-node＋局部结构对比；G-Zoom micro/meso/macro；MGDRL node-subgraph/subgraph-subgraph；GLPACO local/global adaptive calibration；S3-CL/DCMSL、LCN/Str-GCL/ASP、LS/GL-GCL、CGKS/M3SGCL/Injective Multi-Scale；复用F的MUSE/FB-GCL/MUL/ASPECT | 机制覆盖足以整合，证据不均。保留GLPACO/GL-GCL等负池与读出缺口，不再无边界搜索 |
-| E5 高阶成员与结构模式 | TriCL/H²CL/PASCAL；CTAug/InfoMotif/ROSEN | 部分覆盖，保持开放；暂不单独扩大，随E2/E4自然关联补充 |
+| E2 多成员共同学习 | Community-CL成员分配列向量比较；GSC/FOSSIL子图匹配；N2N/NCLA邻域聚合与逐成员比较；MGDRL重叠ego-subgraph模糊聚合；CueGCL medoid伪监督；STAR集合表示；PASCAL/ROSEN高阶结构 | 主要成员参与方式已形成地图；严格项目适配仍弱。未知K、传统node-node真实负、成员集合对象及冻结读出仍须逐篇核实 |
+| E3 群体形成与利用 | 固定分区、在线硬/软分配、可学习中心、跨视图/跨拓扑匹配、重叠/层次群体、medoid伪监督 | 形成方式覆盖较广；无标签粒度选择、错误分配反馈及群体间关系仍是开放问题 |
+| E4 多层次表示与比较对象 | MTGCL全局node-node＋局部结构比较；G-Zoom节点/邻域/采样子图；MGDRL node-subgraph/subgraph-subgraph；MLGCL node-node＋图摘要；LCN跨GNN层节点比较；S3-CL节点多跳表示与原型；HCL/HPoolGCL层次池化；复用F的G-Zoom、MUSE、FB-GCL等资产 | 不同粒度对象和比较方式覆盖较广，证据不均。重点保留各任务的负样本单位、共享编码器梯度和最终节点读出边界；多任务权重、训练调度与梯度协调主要与F交叉 |
+| E5 高阶成员与结构模式 | TriCL/H²CL/PASCAL；CTAug/InfoMotif/ROSEN及相关motif、超边、ego结构 | 部分覆盖，保持开放；不为形式完整强设独立方法方向，按其实际学习对象和作用位置与E2/E4关联 |
 
-横向问题仍保留：共同/个体语义及多来源表示分工（复用F）；结构角色与等价关系（复用B及PASCAL/InfoMotif/ROSEN）。它们不强制归入某一个E入口。**S3.1–S3.4现已全部完成，当前接续归属W005总协调，与B/F最新成果汇合；E分支不自动启动新论文拓展、方法选题或训练。** 不能把邻近任务、摘要级线索或不满足项目约束的方法计为直接合规证据。
+横向问题仍保留：共同/个体语义及多来源表示分工（复用F）；结构角色与等价关系（复用B及PASCAL/InfoMotif/ROSEN）。它们不强制归入某一个E入口。E主要研究群体/成员关系和不同粒度表示对象怎样形成、参与节点学习并影响节点表示；F主要研究多个任务如何分配职责、协调更新、安排训练过程及形成最终表示。E仍需检查梯度路径和最终读出以确认对象的实际作用，但不把损失权重、训练调度和梯度协调本身定义为E的主要研究问题。四个发展入口是主要观察角度，不穷尽消息传递、节点信息聚合或图观察构造等其他作用。**S3.1–S3.4现已全部完成，当前接续归属W005总协调，与B/F最新成果汇合；E分支不自动启动新论文拓展、方法选题或训练。** 不能把邻近任务、摘要级线索或不满足项目约束的方法计为直接合规证据。
 
 ## R1 已完成工作及质量
 [完整关联研究报告](W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md)，固定报告提交 [490b7a23](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/490b7a23ce5b8d7c249db54214ee350e0c05ae48/research/W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md)。
