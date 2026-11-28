@@ -32,7 +32,7 @@ This makes USAF-GCL relevant to the question of how global and local semantic in
 
 The abstract says the method is self-supervised and does not rely on external tags, but also describes pseudo-homology as maximizing mutual information between predicted and true labels.
 
-The available abstract does not clarify whether “true labels” means actual dataset class labels, pseudo-label targets derived from the graph, or another internal relation target. This ambiguity is material for the project's no-real-label pretraining constraint and must not be resolved by assumption.
+The publisher's article text also states that the embeddings are learned exclusively from data without external guidance or labels, and describes pseudo-homology as an internal supervisory signal. The abstract's wording about “predicted and true labels” therefore should not be interpreted automatically as use of dataset ground-truth labels. However, the exact construction of the target side of pseudo-homology still needs the method equations/code before we can verify that no true labels or class counts enter indirectly.
 
 The exact negative pool is also not exposed in the abstract.
 
