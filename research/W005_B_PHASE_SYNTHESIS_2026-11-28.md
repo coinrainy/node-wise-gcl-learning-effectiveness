@@ -1,6 +1,8 @@
 # W005-B 三轮阶段综合 — 从负样本操作到完整学习方式
 2026-11-28｜总体A部分B子工作；累计3轮实质关联研究。依据[R1](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md)、[R2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/d149f697879e6ed2cd7cbbf927ff2174d6fc5b2d/research/W005_B_R2_NEGATIVE_SET_ORGANIZATION_2026-11-28.md)、[R3](W005_B_R3_NEGATIVE_OBJECT_CONSTRUCTION_2026-11-28.md)、[方法资产索引](w005_methods/README.md)及main固定项目证据。本次是方向内阶段检查，不另计一轮；非整个B领域穷尽、非正式选题或训练授权。
 
+> **R3后用户反馈及覆盖复核（当前有效判断）**：前三轮成果仍可作为部分综合共享，但重要相关学习方式覆盖不足，撤回本文默认进入总体整合的建议。新接续任务与候选证据见[覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/713b9e7d55e21f969fc52de0696326dd1a710903/research/W005_B_COVERAGE_REASSESSMENT_2026-11-28.md)及STATE。保留本文原始机制认识和发展入口，不将其当整个B方向已充分完成或正式选题。
+
 ## 1. 研究目的是否保持
 面向真实同配属性图、无标签/类数、传统真实节点负、冻结线性分类。前三轮没有把负学习收窄成群体负或图增强；实际覆盖负关系判断、有效困难负、不同角色、集合构成、时间参与、额外对象/身份任务及反馈。PNS、GRAPE、HNGCL等有实现或论文缺口，应明确版本，不因存在先例排除宽泛研究方向。B不是固定论文题目；方法选择仍由用户参与。
 
