@@ -360,3 +360,60 @@ C3/C4获得实质补充，但新增完整方法证据主要来自聚类邻近工
 ### 下一项 R26
 
 继续寻找普通同配属性图上保留传统真实节点embedding负样本、并让节点与局部/群体/全局表示承担不同职责的完整GCL。对GCL-GATH仅在可取得完整公式/源码时补核；对h-GCL、Unsupervised Graph Transformer、USAF-GCL寻找新可读来源。C5/C6继续区分样本选择、任务类型分配、时间课程和增强参数变化。仍不进入方法构思、整体综合或实验。
+
+
+---
+
+## R26 补充：真实节点负样本下的逐节点关系组织与阶段表示（2026-11-28）
+
+[R26固定报告](W005_F_R26_NODEWISE_RELATION_ORGANIZATION_AND_STAGE_AWARE_LEARNING_2026-11-28.md)。
+
+### C3：训练参照、最终读出与表示来源分工
+
+- **SAGCL（新F文档）**：LLM/NodeMoE语义表示作为训练参照，GNN feature-propagation表示作为最终读出；NodeMoE对不同节点使用不同专家权重。它是TAG专用方法，不能当成一般属性矩阵上的直接方法。
+- **M3P-GCL（新F文档）**：priority/supporting节点表示由不同视图角色产生，supporting路径额外融合priority view的global-hop传播；最终读出为两路节点表示之和。
+- **GRASS（新F文档）**：节点侧表示来自图拓扑，属性侧表示来自PPMI属性共现；两种对象直接进行node-attribute self-contrast。
+- **ML²-GCL（新F文档）**：单一节点表示直接承担加权节点对比，不设独立训练参照表示。
+
+### C4：多层次对象与替代比较对象
+
+- SAGCL的FT/FP/LLM是同一节点的不同阶段/来源表示，不是node-local-global任务。
+- M3P-GCL的priority/supporting是节点级视图角色；global-hop传播是supporting节点表示的构成部分，不是独立graph-summary任务。
+- GRASS把属性维度当作attribute nodes，正负对象是node-attribute包含/不包含对；其理论上的隐式node-node co-inclusion不能替代显式真实节点负样本。
+- ML²-GCL的局部邻居是正样本候选集，不构造独立subgraph或group representation。
+
+### C5：逐节点关系与表示来源组织
+
+- **ML²-GCL**：每个anchor以k-hop邻居为正候选，通过LLE局部重构求得不同正样本权重；其他真实节点作均匀负样本。它是单一对比任务中的逐anchor正样本组织，不是多任务。
+- **UGCL IJCAI2025**：pair uncertainty共同控制增强图边保留和负样本贡献；其他真实节点在同视图/跨视图中均参与负比较。它是关系估计与训练目标的协同，不是逐节点任务类型分配。
+- **SAGCL**：NodeMoE为每个节点分配不同LLM专家权重，属于逐节点表示来源路由；所有节点仍参与相同的阶段对齐任务。
+- **NHGMI**（R23）仍是逐节点正负候选集合选择；CurGL才是逐节点任务类型分配。三者不可统称“node-wise task routing”。
+
+### C6：训练动态与关系控制边界
+
+- UGCL的pair uncertainty同时影响view construction与negative weighting，但不是epoch-level curriculum。
+- SAGCL的多阶段损失共同优化，但不是训练时间轴上的任务切换。
+- M3P-GCL在训练开始前依据标签同配率固定priority/supporting角色，不是无标签动态调度。
+- ML²-GCL的LLE权重预先计算并在训练中固定，不是在线样本课程。
+
+### R26项目适配边界
+
+| 方法 | 真实节点负样本 | 标签/类数边界 | 评价/其他限制 |
+|---|---|---|---|
+| ML²-GCL | 是，其他真实节点 | 论文预训练不使用标签/类数 | 冻结LR；代码可能未排除anchor自负，需核原始邻接对角线 |
+| UGCL IJCAI2025 | 是，所有其他节点 | 无真实标签；K-means簇数k选择未说明 | 冻结LR；U_ij公式/文字索引不一致；无代码 |
+| M3P-GCL | 是，视图内/跨视图其他节点 | 用真实标签同配率选择view role，不合规 | 冻结LR；两视图/ASP机制与单一身份任务需区分 |
+| SAGCL AAAI2026 | 是，随机shuffle的真实节点表示 | 预训练目标不使用标签/类数 | TAG/LLM专用；作者代码不完整且projection实现异常 |
+| GRASS | 否，负对象是未包含的属性节点 | 论文目标无标签/类数 | 冻结LR；公开代码训练更新不影响最终readout |
+
+### R26覆盖判断
+
+- **C3/C4：** 新增训练参照、最终读出、priority/supporting和node-attribute等不同机制，但大部分不是普通属性图上完整独立的node/local/group/global多任务。
+- **C5：** ML²-GCL与UGCL提供更直接的逐节点关系组织；SAGCL提供TAG中的逐节点专家来源路由。
+- **C6：** UGCL提供关系估计同时控制增强和负损失的实例；仍未发现新的普通同配属性图epoch-level任务课程方法。
+
+ML²-GCL是R26最接近项目约束的直接方法；UGCL也是直接候选，但K-means簇数选择待核。M3P-GCL因标签派生view-role不合规；SAGCL为TAG邻近参考；GRASS的比较对象不是传统节点负。**C1–C6仍不宣布覆盖充分。**
+
+### 下一项 R27
+
+继续寻找普通同配属性图中，节点与局部/群体/全局表示真正承担不同判别对象、同时保留传统真实节点embedding负样本的完整GCL。继续关注多任务如何共享编码器和形成最终节点表示；复用本轮ML²-GCL/UGCL及B分支SGCL、E分支NCLA，不重复建档。仅在出现新可读来源时补核h-GCL、GCL-GATH、C-AFGCL。仍不进入方法构思、整体综合或实验。
