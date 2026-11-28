@@ -95,3 +95,5 @@
 **R16不同负比较任务协同补充：** [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)。新增LCN直接方法资产，比较LCN/GraphECL/SUGRL/C2F/NCLA/RELGCL/HCHSM等不同协同形式；足以支持后续完整方法构思，但不同方法的任务适配与证据等级仍需区分。
 
 **阶段3.1统一学习过程地图：** [W005-B阶段3.1工作底图](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。以单篇论文文档为机制事实入口、R1–R16关联报告为比较入口，将关系证据、候选池/实际参与、负对象构造、比较目标、动态更新、共同优化和最终读出放回完整GCL过程。此为第一版地图，尚非B方向最终综合。
+
+**阶段3.2工作安排与当前成果：** S3.2现采用四个比较主题（关系证据与学习角色；负样本集合形成/选择/组织；负样本对象构造/组合；比较目标与任务共同形成表示）及三个贯穿维度（训练动态与反馈、目标相互作用、节点表示与最终读出）。[阶段3整合计划](W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)。主题一第一轮已形成[关系证据与节点学习角色比较报告](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)，不是主题一最终综合。
