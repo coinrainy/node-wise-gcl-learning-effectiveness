@@ -432,3 +432,9 @@
 ## 2026-11-28 — W005-B R6：多真实负竞争、区域均衡和参与
 
 恢复main、总路线、B/E/F最新方法目录与B6任务、历史E2Neg/项目负集合证据。核E2Neg原文及059c5baa固定主代码、GraphTP v1完整核心原文、ImGCL正式原文，取得原GRAIL迁移仓库ccxu0226/GRAIL@a1e1f24d（sel_pos/sel_neg空、bal_loss缺失及eval导入未定义），B2正式摘要/作者主页和会议报告描述（ACM/Drive全文代码未获）。新增E2Neg/GraphTP/ImGCL及部分已核GRAIL/B2五份方法记录；共享登记DPCAC、DCMSL、RELGCL，E/F重复DCMSL待总协调归并，B不新建。累计29入口（23本分支、6共享，含部分/不合规/邻近）。[固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3068cc44fb3d9f3887d193c5ad155e10bac89767/research/W005_B_R6_MULTI_NEGATIVE_COMPETITION_AND_REGIONAL_BALANCE_2026-11-28.md)。区分代表节点同时承担anchor/key与消息图、全图编码后的整体参与均衡、各anchor负区域等量采样、全局原型概率筛选和不同群体/实际集合任务；等量负节点不等于等梯度贡献。复核W001同预算R25反例，不把复杂采样或局部代码问题当方向否定。B6取得可接续质量，保留全文/源码/实际均衡等缺口。B7下一轮研究负关系形成、训练反馈及非混合式困难对象（WLGCL、HiTCo/DCGCL及真实相关近邻），之后阶段覆盖检查而非自动结束；B4/B5/B6仍可补。仅B更新，无新实验/选题，待总协调吸收。
+
+---
+
+## 2026-11-28 — W005-B R7：负关系形成、比较职责及非混合负对象；阶段覆盖检查
+
+恢复main共同指导、总路线、B6状态及三个子分支最新方法目录；核HiTCo出版社预览及固定9bbfc049 ZIP实际解压文件（CRC32/长度验证，未执行pickle），WLGCL可读稿及固定7cd958dc训练/目标、GALE ICML2025论文及b2fd32bf节点代码、Hafidi GraphCL Signal Processing 2022作者稿方法与表3截图。新增四份主文档，累计33入口（27本分支、6共享，含部分/邻近/不合规）。[固定关联报告及阶段覆盖检查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/f36750d7cc0530ce77ce59cb50606db5b93f90c8/research/W005_B_R7_RELATION_FORMATION_AND_NON_MIXED_NEGATIVES_2026-11-28.md)。HiTCo额外负与邻居位置关联、非标准多正分母及1/2入口差异；WLGCL默认交集正不进入loss、XOR供detach混合负且原负池仍在，真实类数/依赖shape/正式稿未证；GALE原图独立关系判别及真实负，Hafidi固定真实负关系采样与原文公式边界。DCGCL及AGCL/AD-RGCL仍是部分线索。联系W001/W003真实反例，区分关系证据与不同学习要求、梯度与最终H。七轮覆盖显著扩展，暂缓/重新组织、多负职责及近年非混合机制仍有缺口；不宣布B整体充分或自动转选题。下一轮B8研究不确定关系的保留、暂缓及后续重组织，针对可获完整证据的成熟方法，必要时跨领域假负取消比较；保留B6/B7其它入口。仅B更新，待总协调吸收；无训练/新方法定稿/新效果。
