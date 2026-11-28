@@ -29,7 +29,7 @@ Jiajie Du et al. Complex & Intelligent Systems 12, article 92 (2026-01-06). [DOI
 ## E14-M12第三轮补核：出版社正式全文的局部任务与评价边界（2026-11-28）
 
 本轮再次核对[Springer正式全文](https://link.springer.com/article/10.1007/s40747-025-02219-7) §方法与实验，确认：
-- 全局路径Eq12–14为跨两个增强视图的同节点正例、其他真实节点负例，双向InfoNCE。
+- 全局路径Eq12–14为跨两个增强视图的同节点正例、其他真实节点负样本，双向InfoNCE。
 - 局部路径Eq15–16在tree view上进行节点对比，正例由树邻接关系确定，负例为补集中的其他真实节点；因此该论文两条路径都保留真实节点作为负对象，不是用腐化节点替代全部负样本。
 - 论文明确写出“hop distance≥2节点为负”，但Eq2将E_k(v)写成根节点与N_k(v)中已访问节点相连，和局部正样本定义并不完全一致。故本轮仍不擅自把局部正样本范围改写成原图1-hop或全部k-hop。w_ij=(p_i+p_j)/2中的p_i来源也未在方法正文中充分解释。
 - 评价使用L2 logistic regression，随机10%/10%/80% train/validation/test split，超参通过validation网格搜索，固定epoch训练；论文未明确逐项说明最终输出采用原图还是tree-view encoder，保留读出分支待核。
