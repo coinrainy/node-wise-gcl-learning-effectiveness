@@ -2,7 +2,7 @@
 
 日期：2026-11-28  
 分支：`phase2/w005-b-negative-learning`  
-状态：**执行中；S3.1第一版地图已完成，S3.2四主题结构已确定，主题一已阶段性收束，主题二两轮比较已完成，第三轮待开展**  
+状态：**执行中；S3.1第一版地图已完成，S3.2四主题结构已确定，主题一、主题二均已阶段性收束，当前转入主题三**  
 依据：main 最新 `AGENTS.md`、`RESEARCH_TOPIC.md`、W005 `W005_RESEARCH_ROADMAP.md`、B 最新 `STATE.md`、`w005_methods/README.md` 及 W005 单篇方法资产规范。
 
 ## 1. 阶段3的目标
@@ -169,4 +169,4 @@ S3.2采用**四个比较主题 + 三个贯穿观察维度**。四个主题用于
 
 ## 6. 当前接续指令
 
-**B-S3.1已完成第一版工作底图**：[W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。B-S3.2采用四个比较主题与三个贯穿维度。主题一已完成两轮比较及关系证据覆盖检查，现已阶段性收束。主题二第一轮[候选集合、active集合与Anchor/Key角色比较](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)比较PNS集合级选择、NegAmplify逐anchor难度分层与全局数量日程、AdNGCL v2固定候选容量/全局组预算/跨epoch身份管理，以及E2Neg同时缩小anchor/key集合并重构训练图。第二轮[动态参与日程、候选刷新与区域/代表性组织](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)进一步比较PHASES逐步屏蔽hard negatives、CGDS扩展正负集合并缩小fuzzy zone、ConCur easy-to-hard memory bank、GraphTP原型条件过滤、GRAIL伪簇区域等量hard-negative与balanced loss，以及B²-Sampling代表性覆盖/高风险关系纠正。主题二仍未收束：下一步开展第三轮，重点理解多个负样本如何共同形成有区别的竞争要求，优先回到GRAIL balanced loss、B² balanced/biased迭代、PNS集合内部关系、AdNGCL/NegAmplify多难度组共同分母；同时检查是否存在分组独立目标或跨任务组织。只在关键机制影响判断时补核，继续区分证据等级、候选选择、负对象构造和多任务目标。S3.2不写最终综合报告、不定稿方法、不启动实验。
+**B-S3.1已完成第一版工作底图**：[W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。B-S3.2采用四个比较主题与三个贯穿维度。主题一已完成两轮比较及关系证据覆盖检查，现已阶段性收束。主题二已完成三轮比较并阶段性收束：第一轮[候选集合、active集合与Anchor/Key角色比较](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)区分PNS集合级选择、NegAmplify难度分层、AdNGCL候选池/全局预算/跨epoch刷新、E2Neg全局中心anchor/key缩减；第二轮[动态参与日程、候选刷新与区域/代表性组织](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)比较PHASES动态屏蔽、CGDS正负集合扩展、ConCur有序提供、GraphTP原型过滤、GRAIL伪簇配额、B²代表性覆盖/关系修订；第三轮[多个负样本在对比损失中的组织与梯度作用](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)区分负集合选择与对比损失本身，确认NegAmplify/AdNGCL分组后仍共同进入一个InfoNCE分母，PNS的DPP只作用于集合选择且核索引有疑点，GRAIL作者提出balanced contrastive loss但公式/实现缺失，B²的pair关系修订不等于负样本间直接对比。主题二达到阶段性收束条件，未核细节保留证据边界。下一步转入主题三“负样本对象如何构造与组合”，恢复R3及ProGCL-mix、M-Mix、ID-MixGCL、HNGCL、WLGCL、DCGCL单篇文档，比较负样本对象身份、正负目标、与原真实节点负样本的共同分母关系及最终读出。S3.2不写最终综合报告、不定稿方法、不启动训练。
