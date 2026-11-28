@@ -390,3 +390,9 @@
 
 ## 2026-11-28 — W005-F 单篇方法资产组织调整（不新增轮次）
 用户要求B/E/F均同步积累重要相关论文的完整方法文档。按[W005共同规范](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)，整理首轮GraphECL、Sp2GCL、FB-GCL（3篇），另H/Z项目内部资产（非论文），见[固定资产目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4bc67c2667d598f36366ad904b1e421793baf484/research/w005_methods/README.md)。复用既有报告/原文/代码证据，明确各文档完整机制与未核边界，不冒称新精读、复现、分类增益。关联报告加资产链接，STATE新增接续规则，既有研究轮次和下一项研究任务保持，未新训练、正式选题或修改全局任务。后续读取三个目录去重，主文档归属与共享证据由总协调按实际情况管理。
+
+---
+
+## 2026-11-28 — W005-F R2：关系与比较任务（F2）
+
+[关联报告](W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)、[固定提交 3f73a17b](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)。[RGRL](w005_methods/RGRL.md)、[RELGCL](w005_methods/RELGCL.md)按W005资产规范新增独立主文档，核B/E/F索引去重。RGRL原文§4–6与fdff4262核心代码已核：全局/局部参照分布、EMA、online读出、实际KL方向及静态评价模式问题；复核Suitable clean教师反例，稳定及KL改善不等于分类增益。RELGCL原文Eq8–14、Fig4/6、Table1/5已核，真实节点集合不同任务中角色变化，Pair/List为独立实现，阈值及集合数量边界；未取得可核实作者代码。结合F1 GraphECL/HZ比较不同范围/角色/学习位置，形成可发展入口，不重新提W005 R3，不构造新候选。F2首轮完成，F整体尚未综合；未运行代码或新训练。下一项F3共同与个体任务协同，优先复用E资产，保留F4及补核入口。待总协调整合，未写其他分支/main/Suitable。
