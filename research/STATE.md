@@ -23,7 +23,7 @@
 | 工作 | 分支与独立状态入口 | 当前任务与质量 |
 |---|---|---|
 | W005-B：负样本学习 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/STATE.md) | 已完成16轮；S3.1地图完成，S3.2主题一/二阶段性收束，主题三第一轮完成；下一项主题三第二轮，补充非混合式负表示、图/特征扰动和反事实负样本。 |
-| W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成30轮；E1–E5方向内部整合第一、二轮完成，形成统一过程地图和代表性框架端到端比较；当前待W005总协调吸收，不自动进入方法构思或训练。 |
+| W005-E：群体与成员关系、多层次表示 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/STATE.md) | 已完成30轮；S3.1统一地图、S3.2四主题各两轮、S3.3作者实验与Suitable证据两轮、S3.4整体综合全部完成，形成四个发展入口；待W005总协调与B/F最新成果汇合，不自动进入方法构思、正式选题或训练。 |
 | W005-F：学习任务组织 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/STATE.md) | 已完成R1–R29关联研究；F方向内部知识整合F-S3.1 R1完成，建立七环节统一学习任务地图骨架及任务—机制矩阵，并通过FB-GCL、RELGCL、S3-CL、MHGC、HALO、CurGL、DiGCL、GraphTCM和gCooL压力测试。F下一项F-S3.1 R2全量映射已有资产。 |
 
 各入口持续独立维护本分支；每轮记录目标、实际成果、质量、遗留问题、下一步及待总体整合的证据。不固定阅读名单、轮次或论文数量。上述摘要是最近一次协调快照；实时进展必须读取各子分支最新STATE，不能从本表推断。子分支不是新的W或固定论文题目。
