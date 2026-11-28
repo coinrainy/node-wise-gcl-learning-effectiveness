@@ -9,5 +9,5 @@ Artem Moskalev, Ivan Sosnovik, Volker Fischer, Arnold Smeulders. ECCV 2022. [正
 - 代码gt默认identity但未进入最终计算；集合项在任一集合内部同步重排行列时不变。因此不是保证A_i/A_j与B_i/B_j关系逐一相等的损失，不是显式社区匹配，也不等同强制谱相等。其作用是对两个集合内部相似结构的整体约束，个体身份仍由原实例项决定。两端均回传，无detach。不可由理论推断实际类语义分离已被验证。
 - 自监督train loop忽略标签，定期保存checkpoint，未见按分类test挑encoder。linear_evaluation默认finetune=False，backbone.eval+detach，Adam仅优化线性头；最后在test split测试。完整调参/种子选择边界未核。ReID依赖任务身份关系，不能将该分支当无监督图证据。
 ## 作者证据及可发展价值
-Table2 Conv4 SimCLR→SimCLR+QARe CIFAR10 59.64→61.54、CIFAR100 30.75→31.18、Tiny 21.15→21.33；ResNet32 76.45→76.85、40.18→41.20、23.44→25.05。支持作者视觉配方中集合正则可能有作用，不是GCL分类证据，不能归因于逐成员对应。作者另有SparseCLR稀疏负采样和监督metric learning实验，不默认采用，不以删除真实节点负为方向。
+Table2 Conv4 SimCLR→SimCLR+QARe CIFAR10 59.64→61.54、CIFAR100 30.75→31.18、Tiny 21.15→21.33；ResNet32 76.45→76.85、40.18→41.20、23.44→25.05。支持作者视觉配方中集合正则可能有作用，不是GCL分类证据，不能归因于逐成员对应。作者另有SparseCLR稀疏负采样和监督metric learning实验，不默认采用，不以删除其他真实节点负样本为方向。
 与FOSSIL显式子图成员匹配及STAR集合函数的区别：QARe在整个batch的两种观察中约束内部关系，非学习单个局部集合编码，且保留原实例任务。与Str-GCL整体矩匹配一样应注意不保证逐对象关系。值得继承的是从个体判别扩展到多对象关系的实际学习组织，不需要引入原二次分配/特征值或恢复几何、重理论方向。无新实验/选题。
