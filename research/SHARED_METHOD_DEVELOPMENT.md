@@ -177,3 +177,17 @@ SPGCL补充了一个可复用完整GCL方法，但不自动重启图信号传播
 - E2-MIL（Medical Image Analysis 2024）摘要/Highlights称instance-level uncertainty用于过滤attention产生的噪声伪标签，完整机制本轮未核。
 
 可复用的概念边界：成员/实例重要性、成员归属、pair相似度、pair可靠性和模型不确定性不是同一量。Bayes-MIL的bag标签规则不能直接迁移到无标签节点GCL；可借鉴的是将贡献大小与贡献可信度分开建模，而不是照搬其监督损失或空间CRF。
+
+
+
+## W005-F R21：跨尺度节点任务与多图图级任务的证据边界（2026-11-28）
+
+- **G-Zoom（F主文档）**：单图节点级 micro/meso/macro 三任务联合训练。Micro 的分母使用两个视图中的其他真实目标节点表示；meso 的节点—top-k邻域、macro 的节点—采样子图任务均使用corruption negatives。三任务同时优化，progressive 指对象粒度，不是阶段课程。作者Cora消融显示完整目标优于单项，但不能外推为所有数据集均互补；未找到作者官方代码。
+- **DCLN（F主文档）**：作者代码包含DGI node-global、node-level rank-selected real-node negatives、feature-dimension contrastive三项。Node-level正关系由A²构造，负节点按当前相似度rank和训练进度采样。代码实际排序使用exp(cosine²/τ)，负候选未显式屏蔽A²正节点；完整正文未取得，不能把该代码行为直接写成论文公式。该方法同时对B负样本动态研究和F多任务组织有复用价值。
+- **HDMI（F主文档）**：Extrinsic node-global、Intrinsic node-feature、Joint node-summary-feature三项MI；负样本分别来自腐化节点表示或腐化属性。论文高阶MI公式与实际正权重最大化joint MI的训练目标有差异。Multiplex版本还对每层和attention-fused representation共同优化；不能当作保留传统真实节点负样本的直接方法。
+- **HeGCL（F主文档）**：异构图outline-node与meta-path-node匹配，负样本是其他真实节点的meta-path表示。作者代码中的outline是全局非局部节点交互视图，不是单个图级summary；Molecule任务在节点级预训练后sum-pool成graph embedding，没有独立graph-level contrastive objective。
+- **InfoGraph（F主文档）**：多图graph-level local-global MI，节点patch与所属图summary为正，其他图summary为负。负样本单位是图，不是同图真实节点。
+- **SUGAR（F主文档）**：graph-level subgraph-global MI为监督graph classification辅助项；分类CE和accuracy-driven RL pooling使用标签，作者代码还用标签选择不同类别的负图，不能计严格无监督。
+- **InfoMotif（E主文档复用）**：motif-specific MI/DGI与监督节点分类结合，属于motif任务组织邻近参考，不重复建档。
+
+可复用判断：必须分别说明预训练任务的对象单位、正负样本单位、损失是否独立/联合、最终读出单位及标签边界。Graph-level下游readout不自动意味着graph-level pretext；self-supervised MI辅助项不自动意味着整个训练无监督。
