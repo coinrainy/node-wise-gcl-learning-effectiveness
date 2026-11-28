@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R25关联研究（R25补充表示空间分工、群体原型任务及逐节点邻居正样本组织；R25部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；当前完成F-R1–R26关联研究（R26补充局部正样本权重、不确定性协同、阶段表示及node-attribute比较对象；R26部分完成）；F-R16补强C2任务协调机制（AutoSSL/PARETOGNN，一般图SSL邻近），F-R17补强直接GCL多粒度任务（C-AFGCL/MS-CIA部分证据及EA-MGCL出版页增量），F-R18拓展局部/全局/多跳任务组织，F-R19补强子图/图/节点及节点—社区任务证据，F-R20补强node-global、node-neighborhood与node-subgraph任务，F-R21补强多尺度节点任务、异构跨视图任务及多图图级任务边界；整体综合暂缓，按专项查漏与开放拓展。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -56,6 +56,12 @@
 
 | [MLG-CPC](MLG_CPC.md) | F-R25；IJCAI2023正式全文/公式/算法/消融已核，无作者代码；聚类邻近，K使用真实类别数，最终输出cluster assignment |
 | [GCL-GATH](GCL_GATH.md) | F-R25；Springer摘要、图示与算法预览；作者仓库仅有ZIP未检查；拓扑/属性联合选邻居正样本与边级自适应增强，负池/类数/冻结读出待核 |
+
+| [ML²-GCL](ML2_GCL.md) | F-R26；ICML2025正式全文/公式/超参数表及作者代码静态核查；单视图、LLE闭式正样本权重、其他真实节点负、冻结LR；代码存在负对角线/零权重补集及checkpoint边界 |
+| [UGCL（IJCAI2025）](UGCL_IJCAI2025.md) | F-R26；IJCAI2025正式全文与公式已核；pair uncertainty同时控制多尺度增强边和真实节点负权重；K-means簇数及U_ij公式/文字不一致待核；与ICDM2022 UGCL区分 |
+| [M3P-GCL](M3P_GCL.md) | F-R26；AAAI2025正式全文与公开训练/模型代码静态核查；priority/supporting节点表示、真实节点负；使用真实标签计算edge homophily并选择view role，不符合无标签预训练 |
+| [SAGCL（AAAI2026）](SAGCL_AAAI2026.md) | F-R26；AAAI2026正式全文及作者代码静态核查；TAG的NodeMoE逐节点专家融合和FT/FP/LLM阶段对齐、shuffle真实节点负；代码不完整且projection层实现有问题 |
+| [GRASS](GRASS.md) | F-R26；IJCAI2025正式全文、理论、实验及作者代码静态核查；node-attribute包含/不包含对比，无传统node-node负；公开代码训练/读出存在严重差异 |
 
 关联研究：[F-R1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。gCooL、HomoGCL等引用[E目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)，NML-GCL等引用[B目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。[F-R2固定关联报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/3f73a17b255100eedc519abb90c5f1110e583d06/research/W005_F_R2_RELATION_COMPARISON_TASKS_2026-11-28.md)；CoMM保持历史已有证据链接，按实际研究价值再扩展。
 
@@ -208,3 +214,23 @@
 - LCN、MUX-GCL、h-GCL、C-AFGCL等F资产沿用原文档，不重复建档。
 
 [R25固定报告](../W005_F_R25_REPRESENTATION_SPACE_SEPARATION_AND_NODEWISE_POSITIVE_SELECTION_2026-11-28.md)：C3补充分空间的不同表示职责；C4比较prototype/cluster与global/local节点对象；C5/C6增加GCL-GATH邻居正样本选择和边级增强候选。R25部分完成，未进入方法构思或整体综合。
+
+
+## R26 新增单篇方法资产（2026-11-28）
+
+| 主文档 | 论文与证据状态 | 对 F 的定位 |
+|---|---|---|
+| [ML²-GCL](ML2_GCL.md) | ICML2025；正式全文、公式、超参数及作者代码静态核查 | 单视图、LLE闭式正样本权重、其他真实节点负、冻结LR；直接C5方法 |
+| [UGCL（IJCAI2025）](UGCL_IJCAI2025.md) | IJCAI2025；正式全文与公式已核；未找到作者代码 | 同一pair uncertainty控制增强边与真实节点负权重；C5/C6直接候选，K-means簇数待核 |
+| [M3P-GCL](M3P_GCL.md) | AAAI2025；正式全文与公开代码静态核查 | priority/supporting节点表示与真实节点负；真实标签派生edge homophily决定view role |
+| [SAGCL（AAAI2026）](SAGCL_AAAI2026.md) | AAAI2026；正式全文与不完整作者代码静态核查 | TAG中NodeMoE逐节点专家融合、FT/FP/LLM阶段任务及shuffle真实节点负 |
+| [GRASS](GRASS.md) | IJCAI2025；正式全文、理论、实验及作者代码静态核查 | node-attribute inclusion/non-inclusion自对比；不是传统node-node负样本 |
+
+**缩写与跨方向复用注意：**
+- ML²-GCL（ICML2025）不同于MLG-CPC（IJCAI2023）和MLGCL（Neurocomputing2024）。
+- UGCL（IJCAI2025）不同于既有UGCL（ICDM2022）。
+- SAGCL（AAAI2026，NodeMoE）不同于SAGCL_Zhao（TNNLS2024，Structure-Adaptive GCL）。
+- UGCL IJCAI2025与ML²-GCL也与B方向负样本学习有直接联系；F保留主文档，B后续可复用，不重复建档。
+- SGCL复用B分支主文档，NCLA复用E分支主文档；R26比较时不重复建档。
+
+[R26固定报告](../W005_F_R26_NODEWISE_RELATION_ORGANIZATION_AND_STAGE_AWARE_LEARNING_2026-11-28.md)：ML²-GCL补充直接逐节点正样本权重组织；UGCL补充不确定性对增强和负权的协同；M3P-GCL/SAGCL补充priority-supporting及阶段/专家来源职责；GRASS补充node-attribute替代比较对象。R26部分完成，未进入方法构思或整体综合。
