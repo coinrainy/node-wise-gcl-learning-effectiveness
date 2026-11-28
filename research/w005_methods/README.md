@@ -1,6 +1,6 @@
 # W005-E 单篇方法研究目录（E14-M4已完成本轮补强；46份方法文档，含邻近/部分核查）
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3 已研究资产；每篇唯一主文档。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。当前 E1/R1/R5、E2/R2/R9、E4/R3/R7/R11/R13、E3/R4/R6/R10、E5/R8/R12、E14-M1/M2/M3/M4 已研究资产；每篇唯一主文档。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
@@ -84,7 +84,7 @@
 
 ### R13 后专项覆盖审查（2026-11-28）
 
-[六专题覆盖审查报告（固定版本）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9f2ba70fb86d3b8d0a21a65e950d251c6f9be10d/research/W005_E_TOPIC_COVERAGE_AUDIT_2026-11-28.md)。在原 E1–E5 关联入口基础上，按群体形成与利用、多成员共同学习、群体间关系与共同竞争、多尺度与层级、群体语义与个体判别、共同/个体语义与多来源表示分工六个学习问题作交叉审查。多成员/群体间关系优先补强，此固定版本为初版审查；E14-M1至E14-M4的后续补充见下方各轮报告，当前下一项E14-M5。MUSE（已核部分原文，待独立主文档）、M3SGCL（待全文）、GSCL、EA-MGCL、CGKS、AUAR 等详细证据等级、引用链、旧记录和待核来源见审查报告。此次仅覆盖复核，仍为36份本地主文档，不把新增题录或部分证据算作完整方法，不自动进入综合。原 R14 保留在后续群体语义专项。
+[六专题覆盖审查报告（初版固定版本）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9f2ba70fb86d3b8d0a21a65e950d251c6f9be10d/research/W005_E_TOPIC_COVERAGE_AUDIT_2026-11-28.md)。本段仅保留R13后首次六专题审查的历史基线（当时36份文档、下一项E14-M1），不代表当前进度；E14-M1至E14-M4的后续补充见下方各轮报告，当前下一项E14-M5。
 
 
 [E14-M1固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/fdde416c8744c91e8451ad6d29b0fbbce21a8f57/research/W005_E14_M1_MEMBER_GROUP_RELATION_LEARNING_2026-11-28.md)：第14轮，新增Community-CL、MUSE，累计38份；GSCL v3与F的RELGCL实际方法与主要作者结果高度重合，不新增独立主文档，早期采样证据见报告§2待F吸收。B/C专项部分完成，下一项E14-M2继续直接节点方法补强，不提前正式综合。
