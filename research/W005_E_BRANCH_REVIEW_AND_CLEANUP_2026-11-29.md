@@ -55,7 +55,7 @@ E5不必为了形式完整而成为独立方法方向；motif、超边、ego和�
 
 ## 4. 四个发展入口的结构修订
 
-以下A–D只指E分支内部的研究观察入口，不等于W005总协调R2形成的四个跨方向发展入口；两套编号不能互换。跨方向入口以[W005总体整合R2报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)为准。原四个E内部入口具有研究依据，但不属于四个互斥、同层级、可以简单排名的研究方向。修订后将其明确为四种不同层次的观察入口：
+注意三套编号不可混用：E1–E5是前期论文覆盖地图的五个关联组；本节A–D是E内部发展观察入口；W005总协调R2的A–D是B/E/F交叉后的四个跨方向发展入口。E内部A–D与总体R2的A–D不能互换。跨方向入口以[W005总体整合R2报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)为准。原四个E内部入口具有研究依据，但不属于四个互斥、同层级、可以简单排名的研究方向。修订后将其明确为四种不同层次的观察入口：
 
 ### A. 群体/成员关系如何改变节点级比较关系
 
