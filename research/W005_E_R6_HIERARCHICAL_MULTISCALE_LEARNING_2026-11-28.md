@@ -1,6 +1,8 @@
 # W005-E R6 — 多尺度结构、层次化选择及实际节点学习职责
 2026-11-28，W005路线A。遵循R4后用户反馈，不启动正式E方向综合；按R5后STATE开展层次结构研究。恢复main AGENTS、RESEARCH_TOPIC、SHARED_METHOD_DEVELOPMENT、W005整体路线、E STATE及B/E/F最新资产目录和历史机制索引。R6选择HPoolGCL、其真实相关前序HCL、以及保持节点实例任务的MTGCL；论文选择依据实际学习组织而非均为近年或名字包含hierarchy。结构熵编码树节点GCL（C1-129）正式预览仍受限，保留为待核线索，没有编造损失。F已有MHGCL-HA、ASPECT资产，不重复建档。无训练或选题授权。
 
+> **当前GCL术语说明（2026-11-29）：** 本报告保留当轮研究记录。涉及节点级跨视图同一实例匹配时，当前统一称“节点实例对比”；“其他真实节点负样本”不表示已知语义异类。多视图、多尺度、多粒度和层次化按具体对象与结构分别理解，统一规则见[GCL术语与研究内容全面复审](W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。
+
 ## 1. 本轮实核证据
 - [HPoolGCL主文档](w005_methods/HPoolGCL.md)（[固定15c341a](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/15c341a443886c9a8d60d1eec87c4451ba7ad8df/research/w005_methods/HPoolGCL.md)）：[2026正式HTML全文](https://doi.org/10.1049/cit2.70096) §3.3–3.5 Eq1–8、Fig2说明、Tables3/4/8、§4.7作者消融描述；[固定作者代码ab39573](https://github.com/Heycen/HPoolGCL/tree/ab3957358d359a686abb73c0aaf3ca69a42b3821)训练/损失/读出。公开自定义池化文件缺失、入口名不一致，静态核查不等于完整运行；未取得图4各条柱精确数值。
 - [HCL主文档](w005_methods/HCL.md)（[固定b2f83fc](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b2f83fc2f12f013a657f99e6ea14d498c8f71a3e/research/w005_methods/HCL.md)）：[ISWC2022正式稿](https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_7.pdf) §3 Eq1–5、§4 Tables2/5/6、截图索引3/4/6/7/8/9/11/12。HPoolGCL作者明确比较HCL，二者有实际机制联系，不称代码直接继承。未找到可确认官方实现，原文未充分澄清具体跨层参数共享/评分梯度/最终读出细节。
