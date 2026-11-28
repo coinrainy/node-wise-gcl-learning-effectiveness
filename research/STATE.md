@@ -1,6 +1,6 @@
 # Current Research State — W005-F 学习任务组织
 
-> 2026-11-28，W005 子工作 ACTIVE，已完成第24轮实质关联研究（R24补强跨层表示职责、节点/局部/全局任务及相关候选；R24部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
+> 2026-11-28，W005 子工作 ACTIVE，已完成第25轮实质关联研究（R25补充表示空间分工、群体原型任务及逐节点邻居正样本组织；R25部分完成）（F1–F3首轮、F4两组、互补能力/特征与比较要求三组、开放拓展六轮、专项补强三轮）；R14后已做专项覆盖初步复核，R15完成C1/C2基础任务比较、R16补深任务权重/梯度协调、R17补强直接GCL多粒度任务证据；继续论文拓展并分主题查漏补缺，整体综合暂缓。从 W005 共同快照 50fb6de6d738c8fcf6787e6767039d5c2f78202c 建立；无训练授权、未选题。继承的 R1–R4 是 W005 历史成果，不计为本子工作轮次。
 
 ## 研究定位及恢复入口
 - [W005 整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) 与 [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)：总过程、并行/汇合、用户判断与其他子工作。
@@ -193,28 +193,26 @@
 
 新增NHGMI、DiGCL、AdaGCL+三份单篇文档；复用CurGL、AutoSSL、GraphTCM既有主文档。明确区分逐节点样本选择（NHGMI）、逐节点任务分配（CurGL）、epoch级课程调度（DiGCL）、全局任务权重（AutoSSL）、训练后任务相关性/表示组合（GraphTCM）和动态增强参数（AdaGCL+）。NHGMI为异构图且相似度依赖缺失，代码验证存在test-selection泄漏；DiGCL为有向图且论文/默认代码负池不一致；CurGL后期可能不再保留真实节点负任务；AdaGCL+作者代码明确使用标签监督，不能计无监督方法。更新F方法目录、C1–C6覆盖审查、literature索引及main共享研究基础。MS-CIA、DCLN、HeGCL完整正文仍未取得，AdaGCL+完整正文也未取得。R23部分完成，C1–C6均未宣布覆盖充分。未进入整体综合、方法构思、选题或实验。
 
-## R24 已完成（部分）——跨尺度表示职责与节点/局部/全局任务（2026-11-28）
+## R25 已完成（部分）——表示空间分工与逐节点邻居正样本组织（2026-11-28）
 
-固定报告：[W005_F_R24_CROSS_SCALE_REPRESENTATION_AND_MULTILEVEL_TASKS_2026-11-28.md](W005_F_R24_CROSS_SCALE_REPRESENTATION_AND_MULTILEVEL_TASKS_2026-11-28.md)。
+固定报告：[W005_F_R25_REPRESENTATION_SPACE_SEPARATION_AND_NODEWISE_POSITIVE_SELECTION_2026-11-28.md](W005_F_R25_REPRESENTATION_SPACE_SEPARATION_AND_NODEWISE_POSITIVE_SELECTION_2026-11-28.md)。
 
 新增单篇文档：
-- [MUX-GCL](w005_methods/MUX_GCL.md)：正式全文、消融与作者代码静态核查；最终层与中间层跨视图比较，其他真实节点负样本按拓扑patch affinity软加权；代码依赖/配置和评价实现有明显缺口。
-- [h-GCL](w005_methods/h_GCL.md)：node/local/global正样本层次与online/target训练参照；负样本池和冻结读出未核实，作者代码未公开。
-- [UGT-GCL](w005_methods/UGT_GCL.md)：augmentation-free Graph Transformer、nearest-neighbor正样本和多尺度表示；目前仅摘要级。
-- [USAF-GCL](w005_methods/USAF_GCL.md)：global/local语义视图和pseudo-homology；真实标签含义、负池及读出待核。
+- [MLG-CPC](w005_methods/MLG_CPC.md)：IJCAI2023完整论文/公式/算法/消融已核；feature、prototype、cluster assignment分别在不同表示空间优化；但K使用真实类别数、最终输出聚类assignment，且没有传统节点embedding负池，只作为C3/C4邻近参考。
+- [GCL-GATH](w005_methods/GCL_GATH.md)：IJMLC2025正式摘要、图示与算法预览；拓扑/属性联合选择邻居正样本，边级自适应增强；作者仓库仅见ZIP，源码未检查，真实负池/类数/冻结读出待核。
 
 跨分支复用：
-- E：Community-CL、MLGCL、DPCAC、MTGCL、M3SGCL、Injective Multi-Scale GCL，不重复建档。
-- B：CGDS复用B主文档；动态改变逐节点样本集合边界，不等于CurGL式逐节点任务分配。
-- F：DAMR复用R13部分证据，不重复建档；其global是全局图结构重构，不是node-global embedding任务。
+- E分支[MCGRL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MCGRL.md)完整资产，不重复建档。它以多拓扑global/local节点表示、SIoU群体匹配和真实节点负样本共同学习，但K-means使用真实类别数，且作者下游为半监督评价。
+- 复用F已有LCN、MUX-GCL、h-GCL、C-AFGCL等资产，不重复建档。
 
-C3有实质补强；C4增加跨层effective patch及node/local/global候选；C5未发现新的、已完整核实的逐节点任务分配方法；C6增加target更新、样本课程和图结构动态调整等不同证据。R24仍为部分完成，不能宣布C3–C6覆盖充分。
+C3新增“不同表示空间分别承担目标”的完整邻近证据；C4进一步区分prototype、cluster assignment、global/local node representation；C5增加拓扑—属性联合邻居正样本候选；C6增加边级自适应增强候选。R25部分完成，C1–C6仍不宣布覆盖充分。
 
-本轮没有方法构思、整体综合、选题、实验或Suitable修改。
+本轮未开展方法构思、整体综合、选题、实验或Suitable修改。
 
-## 下一项具体任务 — R25：继续开放扩展C3/C4，并保持C5/C6查漏
+## 下一项具体任务 — R26：继续寻找项目约束下的多对象节点级GCL
 
-- 优先补核h-GCL、UGT-GCL、USAF-GCL的原文/代码证据，重点确认真实负样本、标签/类数使用、各层目标与最终冻结读出。
-- 继续寻找单图节点级GCL中节点表示、局部/群体表示和全局表示作为不同学习对象共同优化的完整方法；不把多视图、层表示、graph summary和社区分配混为一类。
-- C5/C6继续查找普通同配属性图上的逐节点任务组织与训练动态方法；复用NHGMI、CurGL、DiGCL、CGDS等已研究资产，不重复建档。
-- 继续保持论文拓展为主，不进入方法构思、整体综合或实验，除非用户另行决定。
+- 优先寻找在普通同配属性图上同时保留传统真实节点embedding负样本、并让节点与局部/群体/全局表示承担不同学习职责的完整GCL。
+- 对GCL-GATH仅在能取得可读源码或完整公式时继续补核；对h-GCL、Unsupervised Graph Transformer、USAF-GCL继续寻找新可读原文/代码来源，不重复访问已确认不可读页面。
+- 继续比较不同表示空间、群体原型和节点身份任务的共同优化方式；不把聚类K、cluster assignment或图级summary直接当成符合项目的冻结节点表示。
+- C5/C6继续保持开放，区分邻居样本选择、逐节点任务类型、训练时间调度与图增强参数。
+- 仍以论文拓展为主，不进入方法构思、整体综合或实验，除非用户另行决定。
