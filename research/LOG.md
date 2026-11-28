@@ -317,3 +317,8 @@
 ## 2026-11-28 — W001—W004 整体研究整合
 
 用户授权整体整合与研究方式调整。本分支同步共同AGENTS、STATE及证据入口；main维护[共同研究基础](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)，集中保存成熟完整方法、正面实验、反例及实际发展方式。取消全局默认GRACE底座，不设替代强底座；历史记录与独立研究空间保留。本次未新增实质方法轮次、正式选题、训练或远端任务变更；未修改Suitable。后续用户决定实际研究投入。
+
+
+## 2026-11-28 — 明确跨分支、跨仓库更新归属
+
+用户指出后续有些更新不能仅写入当前W。替换main及四活跃W的AGENTS研究连续性段，明确main为共同指导和项目级知识权威入口，W为具体工作状态入口，Suitable为实际实验记录入口；共享研究认识、全局反馈和重大状态变化分别同步main及受影响分支，按影响范围选择文件而非机械全量同步。五份AGENTS内容一致（blob 52bfd1d2769546d2f576a2f46c816dd1f57755d5）。未更改方法状态、实验或正式研究方向。
