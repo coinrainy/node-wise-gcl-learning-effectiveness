@@ -1,8 +1,10 @@
 # GCL Research Workspace
 
+> **2026-11-28 当前共同入口：** [main 共同研究基础与方法发展](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)。本分支 STATE 负责当前工作，main 负责跨 W 证据与研究导航。共同指导不再默认 GRACE/H/Z 底座；历史说明保留为其原时点记录。
+
 本仓库用于持续开展面向真实同配属性图的无监督节点级图对比学习（GCL）研究，目标是发展具有独立贡献、改善冻结节点表示分类的完整方法。具体研究主题保持开放，原节点间学习效果差异是研究视角而非必选主线。研究定位、任务约束和评价以 [RESEARCH_TOPIC](research/RESEARCH_TOPIC.md) 为准。**当前研究状态只以 [STATE](research/STATE.md) 为准。** 不在本 README 重复易过时的阶段结论。
 
-当前工作分支：[phase2/integrated-review](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/integrated-review)。`main` 保留旧研究状态，恢复任务时须明确使用当前工作分支。
+当前工作分支：[phase2/integrated-review](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/integrated-review)。`main` 维护共同研究知识，恢复任务时须明确使用当前工作分支。
 
 ## 新对话恢复入口
 
