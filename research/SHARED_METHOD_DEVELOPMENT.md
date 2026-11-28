@@ -288,3 +288,15 @@ R24新增MUX-GCL完整方法核查及h-GCL、UGT-GCL、USAF-GCL的证据受限�
 
 不要把“多个负样本共同进入同一个分母”写成“负样本之间相互学习/相互对比”；不要把候选池分组写成多个独立对比任务；不要把伪簇称作真实类别；不要把正/负pair关系标记称为节点类别标签。若论文声称梯度平衡，需核对实际损失和梯度归一化，不以等量采样替代梯度证据。
 
+
+
+## W005-F R25：表示空间分工、群体原型任务与逐节点邻居正样本（2026-11-28）
+
+R25新增MLG-CPC完整论文研究和GCL-GATH部分证据，并复用E分支MCGRL，不重复建档。
+
+- **MLG-CPC（IJCAI2023）**：把feature-level node representation、prototype-level cluster prototype、cluster-level assignment/statistics放在不同表示空间，各自定义MSE/正交、prototype discrimination和assignment/statistics consistency目标，再由共享encoder/heads联合优化。它说明多粒度目标可以在不同表示空间承担职责；但共享encoder仍接受全部梯度，不能仅凭空间分离断言梯度冲突消失。论文使用真实类别数K设置cluster predictor维度，最终输出cluster assignments，不是项目要求的冻结节点表示；也没有标准真实节点embedding负池，作为C3/C4邻近参考。
+- **MCGRL（E分支复用）**：global/local node representations与SIoU cluster matching共同训练，MP1/MP2保留真实节点负样本；但K-means使用真实类别数，作者下游采用半监督评价。它与MLG-CPC的分空间prototype/assignment目标不同。
+- **GCL-GATH（IJMLC2025）**：出版社摘要和图示表明它以拓扑与属性共同从邻居中选择正样本，并用边权进行自适应图增强。它是C5/C6候选，但目前未核实负样本池、真实标签/类别数和冻结线性读出；作者仓库仅见ZIP，源码未静态检查。
+- 与已有F资产保持区分：LCN/MUX-GCL改变同一节点参与比较的表示来源；MCGRL建立global/local node和cluster群体对象；MLG-CPC将feature/prototype/assignment放在不同表示空间；GCL-GATH改变邻居正样本参与和边增强。
+
+R25没有发现已确认满足全部项目约束的新直接方法。C3/C4得到邻近机制补充；C5/C6得到新的候选入口，证据仍不完整。未进行方法构思、整体综合、选题或实验。
