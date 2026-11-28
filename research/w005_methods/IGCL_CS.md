@@ -20,3 +20,48 @@ Xiang Chen, Kun Yue, Liang Duan, Lixing Yu. UAI 2025, PMLR 286:568–585. [正�
 ## 作者结果及研究价值
 论文Table5（CiteSeer/PubMed/Photo）：完整74.2/82.8/93.8，去Lcr 70.8/45.7/90.2，去Lcn 72.7/80.9/93.3，去推理图传播69.5/76.2/88.3。作者配方支持成员与邻组关系及最终传播各自有贡献；不能直接归因于代码广播、某个群体粒度或外推本项目。Fig3显示分区比例增大后效果会趋平/下降；Fig4作者报告结构熵分区优于其他选择，METIS取效率折中，未视觉核具体曲线数值。论文Appendix B.2明确模型及粒度超参按数据集调节。未确认作者所有消融代码与公开main一致。
 可继承的是群体可作为共同学习单位，学习到的参数可服务个体最终表示；群体内部、群体之间的关系是两种职责，不必用一个固定群体标签处理所有对象。与DCMSL保留真实节点任务的并行组织、FOSSIL保留成员内部关系的集合任务、STAR集合直接读出对照。对本项目仍须保留真实节点级对比，不以替换传播、删真实节点负或引入预测重建为默认创新。没有新增项目实验、未定题。
+
+
+## R27跨方向补充核查：EMA更新方向与分区目标实现（2026-11-28）
+
+本轮F方向从“节点身份任务与群体任务怎样共同组织”的角度重新检查了同一公开代码快照，确认以下额外实现细节。该补充不改变E-R4原研究归属，也不重复建立主文档。
+
+### 1. 目标编码器EMA方向与论文算法相反
+
+固定代码快照：chenx-hi/IGCL-CS@829891cade83063650770bdb9b0b369beb790e39，检查code/model.py与code/main.py。
+
+论文Algorithm 1规定在线PCN编码器参数theta通过梯度更新，目标MLP编码器参数xi通过EMA更新：
+
+\[
+\xi\leftarrow \beta\xi+(1-\beta)\theta.
+\]
+
+公开代码中：
+- encoder_target由encoder deepcopy初始化，并设置requires_grad=False；
+- Adam更新model.parameters()时，target encoder没有梯度；
+- update_moving_average()的循环顺序是zip(self.encoder_target.parameters(), self.encoder.parameters())，但实际执行ma_params.data = EMA(ma_params.data, current_params.data)，其中ma_params是online encoder参数、current_params是target encoder参数。
+
+因此代码实际把online encoder向固定的target初始参数做EMA，而不是把target encoder向online encoder做EMA。encoder_target没有被该函数更新，保持初始化副本。这是明确的论文—代码更新方向差异；公开代码中的target node embeddings因此不是论文Algorithm 1描述的动态EMA目标。该判断来自逐行静态检查，未运行代码。
+
+### 2. 分区数量与真实类别数
+
+code/util/dataset.py调用partition(..., round(args.cluster * data.x.size(0)))；code/util/data_utils.py通过torch_sparse.SparseTensor.partition(..., recursive=False)生成METIS图分区。中型同配数据的分区数由每个数据集的partition ratio乘以节点数确定，分区输入来自图拓扑，不从真实类别数读取。Cora默认ratio=.02，约54个群体，而不是7类；CiteSeer .04，PubMed .05。
+
+Dataset.to_train()将每个节点映射到唯一分区，并按分区大小赋值1/|P_i|，形成归一化稀疏成员矩阵P。coarse_g=P^T A P由原图和成员矩阵构造。训练forward只接收特征X、P和coarse_g，不接收y或num_classes；真实标签/类别数在下游划分与Logistic Regression中使用。
+
+### 3. 社区相似矩阵与对角项
+
+neg_score(h)直接计算归一化群体中心两两相似度h @ h.T / tau，未显式屏蔽对角线。coarse_g从带自环的归一化图计算，因此其对角线也可能非零，partition_score=coarse_g @ neg_score会包含本群体自身项。论文Eq.7以相邻群体集合N(P_i)表达群体邻居贡献；代码没有显式将coarse_g对角置零，不能直接假定其与“仅邻接的其他群体”完全相同。
+
+### 4. 评价的测试隔离问题
+
+code/main.py在每轮分类器训练后计算validation和test；当validation accuracy与validation loss同时满足更新条件时，使用final_test=max(acc_test, final_test)更新最终test值。因此最终报告可能在多个validation合格轮次之间按test accuracy取最大值，测试集参与了跨轮选择。论文正文写明冻结表示后训练Logistic Regression，但该公开实现不满足严格的验证选择后一次性测试协议。
+
+### 5. 对F方向的关键意义
+
+IGCL-CS提供一个有价值的对照：它用METIS分区比例避免真实类别数依赖，并把成员节点、群体中心及群体之间关系放入群体级目标；但它以群体中心竞争替代传统节点级负样本。与gCooL、DPCAC、SCGAT相比，这形成不同取舍：
+- gCooL/DPCAC保留节点实例竞争，并另加群体关系目标，但原配置依赖K个社区/中心；
+- IGCL-CS使用不依赖真实类别数的图分区，但没有传统其他真实节点embedding负样本；
+- SCGAT预览描述node InfoNCE与node-community cross-entropy并存，但负池和K-means簇数均待核。
+
+该比较仅用于理解已有方法的实际机制与适配边界，不构成新方法设计或项目训练授权。
