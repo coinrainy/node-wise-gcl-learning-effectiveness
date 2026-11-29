@@ -432,3 +432,21 @@ BGRL、AFGRL、CCA-SSG都说明不依赖传统节点负样本也可以建立自�
 - 作者实验与代码证据能支持哪些结论，哪些仍是待验证假设。
 
 继续使用已有B/E/F资产，不重读全部论文、不扩大论文池，不进入项目方法构思或实验。阶段1仍保持开放，直到跨专题覆盖和独立审查完成。
+
+---
+
+## R3-6 R2补充：ProGCL/PMGCL及SGCL/GSCL的关系边界（2026-11-30）
+
+### ProGCL与PMGCL
+
+PMGCL正式出版社参考文献明确引用ProGCL，但两者的BMM估计对象不同：
+- ProGCL估计候选负样本成为真实负样本的可靠性；
+- PMGCL估计候选节点对成为潜在正关系的概率。
+
+因此这是明确引用与相近混合模型思想下的不同问题方向，不是ProGCL算法直接移植。PMGCL正式版仅有摘要、参考文献和算法图等预览，完整公式与匿名稿一致性仍待核。
+
+### SGCL与GSCL
+
+SGCL（Smoothed Graph Contrastive Learning）与GSCL（Graph Soft-Contrastive Learning via Neighborhood Ranking）是不同论文。SGCL在正式附录中将GSCL作为相关前序工作，指出其依赖稠密测地距离矩阵及排序目标；SGCL则通过Taubin、bilateral、diffusion smoothing把几何邻近信息引入正负配对的惩罚。两者属于作者明确比较的不同解决方式，不是同一方法或直接算法继承。
+
+来源：[PMGCL正式出版社页面](https://link.springer.com/article/10.1007/s13042-025-02924-2)、[SGCL正式全文](https://www.lix.polytechnique.fr/~maks/papers/LOG2024_SGC_learning.pdf)。
