@@ -130,7 +130,7 @@ F的部分综合报告包含Suitable项目实验。阶段1只使用能够明确�
 - [R4独立审查与R3修订决定](W005_STAGE1_R4_REVIEW_AND_R3_REVISION_2026-11-29.md)
 - [全部论文逐篇梳理总台账](W005_STAGE1_ALL_PAPERS_REVIEW_REGISTER_2026-11-29.md)：R6唯一进度依据。
 - [R6-1首轮逐篇梳理](W005_STAGE1_ALL_PAPERS_R6_01_B_P001_P002_2026-11-29.md)：P001 ACGA完成；P002开始公开资料核查。
-- [R6-2第二轮逐篇梳理](W005_STAGE1_ALL_PAPERS_R6_02_B_P002_P003_2026-11-29.md)：P002 AD-RGCL受资料限制未完成；P003 AGE完成；P203+ ERMAV为补充关联论文。
+- [R6-2第二轮逐篇梳理](W005_STAGE1_ALL_PAPERS_R6_02_B_P002_P003_2026-11-29.md)：P002 AD-RGCL受资料限制未完成；P003 AGE完成；P203+ ERMAV为尚未确认直接关系的候选线索。
 - [代表案例验收材料](W005_STAGE1_ACCEPTANCE_REVIEW_GCL_COMPLETE_LEARNING_MODES_2026-11-29.md)：仅供初步总体认识参考，不能代替全量梳理。
 - [覆盖审查与成果形式修订](W005_STAGE1_ACCEPTANCE_COVERAGE_AUDIT_2026-11-29.md)：已纠正此前将Anchor/Key及F索引泛化的建议，并明确阶段1成果的实际用途和组织方式。
 - [资产盘点R1：B/E/F目录基线与文件名级重复检查](W005_STAGE1_ASSET_INVENTORY_R1_2026-11-29.md)：确认214份本地Markdown资产、7组同名重复候选、12项跨分支共享方法引用及F README重复登记问题；明确目录计数不等于唯一论文数。
