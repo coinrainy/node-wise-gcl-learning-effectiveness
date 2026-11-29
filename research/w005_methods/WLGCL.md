@@ -52,3 +52,45 @@ WLGCL和GCLPS都将两种不同来源的节点关系取交集形成正关系，�
 ### 当前证据边界
 
 正式TMLR发表信息与作者身份已确认；完整最终PDF尚未取得。当前公开main与固定旧提交核心代码一致，但未运行。作者实验和论文多正目标的机制主张应与实际代码路径分开。评价协议、encoder classifier参数及默认多正分支问题均需保留。
+
+## R3-6 R6补充：正式发表状态、GCLPS近邻及默认代码中的正样本缺失（2026-11-30）
+
+### 正式发表与作者版本
+
+TMLR正式目录已确认该论文于2026年8月发表，作者为Ziyu Wu、Daniele Malitesta、Giannis Nikolentzos、Fragkiskos D. Malliaros。当前可直接读取的方法正文仍是OpenReview匿名投稿稿，正式去匿名PDF尚未取得。作者公开仓库main分支的train.py、custom_loss.py、models/wlhn.py和utils.py与固定旧提交7cd958d逐文件完全相同，因此既有静态实现审查适用于当前公开main。
+
+### 论文实际正负关系
+
+匿名稿定义：
+- P_v：原图一跳邻居集合；
+- P_feat：当前节点表示中的特征相似候选；
+- P_struct：WL refinement得到的结构相似候选；
+- P_inter = P_feat ∩ P_struct；
+- P_extend = P_v ∪ P_inter；
+- N_hard = P_feat △ P_struct。
+
+因此，WLGCL的完整论文正样本不是单纯的两种相似集合交集，而是**一跳邻居与特征/WL交集的并集**；两种相似来源不一致的候选形成hard-negative集合，再加入MoCHi式负样本插值。
+
+### 与GCLPS（P090）的精确差异
+
+- GCLPS：原图一跳拓扑候选与k-hop子图图核特征/结构相似候选求交；正关系是两者交集，其余候选作为负关系。
+- WLGCL：原图一跳邻居本身进入基础正关系，另加特征相似与WL结构相似的交集；两种相似集合的对称差作为hard-negative来源，并进一步加入MoCHi插值。
+
+二者都将特征关系与结构关系共同用于正样本构造，但并非同一个集合公式。GCLPS更严格地要求拓扑一跳与子图核相似同时成立；WLGCL保留全部一跳邻居，并额外加入feature/WL交集。GCLPS可访问预印本/正式在线时间早于WLGCL TMLR正式发表；WLGCL匿名稿可读Related Work未发现GCLPS条目。当前标记为**较早近邻方法/未确认影响关系**，不推断直接继承或抄袭。
+
+### 默认作者代码与论文多正目标的关键差异
+
+对官方仓库main与固定提交7cd958d的train.py、custom_loss.py、models/wlhn.py、utils.py逐文件比较，文件内容完全一致。
+
+- 论文定义的P_v一跳邻居和P_inter交集应共同进入P_extend。
+- 代码通过标准get_masks/ DualBranchContrast构造pos_mask和neg_mask；当前路径的正样本是同节点跨视图身份对应，负样本是其他真实节点，并没有把P_v一跳邻居加入pos_mask。
+- 代码虽然计算extra_pos = feature_similarity_mask ∩ structure_similarity_mask，但默认self.topN_pos=None，且train.py没有传入topN_pos，因此extra_pos不会进入损失。
+- 若手动设置topN_pos，当前分支从safe_idx取样；safe_idx来自extra_neg对称差，而不是extra_pos交集。因此该可选分支也不能正确实现论文所述的交集正样本。
+- 默认negative_mask仍保留原有真实节点负样本，MoCHi插值产生的合成负样本额外进入损失。
+
+**实现判断：** 当前公开main默认没有实现论文的P_v一跳邻居正样本，也没有实现P_inter额外正样本；其实际训练更接近身份正样本、真实节点负样本、WL/特征不一致hard-negative及MoCHi合成负样本的组合。不能把作者结果当作额外交集正样本机制已被正确实现且有效的证据。
+
+### 类别数参数边界
+
+train.py向WLHN传入dataset.num_classes以构造分类器层；但预训练调用return_embedding=True，forward在分类器前返回嵌入，当前对比损失路径不使用该分类器或类别标签。该参数仍形成不必要的类别数配置依赖，项目实现时应移除或明确隔离；不应把它夸大为真实标签已进入对比损失。
+
