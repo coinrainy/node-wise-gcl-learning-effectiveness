@@ -106,3 +106,17 @@ train.py向WLHN传入dataset.num_classes以构造分类器层；但预训练调�
 - F△S进入合成负样本来源，原始真实节点负样本仍保留。
 
 因此，论文主张的扩展正关系P_v∪(F∩S)在当前默认公开代码中均未完整实现。此前“交集正未进入损失”的判断仍成立，但需补充：不只是F∩S未进入，P_v一跳邻居正关系也未进入。
+
+
+### R3-6 R6代码细节复核：结构签名、候选补齐与类别数路径
+
+对当前官方main的models/wlhn.py、train.py、custom_loss.py和utils.py进一步逐函数检查：
+
+1. **WL距离固定来源。** 训练前的load_wl_data用Degree()替换节点特征，独立初始化WLHN，调用get_wl_tree后生成wl_distance_matrix；该矩阵在训练前计算一次并repeat到双视图候选维度，训练中不刷新。
+2. **WL树不是离散颜色哈希。** get_wl_tree使用随机初始化fc0和GIN层生成连续表示，并对拼接的多层向量用torch.unique按精确数值相等进行分组。其距离来自首次分组不同的层次。这是代码中的连续表示分组式结构签名，不应直接称为标准离散1-WL颜色细化。
+3. **异或候选的实际范围。** extra_neg=F△S是对称差，包含F\S与S\F两部分；它不等于仅保留“特征hard但结构不相似”的单侧候选。代码注释只描述了其中一侧，实际张量运算是双侧对称差。
+4. **pad_value=0会进入合成负样本池。** utils.fixed_length_true_indices在有效候选少于topN时用0补齐；后续负负插值和query-negative插值从safe_idx所有位置均匀抽取，没有携带有效位掩码。因而补齐位置可能把节点0作为合成负样本来源；若某anchor没有有效extra_neg，safe_idx可能全部为0。当前仅确认静态代码路径，未运行评估发生频率。
+5. **类别数对预训练的间接依赖。** 主模型将dataset.num_classes传入WLHN以构造未在预训练forward中使用的fc3分类头；return_embedding/return_both_embedding路径绕过该分类头。但fc3在proj_fc1/proj_fc2之前初始化，类别数改变fc3的参数规模及随机数消耗，可能改变后续投影头初始化。因此它不是标签损失泄漏，但不符合“预训练代码完全不读取真实类别数”的严格实现要求。
+6. **最终读出和评价。** Encoder.forward在原图上得到z，在两增强图上得到z1/z2；训练对增强视图投影表示执行对比。evaluate最终读取原图z（投影头前、分类头前）。同一evaluate函数又分别运行随机划分LREvaluator与数据集mask/另一个fallback split的accuracy_evaluator，因此accuracy与micro/macro-F1不一定来自同一划分。该代码结果不能直接当作严格统一冻结线性协议。
+
+以上均为作者公开代码静态行为，不是作者论文正式公式或运行复现；最终TMLR全文尚未取得，不能把这些代码观察自动推广成正式论文结论。
