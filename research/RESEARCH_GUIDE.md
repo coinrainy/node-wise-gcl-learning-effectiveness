@@ -1,6 +1,6 @@
 # W005当前研究指南
 
-**当前状态：阶段0已完成；阶段1“总体研究认识”待启动。**  
+**当前状态：阶段0已完成；阶段1进行中，R1独立认识恢复已完成。总体研究认识尚未建立。**  
 当前研究范围和资料边界以[阶段0约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)为准；本指南只提供执行导航，不另行扩大或改变其范围。
 
 ## 1. 新对话必读顺序
@@ -82,6 +82,10 @@ F的部分综合报告包含Suitable项目实验。阶段1只使用能够明确�
 
 ## 6. 当前研究入口
 
-阶段0已完成。下一项是启动阶段1总体研究认识。具体执行路线和质量标准见[W005整体研究路线](W005_RESEARCH_ROADMAP.md)及[阶段0约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。
+阶段1 R1已完成，分别形成[B](W005_STAGE1_R1_B_INDEPENDENT_RESTORATION_2026-11-29.md)、[E](W005_STAGE1_R1_E_INDEPENDENT_RESTORATION_2026-11-29.md)、[F](W005_STAGE1_R1_F_INDEPENDENT_RESTORATION_2026-11-29.md)三份独立认识恢复报告，以及[R1质量审查](W005_STAGE1_R1_QUALITY_AND_NEXT_STEP_2026-11-29.md)。
+
+当前不进行跨方向总体综合。下一轮建议进入阶段1 R2：选取少量跨分支共享的完整论文，回到同一版本原文、作者代码和作者实验，做案例级机制核验，检查不同记录的互补、重复、遗漏和事实差异。案例核验不是方法候选或优先级。R2之后再根据实际盲区定向检查B/E/F以外的GCL研究。
+
+具体执行路线和质量标准见[W005整体研究路线](W005_RESEARCH_ROADMAP.md)及[阶段0约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。
 
 阶段0前的旧研究指南已归档：[旧版RESEARCH_GUIDE快照](archive/W005_RESEARCH_GUIDE_PRE_STAGE0_2026-11-29.md)。该快照只作历史追溯，不是当前执行指令。
