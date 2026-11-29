@@ -131,6 +131,7 @@ F的部分综合报告包含Suitable项目实验。阶段1只使用能够明确�
 - [R4独立审查与R3修订决定](W005_STAGE1_R4_REVIEW_AND_R3_REVISION_2026-11-29.md)
 - [全部论文台账与专题入口](W005_STAGE1_ALL_PAPERS_REVIEW_REGISTER_2026-11-29.md)：202篇身份、主入口和证据进度。
 - [全量论文专题组织框架与初步映射](W005_STAGE1_CORPUS_TOPIC_ORGANIZATION_MAP_DRAFT_2026-11-29.md)：当前专题结构和交叉比较入口。
+- [负样本学习专题边界与全量关联论文初步核对](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_SCOPE_AND_MEMBERSHIP_2026-11-29.md)：第一轮跨B/E/F专题成员与负对象边界审查；尚非专题完整比较。
 - [R6-1首轮逐篇梳理](W005_STAGE1_ALL_PAPERS_R6_01_B_P001_P002_2026-11-29.md)：P001 ACGA完成；P002开始公开资料核查。
 - [R6-2第二轮逐篇梳理](W005_STAGE1_ALL_PAPERS_R6_02_B_P002_P003_2026-11-29.md)：P002 AD-RGCL受资料限制未完成；P003 AGE完成；P203+ ERMAV为尚未确认直接关系的候选线索。
 - [代表案例验收材料](W005_STAGE1_ACCEPTANCE_REVIEW_GCL_COMPLETE_LEARNING_MODES_2026-11-29.md)：仅供初步总体认识参考，不能代替全量梳理。
