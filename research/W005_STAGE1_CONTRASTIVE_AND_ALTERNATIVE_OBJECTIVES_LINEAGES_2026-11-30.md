@@ -450,3 +450,13 @@ PMGCL正式出版社参考文献明确引用ProGCL，但两者的BMM估计对象
 SGCL（Smoothed Graph Contrastive Learning）与GSCL（Graph Soft-Contrastive Learning via Neighborhood Ranking）是不同论文。SGCL在正式附录中将GSCL作为相关前序工作，指出其依赖稠密测地距离矩阵及排序目标；SGCL则通过Taubin、bilateral、diffusion smoothing把几何邻近信息引入正负配对的惩罚。两者属于作者明确比较的不同解决方式，不是同一方法或直接算法继承。
 
 来源：[PMGCL正式出版社页面](https://link.springer.com/article/10.1007/s13042-025-02924-2)、[SGCL正式全文](https://www.lix.polytechnique.fr/~maks/papers/LOG2024_SGC_learning.pdf)。
+
+---
+
+## R3-6 R4补充：SimGRL与RELGCL的相对比较目标边界（2026-11-30）
+
+SimGRL明确从视觉领域的Triplet loss出发，将其改造为基于图邻接采样的单编码器、单负节点自监督目标；其Related Work同时回顾DGI/InfoGraph、GRACE/GraphCL/GCA和BGRL。它不是标准双视图InfoNCE，也不是RELGCL的简化版本。
+
+RELGCL按结构距离形成多个真实节点集合，使用Pairwise/Listwise集合相似度比例组织相对比较；SimGRL对单个anchor、正节点和负节点使用triplet hinge margin。两者均涉及相对比较，但比较单位、损失、候选组织及停止条件不同，未发现相互引用或直接算法继承证据。
+
+来源：[SimGRL正式全文](https://link.springer.com/article/10.1007/s40747-023-00997-6)、[RELGCL正式论文](https://www.ijcai.org/proceedings/2025/0358.pdf)。
