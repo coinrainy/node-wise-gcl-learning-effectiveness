@@ -2175,3 +2175,42 @@ P050正式KDD版差异、P090专利逐项技术对照；随后继续检查其他
 ### 下一步
 
 转向其他专题中尚未完成前序关系覆盖、仅完成第一轮综合或资料受限的论文，继续按202项身份台账逐项对照，不扩大论文池。随后完成N专题R7-6严格盲审及阶段1总体独立反向审查。阶段1保持开放。
+
+
+---
+
+## 2026-11-30 — W005阶段1 R3-6 R8：其他专题五项论文前序关系与贡献边界核查
+
+### 本轮目标
+
+从E/F中选择五项此前仅进入专题第一轮综合、尚未完成同等级前序关系审查的资产，核查其作者明确承认的前序、实际继承的机制、保留的GCL任务和真正新增的学习要求。
+
+### 主要工作
+
+- P064 AMPGCL：核查正式全文中对ASP/HomoGCL的定位，比较其feature KNN/topology多视图、并行编码和四项损失；指出ASP本身已有跨模块同节点比较，避免照搬AMPGCL作者对ASP“独立学习”的简化表述。
+- P074 CDLG：核查DisenGCN的neighborhood routing继承，区分GCL背景引用GRACE/MVGRL/GCA/DGI与直接算法继承；分析Node Specificity和Channel Independence两类目标。
+- P168 MDGCL：核查MVGRL PPR diffusion的明确借鉴，区分扩散观察来源与local-local节点实例InfoNCE任务。
+- P177 MUX-GCL：核查DGI/InfoGraph/MVGRL跨尺度线和ProGCL/AUGCL/HomoGCL负样本线；分析effective patch与拓扑软负权重。
+- P170 MHGCL-HA：核查Pattern Recognition正式身份和作者代码默认2V路径；因正式Related Work未取得，不推断直接继承。
+
+### 主要认识
+
+- AMPGCL是对ASP/HomoGCL问题的明确回应和并行发展，不是ASP的直接版本扩展；ASP已有跨模块同节点比较。
+- CDLG直接继承DisenGCN编码器机制，但其新增贡献是节点身份区别与通道区别两类自监督关系，不是GRACE/MVGRL目标的直接扩展。
+- MDGCL借鉴MVGRL的PPR diffusion并增加Markov diffusion，但保留local-local节点任务，不继承MVGRL local-global目标。
+- MUX-GCL结合跨尺度对象和负样本处理两条路线；不是MVGRL或ProGCL的简单版本升级。
+- MHGCL-HA的多hop输出不等于每个hop都承担独立语义任务；正式前序关系仍证据不足。
+
+### 证据边界
+
+AMPGCL公开代码有辅助MSE广播及test-selection问题；CDLG正式出版社PDF未单独取得，Eq.5/6与CI代码累积有差异；MDGCL未找到可确认作者代码；MUX-GCL代码缺依赖/配置且有test-selection边界；MHGCL-HA正式Related Work和作者消融未取得。所有代码均未运行。
+
+### 新增报告与同步更新
+
+[W005阶段1：其他专题五项论文的前序关系与贡献边界核查（R3-6 R8）](W005_STAGE1_R3_REGISTER_RECONCILIATION_R8_2026-11-30.md)。
+
+同步更新五份单篇方法文档、202项台账、STATE和RESEARCH_GUIDE。
+
+### 下一步
+
+继续检查其他专题尚未完成前序关系覆盖、仅完成第一轮综合或资料受限的论文；不扩大论文池，不进入方法构思或实验。阶段1保持开放。
