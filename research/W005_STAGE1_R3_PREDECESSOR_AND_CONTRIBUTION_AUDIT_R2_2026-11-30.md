@@ -191,11 +191,13 @@ NegAmplify将当前真实节点负样本按相似度分成easy、medium、hard�
 ### 3.4 AdNGCL v2：候选容量、全局参与预算和跨轮身份刷新分开
 
 AdNGCL v2的核心不是简单地按每个anchor选几个困难负样本，而是把负样本参与分成不同环节：
-- 每个anchor维护固定容量的候选位置，候选来源覆盖同/跨视图；
+- 每个anchor维护固定容量K=256的候选位置，同视图与跨视图来源各占一半；
 - 根据相对难度将候选划分为不同组；
-- 由全局共享利用率反馈调节各难度组的active数量，而不是每个anchor独立设定预算；
+- 由跨节点、跨方向的全局共享利用率反馈调节各难度组的active数量，而不是每个anchor独立设定预算；
 - 周期性重新评估候选难度；
 - RCR替换难度保持的候选身份，组内随机刷新则改变当前active负样本身份。
+
+本轮AdNGCL v2细节复用[B-R2多负样本集合组织报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_R2_NEGATIVE_SET_ORGANIZATION_2026-11-28.md)中对v2正文的独立核查；没有把旧v1步长、实验或缺失代码补入v2。
 
 因此，即使某一轮负样本数量和难度组不变，跨轮身份刷新也会改变节点实际接触的比较对象和累计梯度方向。
 
