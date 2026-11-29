@@ -226,6 +226,14 @@ P004 AUGCL已完成逐篇梳理。已核TNNLS全文、前序工作、完整方�
 
 **下一项：P005 AdaS。** 阶段1保持开放。
 
+### 3.20 R6-4全量逐篇梳理进展：P005 AdaS
+
+报告：[W005_STAGE1_ALL_PAPERS_R6_04_B_P005_ADAS_2026-11-29.md](W005_STAGE1_ALL_PAPERS_R6_04_B_P005_ADAS_2026-11-29.md)。
+
+P005 AdaS逐篇梳理完成。已核全文、HBNM/DCL/LMCL前序及ProGCL/AUGCL交叉比较，确认其核心为非单调qα采样、PU分布修正和PoR联合目标。特别核实同一作者团队在ICML 2021已有Distance Polarization regularizer，因此AdaS的极化贡献应表述为面向图GCL负样本分布的具体适配，而非首次提出极化思想。
+
+作者公开GitHub仓库未找到AdaS代码；τ+、q+_α实际估计和MI下界条件仍有边界。**下一项：P006 ArieL。**
+
 ## 4. 阶段1的资料来源与隔离
 
 完整边界见[阶段0约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。这里再次明确执行要点。
