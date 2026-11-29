@@ -218,6 +218,14 @@ F README复用B/E的11项当前单篇资产，并引用E主入口IGCL-CS、S3-CL
 
 **下一项：P004 AUGCL。** 阶段1保持开放，继续按全量台账推进。
 
+### 3.19 R6-3全量逐篇梳理进展：P004 AUGCL
+
+报告：[W005_STAGE1_ALL_PAPERS_R6_03_B_P004_AUGCL_2026-11-29.md](W005_STAGE1_ALL_PAPERS_R6_03_B_P004_AUGCL_2026-11-29.md)。
+
+P004 AUGCL已完成逐篇梳理。已核TNNLS全文、前序工作、完整方法、作者节点结果和固定官方代码。它保留原有GCL框架，通过当前节点条件下的二分亲和关系和Deep Gambler不确定性估计，调整InfoNCE负项权重。作者节点级结果在三个数据集上有小幅增益，但节点GCA组件消融和公开实现仍有证据边界。
+
+**下一项：P005 AdaS。** 阶段1保持开放。
+
 ## 4. 阶段1的资料来源与隔离
 
 完整边界见[阶段0约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。这里再次明确执行要点。
