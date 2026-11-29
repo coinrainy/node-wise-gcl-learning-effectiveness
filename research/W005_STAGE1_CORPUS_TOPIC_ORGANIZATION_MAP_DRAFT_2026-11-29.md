@@ -153,7 +153,7 @@ AutoSSL、PARETOGNN、GraphTCM、ControlG、CurGL等需要放在同一大专题�
 
 ### 4.6 负样本学习专题的初步范围核对
 
-已完成第一轮跨B/E/F专题边界审查，详见[负样本学习专题边界与全量关联论文初步核对](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_SCOPE_AND_MEMBERSHIP_2026-11-29.md)。当前将负样本学习区分为真实节点负样本、生成/腐化负对象、子图/社区/群体负对象等不同对象；识别出33篇主入口不在N、但涉及真实节点负向比较或相关负对象机制的直接交叉论文，包括P021 GALE、P048 NeRS、P050 Node Similarity、P062 WLGCL和P077 CL-OND等；另整理19篇第二圈边界/邻近方法，并对42篇剩余索引命中项完成范围筛查。详见N专题综合报告和索引筛查附录。
+已完成第一轮跨B/E/F专题边界审查，详见[负样本学习专题边界与全量关联论文初步核对](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_SCOPE_AND_MEMBERSHIP_2026-11-29.md)。当前将负样本学习区分为真实节点负样本、生成/腐化负对象、子图/社区/群体负对象等不同对象；识别出38篇主入口不在N、但直接改变节点正负角色、负对象或负向任务的跨专题论文，包括P021 GALE、P038 IFL-GCL、P048 NeRS、P050 Node Similarity、P062 WLGCL、P077 CL-OND、P110 MTGCL和P139 CurGL等；保留19篇原第二圈边界/邻近方法，并新增46篇扩展边界/邻近方法。另有13篇资料受限、2篇支撑性分析/基准、2篇不计入负样本方法、39篇尚未完成文档级筛查。详见N专题综合报告和[R7-4文档级补充](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_4_DOCUMENT_LEVEL_FOLLOWUP_2026-11-29.md)。
 
 ## 5. 横向比较维度（不作为互斥分类）
 
