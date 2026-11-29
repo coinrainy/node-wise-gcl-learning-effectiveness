@@ -413,3 +413,15 @@ R专题与E方向的群体/成员研究有大量交叉，但“群体信息”�
 - 群体关系在编码、节点对比、独立任务和训练反馈中分别承担什么职责。
 
 继续调用已有E/B/F单篇文档和综合报告；只在关键关系无法确认时定向回到原文或作者代码。不要重读全部论文，不扩大论文池，不提出本项目方法候选，不设计实验。
+
+---
+
+## R3-6 R2补充：SUGRL与SIGNA的邻居学习发展关系（2026-11-30）
+
+SIGNA正式论文的Related Works明确介绍SUGRL：SUGRL使用GCN和MLP，anchor节点的正向对象包含其GCN表示与邻居节点的MLP表示。SIGNA将SUGRL作为neighborhood-aware GCL代表，进一步指出邻居关系不应被永久视为可靠正关系，并通过soft neighborhood awareness使部分邻居在不同epoch间切换正负角色。
+
+统一关系标签为**作者明确的问题递进与机制发展**，不是算法直接继承：SUGRL采用固定的邻居正关系及multiplet目标；SIGNA采用单视图随机扰动表示和邻居角色随机切换，损失形式也不同。
+
+SIGNA正式参考文献还列有Sun et al. (2023)《Progressive hard negative masking: From global uniformity to local tolerance》（PHASES对应论文）。目前只确认参考文献关系；SIGNA没有在正文中声明继承PHASES的逐步屏蔽算法，不能升级为直接方法继承。
+
+来源：[SIGNA正式AAAI论文](https://ojs.aaai.org/index.php/AAAI/article/download/34282/36437)、[SUGRL正式AAAI论文](https://cdn.aaai.org/ojs/20748/20748-13-24761-1-2-20220628.pdf)。
