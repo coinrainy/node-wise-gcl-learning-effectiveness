@@ -23,7 +23,10 @@
 2. main 的 `research/RESEARCH_TOPIC.md`；
 3. 本分支的[阶段0研究边界、资料来源与反路径依赖约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。
 
-随后直接从B/E/F三个分支的去重资产索引、单篇方法文档及对应原始论文/作者代码开展独立研究。
+随后直接从以下三个分支的去重资产索引、单篇方法文档及对应原始论文/作者代码开展独立研究：
+- B：`phase2/w005-b-negative-learning`，`research/W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md`；
+- E：`phase2/w005-e-group-learning`，`research/W005_E_DEDUPLICATED_ASSET_INDEX_2026-11-29.md`；
+- F：`phase2/w005-f-task-organization`，`research/W005_F_DEDUPLICATED_ASSET_INDEX_2026-11-29.md`。
 
 **在独立分析和报告初稿完成之前，不要阅读或引用以下材料：**
 - `research/STATE.md` 中R7-2之后的N专题综合状态；
