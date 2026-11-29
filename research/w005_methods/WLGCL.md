@@ -15,3 +15,40 @@ W005-B R7，2026-11-28。作者[OpenReview可读稿](https://openreview.net/atta
 
 ## 可发展认识
 区别于FD4GCL等交集转正，实际源码利用两种依据异或选择混合来源，真实负原池仍竞争。它提供的是“依据不一致时赋予什么比较任务”的研究线索，不是异或自动得到可靠负的证明。两个集合差异也可能来自噪声、未学好表示或结构等价不等于语义。与HiTCo-GCL原始邻居/构造观察配合、GALE固定等价关系、GraphTP原型相对关系、NML/IFL反馈比较；保留不同构造位置、关系职责，不恢复历史混合候选。无新训练或正式选题。
+
+## R3-6 R6正式发表与代码实现补充（2026-11-30）
+
+### 正式发表身份
+
+TMLR正式目录已列出 **Graph Contrastive Learning via Weisfeiler-Leman Dual-View Sampling**，作者为Ziyu Wu、Daniele Malitesta、Giannis Nikolentzos、Fragkiskos D. Malliaros，正式发表时间为2026年8月。当前可读方法正文仍来自OpenReview匿名投稿PDF，最终去匿名版本的完整正文尚未直接取得。因此本条区分正式发表元数据与匿名稿的方法细节，不把匿名稿自动视为最终版逐字一致。
+
+### 作者明确的前序工作
+
+匿名稿Related Work明确指出：作者将MoCHi（CVPR 2020）作为hard-negative mining前序，并说明其工作是在图上将MoCHi式负样本插值发展到structure-aware multi-positive setting。该关系应标记为**明确的跨领域机制适配**，而非全新发明负样本插值。
+
+另一条前序是Weisfeiler-Leman算法、WL-subtree graph kernel及GNN表达能力研究。它们提供结构相似度依据，不是GCL算法继承关系。GRACE、DGI、BGRL、MUSE、PolyGCL、EPAGCL和FOSSIL主要是GCL背景/比较对象。
+
+### 与GCLPS（P090）的近邻关系
+
+WLGCL和GCLPS都将两种不同来源的节点关系取交集形成正关系，属于需要直接并列比较的近邻方法：
+
+- GCLPS：原图一跳拓扑候选，与k-hop子图图核得到的特征/结构相似候选求交；其余候选作为负关系。
+- WLGCL：当前特征表示相似候选，与WL结构相似候选求交；不一致的候选作为hard-negative来源，再用MoCHi式插值构造额外困难负样本。
+
+因此，WLGCL并非简单重复GCLPS：它将结构关系来源从一跳拓扑/子图图核改为WL refinement，并明确利用两种相似度不一致的部分构造困难负样本及MoCHi插值。但二者在“特征关系与结构关系取交集定义正样本”这一核心设计上高度接近。GCLPS的可访问预印本/正式在线时间早于WLGCL正式TMLR发表；WLGCL匿名稿的可读Related Work未发现GCLPS条目。当前只能标记为**较早近邻方法/未确认影响关系**，不能推断直接继承或抄袭；最终TMLR版参考文献仍需核对。
+
+### 作者代码与论文多正目标的关键差异
+
+对官方仓库main与既有固定提交7cd958d的train.py、custom_loss.py、models/wlhn.py、utils.py逐文件比较，内容完全一致。因而先前静态代码核查仍适用于当前公开main：
+
+1. 论文定义的额外正关系来自特征相似集合与WL结构相似集合的交集。
+2. 代码确实计算extra_pos交集和extra_neg对称差，但默认self.topN_pos=None，且train.py没有传入topN_pos，因此extra_pos不会加入正样本mask。
+3. 若手动设置topN_pos，当前实现从safe_idx取样；safe_idx来自extra_neg对称差，而不是extra_pos交集。因此该分支也不能正确实现论文所述的交集正样本。
+4. 默认对比损失保留原始真实节点负样本mask，并额外加入从extra_neg得到的MoCHi合成负样本；故不能说它完全替换了传统真实节点负样本。
+5. train.py调用return_embedding=True，WLHN forward在分类器前返回嵌入；num_classes虽被传入以构造未使用的分类头，但当前对比预训练路径不使用该分类器。该依赖仍应从项目实现中移除或明确隔离。
+
+**关键判断：** 论文声称的multi-positive交集学习在当前默认作者代码中没有实际进入损失。作者结果不能直接作为“额外交集正样本”已被正确实现且有效的证据；目前代码更明确执行的是原有节点正样本/真实节点负样本，加上WL不一致候选和MoCHi合成负样本的训练。
+
+### 当前证据边界
+
+正式TMLR发表信息与作者身份已确认；完整最终PDF尚未取得。当前公开main与固定旧提交核心代码一致，但未运行。作者实验和论文多正目标的机制主张应与实际代码路径分开。评价协议、encoder classifier参数及默认多正分支问题均需保留。
