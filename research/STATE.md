@@ -17,7 +17,7 @@
 | W004 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md)：8轮，179组训练/续训条件及Diag20已记录，逐对负作用有有限线索，成员独立价值与跨图收益未证；V20仅计划于已提交记录。 |
 | W005 | [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) · [阶段0约定](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)：B（16轮及内部综合/终审）、E（30轮及内部综合/术语终审）、F（R1–R29及内部综合/终审）均完成。W005阶段0已完成；阶段1总体研究认识已完成主要问题地图、专题综合、跨专题整合、R3-1至R3-6 R10及202篇台账对照，目前进入总体反向审查与收尾，尚未正式关闭。阶段1只使用B/E/F原始研究资产及论文作者资料，隔离W001–W004和Suitable历史内容；严格盲审及总体独立审查仍待完成，实验设置后续单独商议。 |
 
-当前W005仍处于阶段1总体研究认识的收尾：已形成GCL研究问题地图、六项专题综合及交叉关系、主要前序关系审计，并完成R3-6 R10；接下来检查总体认识、专题报告和全量台账能否可靠支撑后续研究。阶段1尚未关闭，不启动阶段2，不提出项目方法候选或实验方案。继续遵循阶段0资料边界，不使用W001–W004历史研究和Suitable项目实验；传统节点级负样本项目约束是否调整、实验协议均留待后续分别讨论。
+当前W005仍处于阶段1总体研究认识的收尾：已形成GCL研究问题地图、六项专题综合及交叉关系、主要前序关系审计，并完成R3-6 R10。总协调已完成一份明确标注“非盲审”的反向自查，报告见[W005阶段1总协调反向审查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_COORDINATOR_REVERSE_REVIEW_2026-11-30.md)；N专题R7-6严格盲审和总体独立反向审查仍待完成。阶段1尚未关闭，不启动阶段2，不提出项目方法候选或实验方案。继续遵循阶段0资料边界，不使用W001–W004历史研究和Suitable项目实验；传统节点级负样本项目约束是否调整、实验协议均留待后续分别讨论。
 
 ## 历史连续性
 旧 main STATE 保留在[调整前快照 abef63d4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/abef63d4ce199420ef46039612fb35fe77ad8133/research/STATE.md)，其中阶段、候选优先级与待办仅作历史。各 W 的完整报告、索引、日志、正式决定、实验及旧专题分支保留不删。本轮未改 Suitable、未审计所有原始产物或重新训练。
