@@ -255,7 +255,7 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 | P014 | [DCGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/DCGCL.md) | 双通道邻接/特征扰动主动生成困难负对象，后期注入。 | 生成对象单位和原真实负池关系未知。 |
 | P015 | [DCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/DCL.md) | 正样本先验修正整体混合负指数质量，不逐个识别假负。 | 跨领域视觉SSL基础。 |
 | P016 | [DGCL-PU](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/DGCL_PU.md) | 伪簇与PU倾向估计结合在线相似度，调整真实节点负项。 | 论文核心公式已核；代码和标签边界待核。 |
-| P018 | [E2Neg](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/E2Neg.md) | 谱代表节点与局部星形训练图改变直接训练节点和比较范围。 | 不是普通每anchor抽负向比较对象；作者代码已静态核。 |
+| P018 | [E2Neg](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/E2Neg.md) | 谱代表节点与局部星形训练图改变直接训练节点和比较范围。 | 不是普通地为每个当前节点抽取负向比较对象；作者代码已静态核。 |
 | P019 | [FD4GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/FD4GCL.md) | 属性相似与PPR共同识别潜在假负并调整正负角色。 | 完整损失/分母及版本差异仍有缺口。 |
 | P020 | [FNC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/FNC.md) | 比较假负直接消除与额外吸引。 | 跨领域视觉SSL参考。 |
 | P023 | [GCNSS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/GCNSS.md) | 监督分类器预测类别指导真实节点负样本选择。 | 半监督，使用真实标签/类别数。 |
@@ -269,7 +269,7 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 | P035 | [HSAN](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HSAN.md) | 伪簇关系与属性/结构相似形成动态正负pair权重。 | 图聚类任务，类别数/评价边界。 |
 | P036 | [HiTCo-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HiTCo_GCL.md) | 邻居正关系与扰动特征观察的额外负对象共同训练。 | 公开代码有非标准分母及正负索引风险。 |
 | P039 | [IFND](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/IFND.md) | 逐步接受伪标签关系，已接受同伪标签实例不再承担普通负角色。 | 跨领域视觉SSL参考。 |
-| P040 | [ImGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ImGCL.md) | 按伪簇与节点重要性调整直接参与训练的节点集合。 | 主要改变anchor/参与集合；K使用真实类别数。 |
+| P040 | [ImGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ImGCL.md) | 按伪簇与节点重要性调整直接参与训练的节点集合。 | 主要改变直接参与训练的节点集合；K使用真实类别数。 |
 | P041 | [LAD](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/LAD.md) | 局部kNN/一阶邻居用于分布式增强，并减弱对应潜在假负作用。 | 损失权重和原负池保留方式未完全核。 |
 | P043 | [LocWGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/LocWGCL.md) | 局部层次和二阶结构证据识别假困难负并减弱其负向作用。 | 原始全文/源码未取得，部分依赖后续论文重述。 |
 | P044 | [MDGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/MDGCL.md) | 双编码器相似度差异筛选潜在假负并修正负分母。 | 稿件状态、实现和边界条件待核。 |
@@ -341,7 +341,7 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 |---|---|---|
 | P033 | [HCHSM](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HCHSM.md) | 节点—图、节点—子图和节点—节点多层比较中逐层选择困难样本；主要负对象来自corrupted views，不是传统真实节点负池。 |
 | P030 | [GraphRank](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/GraphRank.md) | 同节点跨视图为正、随机真实节点为负，但用margin排序目标而非全库InfoNCE；负样本主要是目标函数中的比较对象。 |
-| P076 | [CL-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CL_GCL.md) | 公开同名实现以社区为anchor、所属成员为正、其他社区为负；论文全文和作者最终实现对应关系未确认。 |
+| P076 | [CL-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CL_GCL.md) | 公开同名实现以社区作为当前比较对象、所属成员为正、其他社区为负；论文全文和作者最终实现对应关系未确认。 |
 | P037 | [ID-MixGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ID_MixGCL.md) | 混合身份表示作为当前比较表示，对两个来源节点形成软正目标，其他真实节点仍作为负；没有额外保留一套完整未混合GRACE目标。 |
 | P042 | [LCN](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/LCN.md) | 同一节点不同层表示为正，其他真实节点在层内/跨层分母中作为负；改变负比较所处的表示层次。 |
 | P057 | [SGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SGCL.md) | 用图邻近关系形成软吸引/排斥目标，改变普通InfoNCE负分母；不能按普通负样本加权理解。 |
@@ -403,7 +403,7 @@ GDCL将当前表示聚类，并以不同伪簇节点作为负样本；SAGCL-Zhao
 
 ### 8.6 E2Neg、E²GCL、ImGCL：从负样本选择转向直接训练节点选择
 
-E2Neg和E²GCL改变哪些真实节点作为代表直接参与训练，并通过局部观察组织训练图；ImGCL按伪簇和重要性选择参与节点，目标是类别不平衡。它们与“每个anchor从全体节点中选负向比较对象”是不同的研究问题。
+E2Neg和E²GCL改变哪些真实节点作为代表直接参与训练，并通过局部观察组织训练图；ImGCL按伪簇和重要性选择参与节点，目标是类别不平衡。它们与“每个当前节点从全体节点中选取负向比较对象”是不同的研究问题。
 
 ### 8.7 CGC/CCGC与节点级生成方法：不能混淆比较对象单位
 
