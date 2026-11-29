@@ -151,5 +151,5 @@ F的部分综合报告包含Suitable项目实验。阶段1只使用能够明确�
 
 **总体认识覆盖导航已完成**：[W005阶段1总体认识覆盖导航](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md)。该文件连接B/E/F已经形成的主要知识、关键机制差异及原始资产入口，不建立GCL领域统一分类，也不把资产数量当作知识覆盖证明。
 
-**当前状态：N负样本学习专题第一版比较及内部反向检查已完成。** R7-2覆盖43篇N主入口、33篇直接跨专题、19篇第二圈边界/邻近方法，另对42篇剩余索引命中项进行范围筛查；R7-3反向检查通过。专题结论和边界见[比较综合报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_COMPARATIVE_SYNTHESIS_2026-11-29.md)、[索引筛查附录](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEX_SWEEP_APPENDIX_2026-11-29.md)和[独立反向检查](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEPENDENT_REVIEW_2026-11-29.md)。65篇未触发当前索引关键词规则，不据此断言正文没有负向比较。后续转入其他专题，阶段1整体保持开放。
+**当前状态：R7-2第一版比较和R7-3反向检查完成；R7-4文档级扩展完成，等待独立反向审查。** 当前N专题覆盖43篇主入口、38篇直接跨专题、19篇原第二圈和46篇扩展边界；另有13篇资料受限、2篇支撑性分析/基准、2篇不计入负样本方法、39篇尚未完成文档级筛查。见[比较综合报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_COMPARATIVE_SYNTHESIS_2026-11-29.md)和[R7-4补充报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_4_DOCUMENT_LEVEL_FOLLOWUP_2026-11-29.md)。R7-3独立检查只覆盖R7-2第一版，不自动覆盖R7-4新增内容。下一步先独立审查R7-4，再转入其他专题；阶段1整体保持开放。
 阶段0前的旧研究指南已归档：[旧版RESEARCH_GUIDE快照](archive/W005_RESEARCH_GUIDE_PRE_STAGE0_2026-11-29.md)。该快照只作历史追溯，不是当前执行指令。
