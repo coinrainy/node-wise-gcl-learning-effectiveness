@@ -47,7 +47,6 @@ R7-3确认了原版专题表格内部没有重复，并对B/E/F索引中的42篇
 | P059 | [SP-AGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SP_AGCL.md) | 普通视图、特征kNN相似性保持视图和对抗视图分别形成节点级对比项；各项均以同节点为正、其他真实节点为负。kNN邻居不会自动转为正样本。 | KDD 2023原文及固定作者节点代码已静态核；未运行。 |
 | P060 | [SUGRL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SUGRL.md) | 以共享随机置换得到的真实节点表示作triplet负对象；同一负集合服务于属性/结构正和邻居聚合正两类距离要求。它不是双视图全库InfoNCE，也没有证据表明不同正任务使用互补负池。 | AAAI 2022论文核心和同配小图代码已核；代码的距离形式、归一化及下游标签分割边界与论文描述有差异。 |
 | P074 | [CDLG](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CDLG.md) | 除节点身份跨视图比较外，还存在跨通道独立性判别；通道间被区分的对象不是其他真实节点身份负样本。 | arXiv v1和固定作者代码静态核；正式出版社全文未单独取得，论文/代码通道负项有差异。 |
-| P076 | [CL-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CL_GCL.md) | 公开同名实现以社区为比较中心，所属成员为正、其他社区表示为负；负对象是社区表示而非普通节点实例。 | 正式摘要已核；公开同名代码是否为作者最终实现未确认，论文全文和作者实验未取得。 |
 | P079 | [CTAug](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CTAug.md) | 节点路径继承GRACE/GCA式身份对比，其他真实节点仍作为同/跨视图负样本；结构先验主要改变观察与消息传递，没有新增群体负任务。 | 作者固定节点实现已静态核；测试指标参与外层checkpoint选择，不能作为严格评价协议。 |
 | P084 | [DGCL-graph](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DGCL_graph.md) | 图级表示解耦，负对象是其他图实例，不是单图内部其他节点。 | NeurIPS 2021正式全文和作者消融已核；作者代码未确认。 |
 | P085 | [DGD](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DGD.md) | 以部分腐化样本组作为负组进行group discrimination，不能据“negative group”推断为其他真实节点负池。 | 出版社摘要/引言/章节片段已核；完整公式、实验表和作者代码未取得。 |
@@ -86,6 +85,19 @@ R7-3确认了原版专题表格内部没有重复，并对B/E/F索引中的42篇
 - 负样本机制本身来自视觉对比学习等跨领域工作。
 
 只有明确区分这些对象，才能避免把“其他真实节点负样本”“腐化patch”“社区中心”和“子图摘要”混成一种负样本机制。
+
+| P089 | [FOSSIL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/FOSSIL.md) | 子图任务以其他中心对应的原始/生成子图作为负对象；节点任务另保留同ID跨视图正和同/跨视图其他真实节点负。两种对象单位并行。 | ICDM 2020正式全文和固定作者代码已静态核；未运行，节点/子图采样实现与论文存在差异。 |
+| P096 | [H²CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/H2CL.md) | 超图成员任务与节点级任务分开；节点级跨视图InfoNCE保留其他真实节点负，成员关系任务有自己的群体对象。 | 作者公开实现核心路径已静态核；未运行，超边成员筛选与增强视图交集边界需保留。 |
+| P125 | [Str-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/Str_GCL.md) | 主节点任务保留GRACE式其他真实节点负；额外规则表示分支也用其他真实节点规则表示作负，并以特征统计匹配连接两路。 | 正式全文核心与作者代码主路径已核；真实标签仅用于论文诊断，未见进入预训练主目标。 |
+| P128 | [ASPECT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/ASPECT.md) | 低/高频表示分别进行节点身份跨视图对比，同节点为正、其他真实节点为负；门控按节点融合两路表示。 | 正式论文核心公式、作者实验已核；作者代码及完整训练/评价协议仍有边界。 |
+| P138 | [ControlG](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/ControlG.md) | 多任务池中的节点—局部子图InfoNCE以其他节点的子图摘要为负；其余任务还含重建/预测/腐化负对象，不是传统节点身份负池。 | ICML 2026作者稿完整核心与消融已核；正式最终稿逐项一致性和源码未核，任务池不符合本项目核心偏好。 |
+| P143 | [DIMP](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/DIMP.md) | 节点—全局摘要判别中的负对象是节点特征打乱后经同一编码器得到的腐化表示，不是其他真实节点embedding。 | 作者公开代码模型/训练路径已静态核；正式全文与作者最终实现对应关系未完全确认。 |
+| P146 | [FB-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/FB_GCL.md) | 原图/属性图分支以邻居为正、非邻居真实节点为负；融合表示另有属性中心正负比较。不是标准身份InfoNCE。 | 论文核心目标和公开实现路径已核；最终融合与分支目标共同更新，需区分不同负对象单位。 |
+| P162 | [IDEAL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/IDEAL.md) | 默认路径以增强图间真实节点邻接关系为正、非共同邻接关系为负，实际是pairwise edge-relation BCE，不是节点实例InfoNCE。 | 正式摘要与公开主代码已核；主目标接近结构关系重构，非本项目直接方法底座。 |
+| P169 | [MERIT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MERIT.md) | Cross-network与cross-view两类任务都以同节点为正、其他真实节点为负；目标网络提供EMA key，负向竞争在不同任务中有不同分母组织。 | IJCAI 2021正式全文及固定作者训练/目标/冻结评价路径已核；论文Eq10与代码目标不完全一致。 |
+| P174 | [MLG-CPC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MLG_CPC.md) | 负对象主要是其他节点的cluster-assignment向量和其他cluster prototypes；没有传统节点embedding负样本池。 | 论文核心框架和作者代码已核；使用真实类别数设置聚类数，且多个目标不等于普通节点GCL。 |
+| P185 | [RGC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/RGC_MM2023.md) | 节点实例对比明确保留同/跨视图其他真实节点负；另加聚类指导和未知簇数策略，群体目标不替代节点负池。 | MM 2023正式全文和作者代码主路径已核；聚类评估与测试NMI选参边界不等同冻结线性分类。 |
+| P192 | [STAR](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/STAR.md) | 普通节点实例InfoNCE保留其他真实节点负；另以相似成员子集进行集合级比较，集合任务不等同于社区中心负样本。 | 论文核心框架与作者代码路径已核；原少样本分类评价需与项目冻结读出分开。 |
 
 ## 4. 仍受资料限制的13篇论文
 
