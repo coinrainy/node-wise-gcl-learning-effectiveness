@@ -2,7 +2,7 @@
 
 日期：2026-11-29  
 分支：phase2/w005-open-gcl  
-状态：**负样本学习专题第一版比较及内部反向检查已完成。** 本报告覆盖43篇N主入口论文、33篇直接跨专题关联论文、19篇第二圈边界/邻近方法，并结合42篇剩余索引命中项的筛查。这里的“完成”指当前资产范围内已完成专题组织、主要机制比较、索引范围筛查和内部反向检查；不表示每篇论文的全文/作者代码都已取得，也不表示整个W005阶段1完成。
+状态：**R7-2第一版比较和R7-3内部反向检查已完成；R7-4又完成一轮剩余资产的文档级复核。** 当前覆盖43篇N主入口、38篇直接跨专题、19篇原第二圈、46篇扩展边界；另有13篇资料受限、2篇支撑性分析/基准、2篇不计入负样本方法，以及39篇尚未完成文档级负向机制筛查。具体见[R7-4文档级补充](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_4_DOCUMENT_LEVEL_FOLLOWUP_2026-11-29.md)。这不表示所有论文全文/作者代码均已取得，也不表示W005阶段1完成。
 
 ## 1. 本专题要理解的不是“怎样挑最难负样本”
 
@@ -287,7 +287,7 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 
 ## 8. 跨专题论文：负样本机制也存在于群体、邻域和多粒度方法中
 
-下表覆盖33篇不以负样本学习为主入口、但其完整方法中直接涉及真实节点负向比较或其他负向对象的论文。**这33篇不是33个已验证的合规节点级方法**；它们的任务、负对象和证据强度各不相同。
+下表覆盖38篇不以负样本学习为主入口、但其完整方法中直接涉及真实节点负向比较或其他负向对象的论文。**这38篇不是38个已验证的合规节点级方法**；它们的任务、负对象和证据强度各不相同。
 
 | ID | 论文 | 与负样本专题的实际联系 |
 |---|---|---|
@@ -324,6 +324,11 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 | P199 | [UGT-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/UGT_GCL.md) | 多尺度/近邻关系组织正样本；完整负池与读出未核。 |
 | P200 | [USAF-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/USAF_GCL.md) | pseudo-homology关系用于无增强自监督；真实节点负池未核。 |
 | P202 | [h-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/h_GCL.md) | node/local/global多层学习；核心损失和负池未取得。 |
+| P038 | [IFL-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/IFL_GCL.md) | warmup后按当前表示周期识别额外正关系并加入逐项正目标；原真实节点候选仍在分母，不能简化为删除假负。 |
+| P103 | [LS-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/LS_GCL.md) | 节点级真实异节点负比较与全局/局部群体摘要负对象并行；不是同一个InfoNCE分母。 |
+| P110 | [MTGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MTGCL.md) | 全局节点任务和局部树结构任务分别使用真实节点负，正关系来源及负集合不同。 |
+| P132 | [C2F](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/C2F.md) | 同一批真实节点负候选同时参与粗粒度实例比较与细粒度相对分布学习；不是负样本彼此直接比较。 |
+| P139 | [CurGL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/CurGL.md) | 按聚类分配熵切换节点实际承担的任务；进入聚类任务的节点不再使用其他真实节点实例负分母，而改与簇中心比较。 |
 
 ### 8.1 这些交叉论文揭示了什么
 
@@ -359,7 +364,7 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 | P195 | [Sp2GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/Sp2GCL.md) | 空间与谱表示共同进行节点身份对比，同一节点跨来源为正，其他真实节点为负；属于不同表示来源下的实例竞争。 |
 | P198 | [UGCL-2022](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/UGCL_2022.md) | 主节点与多跳上下文表示匹配，其他真实主节点参与分母竞争；不是普通双视图身份InfoNCE。 |
 
-**这19篇只作为第二圈边界/邻近资产，不计入33篇直接交叉论文。** 它们有的保留真实节点负，有的改变负对象，有的只改变目标或表示层次。后续如果其他专题的综合结论依赖其中某一机制，再定向核对；不要求将所有使用负项的GCL论文都纳入N专题核心。
+**这19篇只作为第二圈边界/邻近资产，不计入33篇直接交叉论文。** R7-4另对46篇扩展边界/邻近方法完成文档级复核，涉及真实节点负样本与腐化、子图、社区、超边、原型、维度/通道及多任务负对象的边界；完整列表、机制与证据限制见[R7-4补充报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_4_DOCUMENT_LEVEL_FOLLOWUP_2026-11-29.md)。 它们有的保留真实节点负，有的改变负对象，有的只改变目标或表示层次。后续如果其他专题的综合结论依赖其中某一机制，再定向核对；不要求将所有使用负项的GCL论文都纳入N专题核心。
 
 ## 10. 研究脉络：相似方法之间真正的继承和区别
 
@@ -411,7 +416,7 @@ CGC、CCGC、BalanceGCL生成整张图的负向对象；HNGCL、M-Mix、HiTCo-GC
 
 ## 11. 本专题得到的可靠认识
 
-结合43篇主入口、33篇直接交叉论文和19篇边界/邻近方法，可以形成以下几条有证据支持的认识：
+结合43篇主入口、38篇直接交叉论文、19篇原第二圈和46篇扩展边界/邻近方法，可以形成以下几条有证据支持的认识：
 
 1. **负样本难度与负样本可靠性是两个不同量。** 当前表示相似度高可能意味着更难，也可能意味着潜在同类；二者不能互相替代。
 2. **任何关系估计都只是代理。** 伪簇、属性相似、PPR、模型一致性、不确定性、原型分数和局部邻域都可能提供有用信息，但都不能直接当作真实类别标签。
@@ -445,20 +450,23 @@ CGC、CCGC、BalanceGCL生成整张图的负向对象；HNGCL、M-Mix、HiTCo-GC
 
 这些是当前证据边界，不代表这些研究无价值，也不意味着要立即开展大范围外部搜索。后续如某个专题判断确实依赖它们，再定向补核。
 
-## 13. 全量B/E/F索引的剩余负向机制筛查
+## 13. 全量B/E/F索引剩余资产的文档级复核状态
 
-另有42篇资产的索引描述涉及负样本、负向比较、corruption、子图/群体负对象或相关机制，但它们不属于前述43篇主入口、33篇直接交叉或19篇第二圈表。已逐项登记其索引层面观察、证据边界和本轮不提升为核心比较的原因，详见[全量索引剩余负向机制相关资产筛查](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEX_SWEEP_APPENDIX_2026-11-29.md)。该附录只做索引层面的范围筛查，不冒充42篇全文级机制核验。
+R7-2最初通过索引关键词发现42篇额外命中项；R7-4对其进行文档级复核后，31篇提升为扩展边界、1篇MTGCL提升为直接交叉、8篇仍受资料限制、另有2篇分别属于机制分析资产和无传统节点负样本的替代目标。原[索引筛查附录](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEX_SWEEP_APPENDIX_2026-11-29.md)保留为第一轮索引级记录，R7-4补充报告提供修订后的文档级判断。
+
+另对原65篇未触发索引关键词规则的资产进行定向单篇复核，发现4篇新的直接交叉、15篇扩展边界、5篇资料受限和2篇支撑性分析/基准；其余39篇尚未完成文档级负向机制筛查。不能把未触发索引关键词当作不存在负向比较的证据。
 
 ## 14. 本专题结论与后续工作
 
 本轮已经把负样本学习从“困难负样本论文列表”整理为一套跨B/E/F的机制比较与范围审查：
 
 - 43篇负样本学习主入口论文均已进入比较；
-- 33篇直接跨专题论文已补入真实节点负向比较、群体/邻域/子图负对象和替代比较目标；
-- 另有19篇第二圈边界方法，覆盖排序目标、软关系、跨层比较、corruption负对象和多粒度任务；
-- 对剩余42篇索引命中项完成范围筛查并单独记录，避免遗漏负向机制线索，但不将索引简介当作全文核验；其余65篇未触发当前索引关键词规则，不作无负向机制的结论；
+- 38篇直接跨专题论文已补入真实节点正负角色、负对象或负向任务组织的不同机制；
+- 原19篇第二圈方法保留为目标形式、层次、corruption、子图/群体对象等边界；R7-4再补入46篇扩展边界/邻近方法；
+- 13篇论文仍受资料限制，不能根据摘要补写负池或损失；
+- 2篇支撑性分析/基准、2篇非负样本方法边界及39篇尚未完成文档级筛查的资产单独登记；
 - 主要研究问题、方法间的继承与区别、负向对象边界及作者证据限制已形成可追溯报告。
 
-**负样本学习专题第一版比较及内部反向检查完成，但不是阶段1完成。** R7-3已对覆盖、机制分类、证据边界和术语进行反向检查；检查结论见[独立反向检查报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEPENDENT_REVIEW_2026-11-29.md)。后续如其他专题综合发现新的相关机制，再定向补入。
+**负样本学习专题已形成第一版比较、R7-3内部反向检查及R7-4文档级扩展，但扩展部分尚待独立反向审查。** R7-3检查结论见[独立反向检查报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEPENDENT_REVIEW_2026-11-29.md)；R7-4新增资产和边界见[文档级补充报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_4_DOCUMENT_LEVEL_FOLLOWUP_2026-11-29.md)。阶段1整体仍开放。
 
 本轮不提出项目方法候选，不决定是否永久保留传统节点级负样本约束，不设计实验，也不使用W001–W004或Suitable历史结果作为正反证据。
