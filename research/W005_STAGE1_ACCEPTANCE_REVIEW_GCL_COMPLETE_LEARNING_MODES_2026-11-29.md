@@ -519,6 +519,7 @@ R2三个案例已经显示论文和公开代码可能不一致：
 - [F完整学习组织综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R3_INTEGRATED_LEARNING_ORGANIZATION_AND_EVIDENCE_2026-11-29.md)（只使用可明确分离的论文机制和作者实验部分）
 
 ### 代表论文
+- GRACE, Deep Graph Contrastive Representation Learning, 2020: https://arxiv.org/abs/2006.04131
 - ProGCL, ICML 2022: https://proceedings.mlr.press/v162/xia22b.html
 - E2Neg, AAAI 2025: https://ojs.aaai.org/index.php/AAAI/article/view/33925
 - gCooL, WWW 2022: https://arxiv.org/pdf/2110.14863
@@ -533,5 +534,7 @@ R2三个案例已经显示论文和公开代码可能不一致：
 - GRASS, IJCAI 2025: https://www.ijcai.org/proceedings/2025/0393.pdf
 - TriCL, AAAI 2023: https://ojs.aaai.org/index.php/AAAI/article/download/26019/25791
 - LCN, Neurocomputing 2026: https://doi.org/10.1016/j.neucom.2026.132736
+- Community-CL, Entropy 2023: https://pmc.ncbi.nlm.nih.gov/articles/PMC10296852/
+- PASCAL, Subgraph Adaptive Structure-Aware Graph Contrastive Learning: https://www.mdpi.com/2227-7390/10/17/3047
 
 本材料仅用于阶段1验收；不构成方法排名、研究方向决定或实验协议。
