@@ -9,3 +9,29 @@ Guodong Zheng, Yongli Cheng，International Journal of Machine Learning and Cybe
 
 ## 关联与证据
 与ProGCL相同家族估计器，但ProGCL主要按可靠真负×困难度赋权/构造难负，PMGCL将潜在假负转为联合正质量；与FD4GCL静态双信号额外正、GRAPE-pos联合质量、IFL逐正log-softmax软目标不同。并非全新BMM思想，不把转正当唯一研究方向。匿名稿§4.1称10/90下游划分与20次平均，未明验证隔离、独立encoder seed及严格冻结；正式版主表未得，不用匿名稿结果冒充期刊实验。后续重点核正式Eq9–12、实际关系刷新、消融与读出。无项目新训练。
+
+## R3-6 R6前序关系与正式版本补充（2026-11-30）
+
+### 正式发表信息与作者引用前序
+
+正式版本为 **Positive mining in graph contrastive learning**，Guodong Zheng、Yongli Cheng，International Journal of Machine Learning and Cybernetics 17, article 98 (2026)，2026-02-16发表。Springer正式页面可见摘要、参考文献及Algorithm 1图像，但正文公式/完整实验仍为订阅内容；匿名ICLR 2025稿的完整公式不能自动当作正式版逐式事实。
+
+正式参考文献明确包括：
+- **ProGCL**：图上困难负样本学习；
+- **NCLA**：基于可学习图增强的邻居对比学习；
+- SimGRACE、DGI、MVGRL、GRACE/GCA等标准GCL基础；
+- Beta分布及Beta-mixture应用文献。
+
+### ProGCL是最接近的估计器前序，但两者改变的关系角色相反
+
+ProGCL对当前节点与候选负样本的相似度分布拟合BMM，估计候选成为可靠真实负样本的后验，再用于负项加权或混合负样本构造。
+
+PMGCL将BMM应用于跨视图节点对相似度分布，估计候选正关系的后验，并在warm-up后选择多个正样本。官方Algorithm 1图像确认：在指定epoch E拟合BMM，随后训练阶段依据估计概率选择正样本并使用新的对比目标。其主要发展是**把BMM估计从负样本可靠性转向正样本关系识别**。这是对ProGCL估计器的机制借鉴/角色扩展，不是ProGCL的直接完整算法继承。
+
+### NCLA及其他正关系方法的边界
+
+NCLA以拓扑邻居作为额外正样本；PMGCL依靠跨视图相似度分布和BMM后验选择正样本，关系来源不同。Node Similarity使用属性/PPR分布，IFL-GCL使用InfoNCE表示相似度和IOD排序假设，GCLPS使用拓扑与子图图核相似交集，WLGCL使用特征与WL结构相似交集。这些方法都涉及正样本扩展，但不能合并为同一“正样本挖掘”机制。
+
+### 证据边界
+
+正式Springer页面的Algorithm 1图像支持BMM在指定epoch拟合、后续用于正样本选择；正式正文付费墙阻止完整公式和逐项消融核验。具体损失公式、阈值/Top-k细节和最终读出仍以匿名稿为机制线索，不升级为正式版已逐式确认。未找到作者公开代码。不能把整体作者结果全部归因于BMM正样本选择，也不能把BMM后验称为真实类别概率。
