@@ -111,6 +111,8 @@ F的部分综合报告包含Suitable项目实验。阶段1只使用能够明确�
 - [资产身份核对R3：12项跨分支共享方法引用](W005_STAGE1_ASSET_IDENTITY_R3_SHARED_REFERENCE_RECONCILIATION_2026-11-29.md)：12项共享引用全部核对，均指向现有唯一主入口；保留DPCAC/NCLA旧固定快照与当前文档的微小文字差异，以及DCMSL的F主入口、E补充关系。
 - [资产身份核对R4：不同文件名下的同论文记录与近似名称排查](W005_STAGE1_ASSET_IDENTITY_R4_DIFFERENT_FILENAME_DUPLICATE_RECONCILIATION_2026-11-29.md)：确认PNS/Probing Negative Sampling、Injective Multi-Scale GCL/MS-CIA、IJCAI2025 UGCL三组不同文件名重复记录；并排除多个近似名称/缩写碰撞。
 
-**当前下一步：** 建立去重资产索引，按B、E、F逐步完成，先做B。每项只记录正式题名、唯一主入口、重复/补充文档、简要研究内容、证据状态和必要备注；不增加固定机制字段，不建立统一分类，不复制单篇文档。仅使用阶段0允许的论文与作者证据，不使用W001–W004/Suitable，不修改B/E/F源分支，不提出研究问题、方法候选或实验方案。
+**B分支去重资产索引已完成**：[W005-B去重研究资产索引](W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)。索引合并PNS/Probing同论文记录，区分E/F共享主入口、摘要线索和被阶段0隔离的旧历史引用；不修改B/E/F源文件。
+
+**当前下一步：** 建立E分支去重资产索引。沿用相同口径：正式题名、唯一主入口、重复/补充文档、简要研究内容、证据状态和必要备注；不增加固定机制字段，不建立统一分类，不复制单篇文档。仅使用阶段0允许的论文与作者证据，不使用W001–W004/Suitable，不修改B/E/F源分支，不提出研究问题、方法候选或实验方案。
 
 阶段0前的旧研究指南已归档：[旧版RESEARCH_GUIDE快照](archive/W005_RESEARCH_GUIDE_PRE_STAGE0_2026-11-29.md)。该快照只作历史追溯，不是当前执行指令。
