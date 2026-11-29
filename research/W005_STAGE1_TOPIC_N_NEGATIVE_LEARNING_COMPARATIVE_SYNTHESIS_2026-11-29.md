@@ -447,6 +447,7 @@ CGC、CCGC、BalanceGCL生成整张图的负向对象；HNGCL、M-Mix、HiTCo-GC
 - **P062 WLGCL：** 正式最终版本与公开代码路径仍有差异。
 - **P145 E²GCL：** 代表节点与实际负样本池的关系仍需完整实现核实。
 - **跨专题P147 GCL-GATH、P199 UGT-GCL、P200 USAF-GCL、P202 h-GCL：** 负池和完整目标尚未核实。
+- **R7-4新增资料受限项：P052 PMGCL、P081 CueGCL、P088 FCGL、P091 GCL-CCSE、P093 GLPACO、P102 Injective MultiScale GCL、P104 M3SGCL、P106 MEDC、P120 SLGGCL、P123 SR-SPG、P172 MHVGCL、P175 MSCH、P188 SCGAT：** 目前无法确认完整负样本池、对象单位或损失分母；逐项边界见[R7-4补充报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_4_DOCUMENT_LEVEL_FOLLOWUP_2026-11-29.md)。
 
 这些是当前证据边界，不代表这些研究无价值，也不意味着要立即开展大范围外部搜索。后续如某个专题判断确实依赖它们，再定向补核。
 
