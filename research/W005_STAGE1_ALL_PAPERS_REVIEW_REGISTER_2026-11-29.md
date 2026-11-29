@@ -327,11 +327,11 @@
 
 ## 7. 全量梳理过程中发现的补充关联论文（不计入初始B/E/F基数）
 
-下列论文不是当前B/E/F 213项本地入口中的记录，但在逐篇核查时发现与某篇论文的研究线索直接相关。只有符合“直接前序/后续发展、作者明确比较、同一具体机制的关键来源”之一，才加入本表；不扩展为逐一梳理所有参考文献。
+下列论文不是当前B/E/F 213项本地入口中的记录，而是在逐篇核查时发现的候选关联线索。只有进一步确认其属于直接前序/后续发展、作者明确比较或同一具体机制的关键来源，才纳入逐篇梳理；仅有作者团队和研究主题相近还不足以认定直接关系。
 
 | ID | 论文身份 | 关联到台账论文 | 纳入原因 | 当前证据 | 状态 |
 |---|---|---|---|---|---|
-| P203+ | ERMAV: Efficient and Robust Graph Contrastive Learning via Multiadversarial Views Training. IEEE Transactions on Cybernetics 55(5):2188–2201 (2025), DOI: 10.1109/TCYB.2025.3548175 | P002 AD-RGCL | 同一作者团队、同属鲁棒GCL，可能构成后续研究发展关系；具体继承/区别尚未核查，不预设为AD-RGCL扩展版 | 正式题录和摘要已取得；全文/代码待核 | 未开始 |
+| P203+（候选线索） | ERMAV: Efficient and Robust Graph Contrastive Learning via Multiadversarial Views Training. IEEE Transactions on Cybernetics 55(5):2188–2201 (2025), DOI: 10.1109/TCYB.2025.3548175 | P002 AD-RGCL | 同一作者团队、同属鲁棒GCL，但是否直接发展自AD-RGCL尚未核实；不预设为扩展版，也暂不纳入202篇必梳理范围 | PubMed/IEEE题录和摘要已核；全文/代码未取得 | 仅完成身份/摘要核查；关系待核 |
 
 补充论文须与初始B/E/F的202篇论文分开统计。若进一步发现其他直接关联论文，逐项记录纳入理由；不因参考文献中出现就自动纳入全量逐篇梳理范围。
 
