@@ -2,7 +2,7 @@
 
 日期：2026-11-29  
 分支：phase2/w005-open-gcl  
-状态：**阶段0已完成；R1–R5形成初步总体认识。用户要求对B/E/F全部论文逐篇梳理研究问题、解决方式和论文贡献；R6已完成少量单篇核查；用户要求改为全量论文专题化研究，专题组织地图已建立，阶段1保持开放。**
+状态：**阶段0已完成；R1–R5形成初步总体认识；用户要求转为全量论文专题化研究，202篇论文专题入口已建立；N负样本学习专题第一版比较及内部反向检查完成，阶段1保持开放。**
 
 本路线已根据用户最新决定重新整理。它取代阶段0之前的总体流程安排；旧版本保存在research/archive中，仅供历史追溯。具体执行必须遵循[阶段0研究边界、资料来源与反路径依赖约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)、本分支[STATE](STATE.md)及main最新[AGENTS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)。
 
