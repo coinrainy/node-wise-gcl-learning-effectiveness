@@ -42,7 +42,7 @@ R7-3确认了原版专题表格内部没有重复，并对B/E/F索引中的42篇
 | ID | 论文 | 与负向学习有关的实际机制 | 证据边界 |
 |---|---|---|---|
 | P006 | [ArieL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ArieL.md) | 对抗视图仍按节点身份构造正负关系：同一节点对抗表示为正，其他真实节点在普通/对抗视图中继续作为负。主要改变表示来源，不改变负样本身份池。 | 作者节点级代码主路径已静态核；未运行。 |
-| P017 | [DNGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/DNGCL.md) | 节点观察差异判别与节点—图摘要互信息并行；后者的负对象来自特征行打乱的腐化表示，不是其他真实节点的干净embedding。 | 正式论文正文片段、算法和部分消融已核；完整全文入口及作者代码未取得。 |
+| P017 | [DNGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/DNGCL.md) | 节点观察差异判别与节点—图摘要互信息并行；后者的负对象来自特征行打乱的腐化表示，不是其他真实节点的干净embedding。 | 正式论文正文片段、算法和部分消融已核；完整全文入口及作者代码未取得。 |
 | P028 | [GraphACL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/GraphACL_NeurIPS2023.md) | 邻居预测与节点表示均匀性联合；均匀性项以同一online encoder的其他真实节点表示为负向参照，但不是传统同ID跨视图InfoNCE。 | NeurIPS 2023原文和官方同配图代码已核；主要目标含邻居预测，非本项目直接底座。 |
 | P059 | [SP-AGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SP_AGCL.md) | 普通视图、特征kNN相似性保持视图和对抗视图分别形成节点级对比项；各项均以同节点为正、其他真实节点为负。kNN邻居不会自动转为正样本。 | KDD 2023原文及固定作者节点代码已静态核；未运行。 |
 | P060 | [SUGRL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SUGRL.md) | 以共享随机置换得到的真实节点表示作triplet负对象；同一负集合服务于属性/结构正和邻居聚合正两类距离要求。它不是双视图全库InfoNCE，也没有证据表明不同正任务使用互补负池。 | AAAI 2022论文核心和同配小图代码已核；代码的距离形式、归一化及下游标签分割边界与论文描述有差异。 |
