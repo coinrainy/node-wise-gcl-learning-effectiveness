@@ -102,7 +102,7 @@ F的部分综合报告包含Suitable项目实验。阶段1只使用能够明确�
 
 ### 6.3 当前文件与修订任务
 
-- [R3经R4修订版总体认识](W005_STAGE1_R3_REVISED_AFTER_R4_2026-11-29.md)：保留完整学习过程主线，但仍需恢复B/E/F已经形成的关键机制差异。
+- [R3经R4修订版总体认识](W005_STAGE1_R3_REVISED_AFTER_R4_2026-11-29.md)：总体认识主体；B/E/F分支内知识的覆盖导航见[阶段1总体认识覆盖导航](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md)。
 - [R4独立审查与R3修订决定](W005_STAGE1_R4_REVIEW_AND_R3_REVISION_2026-11-29.md)
 - [当前代表案例与完整方法验收材料](W005_STAGE1_ACCEPTANCE_REVIEW_GCL_COMPLETE_LEARNING_MODES_2026-11-29.md)：与资产索引、覆盖导航共同构成阶段1用户验收包。
 - [覆盖审查与成果形式修订](W005_STAGE1_ACCEPTANCE_COVERAGE_AUDIT_2026-11-29.md)：已纠正此前将Anchor/Key及F索引泛化的建议，并明确阶段1成果的实际用途和组织方式。
