@@ -57,3 +57,20 @@ MDGCL 保留的是**局部—局部（local-local）节点实例对比**：
 **研究意义：** 它是区分“全局信息进入表示”与“全局信息形成独立任务”的直接对照方法，也提供了一个满足无监督预训练、真实节点负样本和冻结线性评价的成熟案例。
 
 **限制：** 其性能提升不能单独归因于任务组织，因为扩散、FeatureDrop、EdgeDrop 和编码器共同变化；论文的 local-local/local-global 对照也只覆盖部分数据集。
+
+## R3-6 R7：MVGRL扩散机制的明确借鉴与任务保留（2026-11-30）
+
+Neural Processing Letters正式全文§2.2、§2.3明确引用MVGRL，并说明MVGRL使用PPR diffusion形成增强图；MDGCL在此基础上引入Markov diffusion，和PPR diffusion共同形成两个确定性图观察。
+
+**关系判断：明确机制借鉴/发展，不是MVGRL完整算法继承。**
+- MVGRL的主要比较任务是跨视图local-global（节点patch与图summary）互信息判别；
+- MDGCL保留local-local节点实例InfoNCE，不新增图摘要、社区或子图级对比任务；
+- MDGCL将PPR与Markov diffusion作为确定性图增强，再叠加FeatureDrop/EdgeDrop随机增强；
+- 同节点跨扩散视图为正，其他真实节点为负；
+- 因而它借鉴MVGRL的PPR扩散观察来源，但把扩散视图放进不同的节点级任务组织中。
+
+论文还以GRACE作为local-local对比基础，并讨论GCA等增强策略；这些引用是基础框架/对照关系，不意味着MDGCL是GRACE或GCA的直接版本扩展。
+
+### 贡献边界
+
+MDGCL的新增贡献主要在确定性多图扩散与随机增强的组合，及在local-local任务中利用扩散矩阵带来的全局结构信息。不能将其称为“增加全局对比任务”，也不能把作者在Cora/CiteSeer上的local-local优于local-global变体推广为所有数据集的普遍结论。没有确认作者官方代码，本轮只依据正式全文；未运行。
