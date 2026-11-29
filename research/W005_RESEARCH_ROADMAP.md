@@ -2,7 +2,7 @@
 
 日期：2026-11-29  
 分支：phase2/w005-open-gcl  
-状态：**阶段0已完成；R1–R5形成初步总体认识；用户要求转为全量论文专题化研究，202篇论文专题入口已建立；N负样本学习专题第一版比较及内部反向检查完成，阶段1保持开放。**
+状态：**阶段0已完成；R1–R5形成初步总体认识；用户要求转为全量论文专题化研究，202篇论文专题入口已建立；N负样本学习专题第一版比较及R7-3反向检查完成；R7-4文档级扩展完成，等待独立审查，阶段1保持开放。**
 
 本路线已根据用户最新决定重新整理。它取代阶段0之前的总体流程安排；旧版本保存在research/archive中，仅供历史追溯。具体执行必须遵循[阶段0研究边界、资料来源与反路径依赖约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)、本分支[STATE](STATE.md)及main最新[AGENTS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)。
 
@@ -266,8 +266,16 @@ P005 AdaS逐篇梳理完成。已核全文、HBNM/DCL/LMCL前序及ProGCL/AUGCL�
 当前专题比较覆盖43篇N主入口论文、33篇直接跨专题论文、19篇第二圈边界/邻近方法，并对42篇剩余索引命中项完成范围筛查；另有65篇未触发当前索引关键词规则，围绕负样本可靠性、困难程度、候选集合、训练参与、负对象生成和对比目标变化形成比较。已逐篇列出主入口论文的实际机制和证据边界，并单独处理群体、邻域、子图、多视图和其他目标中的负向比较。
 
 **状态：N专题第一版比较及内部反向检查完成。** 不等同阶段1完成，不启动方法构思或实验。
-R7-3独立反向检查：[W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEPENDENT_REVIEW_2026-11-29.md](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEPENDENT_REVIEW_2026-11-29.md)。检查确认专题覆盖表与全量台账对应，机制区分和证据限制明确；发现的索引遗漏已修正。N专题第一版比较通过内部反向检查，阶段1仍开放。
+R7-3独立反向检查：[W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEPENDENT_REVIEW_2026-11-29.md](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEPENDENT_REVIEW_2026-11-29.md)。检查确认R7-2第一版的覆盖和机制边界。R7-4随后对剩余资产进行了文档级复核，新增5篇直接交叉、46篇扩展边界；该补充尚待独立反向审查。
 
+
+### 3.24 R7-4：负样本专题剩余资产的文档级复核与范围校准
+
+报告：[W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_4_DOCUMENT_LEVEL_FOLLOWUP_2026-11-29.md](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_4_DOCUMENT_LEVEL_FOLLOWUP_2026-11-29.md)。
+
+R7-4发现，索引关键词筛查不足以确定论文是否具有负向学习机制。通过回到剩余单篇文档，新增5篇直接跨专题论文，并确认46篇扩展边界/邻近方法；另有13篇资料受限、2篇支撑性分析/基准、2篇不计入负样本方法及39篇尚未完成文档级筛查。
+
+**状态：文档级扩展完成，等待独立反向审查。** R7-3只审查R7-2第一版，不能替代对R7-4新增内容的独立检查。阶段1保持开放，不进入方法发展或实验。
 ## 4. 阶段1的资料来源与隔离
 
 完整边界见[阶段0约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。这里再次明确执行要点。
@@ -348,7 +356,7 @@ B/E/F已经完成当前阶段的方向内部研究，暂时不重新启动三个
 
 “继续GitHub仓库 `coinrainy/node-wise-gcl-learning-effectiveness` 的W005总体研究，使用 `phase2/w005-open-gcl` 分支。请恢复main最新AGENTS.md、RESEARCH_TOPIC.md、本分支STATE、W005研究路线、RESEARCH_GUIDE、阶段0约定、[全量论文专题组织框架与初步映射](W005_STAGE1_CORPUS_TOPIC_ORGANIZATION_MAP_DRAFT_2026-11-29.md)和[全部论文逐篇梳理总台账](W005_STAGE1_ALL_PAPERS_REVIEW_REGISTER_2026-11-29.md)。
 
-当前阶段1保持开放，研究方式已调整为全量论文专题化比较，不再机械按P编号写等篇幅长报告。202篇论文均有暂定主入口，但归属不互斥。R7-1完成N专题范围审查；R7-2完成43篇主入口、33篇直接交叉、19篇第二圈边界/邻近及42篇剩余索引命中项筛查；R7-3内部反向检查通过。后续转入其他专题。P001、P003、P004、P005已有单篇核查并入专题，P002受资料限制未完成。
+当前阶段1保持开放，研究方式已调整为全量论文专题化比较，不再机械按P编号写等篇幅长报告。202篇论文均有暂定主入口，但归属不互斥。R7-1完成N专题范围审查；R7-2完成43篇主入口、33篇直接交叉、19篇第二圈边界及42篇索引筛查；R7-3检查第一版通过；R7-4将直接交叉扩展至38篇、另核实46篇扩展边界，仍有13篇受限、39篇未完成文档级筛查。R7-4新增内容待独立反向审查后，再转入其他专题。P001、P003、P004、P005已有单篇核查并入专题，P002受资料限制未完成。
 
 每个专题均需研究作者问题、不同解决方式、完整学习过程、前序关系、真实新增、作者证据和边界。单篇文档作为证据入口，关键机制/争议再深入原文和代码。不得用少量代表论文代替全量相关论文。当前N专题范围审查见[R7-1报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_SCOPE_AND_MEMBERSHIP_2026-11-29.md)，比较综合见[R7-2报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_COMPARATIVE_SYNTHESIS_2026-11-29.md)，内部反向检查见[R7-3报告](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEPENDENT_REVIEW_2026-11-29.md)。N专题第一版工作完成；下一专题由后续研究安排确定。全部专题和交叉复审完成前，不关闭阶段1、不启动阶段2、不提出项目方法候选或实验方案。
 
