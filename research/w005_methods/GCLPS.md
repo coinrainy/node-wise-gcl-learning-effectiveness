@@ -68,3 +68,35 @@ Still unverified:
 **Current judgement:** GCLPS is a high-priority direct method for E1/E2 and B cross-reference because it couples a topology-defined positive set with a feature/structure-derived subgraph-kernel positive set, then uses their intersection. It should not be misclassified as a subgraph-level contrastive objective merely because it uses k-hop subgraph kernels.
 
 No code was run or experiment reproduced in this review.
+
+## R3-6前序关系与prior-art补充（2026-11-30）
+
+### 作者引用的主要前序
+
+出版社索引可读的Introduction确认，作者主要讨论：
+- GCA、JOAO：图视图增强策略，主要改变观察构造；
+- GDCL：伪簇筛选负样本；
+- NCLA：利用邻居节点作为额外正样本；
+- GIB local-dependence assumption：局部条件独立建模背景。
+
+其中NCLA是最接近的节点正关系前序。GCLPS进一步要求候选节点对同时满足原图一跳拓扑关系和k-hop子图图核相似条件，再取交集形成正关系。该关系是**作者明确的问题递进/筛选细化**，不等于完整算法或代码直接继承。
+
+### 重要概念边界
+
+GIB的local-dependence assumption是条件独立假设，并不等于“一个节点与其邻居通常属于相同语义类别”的保证。它可以作为局部建模背景，不能证明所有一跳邻居都适合作为正样本。GCLPS的拓扑与特征相似交集是一个无标签关系筛选代理，不是真实语义标签。
+
+### 早期公开专利线索
+
+发现公开专利 **CN119202713A《基于语义感知进行正样本采样的引文网络分类方法及系统》**：
+- 申请/优先权日期：2024-09-03；
+- 公开日期：2024-12-27；
+- 早于GCLPS可访问的2025-06-14预印本；
+- 专利描述与GCLPS在原图一跳拓扑候选、k-hop子图图核特征/结构相似度、正关系交集以及其余节点对负关系方面高度相似。
+
+当前可见专利发明人/申请主体与GCLPS论文作者名单不同；没有证据证明双方存在直接关系或论文作者受其影响。专利中对逐节点阈值的描述比出版社索引可见的论文方法概述更具体，尚不能逐式确认两者完全相同。因此仅将其标记为**高度相似的早期公开技术方案/潜在prior-art线索**，不推断抄袭，不作法律新颖性或侵权结论。该专利不是论文，不计入202篇身份台账。
+
+### 当前贡献判断
+
+在NCLA前序下，GCLPS“拓扑一跳与特征子图核相似交集”的方法设计有明确的问题递进；但由于存在早期公开专利的高度相似技术流程，不能仅凭论文发表时间把该组合视为独立首创。需取得论文完整公式、专利权利要求和可核实现后再判断精确差异。作者代码、完整损失分母和冻结读出仍未取得。
+
+来源：[CN119202713A](https://patents.google.com/patent/CN119202713A/zh)、[GCLPS出版社索引](https://www.sciencedirect.com/)、[GCLPS单篇资产](GCLPS.md)。
