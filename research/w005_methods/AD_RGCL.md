@@ -65,7 +65,7 @@ AD-RGCL是直接节点级GCL相关研究，值得保留为“对抗视图身份�
 **修订后的当前判断：** AD-RGCL明确将对抗视图身份变化和负样本去偏放在一个框架中联合处理；但其相对ArieL/SP-AGCL的非对称视图贡献，以及相对ProGCL的负样本估计新增，尚不能仅凭摘要和引言确定。原文中“已有方法完全等权”的说法不宜直接当作已核实事实。
 
 证据来源：
-- [ArieL论文/作者预印本](https://arxiv.org/abs/2205.14305)，目标中已有独立 \(\epsilon_1\) 对抗视图系数；
+- [ArieL论文/作者预印本](https://pmc.ncbi.nlm.nih.gov/articles/PMC12012824/)，目标中已有独立 \(\epsilon_1\) 对抗视图系数；
 - [SP-AGCL论文](https://arxiv.org/abs/2306.13854)，Eq.(3)、Eq.(6)已有独立对抗视图系数；
 - [ProGCL论文](https://proceedings.mlr.press/v162/xia22b.html)，已有基于负样本可靠性估计的加权/混合机制；
 - [AD-RGCL出版社可读页面](https://www.sciencedirect.com/science/article/abs/pii/S0957417424032123)，目前可见摘要、引言和方法章节入口，完整公式仍不可得。
