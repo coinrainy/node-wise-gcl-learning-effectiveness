@@ -235,7 +235,7 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 
 这些方法提醒我们：负向判别可以通过不同损失形式实现。不能将“负样本学习”限定为InfoNCE分母中的一个权重函数。
 
-## 6. 43篇N主入口论文的逐篇覆盖
+## 7. 43篇N主入口论文的逐篇覆盖
 
 下表逐一列出N主入口论文的实际负向学习位置和证据边界。**N主入口表示主要研究问题，不意味着所有论文都属于标准无监督节点实例InfoNCE。** 图级、跨领域和监督方法仍纳入知识范围，但不能与直接节点级无监督方法混同。
 
@@ -285,7 +285,7 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 | P145 | [E²GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/E2GCL.md) | 选择真实代表节点并组织局部观察，提高训练覆盖效率。 | 与E2Neg不同；实际负池与代表节点关系待完整实现核实。 |
 | P177 | [MUX-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MUX_GCL.md) | 按多层patch亲和度调整其他真实节点负项贡献。 | omega是实际负贡献权重，不宜称校准假负概率；实现缺依赖。 |
 
-## 7. 跨专题论文：负样本机制也存在于群体、邻域和多粒度方法中
+## 8. 跨专题论文：负样本机制也存在于群体、邻域和多粒度方法中
 
 下表覆盖30篇不以负样本学习为主入口、但其完整方法中直接涉及真实节点负向比较或其他负向对象的论文。**这30篇不是30个已验证的合规节点级方法**；它们的任务、负对象和证据强度各不相同。
 
@@ -322,7 +322,7 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 | P200 | [USAF-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/USAF_GCL.md) | pseudo-homology关系用于无增强自监督；真实节点负池未核。 |
 | P202 | [h-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/h_GCL.md) | node/local/global多层学习；核心损失和负池未取得。 |
 
-### 7.1 这些交叉论文揭示了什么
+### 8.1 这些交叉论文揭示了什么
 
 1. **群体关系不一定替代真实节点负样本。** gCooL、DCMSL、POT等保留节点实例负样本，同时增加节点—社区、社区级或紧致度目标；而IGCL-CS、CL-GCL等方法的群体目标可能替代传统节点实例负池。不能仅凭“community-aware”判断负样本是否保留。
 2. **邻居成为正关系后，原负池是否变化必须逐项核实。** NCLA把邻居同时放入正分子，其他非邻居节点作为负；HomoGCL排除邻居作为负；SPGCL把未选中的原图邻居仍留在负集合。三者对节点关系的处理并不一样。
@@ -330,7 +330,7 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 4. **关系分布与硬正负标签不同。** RGRL和RELGCL仍使用真实节点作为比较对象，但不采用传统身份正/负二分；不能仅因“有负向比较”就把它们归为标准InfoNCE负样本方法。
 5. **部分方法的负池证据仍未知。** GCL-GATH、UGT-GCL、USAF-GCL、h-GCL等不能因摘要提到对比学习就自动认证其负样本身份、分母和训练协议。
 
-## 8. 研究脉络：相似方法之间真正的继承和区别
+## 9. 研究脉络：相似方法之间真正的继承和区别
 
 ### 8.1 DCL/HBNM → ProGCL：从整体去偏到图上逐负可靠性与困难度
 
@@ -378,7 +378,7 @@ E2Neg和E²GCL改变哪些真实节点作为代表直接参与训练，并通过
 
 CGC、CCGC、BalanceGCL生成整张图的负向对象；HNGCL、M-Mix、HiTCo-GCL、WLGCL等涉及节点表示或节点槽位上的生成/混合对象。即使都叫hard negative generation，其负对象单位和梯度路径完全不同。
 
-## 9. 本专题得到的可靠认识
+## 10. 本专题得到的可靠认识
 
 结合43篇主入口和30篇交叉论文，可以形成以下几条有证据支持的认识：
 
@@ -393,7 +393,7 @@ CGC、CCGC、BalanceGCL生成整张图的负向对象；HNGCL、M-Mix、HiTCo-GC
 9. **并非所有方法都需要识别并消除所有假负。** NegAmplify提供了重要的反向研究立场：负样本多样性可能有助于表示泛化，但作者动机尚不能视为普遍定律。
 10. **完整方法决定局部机制的意义。** 同一负权在不同编码器、视图、正样本构造、损失分母、训练日程和最终读出下，实际作用可能不同。不能脱离完整GCL框架比较某个分数或模块。
 
-## 10. 仍需保留的证据缺口
+## 11. 仍需保留的证据缺口
 
 下列论文不能因进入专题比较而标记为“全文和实现已核”：
 
@@ -414,7 +414,7 @@ CGC、CCGC、BalanceGCL生成整张图的负向对象；HNGCL、M-Mix、HiTCo-GC
 
 这些是当前证据边界，不代表这些研究无价值，也不意味着要立即开展大范围外部搜索。后续如某个专题判断确实依赖它们，再定向补核。
 
-## 11. 本专题结论与后续工作
+## 12. 本专题结论与后续工作
 
 本轮已经把负样本学习从“困难负样本论文列表”整理为一套跨B/E/F的机制比较：
 
