@@ -1115,3 +1115,46 @@ B/E两份gCooL文档把论文题名写成“Graph Contrastive Learning via Learn
 ### 下一步
 
 继续核对12项跨分支共享方法引用。DCMSL已完成身份核对；其余11项确认正式身份、目标文件、是否有其他副本、主入口和补充关系。3项旧integrated-review历史报告不纳入本轮。随后再检查不同文件名但可能指向同一论文的资产。
+
+
+---
+
+## 2026-11-29 — W005阶段1资产身份核对R3：12项跨分支共享方法引用
+
+### 本轮目标
+
+完成R1目录盘点中发现的12项跨分支共享方法引用的正式身份、目标文档和主入口核对。DCMSL已在R2完成身份核对，本轮实际核对其余11项，并回看DCMSL的B目录链接与F主文档关系。
+
+### 核对结果
+
+12项引用全部指向现有单篇方法文档：
+- B→F：CaliGCL、RELGCL、GraphECL、SimGRL、C2F、DCMSL；
+- B→E：DPCAC、NCLA；
+- E→F：G-Zoom、MERIT；
+- F→E：IGCL-CS、S3-CL。
+
+建议/确认的唯一W005主入口：
+- F：CaliGCL、DCMSL、RELGCL、GraphECL、SimGRL、C2F、G-Zoom、MERIT；
+- E：DPCAC、NCLA、IGCL-CS、S3-CL。
+
+12项共享引用是README复用入口，不是12份额外本地文件。除DCMSL在E/F各有一份文档（R2已决定F主、E补充）外，本轮没有发现其他方法在来源分支中另有一份同名本地单篇文档。
+
+### 版本与证据边界
+
+- B固定链接中的CaliGCL、RELGCL、GraphECL、SimGRL、C2F与F当前文档blob一致。
+- B的DCMSL固定链接与F当前主文档blob一致。
+- B固定链接中的DPCAC、NCLA分别指向较早的E文档快照；当前E分支文档只有一处文字精确化，身份和方法没有变化。总索引使用E当前版本。
+- E→F的G-Zoom、MERIT及F→E的IGCL-CS、S3-CL均指向对应目标分支的现有文档。
+- 论文证据状态沿用单篇文档：DPCAC/DCMSL仍为部分已核；CaliGCL代码ZIP未检查；RELGCL、SimGRL未取得可核实作者代码；C2F正式出版全文/代码仍待核；G-Zoom未找到可确认官方代码；MERIT、NCLA、GraphECL、IGCL-CS、S3-CL有作者代码静态核查，但均未运行。S3-CL、IGCL-CS、MERIT的论文与公开代码/评价边界应继续明确区分。
+
+### 新增报告
+
+[W005阶段1资产身份核对R3：12项跨分支共享方法引用](W005_STAGE1_ASSET_IDENTITY_R3_SHARED_REFERENCE_RECONCILIATION_2026-11-29.md)。
+
+### 本轮未执行事项
+
+未修改B/E/F README或单篇文档；未合并、删除、移动或复制任何文件；未重新研究方法、未开展跨方法综合；未使用W001–W004历史研究或Suitable实验；未提出研究问题或方法候选。
+
+### 下一步
+
+检查不同文件名但可能指向同一论文的剩余资产。先用README及单篇文档正式题名、作者、DOI/arXiv作元数据级筛查；只对候选回看必要身份信息，不重读全文、不开展大范围新文献搜索。发现候选先记录，不直接合并或删除；身份确认后再判断主入口。
