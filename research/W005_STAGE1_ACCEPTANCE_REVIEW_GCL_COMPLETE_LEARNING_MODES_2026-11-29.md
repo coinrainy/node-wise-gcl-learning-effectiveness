@@ -3,11 +3,11 @@
 日期：2026-11-29  
 分支：phase2/w005-open-gcl  
 用途：供用户判断阶段1形成的总体GCL研究认识是否清楚、可靠，并足以支撑后续研究讨论。  
-状态：**代表案例与资产覆盖导航已修订；阶段1总体认识材料已具备用户验收条件，尚待用户确认。**
+状态：**R1–R5、资产索引、覆盖导航和最终总体认识均已完成；总协调最终质量复审通过，阶段1正式关闭待用户确认。**
 
 **2026-11-29修订说明：** 原9组/14篇案例仍只承担代表性完整方法说明，不声称覆盖全部论文。现已完成B/E/F三份去重资产索引，并新增[阶段1总体认识覆盖导航](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md)，将三个分支实际建立的主要知识、关键机制差异和详细证据入口连接起来。资产索引解决查找与身份去重，覆盖导航解决已有知识如何对应，单篇文档仍负责具体事实；三者不能互相替代。
 
-当前材料不声称所有资产均已重新逐篇核验，也不声称GCL文献已经穷尽。**不开展大范围新文献搜索，不修改B/E/F源分支，不启动阶段2。**
+当前材料不声称所有资产均已重新逐篇核验，也不声称GCL文献已经穷尽。R5已补充研究问题—解决方式—论文贡献形成逻辑，详见第8.2节。**不开展大范围新文献搜索，不修改B/E/F源分支，不自动启动阶段2。**
 
 ---
 
@@ -534,6 +534,23 @@ R2三个案例已经显示论文和公开代码可能不一致：
 
 ---
 
+## 8.2 R5补充验收：研究问题、解决方式与论文贡献
+
+阶段1不仅需要理解已有方法怎样组织学习，还需要理解：
+- 为什么相近的研究现象会被作者解释为不同的具体问题；
+- 为什么这些问题会导向不同的学习对象、目标和训练组织；
+- 为什么保留成熟框架、只改变一个关键环节也可能形成论文贡献；
+- 怎样判断论文相对最接近的前序工作真正新增了什么，以及证据支持到什么程度。
+
+R5三部分已完成：
+- [R5第一部分：负样本与群体关系中的问题—解决方式比较](W005_STAGE1_R5_PROBLEM_SOLUTION_AND_CONTRIBUTION_LOGIC_2026-11-29.md)
+- [R5第二部分：上下文学习与多任务组织](W005_STAGE1_R5_TASK_ORGANIZATION_AND_CONTEXT_LEARNING_2026-11-29.md)
+- [R5第三部分：前序工作、实际新增贡献与证据边界](W005_STAGE1_R5_PREDECESSOR_COMPARISON_AND_CONTRIBUTION_BOUNDARIES_2026-11-29.md)
+
+总协调已将R3和R5整合为[最终总体GCL研究认识](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)，并完成[阶段1最终质量复审](W005_STAGE1_FINAL_QUALITY_REVIEW_2026-11-29.md)。
+
+验收边界：这些案例支持我们分析研究贡献逻辑，但不能反推出审稿人的实际接受理由；R5是代表性案例研究，不是对B/E/F所有论文逐篇重做相关工作审查，也不声称文献穷尽。
+
 ## 9. 本材料的来源索引
 
 ### W005总协调成果
@@ -542,6 +559,11 @@ R2三个案例已经显示论文和公开代码可能不一致：
 - [R1-F独立认识恢复](W005_STAGE1_R1_F_INDEPENDENT_RESTORATION_2026-11-29.md)
 - [R2跨分支完整方法案例核验](W005_STAGE1_R2_CROSS_BRANCH_CASE_AUDIT_2026-11-29.md)
 - [R3经R4修订版总体GCL认识](W005_STAGE1_R3_REVISED_AFTER_R4_2026-11-29.md)
+- [最终总体GCL研究认识（整合R3与R5）](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)
+- [R5第一部分](W005_STAGE1_R5_PROBLEM_SOLUTION_AND_CONTRIBUTION_LOGIC_2026-11-29.md)
+- [R5第二部分](W005_STAGE1_R5_TASK_ORGANIZATION_AND_CONTEXT_LEARNING_2026-11-29.md)
+- [R5第三部分](W005_STAGE1_R5_PREDECESSOR_COMPARISON_AND_CONTRIBUTION_BOUNDARIES_2026-11-29.md)
+- [阶段1最终质量复审](W005_STAGE1_FINAL_QUALITY_REVIEW_2026-11-29.md)
 - [R4独立审查与R3修订决定](W005_STAGE1_R4_REVIEW_AND_R3_REVISION_2026-11-29.md)
 - [B分支去重资产索引](W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
 - [E分支去重资产索引](W005_E_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
