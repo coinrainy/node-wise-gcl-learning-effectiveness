@@ -17,3 +17,30 @@ Table2 ASP→AMPGCL Cora82.48→84.54、CiteSeer70.76→74.72、PubMed79.29→83
 
 ## 可发展资产
 ASP以共同原图表示连接模块，AMPGCL保留这种组织并利用两类成员关系的差异提供额外学习信号，ASP-adaptive则取消直接跨模块目标并改变组合。与F的GTCA共同判断关系证据、ASPECT的节点条件融合、FB-GCL直接训练融合表示不同。值得研究来源不一致是互补信息还是需要协调的关系，并考虑作用于不同实际任务；不预设采用Jaccard、预测器、Transformer、额外传播、谱/重理论或多个模块。真实传统节点负、未知真类数及严格冻结测试边界保持。无实验。
+
+## R3-6 R7：与ASP、HomoGCL的前序关系及贡献边界（2026-11-30）
+
+MDPI正式全文的Related Work明确将ASP与HomoGCL列为针对图同配/异配问题的GCL方法，并在§2.2、§2.3讨论二者；作者在§2.2指出，feature与structural topology独立学习会忽略两类分布差异，并提出AMPGCL通过多视图自适应组合特征分布和拓扑分布。
+
+### 与ASP的关系
+
+这是**明确的问题回应和方法比较**，但不是ASP的期刊版/代码版本扩展：
+- ASP 2023已经包含属性保持、结构保持及跨模块原图节点表示比较，不能把ASP描述成两个模块完全不交互；
+- AMPGCL进一步构造feature KNN view和h-hop topology view，使用两套GCN与两套H-Transformer并行编码；
+- AMPGCL的四个目标分别涉及全局/局部拓扑、feature view/原图、原图不同编码器节点表示，以及feature-topology差异关系；
+- 因此它不是首次建立跨模块节点比较，也不只是把ASP的融合权重改成自适应，而是扩展了图观察来源、拓扑编码方式及feature-topology差异目标。
+
+作者对ASP“independent learning”的批评需要谨慎理解：ASP已经有跨模块同节点比较，AMPGCL针对的是其认为仍未充分处理的两类来源分布差异，而不是从完全没有模块交互的模型开始。
+
+### 与HomoGCL的关系
+
+作者将HomoGCL作为利用同配关系扩展节点正样本的相关工作，但AMPGCL并未直接沿用其在线聚类/邻居正样本规则。AMPGCL主要改变feature/topology观察、编码和跨来源损失。因此这是同一宽泛问题下的相关先例，不是直接算法继承。
+
+### 贡献与证据边界
+
+- 正式全文明确给出ASP/HomoGCL的相关工作定位及四项训练损失；
+- 作者表格比较的是完整方法配方，不能将增益单独归因于H-Transformer或feature-topology loss；
+- 已有作者代码静态核查发现feature-topology辅助MSE存在N×1与N维标签广播，实际成为跨节点目标的广播误差；并且下游按test表现选择多个线性头/融合权重，不能作为严格测试隔离的冻结线性结果；
+- 代码问题是当前公开实现的静态事实，不等于作者所有实验运行均使用该错误路径，也不能据此改写论文公式。
+
+**关系判断：** ASP→AMPGCL属于明确的前序问题回应和并行方法发展；不标为直接算法继承。ASP→ASP-adaptive则是另一条明确的方法扩展链，不能把AMPGCL插入ASP→ASP-adaptive作为线性版本。
