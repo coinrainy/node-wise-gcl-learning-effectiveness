@@ -150,7 +150,7 @@
 |---|---|---|
 | [G-Zoom](G_Zoom.md) | TNNLS2024；完整原文、作者消融已核，未找到作者官方代码 | 单图节点级 micro/meso/macro 三任务；仅 micro 保留真实节点负样本，meso/macro 使用 corruption |
 | [HDMI](HDMI.md) | WWW2021；完整原文与作者主要代码已核 | 节点—全局、节点—属性、节点—联合对象三种 MI；负样本均由 corruption 构造；HDMI 扩展 multiplex 层融合 |
-| [DCLN](DCLN.md) | TNNLS2024；正式摘要与作者代码已核，完整正文待补 | DGI + 节点级 rank-selected 真实节点负样本 + 特征维度级对比；课程采样实现存在平方 cosine 与正关系未屏蔽边界 |
+| [DCLN](DCLN.md) | TNNLS2024；正式摘要与作者代码已核，完整正文待补 | MVGRL式跨视图local-global BCE（Readout/Discriminator组件借自DGI）+ 节点级rank-selected真实节点负样本DCCM + 特征维度DCCM；摘要近常量风险未在DCLN上测量 |
 | [HeGCL](HeGCL.md) | TNNLS2024；摘要及作者 ACM/Molecule 代码已核，完整正文待补 | 异构图 outline-node 与 meta-path-node 匹配，负样本为其他真实节点错配；graph-level 是下游读出而非独立 graph contrast |
 | [InfoGraph](InfoGraph.md) | ICLR2020；完整原文与作者代码已核 | 多图 graph-level local-global MI；负样本是 batch 中其他图的 global summary，不是同图其他节点 |
 | [SUGAR](SUGAR.md) | WWW2021；完整原文与作者代码已核 | graph-level subgraph-global MI，但主任务和 RL reward 使用标签，整体是监督图分类，不能算无监督节点级 GCL |
