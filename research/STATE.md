@@ -15,9 +15,9 @@
 | W002 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w002-open-gcl/research/STATE.md)：3轮，具体参照、交替关系及完整/部分观察候选暂缓，无实验；独立开放构思。 |
 | W003 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/STATE.md)：8轮，R8已实际完成48条件训练并停止该实现，后续内容校准无新训练；不默认继续困难正。 |
 | W004 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md)：8轮，179组训练/续训条件及Diag20已记录，逐对负作用有有限线索，成员独立价值与跨图收益未证；V20仅计划于已提交记录。 |
-| W005 | [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md)：B（16轮、S3.1–S3.4及终审）、E（30轮、S3.1–S3.4及术语终审）、F（R1–R29、S3.1/S3.2及终审）均完成方向内部基础研究。W005总体R1/R2为阶段性整合；R2四个跨方向入口已撤回为当前框架。多轮开放式R3已完成R3-R1来源材料恢复，下一步核对跨分支共享完整方法；不急于分类、选题或实验。 |
+| W005 | [总协调 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [整体研究路线](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_RESEARCH_ROADMAP.md) · [阶段0约定](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)：B（16轮及内部综合/终审）、E（30轮及内部综合/术语终审）、F（R1–R29及内部综合/终审）均完成。W005阶段0已完成，阶段1总体研究认识待启动；阶段1只使用B/E/F原始研究资产及论文作者资料，隔离W001–W004和Suitable历史内容，不把传统节点级负样本要求作为文献筛选条件；实验设置后续单独商议。 |
 
-后续建议从有依据且实质不同的完整 GCL 学习方式开展一至两个工作，其余 W 可独立联想、比较或待机。各 W 不是固定论文选题，不强制分工或同时推进。正面知识及反例跨分支共享，用户决定新增投入及选题。共同实验报告链接见 SHARED_METHOD_DEVELOPMENT。
+当前W005只进行阶段1总体研究认识：先从B/E/F完整方法资产及论文作者资料理解GCL研究，不提出具体研究问题或方法，不使用W001–W004历史研究和Suitable项目实验，也不整体读取混合来源的SHARED_METHOD_DEVELOPMENT。传统节点级负样本要求是否调整留待总体认识形成后讨论；实验协议另行商议。该阶段边界以W005阶段0约定为准。
 
 ## 历史连续性
 旧 main STATE 保留在[调整前快照 abef63d4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/abef63d4ce199420ef46039612fb35fe77ad8133/research/STATE.md)，其中阶段、候选优先级与待办仅作历史。各 W 的完整报告、索引、日志、正式决定、实验及旧专题分支保留不删。本轮未改 Suitable、未审计所有原始产物或重新训练。
