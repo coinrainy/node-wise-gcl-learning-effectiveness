@@ -2089,3 +2089,31 @@ P184/P194更新为主要前序关系已核。明确待核R主入口由9项降为
 ### 下一步
 
 逐项追溯P021、P038、P048、P050自身相关工作；P052、P062、P090因正式版本/审稿稿或全文受限，保留证据边界。
+
+
+---
+
+## 2026-11-30 — W005阶段1 R3-6 R5：P021/P038/P048/P050前序关系核查及P090补充
+
+### 本轮目标
+
+继续追溯P021 GALE、P038 IFL-GCL、P048 NeRS、P050 Node Similarity自身相关工作；同时根据新取得的出版社索引文本补充P090 GCLPS引用链和先前公开线索。
+
+### 主要发现
+
+- **P021 GALE：** 前序来自结构等价/图自同构理论及AE-GNN、GRAPE、Autobahn等结构等价感知GNN；DGI/GRACE等是GCL背景或比较对象。GALE以结构等价与属性等价交集形成离散正负关系，采用成对目标，不是标准InfoNCE，也未确认直接继承某一GCL算法。
+- **P038 IFL-GCL：** NaP（SIGIR 2024）是同一作者团队明确前序；IFL从已知域条件下转正发展到利用InfoNCE表示相似度发现一般潜在正关系。DGCL-PU已是PU-GCL前序；Node Similarity是更早同问题近邻，但未在IFL可读参考文献中发现。
+- **P048 NeRS：** 主要背景包括结构感知增强、图结构学习/同配关系改善、频率滤波和二跳关系。其signed target不同于SGCL的非负平滑目标、Node Similarity的anchor条件分布和IFL的潜在正关系发现；未确认直接继承。
+- **P050 Node Similarity：** 2022预印本Related Work及作者代码已核，前序包括DCL、Supervised Contrastive Learning、GRACE/GCA和Graph-MLP；以属性/PPR相似度估计anchor条件正负分布。正式KDD 2024 ACM全文仍不可访问，不能默认预印本与正式版完全一致。
+- **P090 GCLPS补充：** 恢复NCLA、GDCL、GCA/JOAO、GIB等主要引用前序；NCLA是最接近的节点正关系前序。GIB local-dependence是条件独立假设，不是邻居语义同类保证。另发现CN119202713A于2024-12-27公开的高度相似技术流程，早于GCLPS可访问预印本；不推断双方影响或抄袭，保留prior-art核查边界。
+
+### 仓库更新
+
+- 新增/扩展R3-6 R5报告；
+- 更新P021、P038、P048、P050、P090台账状态；
+- 更新GALE、IFL-GCL、NeRS、Node Similarity和GCLPS单篇方法文档；
+- 更新POSREL、R3-6 R4补充、R3总报告、STATE、RESEARCH_GUIDE和本LOG。
+
+### 下一步
+
+定向核查P052 PMGCL、P062 WLGCL的正式版/审稿稿边界；补核P050正式KDD版与P090专利逐项技术差异；随后检查其他专题中尚未完成前序关系覆盖的论文。阶段1保持开放。
