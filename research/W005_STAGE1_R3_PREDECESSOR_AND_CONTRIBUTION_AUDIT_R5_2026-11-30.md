@@ -268,3 +268,11 @@ R3-5不能替代这项逐篇覆盖要求。
 - **GSCL与SGCL：** 两篇不同论文；SGCL将GSCL排序型目标作为相关工作对照，改为几何邻近平滑正负配对。
 
 这些是R3-6逐篇台账核查得到的增量，不改变R3-5整体关系分类口径。
+
+---
+
+## 9. R3-6 R3对统一关系表的补充（2026-11-30）
+
+- **AFGRL→GTCA：** GTCA作者明确指出AFGRL依靠k-means进行无增强正样本采样及其随机性问题，进一步采用双编码器近邻与拓扑近邻交集；标记为作者明确的问题递进，不是算法/代码直接继承。
+- **GRASS：** 借鉴视觉领域Self-contrastive Learning，改变为node-attribute inclusion/non-inclusion自对比；不等同标准node-node InfoNCE。
+- **ML²-GCL：** 将manifold learning/local linear reconstruction引入单视图节点对比，形成个性化正样本权重；标记为跨领域思想适配。
