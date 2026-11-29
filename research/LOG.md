@@ -2256,3 +2256,29 @@ AutoSSL、PARETOGNN、GraphTCM、ControlG均含重建、预测、corruption或�
 ### 下一步
 
 R3-6 R10核查P085 DCLN与P092 GGD及其DGI/MVGRL前序关系，区分腐化来源组判别、节点级真实负样本对比和多目标联合学习；不扩大论文池，不进入项目方法构思或实验。
+
+
+## 2026-11-30 — W005阶段1 R3-6 R10：DCLN、GGD与DGI/MVGRL机制关系核查
+
+### 本轮目标
+完成R3-6 R9交接的DCLN/GGD前序关系核查，明确corruption来源组判别、节点—全图摘要判别、跨视图local-global判别、真实节点负比较和特征维度比较的区别。
+
+### 实际完成
+- 复用DGI、MVGRL、GGD、DCLN、DGD已有单篇资产和专题报告；
+- 定向核对GGD NeurIPS 2022正式论文及作者代码；
+- 静态核对DCLN作者代码固定提交556f57315d0fe11a40aafe014b78102a8792c9dc的model/model.py、train.py、dataset.py；
+- 确认DCLN代码借用DGI Readout/Discriminator组件，但实际使用原图/PPR两视图对称local-global配对，更接近MVGRL任务组织；
+- 确认DCLN在corruption BCE之外，联合训练节点级真实节点负样本DCCM和特征维度DCCM；节点级DCCM不是标准InfoNCE；
+- 区分GGD的样本来源组BCE与DCLN的多目标联合训练；复核GGD关于DGI/MVGRL摘要近常量的作者分析，并将其对DCLN的作用限定为待验证风险；
+- 复用P085 DGD作者明确继承GGD的部分资料，保留全文/代码缺口。
+
+### 发现并修正
+R3-6 R9及原W005 STATE将P085误写为DCLN。202篇论文身份台账显示P085为DGD，P140才是DCLN。已修订R9报告、W005 STATE和F/DCLN.md；P085 DGD与P140 DCLN保持分开。
+
+### 质量与边界
+R10目标完成。DCLN完整论文正文未取得、代码未运行；GGD的summary分析不推广为普遍结论；DGD资料仍部分受限。没有扩大论文池、没有使用W001–W004/Suitable项目实验、没有提出项目方法或实验。
+
+固定报告：[R3-6 R10 DCLN/GGD/DGI/MVGRL核查](W005_STAGE1_R3_REGISTER_RECONCILIATION_R10_DCLN_GGD_DGI_MVGRL_2026-11-30.md)。
+
+### 下一步
+暂停机械增加R3-6批次，进入阶段1总体反向审查与收尾。对剩余资料受限和前序关系未完全核实项明确标记；严格盲审若未在真正独立上下文执行，不声称已完成。
