@@ -2117,3 +2117,30 @@ P184/P194更新为主要前序关系已核。明确待核R主入口由9项降为
 ### 下一步
 
 定向核查P052 PMGCL、P062 WLGCL的正式版/审稿稿边界；补核P050正式KDD版与P090专利逐项技术差异；随后检查其他专题中尚未完成前序关系覆盖的论文。阶段1保持开放。
+
+
+---
+
+## 2026-11-30 — W005阶段1 R3-6 R6：PMGCL、WLGCL正式版本及正关系近邻审查
+
+### 本轮目标
+
+核查P052 PMGCL和P062 WLGCL的正式发表身份、作者引用前序、实际学习关系与代码边界，并将WLGCL与P090 GCLPS放在一起比较。
+
+### 主要发现
+
+- **PMGCL：** 正式IJMLC 2026发表身份和参考文献已确认；正式文献引用ProGCL、NCLA等。ProGCL将BMM用于可靠负样本估计，PMGCL将BMM用于跨视图正关系识别，是估计器作用方向的扩展，不是BMM本身首创。正式Algorithm 1图像确认指定epoch拟合BMM、后续选择正样本；正式正文公式/消融仍受订阅限制，匿名稿公式不自动视为正式版逐式事实。
+- **WLGCL：** TMLR 2026正式发表身份和作者已确认；匿名稿明确以MoCHi为困难负插值前序，以WL理论构造结构相似关系。论文正关系为一跳邻居并集feature/WL交集；两相似集合对称差作为hard-negative。
+- **WLGCL代码差异：** 当前官方main与固定旧提交7cd958d的train.py、custom_loss.py、models/wlhn.py、utils.py完全相同。默认代码没有将论文定义的P_v一跳邻居和P_inter交集加入正样本mask；extra_pos虽然计算，但topN_pos默认None且训练未传入。若手动启用该参数，当前分支又从extra_neg而非extra_pos取样。真实节点负样本mask仍保留，MoCHi合成负样本另行加入。
+- **WLGCL—GCLPS：** 两者都利用特征与结构关系共同构造正样本，但集合定义不同：GCLPS为一跳拓扑与子图核相似的交集；WLGCL为一跳邻居并集feature/WL相似交集，并将两相似集合对称差用于hard-negative。WLGCL匿名稿未发现GCLPS引用，标记为近邻/未确认影响，不推断直接继承。
+
+### 仓库更新
+
+- 新增R3-6 R6报告；
+- 更新PMGCL、WLGCL、GCLPS单篇方法资产；
+- 更新P052、P062、P090台账状态；
+- 更新POSREL、STATE、RESEARCH_GUIDE和本LOG。
+
+### 下一步
+
+P050正式KDD版差异、P090专利逐项技术对照；随后继续检查其他专题中尚未完成前序关系覆盖的论文。阶段1保持开放。
