@@ -324,14 +324,25 @@
 | P201 | Difficulty-Based Sampling for Debiased Contrastive Representation Learning | [F/WCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/WCL.md) | — | CVPR 2023正式全文核心方法和作者实验已核；未取得可确认作者代码；跨领域参考，不是GCL论文。 | 未开始 |
 | P202 | Multi-level Graph Contrastive Learning Based on Homophily Assumption | [F/h_GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/h_GCL.md) | — | 出版社摘要、引言及算法预览已核；核心损失、负样本池、冻结读出和可执行代码未取得。 | 未开始 |
 
-## 7. 每轮工作记录
+
+## 7.1 全量梳理过程中发现的补充关联论文（不计入初始B/E/F基数）
+
+下列论文不是当前B/E/F 213项本地入口中的记录，但在逐篇核查时发现与某篇论文的研究线索直接相关。只有符合“直接前序/后续发展、作者明确比较、同一具体机制的关键来源”之一，才加入本表；不扩展为逐一梳理所有参考文献。
+
+| ID | 论文身份 | 关联到台账论文 | 纳入原因 | 当前证据 | 状态 |
+|---|---|---|---|---|---|
+| P203+ | ERMAV: Efficient and Robust Graph Contrastive Learning via Multiadversarial Views Training. IEEE Transactions on Cybernetics 55(5):2188–2201 (2025), DOI: 10.1109/TCYB.2025.3548175 | P002 AD-RGCL | 同一作者团队、同属鲁棒GCL，可能构成后续研究发展关系；具体继承/区别尚未核查，不预设为AD-RGCL扩展版 | 正式题录和摘要已取得；全文/代码待核 | 未开始 |
+
+补充论文须与初始B/E/F的202篇论文分开统计。若进一步发现其他直接关联论文，逐项记录纳入理由；不因参考文献中出现就自动纳入全量逐篇梳理范围。
+
+## 8. 每轮工作记录
 
 | 轮次 | 覆盖ID | 实际完成 | 未完成/受限项 | 交叉核对 | 状态 |
 |---|---|---|---|---|---|
 | R6-0 | 全部202篇论文身份 | 建立初始去重台账、梳理标准和进度规则 | 逐篇研究尚未开始 | 待执行 | 已完成 |
 | R6-1 | P001–P002 | P001 ACGA逐篇梳理完成；P002 AD-RGCL完成已取得资料的初步分析 | P002全文、公式、作者实现及实验细节仍待取得 | P001完成；P002资料核查中 | 进行中 |
 
-## 8. 本台账的使用要求
+## 9. 本台账的使用要求
 
 - 每次新对话先读取本台账和STATE，确认下一批未开始论文，不让模型自行挑选“代表论文”代替全量任务。
 - 每完成一篇，更新其状态和详细记录链接；未完成的论文不能因被其他论文引用或在总体报告出现而自动标为完成。
