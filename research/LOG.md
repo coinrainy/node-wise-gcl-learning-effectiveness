@@ -2214,3 +2214,45 @@ AMPGCL公开代码有辅助MSE广播及test-selection问题；CDLG正式出版�
 ### 下一步
 
 继续检查其他专题尚未完成前序关系覆盖、仅完成第一轮综合或资料受限的论文；不扩大论文池，不进入方法构思或实验。阶段1保持开放。
+
+
+---
+
+## 2026-11-30 — W005阶段1 R3-6 R9：多任务自监督协调与梯度信号的前序关系核查
+
+### 本轮目标
+
+继续核对T专题及邻近资产中尚未完成主要前序关系审查的论文，重点理解任务组合、任务协调、任务关系建模、时间预算调度及梯度信号学习之间的区别。
+
+### 主要工作
+
+- 核查P131 AutoSSL、P181 PARETOGNN、P156 GraphTCM、P138 ControlG和P153 GradGCL；
+- 复用F方向单篇方法资产、作者原文和公开代码静态核查；
+- 追溯AutoSSL→PARETOGNN的作者明确问题回应；
+- 核查GraphTCM对AutoSSL/PARETOGNN的明确比较及其任务关系建模；
+- 核查ControlG对AutoSSL、PARETOGNN、GraphTCM的明确Related Work定位和时间分配方案；
+- 将GradGCL作为梯度信号学习的边界参照，与多任务参数梯度协调区分；
+- 更新202项论文台账中五项资产的R3-6 R9前序关系状态。
+
+### 主要认识
+
+- AutoSSL以伪同配性代理搜索全局任务权重；
+- PARETOGNN以MGDA协调共享编码器的多任务参数梯度，明确回应AutoSSL的同配性依赖，但不是算法直接继承；
+- GraphTCM独立训练多项任务，测量单任务表示在其他任务上的相对损失，再建模任务关系并后融合，不是联合loss加权；
+- ControlG明确比较前三种方法，将协调位置改为训练时间预算，通过单任务block执行；MGDA用于干扰测量而不是实际混合更新；
+- GradGCL使用样本/表示梯度作为额外学习对象，不是多任务参数梯度协调器；
+- 一般图SSL多任务框架不自动等于传统节点身份InfoNCE；PARETOGNN五项任务中只有MI-NSG直接保留真实节点负样本。
+
+### 证据边界
+
+AutoSSL、PARETOGNN、GraphTCM、ControlG均含重建、预测、corruption或子图任务，不是完整单一节点身份GCL。PARETOGNN的MGDA解允许某些任务权重为零；ControlG任务block的同step预算不等于相同累计曝光或总计算量；GraphTCM的任务关系指标不是统计相关或梯度兼容保证。GradGCL的梯度符号、正项索引及二阶梯度路径仍有缺口。未运行作者代码，未提升证据等级。
+
+### 新增报告
+
+[W005阶段1：多任务自监督协调、任务关系建模与梯度信号的前序关系核查（R3-6 R9）](W005_STAGE1_R3_REGISTER_RECONCILIATION_R9_2026-11-30.md)。
+
+同步更新202项台账、STATE和RESEARCH_GUIDE。
+
+### 下一步
+
+R3-6 R10核查P085 DCLN与P092 GGD及其DGI/MVGRL前序关系，区分腐化来源组判别、节点级真实负样本对比和多目标联合学习；不扩大论文池，不进入项目方法构思或实验。
