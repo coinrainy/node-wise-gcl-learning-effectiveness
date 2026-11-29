@@ -1,6 +1,6 @@
 # Current Research State — W005
 
-> 2026-11-30；分支：phase2/w005-open-gcl。**阶段0完成；R1–R5初步总体认识、B/E/F基础综合及N专题比较已形成。阶段1已完成GCL研究问题地图、五项专题第一轮综合、跨专题整合及R3-1至R3-5代表性关系审计/整体复核。R3-6台账对照已完成八批：前六批覆盖P003/P021/P038/P048/P052/P057/P058/P060/P062/P090/P122/P150/P151/P173/P184/P194等R主入口；R7补核P050正式KDD题录和P090早期公开专利；R8核查P064 AMPGCL、P074 CDLG、P168 MDGCL、P170 MHGCL-HA、P177 MUX-GCL。R主入口明确标记“前序关系仍需逐篇核验”的项目由2项降为0项，但这不代表202篇全部完成。R8新增认识：AMPGCL明确回应ASP但不是其版本扩展；CDLG直接继承DisenGCN的neighborhood routing而非GRACE/MVGRL目标；MDGCL借鉴MVGRL的PPR diffusion但保留local-local；MUX-GCL结合跨尺度GCL与负样本两条路线；MHGCL-HA正式Related Work证据不足，暂不判断直接前序。下一步继续核对其他专题尚未完成前序关系覆盖或资料受限的论文。N专题R7-6严格盲审及阶段1总体独立反向审查仍未完成。** 当前优先遵循[阶段0研究边界、资料来源与反路径依赖约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。
+> 2026-11-30；分支：phase2/w005-open-gcl。**阶段0完成；R1–R5初步总体认识、B/E/F基础综合及N专题比较已形成。阶段1已完成GCL研究问题地图、五项专题第一轮综合、跨专题整合及R3-1至R3-5代表性关系审计/整体复核。R3-6台账对照已完成九批：R1–R6覆盖R主入口及关键边界，R7补核P050正式KDD题录和P090早期公开专利，R8核查P064 AMPGCL、P074 CDLG、P168 MDGCL、P170 MHGCL-HA、P177 MUX-GCL，R9核查P131 AutoSSL、P181 PARETOGNN、P156 GraphTCM、P138 ControlG、P153 GradGCL。R主入口明确标记“前序关系仍需逐篇核验”的项目由2项降为0项，但这不代表202篇全部完成。R9进一步区分任务权重搜索、共享编码器梯度协调、任务间表示关系建模、时间预算调度，以及样本/表示梯度作为额外学习对象。下一步核查P085 DCLN与P092 GGD及其DGI/MVGRL前序关系。N专题R7-6严格盲审及阶段1总体独立反向审查仍未完成。** 当前优先遵循[阶段0研究边界、资料来源与反路径依赖约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。
 
 ## 1. 项目目标与当前阶段任务
 
@@ -774,6 +774,23 @@ R7-5基于B/E/F单篇文档复核R7-4的5篇直接交叉、46篇扩展边界、1
 **未完成：** 其他专题中仅完成第一轮综合或资料受限的论文仍需逐项核查；MHGCL-HA正式Related Work、CDLG正式出版社全文、作者代码运行复现等仍受限。R8不是其他专题的穷尽审查，也不关闭阶段1。
 
 **下一步：** 继续按202项台账检查其他专题中尚未完成前序关系覆盖的资产；优先使用正式全文或明确作者引用关系，资料不足则保留未解决状态。
+
+
+## 7.40 阶段1补充：R3-6 R9——多任务自监督协调与梯度信号的前序关系核查（2026-11-30）
+
+**固定报告：** [W005阶段1：多任务自监督协调、任务关系建模与梯度信号的前序关系核查（R3-6 R9）](W005_STAGE1_R3_REGISTER_RECONCILIATION_R9_2026-11-30.md)。
+
+本轮核查P131 AutoSSL、P181 PARETOGNN、P156 GraphTCM、P138 ControlG和P153 GradGCL，复用F方向单篇资产及作者原文/公开代码静态核查；没有扩大论文池，没有使用W001–W004/Suitable实验。
+
+**主要前序关系：**
+- AutoSSL→PARETOGNN：作者明确的问题回应。AutoSSL以伪同配性代理搜索任务权重；PARETOGNN转向共享编码器的MGDA梯度协调，不是算法直接继承。
+- AutoSSL/PARETOGNN→GraphTCM：作者明确比较的前序研究方向。GraphTCM改为测量单任务表示在其他任务上的相对损失，并在独立训练后建模任务关系和融合表示，不是联合loss加权方法。
+- AutoSSL/PARETOGNN/GraphTCM→ControlG：作者明确的相关工作比较和问题递进。ControlG将协调位置改为训练时间预算，以单任务block、状态估计、Pareto-aware规划和PID反馈执行；MGDA只用于测量干扰，不直接决定每步混合更新。
+- GradGCL：使用样本/表示梯度向量作为额外学习对象，与PARETOGNN/ControlG的共享参数任务梯度协调不同，不属于同一多任务路线。
+
+**重要边界：** AutoSSL、PARETOGNN、GraphTCM、ControlG均为一般图SSL多任务框架，包含重建、预测、corruption或子图任务；不能统称为传统节点身份InfoNCE。PARETOGNN五任务中只有MI-NSG直接保留真实节点负样本。GradGCL的梯度符号、正项索引和二阶梯度路径仍有实现缺口。未因进入本报告而提高证据等级。
+
+**下一步：** R3-6 R10核查P085 DCLN与P092 GGD及其DGI/MVGRL前序关系，区分腐化来源组判别、节点级真实负样本对比和多目标联合学习。
 
 ## 8. 历史文件归档
 
