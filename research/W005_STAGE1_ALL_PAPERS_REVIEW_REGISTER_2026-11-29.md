@@ -325,7 +325,7 @@
 | P202 | Multi-level Graph Contrastive Learning Based on Homophily Assumption | [F/h_GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/h_GCL.md) | — | 出版社摘要、引言及算法预览已核；核心损失、负样本池、冻结读出和可执行代码未取得。 | 未开始 |
 
 
-## 7.1 全量梳理过程中发现的补充关联论文（不计入初始B/E/F基数）
+## 7. 全量梳理过程中发现的补充关联论文（不计入初始B/E/F基数）
 
 下列论文不是当前B/E/F 213项本地入口中的记录，但在逐篇核查时发现与某篇论文的研究线索直接相关。只有符合“直接前序/后续发展、作者明确比较、同一具体机制的关键来源”之一，才加入本表；不扩展为逐一梳理所有参考文献。
 
