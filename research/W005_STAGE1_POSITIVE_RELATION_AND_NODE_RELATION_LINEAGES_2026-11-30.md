@@ -300,7 +300,7 @@ R专题与E方向的群体/成员研究有大量交叉，但“群体信息”�
 | [NHGMI](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/NHGMI.md) | 异构图多视图中按节点选择正负样本；适合作为节点级关系选择的邻近参考，不是普通同配属性图直接方法。 |
 | [C-AFGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/C_AFGCL.md) | 作者提出局部邻居正、全局传播补充和属性重建三类信息职责；全文公式/负池/实现未取得。 |
 | [ROSEN](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/ROSEN.md) | 在ego-network内整体估计成员亲和，再用于局部正负关系组织；不等同单一邻居相似阈值。 |
-| [TriCL/H²CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/TriCL.md) | 超图中的节点、超边及成员关系承担不同比较任务；是高阶关系边界，不直接等同普通图节点正样本。 |
+| [TriCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/TriCL.md) / [H²CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/H2CL.md) | 超图中的节点、超边及成员关系承担不同比较任务；是高阶关系边界，不直接等同普通图节点正样本。 |
 
 这不是全部跨专题论文清单，而是与本轮关系机制判断直接相关、且已有单篇资产可供追溯的一组代表性交叉资产。其余交叉论文仍保留在B/E/F索引和N专题范围中，后续根据具体机制继续调用。
 
