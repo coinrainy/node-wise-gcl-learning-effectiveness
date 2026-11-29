@@ -276,3 +276,10 @@ R3-5不能替代这项逐篇覆盖要求。
 - **AFGRL→GTCA：** GTCA作者明确指出AFGRL依靠k-means进行无增强正样本采样及其随机性问题，进一步采用双编码器近邻与拓扑近邻交集；标记为作者明确的问题递进，不是算法/代码直接继承。
 - **GRASS：** 借鉴视觉领域Self-contrastive Learning，改变为node-attribute inclusion/non-inclusion自对比；不等同标准node-node InfoNCE。
 - **ML²-GCL：** 将manifold learning/local linear reconstruction引入单视图节点对比，形成个性化正样本权重；标记为跨领域思想适配。
+
+---
+
+## 10. R3-6 R4对统一关系表的补充（2026-11-30）
+
+- **SimGRL：** 作者明确回顾DGI/InfoGraph、GRACE/GraphCL/GCA、BGRL，并将Triplet loss定位为监督视觉学习来源；其新增是基于图邻接的单编码器、单负节点自监督Triplet目标，属于跨领域机制适配。
+- **RELGCL与SimGRL：** 同属相对比较目标下的并行方法，但SimGRL逐个triplet采用hinge margin，RELGCL对结构距离集合采用Pairwise/Listwise相似度比例；没有证据支持直接继承关系。
