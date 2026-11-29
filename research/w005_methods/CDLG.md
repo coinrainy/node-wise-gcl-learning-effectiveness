@@ -18,3 +18,32 @@ Xiaojuan Zhang, Jun Fu, Shuang Li. IEEE CYBER 2023, pp.23–28, [DOI](https://do
 ## 作者证据及研究价值
 arXiv v1 Table II：Cora/CiteSeer/PubMed CDLG82.5/73.6/81.5，GRACE80.0/71.7/79.5，MVGRL82.9/72.6/79.4。作者提供通道数、负采样及可视化分析，但未取得NS/CI各自去除的匹配消融；不是同容量严格隔离通道目标的因果证据，公开CI路径还存在上述实现差异。不能声称通道独立性已被作者结果充分证明。
 可继承的研究思想是同一个节点的各表示通道可组织不同关系、节点区别与通道区别可由不同任务承担。与SMDGCL各通道共享节点关系、ASPECT的节点门控、MHGCL-HA的不同hop配对不同；需验证最终分类，而非将独立/低相关或更复杂路由本身当贡献。保留真实传统节点负及任务边界，不默认重启传播、增强或纯几何正则研究。无新实验/选题。
+
+## R3-6 R7：DisenGCN编码器继承与GCL目标边界（2026-11-30）
+
+arXiv v1全文Related Work明确区分两条前序：
+- GCL方面：GRACE、MVGRL、GCA、DGI分别作为节点—节点或节点—全局/子图对比的代表方法；
+- 图解耦方面：明确指出DisenGCN是较早提出邻域路由进行节点解耦的方法，并说明IPGDN、ADGCN等后续工作沿此方向发展。
+
+### 直接继承与实际新增
+
+**DisenGCN → CDLG：明确的编码器机制继承。**
+CDLG沿用neighborhood routing，让邻居表示按不同channel分配权重并聚合；但CDLG不是简单复制DisenGCN：
+- DisenGCN原路线以监督节点分类为主；
+- CDLG把解耦后的K个channel嵌入放进双图观察；
+- 增加Node Specificity（同一节点同一channel跨视图为正、其他真实节点为负）；
+- 增加Channel Independence（同一节点不同channel之间作为负关系）；
+- 三类目标共同更新同一个解耦编码器，最终拼接K个channel作为节点表示。
+
+**GRACE/MVGRL/GCA/DGI → CDLG：GCL背景与比较基线，不是直接算法继承。**
+CDLG使用两次边移除/特征掩码观察，但其正负关系由node specificity与channel independence定义，采用BCE判别形式；不能称为GRACE InfoNCE的简单改版，也不能说它继承MVGRL的local-global目标。
+
+### 贡献边界与实现证据
+
+- CDLG真正增加的是“节点身份区别”与“通道区别”两类不同的自监督关系，不只是多头编码器；
+- 预训练目标没有使用真实标签；20 nodes per class等标签使用发生在下游节点分类评价；
+- 论文Eq.5/6排印的1−log D与标准负样本BCE写法存在差异，正文对cosine discriminator到概率的映射说明不足，不能擅自替作者修正公式；
+- 作者代码的CI负项循环存在覆盖/累加问题，实际累计目标与论文逐项CI求和存在差异；未运行，不能断言所有运行必然报错或具体性能影响；
+- 因而作者结果支持完整论文配方的报告值，不足以证明Channel Independence这一项独立、按论文公式完整实现后必然有效。
+
+**关系判断：** CDLG是“继承DisenGCN的邻域路由编码器＋新增两类GCL自监督关系”的组合发展；不是GRACE、MVGRL或DGI的直接后续。
