@@ -63,3 +63,5 @@ ProGCL和AUGCL是本次独立交叉比较，并非AdaS原文明确引用的前�
 **独立理论检查：** 论文Eq.(12)的MI下界推导使用“λLpr>0”，但Eq.(4)本身不保证PoR非负：若所有负样本D>α，分子为N，分母大于N，因此Lpr<0。故该下界至少需要额外条件；不能从现有公式推出其对任意训练状态成立。这不否定实验表现，但应收窄理论保证的表述。
 
 完整逐篇分析见[W005 R6-4报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_ALL_PAPERS_R6_04_B_P005_ADAS_2026-11-29.md)。代码未运行。
+
+**后续发展比较（非AdaS前序）：** NML-GCL（IJCAI 2025）进一步将负关系度量交给可训练网络，与图编码器交替优化；AdaS则使用解析形式的qα和PoR，不训练单独的负度量网络。两者都改变负向比较的作用，但一个是全局α控制的非单调采样，一个是数据驱动的逐anchor负度量。详见[W005 R6-4报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_ALL_PAPERS_R6_04_B_P005_ADAS_2026-11-29.md)。
