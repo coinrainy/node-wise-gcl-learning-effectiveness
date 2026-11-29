@@ -121,8 +121,8 @@
 | ID | 论文正式题名/当前可核身份 | 唯一主入口 | 其他分支重复/补充记录 | 现有证据状态 | 本轮梳理状态 |
 |---|---|---|---|---|---|
 | P001 | Adversarial Contrastive Graph Augmentation with Counterfactual Regularization | [B/ACGA](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ACGA.md) | — | AAAI 2025全文及固定作者代码静态核查；代码未运行。论文—代码存在目标差异，节点分类代码含真实标签CE。 | [R6-1逐篇梳理完成](W005_STAGE1_ALL_PAPERS_R6_01_B_P001_P002_2026-11-29.md) |
-| P002 | Robust Graph Representation Learning with Asymmetric Debiased Contrasts | [B/AD-RGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/AD_RGCL.md) | — | 出版社摘要、引言和章节入口已核；完整公式、全文、训练实现和读出未取得。 | 资料核查中；见[R6-1](W005_STAGE1_ALL_PAPERS_R6_01_B_P001_P002_2026-11-29.md) |
-| P003 | Adaptive Graph Encoder for Attributed Graph Embedding | [B/AGE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/AGE.md) | — | KDD 2020原文核心与固定作者代码已核；邻近图表示学习方法，不作为完整节点GCL底座。 | 未开始 |
+| P002 | Robust Graph Representation Learning with Asymmetric Debiased Contrasts | [B/AD-RGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/AD_RGCL.md) | — | 出版社摘要、引言和相关工作入口已核；作者代码仅README占位；完整公式/全文/实验表未取得。已补核ArieL、SP-AGCL、ProGCL前序边界。 | 受资料限制未完成；见[R6-2](W005_STAGE1_ALL_PAPERS_R6_02_B_P002_P003_2026-11-29.md) |
+| P003 | Adaptive Graph Encoder for Attributed Graph Embedding | [B/AGE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/AGE.md) | — | KDD 2020全文、DAC/SGC/AGC前序及固定作者代码路径已核；代码未运行。非标准节点级GCL，聚类/链路预测评价。 | [R6-2逐篇梳理完成](W005_STAGE1_ALL_PAPERS_R6_02_B_P002_P003_2026-11-29.md) |
 | P004 | Affinity Uncertainty-based Hard Negative Mining in Graph Contrastive Learning | [B/AUGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/AUGCL.md) | — | 论文节点级机制与作者结果已核；公开代码仅核到图级GraphCL路径，节点GCA实现未取得。 | 未开始 |
 | P005 | Boosting Graph Contrastive Learning via Adaptive Sampling | [B/AdaS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/AdaS.md) | — | TNNLS 2024作者全文核心公式、算法和消融已核；未取得可确认官方代码。 | 未开始 |
 | P006 | Adversarial Graph Contrastive Learning | [B/ArieL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ArieL.md) | — | TKDD 2024论文与官方节点分类主要代码路径已核；代码未运行。 | 未开始 |
@@ -340,7 +340,8 @@
 | 轮次 | 覆盖ID | 实际完成 | 未完成/受限项 | 交叉核对 | 状态 |
 |---|---|---|---|---|---|
 | R6-0 | 全部202篇论文身份 | 建立初始去重台账、梳理标准和进度规则 | 逐篇研究尚未开始 | 待执行 | 已完成 |
-| R6-1 | P001–P002 | P001 ACGA逐篇梳理完成；P002 AD-RGCL完成已取得资料的初步分析 | P002全文、公式、作者实现及实验细节仍待取得 | P001完成；P002资料核查中 | 进行中 |
+| R6-1 | P001–P002 | P001 ACGA逐篇梳理完成；P002 AD-RGCL完成已取得资料的初步分析 | P002全文、公式、作者实现及实验细节仍待取得 | P001完成；P002资料核查中 | 已完成 |
+| R6-2 | P002–P003及P203+ | P002完成可获得资料的前序比较，确认需保留证据限制；P003 AGE逐篇梳理完成；P203+ ERMAV完成身份/摘要核查 | P002、P203+全文/代码仍未取得 | P002受资料限制未完成；P003完成；P203+待完整比较 | 已完成 |
 
 ## 9. 本台账的使用要求
 
