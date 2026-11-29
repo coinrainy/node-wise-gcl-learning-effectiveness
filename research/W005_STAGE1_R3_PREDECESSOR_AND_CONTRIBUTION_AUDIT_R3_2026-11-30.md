@@ -488,3 +488,11 @@ R3-4已完成，固定报告为[W005阶段1 R3-4：多视图、表示来源与�
 
 - **TriCL→H²CL：** E分支固定作者代码核查发现，H²CL的核心模型实现与TriCL对应实现直接继承，三类学习任务保留，H²CL新增成员异质性权重和视图处理。此关系属于原生超图中的实现继承，不应被误读为普通图社区方法的直接继承。
 - **CSGCL→DCMSL：** DCMSL明确将CSGCL作为前序工作并指出其未充分区分社区与成员重要性。更准确的标签是作者明确的问题递进与机制发展；现有证据不支持声称完整算法或代码直接继承。
+
+---
+
+## 14. R3-6 R2补充：SUGRL→SIGNA的邻居学习问题递进（2026-11-30）
+
+SIGNA正式论文明确将SUGRL列为neighborhood-aware GCL方法，并说明SUGRL以anchor的GCN表示和邻居的MLP表示形成正向比较。SIGNA认为固定信任邻居会过度依赖不确定结构信息，因此提出soft neighborhood awareness，让部分邻居在训练轮次间改变正负角色。
+
+这属于作者明确的问题递进与机制发展，不是直接继承multiplet loss。SIGNA参考文献列有PHASES对应论文，但目前仅确认引用关系，不认定算法继承。详见[R3-6 R2](W005_STAGE1_R3_REGISTER_RECONCILIATION_R2_2026-11-30.md)。
