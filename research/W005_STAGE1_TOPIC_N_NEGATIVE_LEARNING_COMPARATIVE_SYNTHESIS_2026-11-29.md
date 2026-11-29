@@ -341,6 +341,7 @@ GRAIL公开仓库中的关键选择文件为空，balanced loss调用缺失，�
 |---|---|---|
 | P033 | [HCHSM](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HCHSM.md) | 节点—图、节点—子图和节点—节点多层比较中逐层选择困难样本；主要负对象来自corrupted views，不是传统真实节点负池。 |
 | P030 | [GraphRank](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/GraphRank.md) | 同节点跨视图为正、随机真实节点为负，但用margin排序目标而非全库InfoNCE；负样本主要是目标函数中的比较对象。 |
+| P076 | [CL-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CL_GCL.md) | 公开同名实现以社区为anchor、所属成员为正、其他社区为负；论文全文和作者最终实现对应关系未确认。 |
 | P037 | [ID-MixGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ID_MixGCL.md) | 混合身份表示作为query，对两个来源节点形成软正目标，其他真实节点仍作为负；没有额外保留一套完整未混合GRACE目标。 |
 | P042 | [LCN](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/LCN.md) | 同一节点不同层表示为正，其他真实节点在层内/跨层分母中作为负；改变负比较所处的表示层次。 |
 | P057 | [SGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SGCL.md) | 用图邻近关系形成软吸引/排斥目标，改变普通InfoNCE负分母；不能按普通负样本加权理解。 |
