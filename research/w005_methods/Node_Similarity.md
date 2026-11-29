@@ -42,3 +42,14 @@ Table2 GCA→GCA+ Computers87.49→88.15、Photo92.03→92.52、WikiCS76.46→78
 与IFL-GCL的关系：两者都试图从关系信息恢复潜在正样本，但Node Similarity使用原始属性/PPR，IFL-GCL使用InfoNCE训练后的表示相似度；当前没有证据确认直接继承。与GALE相比，Node Similarity保留连续anchor条件分布和InfoNCE，GALE使用结构/属性等价交集及成对目标。
 
 证据边界：本轮确认的是2022预印本的前序关系；KDD 2024正式ACM全文仍不可访问，不能默认正式版与预印本逐式、逐项消融完全一致。固定作者代码及评价边界按原文档保留。
+
+
+## R3-6 R6：KDD正式版本题录与证据边界（2026-11-30）
+
+KDD 2024官方Research Track页面、作者Yao Ma的正式出版物列表及DBLP记录确认正式论文题名为 **Enhancing Contrastive Learning on Graphs with Node Similarity**，作者Hongliang Chi、Yao Ma，发表于KDD 2024，页456–465，DOI 10.1145/3637528.3671898。
+
+较早的arXiv:2208.06743版本题名为 **Enhancing Graph Contrastive Learning with Node Similarity**，作者和研究主题相同。正式版题名有变化，但不能据此推断公式和实验未变。
+
+本轮对前序关系的具体机制分析仍以2022预印本可读全文和作者官方GRACE+/GCA+代码为依据：DCL与监督对比学习提供去偏/多正关系背景，GRACE/GCA是节点实例对比基础框架，Graph-MLP等为邻近方法。正式KDD 2024 ACM全文当前无法访问（出版社页面403），所以正式版Related Work、公式、消融和代码差异未能逐项复核；预印本公式和表格不能冒充正式KDD版结果。
+
+**资料隔离说明：** 本次补充只使用2022 arXiv原文、KDD官方会议页面、作者正式出版物列表、DBLP题录和作者公开代码，没有使用W003或其他W001–W004历史研究内容。原方法文档中的历史链接仅保留为既有来源记录，不作为本轮判断依据。
