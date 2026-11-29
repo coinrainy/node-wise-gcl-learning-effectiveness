@@ -2,7 +2,7 @@
 
 日期：2026-11-29  
 分支：phase2/w005-open-gcl  
-状态：**阶段0已完成；R1–R4已完成；资产盘点与身份核对R1–R4已完成；当前开始建立去重资产索引，阶段1最终验收尚未开始。**
+状态：**阶段0已完成；R1–R4身份核对已完成；B去重资产索引已完成；E/F索引及阶段1最终验收尚未完成。**
 
 本路线已根据用户最新决定重新整理。它取代阶段0之前的总体流程安排；旧版本保存在research/archive中，仅供历史追溯。具体执行必须遵循[阶段0研究边界、资料来源与反路径依赖约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)、本分支[STATE](STATE.md)及main最新[AGENTS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)。
 
@@ -101,7 +101,7 @@ R1发现的12项共享引用全部完成正式身份、目标文档和主入口�
 - DCMSL的B固定链接与F当前主文档blob一致；E文档继续作为补充。
 - 其他共享链接均指向已核对的现有目标文档。
 
-**R4已完成上述不同文件名重复核对。** 当前按第3.9节建立去重资产索引，先B、再E、F。旧integrated-review历史报告继续排除在阶段1证据之外。
+**R4已完成上述不同文件名重复核对。** B去重资产索引已完成（见第3.9节）；下一步建立E索引，再进行F。旧integrated-review历史报告继续排除在阶段1证据之外。
 
 ### 3.8 不同文件名重复核对R4与资产索引启动
 
