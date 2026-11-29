@@ -28,18 +28,18 @@ R2已完成DCMSL身份核对。本轮实际处理剩余11项，并回看DCMSL的
 
 | 方法 | 正式论文身份 | 来源引用 | W005主入口 | 当前证据状态 |
 |---|---|---|---|---|
-| CaliGCL | *CaliGCL: Calibrated Graph Contrastive Learning via Partitioned Similarity and Consistency Discrimination*，NeurIPS 2025，DOI 10.52202/085713-4228 | B → F | F | 论文核心机制及作者实验已核；代码ZIP虽有公开入口，但未能检查实际实现 |
-| DPCAC | *DPCAC: Effective multi-scale graph contrastive learning via dual-perspective clustering and adaptive contrast*，Knowledge-Based Systems 328 (2025), 114247，DOI 10.1016/j.knosys.2025.114247 | B → E | E | 出版社预览和作者主训练代码已核；全文方法与作者消融未取得 |
-| DCMSL | *Dual influenced community strength-boosted multi-scale graph contrastive learning*，Knowledge-Based Systems 304 (2024), 112472，DOI 10.1016/j.knosys.2024.112472 | B → F；E另有补充文档 | F | 出版社预览及作者核心代码已核；全文、作者消融及部分预处理来源未核 |
-| RELGCL | *Rethinking Graph Contrastive Learning Through Relative Similarity Preservation*，IJCAI 2025，DOI 10.24963/ijcai.2025/358 | B → F | F | 正式论文核心机制和作者实验已核；未取得可核实作者代码 |
-| NCLA | *Neighbor Contrastive Learning on Learnable Graph Augmentation*，AAAI 2023, 9782–9791，DOI 10.1609/aaai.v37i8.26168 | B → E | E | 正式论文核心机制、固定作者代码和主要消融已核；未运行 |
-| GraphECL | *Efficient Contrastive Learning for Fast and Accurate Inference on Graphs*，ICML 2024, PMLR 235:54363–54381 | B → F | F | 正式论文、同配图主代码及主要消融已核；采样分支等价性未核 |
-| SimGRL | *SimGRL: a simple self-supervised graph representation learning framework via triplets*，Complex & Intelligent Systems 9 (2023), 5049–5062，DOI 10.1007/s40747-023-00997-6 | B → F | F | 正式论文核心机制和作者实验已核；未取得可确认作者源码 |
-| C2F | *Coarse-to-Fine Contrastive Learning on Graphs*，IEEE TNNLS 35(4) (2024), 4622–4634，DOI 10.1109/TNNLS.2022.3228556 | B → F | F | 作者稿核心框架和实验已核；正式出版全文、代码及部分公式/梯度细节仍待核 |
-| G-Zoom | *Toward Graph Self-Supervised Learning With Contrastive Adjusted Zooming*，IEEE TNNLS 35(7) (2024), 8882–8896，DOI 10.1109/TNNLS.2022.3216630 | E → F | F | 正式论文全文、方法、算法和消融已核；未找到可确认的作者官方代码 |
-| MERIT | *Multi-Scale Contrastive Siamese Networks for Self-Supervised Graph Representation Learning*，IJCAI 2021, 1477–1483，DOI 10.24963/ijcai.2021/204 | E → F | F | 正式论文和作者代码核心训练/评价路径已静态核查；未运行，论文与代码存在目标实现差异 |
-| IGCL-CS | *Improving Graph Contrastive Learning with Community Structure*，UAI 2025, PMLR 286:568–585 | F → E | E | 正式论文及中型同配图作者代码路径已核；代码存在EMA方向、损失广播和评价边界问题，未运行 |
-| S3-CL | *Eliciting Structural and Semantic Global Knowledge in Unsupervised Graph Contrastive Learning*，AAAI 2023, 7378–7386，DOI 10.1609/aaai.v37i6.25898 | F → E | E | 正式论文核心机制及公开代码已核；公开main路径与论文完整机制有重大差异 |
+| [CaliGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/CaliGCL.md) | *CaliGCL: Calibrated Graph Contrastive Learning via Partitioned Similarity and Consistency Discrimination*，NeurIPS 2025，DOI 10.52202/085713-4228 | B → F | F | 论文核心机制及作者实验已核；代码ZIP虽有公开入口，但未能检查实际实现 |
+| [DPCAC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DPCAC.md) | *DPCAC: Effective multi-scale graph contrastive learning via dual-perspective clustering and adaptive contrast*，Knowledge-Based Systems 328 (2025), 114247，DOI 10.1016/j.knosys.2025.114247 | B → E | E | 出版社预览和作者主训练代码已核；全文方法与作者消融未取得 |
+| [DCMSL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/DCMSL.md) | *Dual influenced community strength-boosted multi-scale graph contrastive learning*，Knowledge-Based Systems 304 (2024), 112472，DOI 10.1016/j.knosys.2024.112472 | B → F；E另有补充文档 | F | 出版社预览及作者核心代码已核；全文、作者消融及部分预处理来源未核 |
+| [RELGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/RELGCL.md) | *Rethinking Graph Contrastive Learning Through Relative Similarity Preservation*，IJCAI 2025，DOI 10.24963/ijcai.2025/358 | B → F | F | 正式论文核心机制和作者实验已核；未取得可核实作者代码 |
+| [NCLA](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/NCLA.md) | *Neighbor Contrastive Learning on Learnable Graph Augmentation*，AAAI 2023, 9782–9791，DOI 10.1609/aaai.v37i8.26168 | B → E | E | 正式论文核心机制、固定作者代码和主要消融已核；未运行 |
+| [GraphECL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/GraphECL.md) | *Efficient Contrastive Learning for Fast and Accurate Inference on Graphs*，ICML 2024, PMLR 235:54363–54381 | B → F | F | 正式论文、同配图主代码及主要消融已核；采样分支等价性未核 |
+| [SimGRL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/SimGRL.md) | *SimGRL: a simple self-supervised graph representation learning framework via triplets*，Complex & Intelligent Systems 9 (2023), 5049–5062，DOI 10.1007/s40747-023-00997-6 | B → F | F | 正式论文核心机制和作者实验已核；未取得可确认作者源码 |
+| [C2F](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/C2F.md) | *Coarse-to-Fine Contrastive Learning on Graphs*，IEEE TNNLS 35(4) (2024), 4622–4634，DOI 10.1109/TNNLS.2022.3228556 | B → F | F | 作者稿核心框架和实验已核；正式出版全文、代码及部分公式/梯度细节仍待核 |
+| [G-Zoom](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/G_Zoom.md) | *Toward Graph Self-Supervised Learning With Contrastive Adjusted Zooming*，IEEE TNNLS 35(7) (2024), 8882–8896，DOI 10.1109/TNNLS.2022.3216630 | E → F | F | 正式论文全文、方法、算法和消融已核；未找到可确认的作者官方代码 |
+| [MERIT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MERIT.md) | *Multi-Scale Contrastive Siamese Networks for Self-Supervised Graph Representation Learning*，IJCAI 2021, 1477–1483，DOI 10.24963/ijcai.2021/204 | E → F | F | 正式论文和作者代码核心训练/评价路径已静态核查；未运行，论文与代码存在目标实现差异 |
+| [IGCL-CS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/IGCL_CS.md) | *Improving Graph Contrastive Learning with Community Structure*，UAI 2025, PMLR 286:568–585 | F → E | E | 正式论文及中型同配图作者代码路径已核；代码存在EMA方向、损失广播和评价边界问题，未运行 |
+| [S3-CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/S3_CL.md) | *Eliciting Structural and Semantic Global Knowledge in Unsupervised Graph Contrastive Learning*，AAAI 2023, 7378–7386，DOI 10.1609/aaai.v37i6.25898 | F → E | E | 正式论文核心机制及公开代码已核；公开main路径与论文完整机制有重大差异 |
 
 上述身份信息均能由对应正式会议/期刊记录或论文原文链接追溯。证据状态沿用目标单篇文档中的核查边界，不因本轮确认论文身份而自动升级。
 
@@ -71,7 +71,7 @@ R2已完成DCMSL身份核对。本轮实际处理剩余11项，并回看DCMSL的
 
 - B README链接指向F的 \`DCMSL.md\`，固定提交中的blob与F当前文件完全一致（blob \`5c7f46f893e3bb5962150681d089f63dcfd6b5be\`）。
 - E另有一份 \`DCMSL.md\`，不是另一个论文。E文档保留出版社预览和早期作者代码核查；F文档保留更完整的固定代码路径、实际参数配置、节点/社区目标及梯度和评价边界。
-- R2已确认F为主入口、E为补充。本轮不重复研究或重新改变该决定。
+- R2已确认F为主入口、E为补充：[F主文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/DCMSL.md)；[E补充文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DCMSL.md)。本轮不重复研究或重新改变该决定。
 - 两份文档都不能被合并表述成“正式全文已核”：正式全文和作者数值消融仍未取得。F文档的代码静态分析与E文档的出版社预览应分别标明来源。
 
 **归属：** F主入口，E补充；B链接指向F主入口。保持R2决定。
