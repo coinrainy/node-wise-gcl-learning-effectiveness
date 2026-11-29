@@ -149,3 +149,30 @@ LCN is already documented in F-R9 and is not a new R24 paper. The two methods sh
 - **MUX-GCL:** uses two augmented views and compares the final layer with every encoder scale. It additionally estimates effective-patch positional affinity and weights the real-node negative contributions.
 
 Thus, MUX-GCL is not simply another name for LCN or a duplicate of its two-level comparison. Both support C3, while MUX-GCL adds a broader scale-wise comparison and explicit soft weighting of negative nodes. Neither method assigns different semantic tasks to different nodes or creates a separate community-level readout.
+
+## R3-6 R7：跨尺度与负样本学习两条前序线索（2026-11-30）
+
+Electronics正式全文Related Work将前序研究分成两条：
+1. **跨尺度GCL：** DGI的node-patch/graph-summary、InfoGraph的不同尺度子结构、MVGRL的扩散增强patch-to-graph；
+2. **负样本处理：** ProGCL、AUGCL的可靠性/不确定性估计，以及HomoGCL将邻居作为正样本的关系调整。
+
+作者明确认为已有跨尺度方法可能因大尺度patch引入不一致信息而污染表示；同尺度负样本方法则不能直接处理跨尺度patch重叠导致的假负问题。
+
+### MUX-GCL实际改变的学习组织
+
+- 将同一GCN的每一层节点表示视为以该节点为中心的“effective patch”，不是显式池化生成的子图摘要；
+- 最终层表示与另一增强视图中的各中间层表示建立跨尺度正关系；
+- 不同中心节点的跨层表示仍进入负向比较；
+- 用Node2Vec或VGAE得到的纯拓扑表示，池化成不同hop patch的结构表示，再以位置亲和度给负项赋权；
+- 所有层级仍围绕同一节点身份任务组织，不是节点—社区、节点—图摘要或多个独立语义任务。
+
+### 前序关系判断
+
+- **DGI/InfoGraph/MVGRL：** 明确的跨尺度研究先例，MUX-GCL发展的是patch对象构造和比较组织；不应称为MVGRL的直接算法版本。
+- **GRACE/GCA：** 同尺度节点InfoNCE的基础参照；MUX-GCL扩展其比较尺度。
+- **ProGCL/AUGCL/HomoGCL：** 负样本可靠性/关系调整的相关前序；MUX-GCL把拓扑位置亲和度用于跨尺度patch负项，属于问题适配，不是沿用其BMM/不确定性估计器。
+- **LCN：** 本轮同主题比较资产而非MUX-GCL原文直接前序。LCN在单图浅深层之间比较同一节点；MUX-GCL在两增强视图间由最终层对各中间层比较，并另设patch亲和度负权。
+
+### 贡献与证据边界
+
+MUX-GCL的贡献是将跨尺度patch表示与拓扑软负样本组织结合起来，而不是增加不同语义任务。其ω=1−η是结构亲和度代理权重，不能当作经过校准的真实假负概率。作者代码快照缺少依赖/配置且存在test-selection边界，未运行；作者实验不证明该权重在所有同配图上都能提升冻结分类。
