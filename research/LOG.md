@@ -1158,3 +1158,46 @@ B/E两份gCooL文档把论文题名写成“Graph Contrastive Learning via Learn
 ### 下一步
 
 检查不同文件名但可能指向同一论文的剩余资产。先用README及单篇文档正式题名、作者、DOI/arXiv作元数据级筛查；只对候选回看必要身份信息，不重读全文、不开展大范围新文献搜索。发现候选先记录，不直接合并或删除；身份确认后再判断主入口。
+
+
+---
+
+## 2026-11-29 — W005阶段1资产身份核对R4：不同文件名下的同论文记录与近似名称排查
+
+### 本轮目标
+
+对B/E/F 214份本地Markdown资产进行元数据级筛查，识别文件名不同但指向同一正式论文的记录；同时排除容易因相近题名、缩写、DOI引用或同一研究脉络而被误合并的不同论文。
+
+### 确认的三组重复
+
+1. **PNS / Probing_Negative_Sampling（B内）**：同一ECML PKDD 2021论文，正式题名*Probing Negative Sampling for Contrastive Learning to Learn Graph Representations*，作者Shiyi Chen等，DOI 10.1007/978-3-030-86520-7_27。建议PNS.md为W005主入口，Probing_Negative_Sampling.md作为同论文历史重复记录。后者含W001 R25历史内容；PNS.md末尾含Suitable/W001实验段落，均不得作为阶段1证据。Springer正式章节页已核对题名、作者、会议和页码。
+2. **Injective Multi-Scale GCL / MS-CIA（E/F）**：同一TKDE 2024论文，正式题名*Multi-Scale Self-Supervised Graph Contrastive Learning With Injective Node Augmentation*，作者Haonan Zhang等，DOI 10.1109/TKDE.2023.3278463。建议E/Injective_MultiScale_GCL.md为主入口，F/MS_CIA.md为补充。F中的二级survey分类只能标为二级来源，不是作者证据；F README关于“复用E主文档”与实际存在MS_CIA.md不一致。
+3. **UGCL IJCAI2025（B/F）**：同一IJCAI 2025论文，正式题名*Uncertainty-guided Graph Contrastive Learning from a Unified Perspective*，作者Zhiqiang Li等，DOI 10.24963/ijcai.2025/629。建议F/UGCL_IJCAI2025.md为主入口，B/UGCL.md为补充。F文档有完整论文/公式核查；B文档保留不确定性公式及负目标边界的补充分析。F README称F为主入口、B复用，但B仍有本地UGCL.md。
+  
+### 近似名称但不应合并
+
+- CGC与CCGC：不同DOI和出版记录；CCGC明确为CGC的压缩扩展，保留两篇并链接研究关系。
+- M3SGCL/MSSGCL、MHGC/MSCH：不同论文身份，不因多尺度/困难样本名称相近而合并。
+- GTCA/GCL-GT：不同论文；GTCA文档提及GCL-GT DOI是关联引用，不是身份匹配。
+- B的MDGCL与F的MDGCL-Multiple Diffusion：不同论文。
+- UGCL ICDM2022与IJCAI2025：不同论文。
+- ASP 2023与ASP-adaptive 2025：不同出版记录和DOI，属于相关研究脉络。
+- MHVGCL与MHGCL-HA：不同正式题名和DOI，作者重合不足以认定同一论文。
+
+### 计数纠错
+
+R2报告曾将七组同名文档写成21份实例，这是算术错误。实际为LCN三份、其余六组各两份，共15份文件实例、7篇论文、8份额外副本。R4新增三组、6份文件实例、3篇论文、3份额外副本。合计10组重复关系、21份文件实例、10篇不同论文、11份额外副本。214份本地文件按已确认重复归并后为203个身份组，但这不是唯一论文数。
+
+已修正R2报告、STATE和本LOG中的错误数字。R1的206个文件名组仍是只按同名文件归并后的中间数字，不是最终身份组数。
+
+### 新增报告
+
+[W005阶段1资产身份核对R4：不同文件名下的同论文记录与近似名称排查](W005_STAGE1_ASSET_IDENTITY_R4_DIFFERENT_FILENAME_DUPLICATE_RECONCILIATION_2026-11-29.md)。
+
+### 未执行事项
+
+未修改B/E/F源分支README或单篇文档；未合并、删除、移动或复制任何文件；未使用W001–W004历史研究或Suitable项目实验作为证据；未开展方法综合、研究问题发现、方法候选或实验设计。
+
+### 下一步
+
+资产身份核对R1–R4完成。开始建立简洁、去重、可追溯的研究资产索引，按B、E、F逐步完成，先B。每项只记录正式题名、唯一主入口、重复/补充文档、简要研究内容、证据状态和必要备注；不增加固定机制字段，不建立统一分类，不复制单篇文档。
