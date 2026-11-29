@@ -4,6 +4,18 @@
 面向真实同配属性图，发展有实质贡献、能改善冻结节点表示分类的完整无监督节点级 GCL 方法。长期任务见 [RESEARCH_TOPIC](research/RESEARCH_TOPIC.md)，正式决策见 [DECISIONS](research/DECISIONS.md)，当前工作见本分支 [STATE](research/STATE.md)，用户最新明确反馈优先。
 预训练不使用真实标签、类别数及标签派生监督，保留传统真实节点级负样本；冻结编码器后训练线性分类器，测试用于最终评价。具体方法和创新位置开放。预测、遮蔽重建不作为核心任务，图增强不是默认创新入口；既有正式排除及具体暂停按其范围解释。
 
+## W005总体研究认识阶段的资料隔离例外（2026-11-29）
+
+当W005总协调STATE标记当前处于“总体研究认识”阶段时，优先遵循W005的[阶段0研究边界、资料来源与反路径依赖约定](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。该阶段对本文件中一般性的“先读SHARED_METHOD_DEVELOPMENT”要求作如下专门例外：
+
+- 阶段1只以W005-B、W005-E、W005-F的原始研究资产及对应论文、作者代码和作者实验为主要知识来源；分支报告中混入的Suitable或W001–W004内容必须跳过。
+- 不读取或使用W001–W004历史研究和Suitable项目实验；不把它们通过摘要、共享文档或旧报告间接带入。
+- 不把main的SHARED_METHOD_DEVELOPMENT.md作为整体输入，因为它混合了成熟方法知识与历史研究/项目实验。需要的论文机制回到B/E/F单篇资产及原始来源核实。
+- 不把B/E/F当作GCL领域边界，也不把已有兴趣当作搜索议程。main的RESEARCH_TOPIC用于恢复项目目标；传统节点级负样本要求在阶段1不作为文献理解和筛选条件，是否调整项目约束留待总体认识形成后讨论。
+- W005旧方法候选和已撤回的总体入口只作历史归档，不自动续接。阶段1不提出具体研究问题、方法候选或实验安排。
+
+此例外仅适用于W005总体研究认识阶段，不改变main长期研究目标，不修改B/E/F既有研究结论，也不改变其他W的工作范围。阶段1结束后，是否恢复一般共同知识与实验资产的使用，由用户根据后续阶段另行决定。
+
 ## 从已经有效的学习方式出发
 先读本分支 STATE 和 [main 的共同研究基础](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)，再按当前研究问题进入原文、代码、历史实验和 [RESEARCH_GUIDE](research/RESEARCH_GUIDE.md)。已有知识服务于实际方法发展，不必逐轮重复综述或读取全部历史。main 维护跨 W 正面证据、重要反例、成熟方法入口和共享研究认识；各 W 保持独立状态、报告及探索空间。
 
