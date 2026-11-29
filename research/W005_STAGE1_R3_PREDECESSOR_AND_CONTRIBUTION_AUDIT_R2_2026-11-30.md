@@ -18,7 +18,7 @@ R3-1已经核查ASP→ASP-adaptive、GSC→FOSSIL、GMI→GMI++、N2N会议/期�
 主要依据：
 - N专题纯文献综合第2–6、10–12节；
 - B阶段3纯文献综合、B-R1与B-R2；
-- ProGCL、HBNM、AUGCL、AdaS、GDCL、SAGCL-Zhao、DGCL-PU、NML-GCL、PNS、NegAmplify、PHASES、ConCur、E2Neg、E²GCL、GRAIL等单篇方法资产；
+- ProGCL、HCL（B资产索引名HBNM/HCL）、AUGCL、AdaS、GDCL、SAGCL-Zhao、DGCL-PU、NML-GCL、PNS、NegAmplify、PHASES、ConCur、E2Neg、E²GCL、GRAIL等单篇方法资产；
 - 对应原论文和作者公开代码/作者实验的既有静态核查。
 
 本轮没有重新运行作者代码，没有扩大原始论文池，没有使用W001–W004项目历史实验，不提出项目方法或实验方案。
@@ -36,11 +36,11 @@ R3-1已经核查ASP→ASP-adaptive、GSC→FOSSIL、GMI→GMI++、N2N会议/期�
 
 ## 1. 负样本可靠性与困难程度：从跨领域分布方法到图上不同关系估计
 
-### 1.1 DCL、HBNM与ProGCL：跨领域前序思想，ProGCL的图上问题重述
+### 1.1 DCL、HCL与ProGCL：跨领域前序思想，ProGCL的图上问题重述
 
 **DCL（NeurIPS 2020）**处理的是整体负分布中混入潜在同类样本导致的偏差。它通过正样本先验修正总体负指数质量；它并不逐个识别哪个负样本是假负。
 
-**HBNM/HCL（ICLR 2021）**在DCL框架中进一步改变负样本难度分布，以指数倾斜提高某些高相似负样本的采样/估计权重，并结合去偏校正。它仍不是top-k选择，也不是逐个判断真实类别。
+**HCL（ICLR 2021；B分支资产文件名为HBNM/HCL）**在DCL框架中进一步改变负样本难度分布，以指数倾斜提高某些高相似负样本的采样/估计权重，并结合去偏校正。它仍不是top-k选择，也不是逐个判断真实类别。
 
 **ProGCL（ICML 2022）**指出图神经网络消息传递会使潜在同类节点也具有较高表示相似度。因此，直接把最相似的节点当作最有价值的困难负样本可能适得其反。它将负样本可靠性估计与当前困难程度结合：
 - 用二分量Beta混合模型估计当前节点的负相似度样本属于较可靠负分布的后验；
@@ -48,7 +48,7 @@ R3-1已经核查ASP→ASP-adaptive、GSC→FOSSIL、GMI→GMI++、N2N会议/期�
 - ProGCL-weight保留原有真实负样本身份，只改变其负项贡献；
 - ProGCL-mix进一步构造额外混合负表示，原真实负项仍保留在分母中。
 
-**关系判断：** DCL/HBNM是ProGCL明确讨论和比较的跨领域前序思想，但ProGCL不是简单把视觉领域的难负公式换到图上。它重新解释了图消息传递条件下“高相似”和“有价值的困难负”之间的关系，并将可靠性和困难程度放在同一节点级学习过程中。
+**关系判断：** DCL/HCL是ProGCL明确讨论和比较的跨领域前序思想，但ProGCL不是简单把视觉领域的难负公式换到图上。它重新解释了图消息传递条件下“高相似”和“有价值的困难负”之间的关系，并将可靠性和困难程度放在同一节点级学习过程中。
 
 **贡献边界：**
 - BMM后验是无标签代理，不是真实类别概率的校准保证；
@@ -56,7 +56,7 @@ R3-1已经核查ASP→ASP-adaptive、GSC→FOSSIL、GMI→GMI++、N2N会议/期�
 - 固定作者代码的mix路径与论文所述显式混合负向量并不完全一致，论文机制与代码实现必须分开；
 - 作者Table5支持其具体视觉/图GCL配方的收益，不证明所有高相似负都应被降权。
 
-单篇依据：[DCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/DCL.md)、[HBNM/HCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HBNM.md)、[ProGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ProGCL.md)。
+单篇依据：[DCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/DCL.md)、[HCL（B资产索引名HBNM/HCL）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/HBNM.md)、[ProGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ProGCL.md)。
 
 ### 1.2 ProGCL、AUGCL、AdaS、DGCL-PU、MDGCL与NML-GCL：不是同一个“假负概率估计器”
 
@@ -272,7 +272,7 @@ GraphRank、SGCL、NeRS和RGRL等研究说明，负向学习不仅涉及选谁�
 ## 6. 本轮完成范围与尚未完成内容
 
 ### 已完成
-- 核查DCL/HBNM→ProGCL的跨领域前序思想与图上适配；
+- 核查DCL/HCL→ProGCL的跨领域前序思想与图上适配；
 - 核查GDCL→SAGCL-Zhao的明确方法继承；
 - 区分PHASES与NML-GCL的引用关系和实际机制差异；
 - 区分PHASES与SIGNA的同作者/引用关系及相反掩码作用；
@@ -310,3 +310,9 @@ R3-3已完成后，下一步转向R3-4多视图、表示来源及跨层学习的
 R3-3已完成，固定报告为[W005阶段1 R3-3：群体、邻居、原型、子图与多粒度比较对象的发展关系审计](W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R3_2026-11-30.md)。
 
 本轮将负样本学习审计中尚未处理的比较对象路线继续展开，区分逐成员、邻域聚合、节点—群体代表、群体整体、子图/集合和多粒度对象。下一轮不再回到本轮已完成的对象类型重复整理，转向R3-4多视图、表示来源及跨层学习的发展关系。
+
+---
+
+## 9. R3-5整体复核补充：HCL论文身份（2026-11-30）
+
+本报告中的HBNM/HCL指向同一篇ICLR 2021论文《Contrastive Learning with Hard Negative Samples》，不是两篇独立论文。为避免与其他hard-negative mining方法混淆，关系表和正文统一称HCL；HBNM/HCL仅保留为B分支现有文件索引名。该论文是ProGCL讨论的跨领域困难负样本前序思想之一，不是图节点级GCL方法。
