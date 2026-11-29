@@ -105,19 +105,19 @@ R7-3确认了原版专题表格内部没有重复，并对B/E/F索引中的42篇
 
 | ID | 论文 | 尚未解决的问题 |
 |---|---|---|
-| P052 | PMGCL | 正样本挖掘方法，现有文档确认使用BMM识别潜在正对，但没有足够证据恢复完整负池、额外正目标与分母的精确关系。 |
-| P081 | CueGCL | 基础节点对比保留真实节点负样本的证据存在，但v2正文/作者实现未取得，不能确认是否显式过滤同簇负或只增加群体伪监督。 |
-| P088 | FCGL | 摘要确认fuzzy InfoNCE与连续成员相似度，但具体负样本池、分母和真实节点负作用未核。 |
-| P091 | GCL-CCSE | 社区和子图对象参与正负构造的线索存在，但对象角色、节点级负池和损失组织均未核。 |
-| P093 | GLPACO | 多通道子图扰动与多目标校准已知，负样本池和分母未取得。 |
-| P102 | Injective MultiScale GCL | 仅确认节点/子图/图多粒度观察；各任务的正负对象和节点级负池未取得。 |
-| P104 | M3SGCL | 仅确认多尺度子图视图与Siamese多路径对比；负对象单位、原真实节点负池和各路径目标未核。 |
-| P106 | MEDC | 摘要确认深度聚类引导节点正负样本选择，但未取得完整公式、分母和作者代码。 |
-| P120 | SLGGCL | 摘要提到local/global contrastive learning，无法确认anchor、正负对象、InfoNCE/MI目标和真实节点负池。 |
-| P123 | SR-SPG | 结构鲁棒与稳定原型指导已知，但精确节点负池、原型负项和真实类别数依赖未核。 |
-| P172 | MHVGCL | 多跳视图及节点负向比较仅部分确认；完整分母、同/跨视图负池和评价协议未取得。 |
-| P175 | MSCH | 聚类中心困难样本与阶段式任务组织已知，但负对象究竟是节点还是原型、具体分母和K选择未核。 |
-| P188 | SCGAT | 节点InfoNCE及节点—社区中心目标已知，但InfoNCE分母和真实节点负候选未取得。 |
+| P052 | [PMGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/PMGCL.md) | 正样本挖掘方法，现有文档确认使用BMM识别潜在正对，但没有足够证据恢复完整负池、额外正目标与分母的精确关系。 |
+| P081 | [CueGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CueGCL.md) | 基础节点对比保留真实节点负样本的证据存在，但v2正文/作者实现未取得，不能确认是否显式过滤同簇负或只增加群体伪监督。 |
+| P088 | [FCGL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/FCGL.md) | 摘要确认fuzzy InfoNCE与连续成员相似度，但具体负样本池、分母和真实节点负作用未核。 |
+| P091 | [GCL-CCSE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/GCL_CCSE.md) | 社区和子图对象参与正负构造的线索存在，但对象角色、节点级负池和损失组织均未核。 |
+| P093 | [GLPACO](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/GLPACO.md) | 多通道子图扰动与多目标校准已知，负样本池和分母未取得。 |
+| P102 | [Injective MultiScale GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/Injective_MultiScale_GCL.md) | 仅确认节点/子图/图多粒度观察；各任务的正负对象和节点级负池未取得。 |
+| P104 | [M3SGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/M3SGCL.md) | 仅确认多尺度子图视图与Siamese多路径对比；负对象单位、原真实节点负池和各路径目标未核。 |
+| P106 | [MEDC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MEDC.md) | 摘要确认深度聚类引导节点正负样本选择，但未取得完整公式、分母和作者代码。 |
+| P120 | [SLGGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/SLGGCL.md) | 摘要提到local/global contrastive learning，无法确认anchor、正负对象、InfoNCE/MI目标和真实节点负池。 |
+| P123 | [SR-SPG](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/SR_SPG.md) | 结构鲁棒与稳定原型指导已知，但精确节点负池、原型负项和真实类别数依赖未核。 |
+| P172 | [MHVGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MHVGCL.md) | 多跳视图及节点负向比较仅部分确认；完整分母、同/跨视图负池和评价协议未取得。 |
+| P175 | [MSCH](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MSCH_ASOC2026.md) | 聚类中心困难样本与阶段式任务组织已知，但负对象究竟是节点还是原型、具体分母和K选择未核。 |
+| P188 | [SCGAT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/SCGAT_2026.md) | 节点InfoNCE及节点—社区中心目标已知，但InfoNCE分母和真实节点负候选未取得。 |
 
 这些论文保留为待核资产，不根据摘要推断负对象，也不因证据不足而从全量台账删除。
 
