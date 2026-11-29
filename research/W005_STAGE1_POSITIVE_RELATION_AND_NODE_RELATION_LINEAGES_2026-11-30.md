@@ -425,3 +425,13 @@ SIGNA正式论文的Related Works明确介绍SUGRL：SUGRL使用GCN和MLP，anch
 SIGNA正式参考文献还列有Sun et al. (2023)《Progressive hard negative masking: From global uniformity to local tolerance》（PHASES对应论文）。目前只确认参考文献关系；SIGNA没有在正文中声明继承PHASES的逐步屏蔽算法，不能升级为直接方法继承。
 
 来源：[SIGNA正式AAAI论文](https://ojs.aaai.org/index.php/AAAI/article/download/34282/36437)、[SUGRL正式AAAI论文](https://cdn.aaai.org/ojs/20748/20748-13-24761-1-2-20220628.pdf)。
+
+---
+
+## R3-6 R3补充：AFGRL→GTCA的正样本采样问题递进（2026-11-30）
+
+GTCA正式论文Related Work明确指出，AFGRL在BGRL基础上采用无增强策略，并通过k-means产生正样本；GTCA进一步指出聚类随机性可能影响正样本质量，转而用GCN与NodeFormer两套表示的近邻集合与拓扑近邻集合求交，形成正关系。
+
+统一标记为**作者明确的问题递进与正样本机制发展**，不是代码或完整算法直接继承。GTCA保留同身份正关系，同时加入交集节点的多正比较；AFGRL的正关系由聚类分配产生，二者的任务组织和编码器结构不同。
+
+来源：[GTCA正式AAAI论文](https://ojs.aaai.org/index.php/AAAI/article/download/34054/36209)。
