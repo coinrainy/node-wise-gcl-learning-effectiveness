@@ -316,3 +316,11 @@ R3-3已完成，固定报告为[W005阶段1 R3-3：群体、邻居、原型、�
 ## 9. R3-5整体复核补充：HCL论文身份（2026-11-30）
 
 本报告中的HBNM/HCL指向同一篇ICLR 2021论文《Contrastive Learning with Hard Negative Samples》，不是两篇独立论文。为避免与其他hard-negative mining方法混淆，关系表和正文统一称HCL；HBNM/HCL仅保留为B分支现有文件索引名。该论文是ProGCL讨论的跨领域困难负样本前序思想之一，不是图节点级GCL方法。
+
+---
+
+## 10. R3-6 R2补充：PMGCL与ProGCL、SIGNA与PHASES的引用边界（2026-11-30）
+
+- PMGCL正式参考文献引用ProGCL，但PMGCL用BMM估计潜在正关系，ProGCL用BMM估计真实负样本可靠性。当前应标记为“明确引用＋估计对象不同”，不认定直接算法继承；PMGCL正式全文尚不可读，匿名稿与正式版一致性待核。
+- SIGNA正式参考文献列有PHASES对应论文《Progressive hard negative masking: From global uniformity to local tolerance》，但其正文没有出现PHASES缩写，也未描述继承PHASES的逐步屏蔽算法。应标记为参考文献关系；SIGNA对邻居正负角色的随机切换与PHASES按相似度逐步屏蔽困难负的机制不同。
+- SIGNA明确在相关工作中介绍SUGRL的邻居正向比较，并提出软邻居角色机制。该关系属于作者明确的问题递进与机制发展，非代码/损失直接继承。
