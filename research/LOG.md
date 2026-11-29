@@ -2062,3 +2062,30 @@ POSREL补充AFGRL→GTCA问题递进；VIEWREL补充GRASS/ML²-GCL的跨领域�
 ### 下一批
 
 P184、P194，并继续检查其他专题状态中的未核/资料受限条目。
+
+
+---
+
+## 2026-11-30 — W005阶段1 R3-6 R4：第四批论文前序关系与贡献覆盖台账对照
+
+### 本轮目标
+
+核查P184 RELGCL和P194 SimGRL的论文自身前序工作、目标来源、实际新增及其与其他相对比较方法的边界。
+
+### 主要发现
+
+- P184 RELGCL：作者回顾DGI/GRACE/BGRL及视觉对比学习，比较SUGRL/AFGRL/GraphACL/AUTOSSL等局部绝对关系方法；未发现直接继承某一GCL算法。核心是按结构距离形成集合并执行Pairwise/Listwise相对相似度比较。
+- P194 SimGRL：作者明确回顾DGI/InfoGraph、GRACE/GraphCL/GCA、BGRL及视觉Triplet loss；将Triplet loss改造为邻接驱动的单编码器、单负节点自监督目标。
+- RELGCL与SimGRL均属于相对比较目标，但前者使用结构距离集合比例，后者使用逐triplet hinge margin；没有直接继承证据。
+
+### 台账更新
+
+P184/P194更新为主要前序关系已核。明确待核R主入口由9项降为7项。该7项不是全部未完成关系数量。
+
+### 固定报告
+
+[W005阶段1：202篇论文前序关系与贡献覆盖台账对照（R3-6 R4）](W005_STAGE1_R3_REGISTER_RECONCILIATION_R4_2026-11-30.md)。
+
+### 下一步
+
+逐项追溯P021、P038、P048、P050自身相关工作；P052、P062、P090因正式版本/审稿稿或全文受限，保留证据边界。
