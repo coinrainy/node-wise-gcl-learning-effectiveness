@@ -13,9 +13,9 @@
 - [R5：研究问题、解决方式与论文贡献形成逻辑](W005_STAGE1_R5_PROBLEM_SOLUTION_AND_CONTRIBUTION_LOGIC_2026-11-29.md)；
 - [R5：上下文学习与多任务组织](W005_STAGE1_R5_TASK_ORGANIZATION_AND_CONTEXT_LEARNING_2026-11-29.md)；
 - [R5：前序工作与贡献边界](W005_STAGE1_R5_PREDECESSOR_COMPARISON_AND_CONTRIBUTION_BOUNDARIES_2026-11-29.md)；
-- [B阶段3负样本学习综合](../w005-b-negative-learning/research/W005_B_STAGE3_SYNTHESIS_2026-11-29.md)；
-- [E阶段3群体、成员与多粒度综合](../w005-e-group-learning/research/W005_E_STAGE3_SYNTHESIS_2026-11-28.md)；
-- [F阶段3完整学习组织综合](../w005-f-task-organization/research/W005_F_S3_2_R3_INTEGRATED_LEARNING_ORGANIZATION_AND_EVIDENCE_2026-11-29.md)；
+- [B阶段3负样本学习综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_SYNTHESIS_2026-11-29.md)；
+- [E阶段3群体、成员与多粒度综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_STAGE3_SYNTHESIS_2026-11-28.md)；
+- [F阶段3完整学习组织综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R3_INTEGRATED_LEARNING_ORGANIZATION_AND_EVIDENCE_2026-11-29.md)；
 - [N负样本专题比较](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_COMPARATIVE_SYNTHESIS_2026-11-29.md)。
 
 本轮没有重新阅读全部论文全文，没有开展大范围文献搜索，没有使用W001–W004历史研究或Suitable项目实验。以下是对既有论文动机、机制和综合报告的归纳；不是所有作者共同采用的正式分类。对报告未充分支持的具体事实，不作额外推断。
