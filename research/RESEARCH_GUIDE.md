@@ -1,6 +1,6 @@
 # W005当前研究指南
 
-**当前状态：阶段0已完成；阶段1进行中，R1独立认识恢复已完成。总体研究认识尚未建立。**  
+**当前状态：阶段0已完成；阶段1 R1独立认识恢复和R2跨分支案例核验已完成。总体研究认识尚未建立。**  
 当前研究范围和资料边界以[阶段0约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)为准；本指南只提供执行导航，不另行扩大或改变其范围。
 
 ## 1. 新对话必读顺序
@@ -82,9 +82,11 @@ F的部分综合报告包含Suitable项目实验。阶段1只使用能够明确�
 
 ## 6. 当前研究入口
 
-阶段1 R1已完成，分别形成[B](W005_STAGE1_R1_B_INDEPENDENT_RESTORATION_2026-11-29.md)、[E](W005_STAGE1_R1_E_INDEPENDENT_RESTORATION_2026-11-29.md)、[F](W005_STAGE1_R1_F_INDEPENDENT_RESTORATION_2026-11-29.md)三份独立认识恢复报告，以及[R1质量审查](W005_STAGE1_R1_QUALITY_AND_NEXT_STEP_2026-11-29.md)。
+阶段1 R1已分别形成[B](W005_STAGE1_R1_B_INDEPENDENT_RESTORATION_2026-11-29.md)、[E](W005_STAGE1_R1_E_INDEPENDENT_RESTORATION_2026-11-29.md)、[F](W005_STAGE1_R1_F_INDEPENDENT_RESTORATION_2026-11-29.md)三份独立认识恢复报告，并完成[R1质量审查](W005_STAGE1_R1_QUALITY_AND_NEXT_STEP_2026-11-29.md)。
 
-当前不进行跨方向总体综合。下一轮建议进入阶段1 R2：选取少量跨分支共享的完整论文，回到同一版本原文、作者代码和作者实验，做案例级机制核验，检查不同记录的互补、重复、遗漏和事实差异。案例核验不是方法候选或优先级。R2之后再根据实际盲区定向检查B/E/F以外的GCL研究。
+阶段1 R2已完成，固定报告为[R2跨分支完整方法案例核验](W005_STAGE1_R2_CROSS_BRANCH_CASE_AUDIT_2026-11-29.md)。本轮核验gCooL、S3-CL、LCN，纠正LCN论文目标的一处描述错误，补充gCooL及S3-CL的论文—代码差异，并确认跨分支重复记录存在资产复用，不能计为独立证据。
+
+**下一轮建议进入阶段1 R3：B/E/F之外的开放式GCL研究覆盖审查。** 不把B/E/F主题当作领域边界，也不以传统节点级负样本作为筛选条件。按实际发现的覆盖盲区定向核查完整方法；不以论文数量作为目标。R3仍不提出具体研究问题、方法候选、创新入口、优先级或实验方案。
 
 具体执行路线和质量标准见[W005整体研究路线](W005_RESEARCH_ROADMAP.md)及[阶段0约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。
 
