@@ -12,6 +12,8 @@
 
 **资料：**
 - arXiv v2作者全文：2024-01-07版本，正文、公式、理论、实验表和附录已核；
+**原始资料入口：** [arXiv v2全文](https://arxiv.org/pdf/2301.13340)；[SMU机构仓储acceptedVersion](https://ink.library.smu.edu.sg/sis_research/8611/)；[PubMed正式题录](https://pubmed.ncbi.nlm.nih.gov/38190684/)；[官方代码仓库](https://github.com/mala-lab/AUGCL)。
+
 - SMU机构仓储：标注acceptedVersion；
 - IEEE/ PubMed正式书目信息已核；
 - 官方代码固定提交 `8726f8f3f5b13ee2608db059d2aad96b6007c2ce` 的 `main.py`、`uncertaintymodel.py`、README已静态核查；
