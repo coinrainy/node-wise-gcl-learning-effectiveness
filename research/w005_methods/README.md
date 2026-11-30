@@ -11,7 +11,7 @@
 | [RGRL](RGRL.md) | F2；完整原文/同配图主代码已核，KL方向与代码评价模式边界、项目教师反例 |
 | [RELGCL](RELGCL.md) | F2；完整原文核心目标/消融已核，官方代码及实际选参待核 |
 | [STAR](STAR.md) | F3；原文、核心代码和少样本评价已核，任务适配/读出边界 |
-| [DCMSL](DCMSL.md) | F3；正式预览、核心代码及实际delta配置已核；全文及消融待核；与E重复记录待总协调归并 |
+| [DCMSL](DCMSL.md) | F3；正式预览、核心代码及实际delta配置已核；全文及消融待核；E为补充记录，F为主入口；W005去重索引已明确归属，源分支文档保留互补证据 |
 | [CaliGCL](CaliGCL.md) | F4；原文核心机制、节点结果及消融已核；代码ZIP无法读取，公式歧义待核 |
 | [CurGL](CurGL.md) | F4；正式原文核心任务转换、聚类结果已核；代码、k选择待核；非项目合规源框架 |
 | [WCL](WCL.md) | F4；跨领域，原文两编码器相对难度及线性结果已核；源码/梯度边界待核 |
@@ -88,11 +88,11 @@
 
 [F-R10固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/196c5c82ca1f11d336cfa5b359b2b79b6353447f/research/W005_F_R10_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；E²GCL（旧C1-070）、GCL-LRR（旧C1-042）补深，纠正R9 GCL-LRR历史题名未确认状态；SMHCL半监督邻近。其他七项关联入口按证据层次保留，不算全文深读，保持开放。
 
-[F-R11固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/495d0a415cebc653d9113ee7c7507dac04436458/research/W005_F_R11_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；旧C1-027/117/098补深、MASS新增关联入口；共四份主文档，证据层次不同，不计四篇全新论文或全部合规基线。24篇图学习/图对比相关文档（含邻近）+3篇跨域+H/Z内部资产。F/E的LCN、Str-GCL及DCMSL重复记录待总协调归并，不并发改对方分支。保持开放拓展。
+[F-R11固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/495d0a415cebc653d9113ee7c7507dac04436458/research/W005_F_R11_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；旧C1-027/117/098补深、MASS新增关联入口；共四份主文档，证据层次不同，不计四篇全新论文或全部合规基线。24篇图学习/图对比相关文档（含邻近）+3篇跨域+H/Z内部资产。F/E的LCN、Str-GCL及DCMSL重复记录已在W005去重索引中明确唯一主入口和补充关系；源分支文档保留互补证据，不重复计数或物理合并。该轮为历史拓展记录。
 
 [F-R12固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9bd66acaa9720f36390077a39cbba6bbefc9697b/research/W005_F_R12_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；[CDLG@0aba0703](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/0aba07036e37fe3821cde9d3980a29bad891ae4c/research/w005_methods/CDLG.md)、[GTCA@31d9e474](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/31d9e474b7052ebc620aba87837f87a60e85dbed/research/w005_methods/GTCA.md)、[Local-GCL@9fa912bd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9fa912bd4342a3c945e1d2c47d42ef6688fede8d/research/w005_methods/Local_GCL.md)。GTCA历史C1-047补深、CDLG历史线索整理、Local-GCL本轮全文研究入口。C-AFGCL/GLPACO/SLGGCL/SSD仅预览或摘要；MTGCL/MDGCL已有E/B资产不重复。F当前27篇图学习/图对比相关文档（含邻近）+3篇跨域+H/Z内部资产，非全局去重计数；整体综合暂缓。
 
-[F-R13固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/57d0d50c184624e6c099a79b7620dc0e1a752e92/research/W005_F_R13_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；[MERIT@696ec827](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/696ec82779e3f449533fd14c8ad253ba81435cc8/research/w005_methods/MERIT.md)、[SSD@b04c58cd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b04c58cdfd06efbe7c5211d764831514eb2155a4/research/w005_methods/SSD.md)、[IDEAL@21027da8](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/21027da8e114988152d92f8e436521cf878cc88c/research/w005_methods/IDEAL.md)。轻量五轮覆盖质量检查，不作整体综合；F当前30篇图学习/图对比相关文档（含邻近）+3篇跨域+H/Z内部资产，非全局去重或严格合规计数。E新增CDLG与F既有文档重复，同LCN/Str-GCL/DCMSL待总协调归并。DAMR/TAG2M/cMLPs/GCFormer按证据边界保留，D&C复用历史记录。保持开放拓展。
+[F-R13固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/57d0d50c184624e6c099a79b7620dc0e1a752e92/research/W005_F_R13_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；[MERIT@696ec827](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/696ec82779e3f449533fd14c8ad253ba81435cc8/research/w005_methods/MERIT.md)、[SSD@b04c58cd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b04c58cdfd06efbe7c5211d764831514eb2155a4/research/w005_methods/SSD.md)、[IDEAL@21027da8](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/21027da8e114988152d92f8e436521cf878cc88c/research/w005_methods/IDEAL.md)。轻量五轮覆盖质量检查，不作整体综合；F当前30篇图学习/图对比相关文档（含邻近）+3篇跨域+H/Z内部资产，非全局去重或严格合规计数。E/F的CDLG、LCN、Str-GCL和DCMSL重复记录已在W005去重索引中明确唯一主入口和补充关系；源分支文档保留互补证据，不重复计数或物理合并。DAMR/TAG2M/cMLPs/GCFormer按证据边界保留，D&C复用历史记录。保持开放拓展。
 
 [F-R14固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b76d31c6329c8076cb43ec026ccb7e9e08f00a43/research/W005_F_R14_OPEN_LITERATURE_EXPANSION_2026-11-28.md)；[Contrast-Reg@9d8cecdd](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/9d8cecddf2526ea821c412171e1981be3aec6cdc/research/w005_methods/Contrast_Reg.md)、[POT@023edae6](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/023edae6e89c5ee96ca84b1fe1c67f9376b8229d/research/w005_methods/POT.md)、[ControlG@8b5f6ca5](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/8b5f6ca563c77aa40e5e0a3d4977bf95983d5afc/research/w005_methods/ControlG.md)。两篇直接GCL插件与一篇邻近多目标SSL研究均复用历史C1入口，不计三篇全新发现；F当前33篇图学习/图对比相关文档（含邻近）、3篇跨域及H/Z内部资产。POT公开评价次序新证据、任务比较与任务时间分配均保留，不默认构思或收敛。
 
@@ -321,4 +321,4 @@ F-S3.1、F-S3.2 R1–R3完成；F-S3.3已完成分支内部质量收尾与入口
 
 本轮核对84份本地方法/项目资产与R2映射表、README索引、STATE/LOG和S3.2报告的一致性；修正过时的跨方向下一步说明及关键内部链接。四个发展入口并非四个同层级候选：A/B主要描述学习要求和比较对象，C描述表示职责与最终读出，D描述横向训练组织。入口成熟度、项目适配、作者证据、Suitable反例和必要对照均在报告中分别记录。
 
-**当前状态：** F-R1–R29、F-S3.1、F-S3.2和F-S3.3全部完成。用户明确暂停B/E/F交叉综合；F分支保持独立，等待用户选择具体入口。当前不继续宽泛论文搜索、不自动进入方法构思或训练。
+**当前状态：** F-R1–R29、F-S3.1、F-S3.2和F-S3.3全部完成；F资产已纳入W005阶段1跨专题整合，阶段1于2026-11-30正式关闭。F分支仍作为独立源资产保留，当前暂停、无自动待办；用户未选择具体方法发展入口。
