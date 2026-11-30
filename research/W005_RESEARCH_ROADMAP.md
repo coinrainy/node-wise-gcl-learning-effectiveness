@@ -213,3 +213,12 @@ R04随后补核了[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023
 已完成[负样本集合选择与集合级比较目标比较](w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md)。本轮区分候选集合选择、负样本权重/参与、共同InfoNCE分母、间隔/Triplet/Pair/List相对比较及signed/多层关系目标。W001 R24/R25分别测试anchor条件负权与集合选择，没有测试集合级相对比较。RELGCL、GraphRank、SUGRL、NeRS、C2F等已有不同形式，但项目约束下是否存在值得发展的结合方式尚未确认。
 
 **下一步：** 定向核查RELGCL、GraphRank、SUGRL、NeRS、C2F及POT等方法是否在同一完整目标中结合集合级相对比较与传统节点级InfoNCE；核查真实负池和最终冻结读出。不设计新损失或启动实验。
+
+
+### R10后续：集合级相对比较与传统节点级InfoNCE的直接先例核查（2026-11-30）
+
+已更新[负样本集合选择与集合级比较目标](w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md)。在重点核查的RELGCL、GraphRank、SUGRL、NeRS、C2F和POT中，未发现一个清楚保留标准节点身份InfoNCE，同时对同一anchor的多个真实负样本子集施加显式集合级相对比较的直接先例。
+
+近邻方法已有明确边界：NeRS保留InfoNCE并增加signed relation目标；POT保留InfoNCE并增加正样本与平均负向表示的整体判别；C2F在真实负候选上联合粗/细ListNet目标，但不保留标准InfoNCE为独立损失；RELGCL直接比较节点集合，但不保留传统身份InfoNCE。
+
+**下一步：** 判断集合级相对比较是否提供共同InfoNCE分母和逐负权重没有明确表达的学习要求。若它只是对原有负样本竞争重新分组或加权，则不构成独立问题；若能说明不同真实负样本集合之间的相对关系为何对节点表示有用，再判断是否值得发展为完整GCL方法。不设计新损失或实验。
