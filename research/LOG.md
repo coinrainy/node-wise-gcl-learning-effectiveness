@@ -337,3 +337,10 @@ F分支完成统一学习任务地图反向压力审查，确认R1七环节骨�
 ## 2026-11-29 — W005-F S3.2 R3完成与main共同知识更新
 
 F方向内部知识整合S3.2 R1–R3全部完成，形成[完整学习组织综合与作者/项目证据交叉判断](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R3_INTEGRATED_LEARNING_ORGANIZATION_AND_EVIDENCE_2026-11-29.md)。main STATE同步F进展；SHARED_METHOD_DEVELOPMENT新增五种完整学习组织、作者消融与Suitable历史证据的交叉判断及四个非互斥发展入口。下一步W005总协调开展B/E/F交叉综合；无正式方法选题或训练授权。
+
+
+## 2026-11-30 — main分支历史资料归档与重复入口清理
+
+将W005之前的 `PHASE1_INITIAL_SURVEY.md`、`PHASE1_SYNTHESIS.md` 和 `PHASE2_DIRECTION_DISCOVERY.md` 移入 `research/archive/pre-W005/`，并更新DECISIONS、LOG及literature/INDEX.csv中的来源路径。删除main分支中过期的W005_RESEARCH_ROADMAP副本和重复的B去重索引副本；当前权威版本分别保留在W005工作分支和B源分支。
+
+main根目录README及STATE继续指向当前W005研究导航和状态。历史文件内容未丢弃，归档索引见 `research/archive/README.md`。
