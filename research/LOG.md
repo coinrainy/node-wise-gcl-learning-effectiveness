@@ -3333,3 +3333,37 @@ R06/R07完成后，不继续把关系更新/反馈作为默认研究入口。下
 - 更新W005 STATE、ROADMAP、README和LOG；
 - 后续同步跨W可复用的融合表示训练与最终读出组织认识到main SHARED_METHOD_DEVELOPMENT；
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
+
+
+---
+
+## 2026-11-30 — W005 R10：负样本集合选择与集合级比较目标
+
+### 本轮目标
+
+结合阶段1 O专题与B方向负样本学习资产，区分负样本集合选择和集合级相对比较目标，判断是否存在值得继续研究的具体学习问题。
+
+### 实际工作
+
+- 对照PNS、ProGCL、AdNGCL、NegAmplify、NML-GCL、GraphRank、SUGRL、RELGCL、NeRS、C2F；
+- 复用B R16和B S3.4对共同分母、不同负来源、同一负集合不同参照、Pair/List和多层目标的机制核查；
+- 对照W001 R24/R25，区分anchor条件负权与候选集合选择，避免把它们当作集合级相对目标实验；
+- 结合W003条件关系目标、W004负权/成员辅助及最终读出证据，判断相对比较目标的项目适配性。
+
+### 主要认识
+
+- PNS/R25改变候选集合；ProGCL/AdNGCL/NegAmplify/NML-GCL改变负项权重或参与；共同InfoNCE分母使负项通过归一化相互影响，但不等于负样本—负样本直接比较。
+- GraphRank/SUGRL/RELGCL提供间隔、Triplet、Pair/List等相对比较要求；NeRS/C2F提供signed或多层关系目标。
+- W001 R24测试anchor条件负权，R25测试候选集合选择，均未测试集合级相对比较目标。R24强配方增益很小，R25复杂facility未超过简单替代；不能用这两个实验否定其他目标形式。
+- 现有方法是否在保留传统节点级真实负样本的同时，结合集合级相对目标，仍需定向核查；当前不将其认定为研究空白。
+
+### 研究判断与接续
+
+当前待继续问题是：在保留传统节点级真实负样本竞争的前提下，是否需要显式表达同一anchor负样本集合内部的相对学习要求。下一步检查RELGCL、GraphRank、SUGRL、NeRS、C2F及POT等方法的完整目标、真实负池和冻结读出；不设计新损失或启动实验。
+
+### 更新位置
+
+- 新增报告：w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md；
+- 更新W005 STATE、ROADMAP、README和LOG；
+- 后续同步跨W可复用的集合选择与目标形式区别到main SHARED_METHOD_DEVELOPMENT；
+- 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
