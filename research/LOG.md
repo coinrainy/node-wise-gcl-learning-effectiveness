@@ -777,3 +777,10 @@ W005总协调R3-6 R10对P140 DCLN与DGI/MVGRL、GGD的关系进行代码级复�
 - 将本地RESEARCH_TOPIC、DECISIONS和SHARED_METHOD_DEVELOPMENT改为main权威文件入口，避免维护重复副本；
 - 在RESEARCH_GUIDE顶部标明历史指南属性，并修正STATE入口；
 - 本轮仅整理导航和连续性规则，未新增论文研究、方法候选或Suitable实验。
+
+
+## 2026-11-30 — F方向目录最后校正
+
+补充校准F方法目录中的历史R19交接说明和任务角色术语，将通用anchor/key/context表述改为损失计算节点、候选比较对象和上下文表示的参与方式。
+
+本次仅修订表达与历史状态说明，不改变单篇论文事实、作者实验或方向研究结论。
