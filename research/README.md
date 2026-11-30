@@ -72,6 +72,12 @@
 - [B去重资产索引](W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
 - [E去重资产索引](W005_E_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
 - [F去重资产索引](W005_F_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
+
+**B/E/F源分支状态：** 三个方向内部研究和质量收尾均已完成，目前作为知识资产分支保留，没有自动待执行任务。它们保存单篇方法文档和方向内部综合，后续是否重新使用或重启，由具体研究任务决定。
+
+- [B：负样本学习知识资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/README.md)
+- [E：群体、成员与多粒度学习知识资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/README.md)
+- [F：学习任务与训练组织知识资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/README.md)
 - [单篇方法研究资产规范](W005_METHOD_ASSET_GUIDE.md)：说明B/E/F单篇论文文档的内容、证据和去重要求。
 - [R2剩余资产核对](W005_STAGE1_R2_REMAINING_ASSET_COVERAGE_AUDIT_2026-11-30.md)：核对未直接进入五项专题报告的资产。
 - [R3-6 R10关系核查](W005_STAGE1_R3_REGISTER_RECONCILIATION_R10_DCLN_GGD_DGI_MVGRL_2026-11-30.md)：最后一批定向前序关系与机制核查。
