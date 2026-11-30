@@ -121,7 +121,7 @@
 
 
 
-[R19固定报告](../W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)：补充SLGGCL的local-local/local-global MI任务主张、M3SGCL的online/target多路径子图对比、MS-CIA的InfoNCE+JS二级分类线索、EA-MGCL社区中心与density/pooling任务片段，以及SDCL正式题录。均按证据等级区分，未核实的anchor/positive/negative、真实节点负池、共享梯度和冻结读出不补写。R19部分完成，C2仍未判充分。下一轮R21继续扩展子图、全局与层次关系研究及真实节点负样本交集，不进入整体综合。
+[R19固定报告](../W005_F_R19_MULTIGRANULAR_TASK_OBJECTS_2026-11-28.md)：补充SLGGCL的local-local/local-global MI任务主张、M3SGCL的online/target多路径子图对比、MS-CIA的InfoNCE+JS二级分类线索、EA-MGCL社区中心与density/pooling任务片段，以及SDCL正式题录。均按证据等级区分，未核实的当前节点、正负样本对象、真实节点负样本集合、共享梯度和冻结读出不补写。R19当时部分完成，C2当时仍未判充分；后续R21至R29及F-S3.1至S3.3均已完成。文末下一轮计划仅为历史交接。
 
 
 ## R20 新增单篇方法资产（2026-11-28）
@@ -291,7 +291,7 @@
 - [R2映射复核报告](../W005_F_S3_1_R2_MAPPING_REVIEW_2026-11-28.md)
 - [R3反向压力审查报告](../W005_F_S3_1_R3_REVERSE_PRESSURE_AUDIT_2026-11-28.md)
 
-R3确认R1七环节地图和R2的T1–T8/C1–C6索引可以描述现有主要资产。后续比较时显式区分anchor/key/context参与、目标来源与梯度路径、任务间耦合方式；负对象继续区分N-real、N-group、N-context、N-corrupt、N-mismatch，并补充N-edge/N-feature子类。R1–R3完成，下一项F-S3.2。
+R3确认R1七环节地图和R2的T1–T8/C1–C6索引可以描述现有主要资产。后续比较时显式区分损失计算节点、候选比较对象、上下文表示的参与方式，以及目标来源、梯度路径和任务间耦合方式；负对象继续区分N-real、N-group、N-context、N-corrupt、N-mismatch，并补充N-edge/N-feature子类。R1–R3完成，下一项F-S3.2。
 
 
 ## F-S3.2 方向内部实质比较（2026-11-29）
