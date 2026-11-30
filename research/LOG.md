@@ -3905,3 +3905,10 @@ P113–P128共16篇完成首轮逐篇整理。对P116跨领域、P119异常检�
 - 新增：research/paperwise_problem_collection/batch-21-p161-p168.md；
 - 更新：paperwise问题总索引、W005 README/STATE/LOG/RESEARCH_GUIDE/ROADMAP及main STATE；
 - 未修改Suitable，未启动训练，未确定正式选题。
+
+
+### 本批附带的题录纠错
+
+- 在对照Springer正式题录时，发现F分支既有MDGCL（Multiple Graph Diffusion Methods）单篇文档的作者字段与正式出版记录不一致。
+- 已将作者更正为Yuqiang Li、Yi Zhang、Chun Liu，并在批次21 P168记录中注明以Springer正式题录为准。
+- 此项为既有文档的书目信息纠错，不改变论文机制描述或研究判断。
