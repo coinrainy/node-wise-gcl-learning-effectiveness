@@ -150,3 +150,6 @@
 
 
 最新研究报告：[R10：负样本集合选择与集合级比较目标](w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md)。当前下一步判断集合级相对比较是否提供共同分母和逐负权重没有明确表达的独立学习要求。
+
+
+最新研究报告：[R10：负样本集合选择与集合级比较目标](w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md)。当前下一步判断不同真实负样本集合之间的相对关系是否提供独立学习要求；项目不固定InfoNCE。
