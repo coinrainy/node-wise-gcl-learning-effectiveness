@@ -125,7 +125,7 @@
 
 **主题二第三轮已形成[多个负样本在对比损失中的组织与梯度作用报告](../W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)**：区分负集合选择与对比损失本身。常见节点级InfoNCE中，各负样本分别与当前节点计算相似度并共同进入分母，梯度通过共同分母归一化耦合，但不等于负样本之间直接对比。NegAmplify/AdNGCL按难度分组后仍使用共同分母；PNS的DPP作用于集合选择且核索引有疑点；GRAIL提出balanced contrastive loss但公式/实现缺失；B²修订正负pair关系不等于负样本间直接对比。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二已阶段性收束，下一步转入主题三“负样本对象如何构造与组合”。
 
-**主题三第一轮已形成[负样本表示的构造方式及其在GCL中的实际角色报告](../W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)**：比较ProGCL-mix构造额外负样本表示、M-Mix使用混合后的当前节点表示、ID-MixGCL混合节点表示与身份目标、HNGCL共享生成负样本集合、WLGCL关系不一致候选及插值负样本、HiTCo-GCL扰动特征后重新编码、DropMix节点—图摘要BCE及DCGCL对象粒度未知。明确混合/生成不都意味着新增负样本；需区分新表示在实际训练中承担的作用，以及原真实节点负样本是否保留、损失形式和梯度路径。主题三后续比较已完成，原下一轮计划仅为历史交接。
+**主题三第一轮已形成[负样本表示的构造方式及其在GCL中的实际角色报告](../W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)**：比较ProGCL-mix构造额外负样本表示、M-Mix使用混合后的节点表示作为损失计算对象、ID-MixGCL混合节点表示与身份目标、HNGCL共享生成负样本集合、WLGCL关系不一致候选及插值负样本、HiTCo-GCL扰动特征后重新编码、DropMix节点—图摘要BCE及DCGCL对象粒度未知。明确混合/生成不都意味着新增负样本；需区分新表示在实际训练中承担的作用，以及原真实节点负样本是否保留、损失形式和梯度路径。主题三后续比较已完成，原下一轮计划仅为历史交接。
 
 
 **S3.2主题三第二轮已形成[非混合式图/特征扰动与生成视图比较报告](../W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)**：新增ArieL、ACGA、DNGCL单篇文档，并补齐CGC、CCGC、BalanceGCL图级负样本文档。ArieL对抗视图作为第三个节点级视图，同节点为正、其他节点为负样本表示，保留真实节点负样本；ACGA论文的负生成图中同一节点承担triplet负角色，intra-GCL按度辅助变量确定真实节点负，但公开节点分类代码使用真实标签且未直接实现论文Eq.(14)；DNGCL学习原始/增强节点差异并用特征行shuffle构造跨尺度MI负样本，不等于传统节点负池；CGC/CCGC/BalanceGCL均为图级负样本，不计节点级直接覆盖。主题三当时继续开放，后续定向补充和覆盖检查已完成真正改变节点级负对象/负样本表示而非仅改变正视图或图级负图的成熟方法。
