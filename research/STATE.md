@@ -141,7 +141,7 @@
 3. **第二组深入比较：已完成。** 固定报告：[群体、成员与局部上下文对象如何参与节点表示学习](w005-bef-comparison-02-group-member-objects-and-node-representation-2026-11-30.md)。
 4. **第三组深入比较：已完成。** 固定报告：[多个负对象与多种比较要求如何共同组织](w005-bef-comparison-03-negative-set-and-multiple-comparison-organization-2026-11-30.md)。
 5. **三组比较的整体评估：已完成并修订。** 固定报告：[三组比较整体评估与研究机会初筛](w005-bef-three-comparisons-integrated-assessment-and-opportunity-screening-2026-11-30.md)。A/B/C只是帮助回看研究资产的暂定观察，不是必须分别核验的候选清单。
-6. **A方向补充核查：已完成。** 固定报告：[NML-GCL与可学习负度量的补充核查](w005-a-negative-role-followup-nml-gcl-and-learned-metric-2026-11-30.md)。NML-GCL已被确认是A方向重要直接先例；“关系估计与编码器共同更新”不再视为未被研究的宽泛空白。A暂不作为优先研究机会。
+6. **A方向补充核查：已完成。** 固定报告：[NML-GCL与可学习负度量的补充核查](w005-a-negative-role-followup-nml-gcl-and-learned-metric-2026-11-30.md)。NML-GCL和Node Similarity已被确认是A方向重要直接先例：前者学习负度量并与编码器交替更新，后者使用外部属性/结构关系分别调整正负角色。“关系估计与编码器共同更新”及“关系证据同时影响正负角色”均不再视为未被研究的宽泛空白。A暂不作为优先研究机会。
 7. **后续研究：继续从已有GCL论文和完整方法中判断真实问题。** 不预设必须按A/B/C顺序推进，不机械增加专题，不要求每个问题都配一套“最强替代”核验程序。
 8. **学位论文核心研究点：待用户决定。** 在形成充分研究依据后，提供少量有价值的问题和解决思路，不替用户确定最终选题。
 
@@ -240,7 +240,7 @@
 ## 15. 当前研究记录：NML-GCL补充核查与A方向重新评估（2026-11-30）
 
 - 新增报告：[A方向补充核查：NML-GCL与可学习负度量](w005-a-negative-role-followup-nml-gcl-and-learned-metric-2026-11-30.md)。
-- 发现并纠正：NML-GCL（IJCAI 2025）此前虽已登记在B分支，但未进入第一组深入比较核心方法；作者官方代码此前被误记为未核实。
+- 发现并纠正：NML-GCL（IJCAI 2025）此前虽已登记在B分支，但未进入第一组深入比较核心方法；作者官方代码此前被误记为未核实。随后将Node Similarity的外部属性/PPR关系与正负双向权重机制补入第一组比较。
 - 已检查论文方法、负度量网络、交替更新、理论前提、作者实验，以及固定官方代码的实际参数化、梯度路径、预训练seed和冻结读出。
 - 更新B分支[NML-GCL单篇文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/NML_GCL.md)及[B方法目录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)。
 - A方向判断：可学习负度量与编码器交替更新已经有直接先例；关系证据改变负向作用、训练阶段调整负样本参与、群体关系改变负候选等也已有多种成熟方式。A的宽泛线索不再视为新的研究空白，暂不优先推进。
