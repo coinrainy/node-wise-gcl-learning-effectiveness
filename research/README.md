@@ -125,8 +125,8 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 
 ## 当前研究报告
 
-- [B/E/F整体研究问题重组与方法发展机会地图](w005-bef-research-problem-reorganization-and-method-opportunity-map-2026-11-30.md)：当前权威的首轮整体重组报告。
-- [W005 STATE](STATE.md)：当前工作状态、两个待深化观察及下一步。
+- [B/E/F整体研究问题重组与方法发展机会地图](w005-bef-research-problem-reorganization-and-method-opportunity-map-2026-11-30.md)：已完成的首轮整体重组报告，作为逐篇问题收集和后续归纳的参考，不作为预设问题清单。
+- [W005 STATE](STATE.md)：当前工作状态、逐篇收集进度、证据边界和下一批任务。
 - R03首轮地图、三组深入比较、R04—R10及单篇论文文档均作为证据来源保留；它们形成时的“下一步”不自动构成当前待办。
 
 
