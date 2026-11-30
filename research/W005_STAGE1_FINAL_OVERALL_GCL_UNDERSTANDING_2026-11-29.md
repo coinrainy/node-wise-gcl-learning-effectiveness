@@ -292,9 +292,9 @@ AutoSSL、PARETOGNN、GraphTCM和ControlG虽然都涉及多种图自监督任务
 P_{\mathrm{extend}} = P_v \cup (F \cap S)
 \]
 
-其中 (P_v) 是原图一跳邻居，(F) 是当前表示的特征相似集合，(S) 是WL结构相似集合；(F	riangle S) 用于困难负样本构造，并加入MoCHi式插值。
+其中，\(P_v\) 是原图一跳邻居集合，\(F\) 是当前表示形成的特征相似集合，\(S\) 是WL结构相似集合；\(F \triangle S\)（对称差）用于构造困难负样本，并进一步采用MoCHi式插值。
 
-作者固定提交代码的静态核查显示：默认训练路径没有把 (P_v) 加入正样本mask；虽然代码计算了 \(F \\cap S\)，但默认参数使其不进入正样本损失；原有真实节点负样本仍保留，另外加入合成困难负样本。代码的WL式结构签名由连续GNN表示分组形成，不应简单称为标准离散1-WL颜色细化。
+作者固定提交代码的静态核查显示：默认训练路径没有把 (P_v) 加入正样本mask；虽然代码计算了 \(F \cap S\)，但默认参数使其不进入正样本损失；原有真实节点负样本仍保留，另外加入合成困难负样本。代码的WL式结构签名由连续GNN表示分组形成，不应简单称为标准离散1-WL颜色细化。
 
 因此，论文定义、作者代码实际训练和作者实验必须分开。当前公开代码不能证明论文定义的扩展正关系已在默认路径中正确执行；代码静态检查也不是复现。最终TMLR去匿名正文尚未取得，相关论文细节保留该证据边界。详见[WLGCL单篇资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/WLGCL.md)。
 
