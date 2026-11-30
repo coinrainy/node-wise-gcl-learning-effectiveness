@@ -7,6 +7,7 @@
 路径：[pre-stage0](pre-stage0/)
 
 包括：
+- 2026-11-28 W005分支保存的[SHARED_METHOD_DEVELOPMENT历史快照](pre-stage0/W005_SHARED_METHOD_DEVELOPMENT_SNAPSHOT_2026-11-28.md)，现已由main的共同研究基础取代；
 - 旧的PHASE1/PHASE2阶段文档；
 - W005早期跨分支整合报告；
 - W005 R1–R4早期方法候选和探索记录。
