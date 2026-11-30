@@ -81,8 +81,8 @@
 | 当前跨方向整合 | [R03首轮B/E/F问题与解决方式地图](w005-bef-cross-direction-problem-solution-map-2026-11-30.md) |
 | N专题最终审查 | [R7-6差异校正版](stage1/topic-n-negative-learning-r7-6-blind-review-revised-2026-11-30.md) |
 | 总体独立审查 | [独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md) |
-| RQ1第一轮问题档案 | [R01：初步问题地图](rq1-r01-problem-opportunity-map-2026-11-30.md) |
-| RQ1中性复核 | [R02第一轮：问题地图反向检查](rq1-r02-neutral-problem-map-review-2026-11-30.md) |
+| 历史探索R01（非当前问题框架） | [R01：初步问题地图](rq1-r01-problem-opportunity-map-2026-11-30.md) |
+| 历史探索R02（非当前问题框架） | [R02第一轮：问题地图反向检查](rq1-r02-neutral-problem-map-review-2026-11-30.md) |
 | 过程记录 | [LOG](LOG.md) |
 
 六项专题报告、R3-6 R1至R10报告及B/E/F单篇资产索引，统一见[research/README.md](README.md)。
