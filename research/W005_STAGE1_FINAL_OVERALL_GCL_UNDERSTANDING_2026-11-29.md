@@ -206,7 +206,7 @@ AutoSSL、PARETOGNN、GraphTCM和ControlG虽然都涉及多种图自监督任务
 - DGI是节点—全图摘要判别，负对象来自特征行打乱后的corruption表示，不是其他真实节点的干净embedding。
 - MVGRL使用原图与扩散图的跨视图local-global比较，单图节点任务同样包含corruption负对象；它不是简单把DGI重复两次。
 - GGD将原图/腐化来源样本组织为逐节点来源组BCE判别；其中的group是样本来源组，不是语义社区或多个成员池化成的群体表示。
-- DCLN作者代码同时包含跨视图local-global判别、真实节点间的节点级DCCM和特征维度级DCCM；这些目标不等于同一种InfoNCE。
+- DCLN作者代码静态核查显示其包含跨视图local-global判别、真实节点间的节点级DCCM和特征维度级DCCM；这些目标不等于同一种InfoNCE。DCLN正式论文完整正文尚未取得，代码未运行，不能把代码观察升级为正式论文逐式核实或复现。
 - BGRL是online-target bootstrap预测；AFGRL依赖正向对象发现和bootstrap；CCA-SSG使用跨视图特征相关性及去相关。它们是重要的负样本自由图自监督邻近方式，但不能不加限定地统称为严格pairwise GCL。
 - GRASS显式比较节点与属性包含/不包含关系，不是节点—超边或motif对比。
 - SimGRL的triplet hinge目标与RELGCL的pair/list相对关系目标属于并行的相对比较路线，不能因都涉及相对比较就认定直接继承。
@@ -309,7 +309,7 @@ P_{mathrm{extend}}=P_vcup(Fcap S)
 - **gCooL**：论文的软社区分配与公开代码中detach、硬成员分配后的成员表示均值等实现路径不完全相同；社区分配对象和实际社区比较对象不能混为一谈。
 - **S3-CL**：论文描述的DPMM、多尺度和负样本筛选路径，与公开main训练脚本的实际调用路径存在差异，不能把未被主训练脚本调用的代码视为论文机制已经执行。
 - **LCN**：论文Eq.(11)包含输入—第一层和第一层—最深层两项层间比较；最终读出仍需与训练中的中间表示区分。
-- **DGI/MVGRL/GGD/DCLN**：GGD中的group是原图/腐化样本的来源组，不是语义社区；DCLN代码中的节点级和特征维度级DCCM也不能仅凭“多目标”名称归为同一种对比任务。
+- **DGI/MVGRL/GGD/DCLN**：GGD中的group是原图/腐化样本的来源组，不是语义社区；DCLN作者代码静态核查中的节点级和特征维度级DCCM也不能仅凭“多目标”名称归为同一种对比任务。DCLN完整论文正文未取得、代码未运行，相关判断保留为实现层面的观察。
 - **论文编号校正**：P085是DGD，P092是GGD，P140是DCLN。R3-6 R9中的编号错误已由R10校正，后续应以身份台账和R10为准。
 
 ## 7. 资产覆盖、证据状态与未解决内容
