@@ -1438,3 +1438,18 @@ MUSE提供融合目标的直接组件消融；FOSSIL和FB-GCL也有配方内的�
 ### 3. 当前待继续问题
 
 在保留传统节点级真实负样本竞争的前提下，是否需要显式表达同一anchor负样本集合内部的相对学习要求？已有RELGCL、GraphRank、SUGRL、NeRS、C2F等先例，不能直接认定空白。下一步应核查这些方法是否在同一完整目标中结合集合级相对比较与传统节点级InfoNCE，以及其真实负池和最终冻结读出。
+
+
+---
+
+## W005 R10：负样本集合选择与集合级相对比较（2026-11-30）
+
+来源：[W005 R10报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md)。
+
+- **集合选择**（PNS、W001 R25）改变哪些真实负样本参与，不改变节点级对比目标。
+- **逐负权重/参与**（ProGCL、NML-GCL、AdNGCL、NegAmplify、W001 R24）改变候选的相对贡献或参与数量，不直接建立负样本集合间的相对目标。
+- **集合级相对比较**（RELGCL）直接比较不同结构距离的真实节点集合，但不保留传统节点身份InfoNCE。
+- **GraphRank、SUGRL**使用真实节点负对象和相对距离/Triplet要求，但不保留标准InfoNCE。
+- **NeRS**保留身份InfoNCE并增加signed relation目标；**POT**保留InfoNCE并增加正样本与平均负向表示的整体判别；**C2F**在真实负候选上联合粗细ListNet关系目标，但不保留标准InfoNCE为独立损失。
+
+在重点核查的方法中，未发现完全相同的“标准节点身份InfoNCE+多个真实负样本子集之间显式相对比较”组织方式。但项目正式要求是保留传统节点级真实负样本，不要求固定使用InfoNCE。当前真正待判断的是：不同真实负样本集合之间的相对关系是否提供逐负权重、集合选择和已有关系目标没有表达的独立学习要求。若只是重新分组或加权，不构成独立研究问题。
