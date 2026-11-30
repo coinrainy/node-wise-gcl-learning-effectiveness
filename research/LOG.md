@@ -3593,3 +3593,34 @@ R06/R07完成后，不继续把关系更新/反馈作为默认研究入口。下
 - 新增：research/paperwise_problem_collection/batch-03-p017-p024.md；
 - 更新：research/paperwise_problem_collection/README.md、research/README.md、research/STATE.md、research/LOG.md；
 - 未修改Suitable，未启动训练，未改变项目正式约束。
+
+
+---
+
+## 2026-11-30 — 逐篇论文研究问题收集批次04–13（P025–P104）
+
+### 本轮覆盖
+
+继续按阶段1论文台账顺序处理P025–P104，新增批次04至批次13，共80篇；连同批次01–03，当前已完成P001–P104共104篇的首轮逐篇问题提取。各批次分别记录作者实际问题、规范化表述、解决方式、任务范围和证据缺口。
+
+### 主要研究认识
+
+- 负样本学习中存在不同作用位置：难度分组与数量调度（NegAmplify）、anchor条件负度量（NML-GCL）、整体负项去偏（DCL/HBNM）、逐候选负倾向（DGCL-PU）、关系条件筛选（FD4GCL）、候选集合选择（PNS）、权重估计（ProGCL）和主动生成（HNGCL/DCGCL）。这些不能合并成一个“假负识别”问题。
+- 一些方法改变的是哪些节点承担损失、哪些节点只提供消息或哪些节点参与某一辅助任务（E2Neg、HCHSM、ImGCL、HPoolGCL）；它们不只是为每个anchor选择不同的negative keys。
+- 节点关系可以改变正负角色或形成不同学习任务：结构/属性等价关系（GALE）、节点—群体比较（gCooL）、群体均值目标（DCMSL）、社区内正样本选择（CAP）、节点与全图/子图多对象比较（LS-GCL/FOSSIL）等，实际对象和损失不同。
+- 视图构造、消息传递和负样本关系需要分开：GROC、SP-AGCL、CTAug等主要改变图观察或消息传递；HomoGCL、Node Similarity、UGCL等直接改变节点关系或负向作用；SIGNA、SGCL、GraphACL等还改变了基础学习目标组织。
+- 图级、超图、异常检测、社区检测、半监督和跨领域方法均保留其研究价值，但不能直接等同于本项目的无标签节点级GCL。
+
+### 任务边界与证据
+
+P001–P104中，多篇论文只有摘要/预览、匿名稿或不完整代码；所有已识别缺口在各批次逐篇标注。论文事实、我们的归纳、作者代码差异和项目适配判断分开记录。没有因摘要信息补写完整损失或负样本对象，也没有将公开代码缺陷反推为论文机制无效。
+
+### 下一步
+
+继续处理P105–P112；完成P001–P202全量首轮收集后，再统一整理共同研究问题、不同解决方式及其相互关系，之后再判断方法发展机会。
+
+### 更新位置
+
+- 新增：research/paperwise_problem_collection/batch-04-p025-p032.md 至 batch-13-p097-p104.md；
+- 更新：paperwise问题总索引、W005 README/STATE/LOG/RESEARCH_GUIDE/ROADMAP及main STATE；
+- 未修改Suitable，未启动训练，未确定正式选题。
