@@ -3367,3 +3367,37 @@ R06/R07完成后，不继续把关系更新/反馈作为默认研究入口。下
 - 更新W005 STATE、ROADMAP、README和LOG；
 - 后续同步跨W可复用的集合选择与目标形式区别到main SHARED_METHOD_DEVELOPMENT；
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
+
+
+---
+
+## 2026-11-30 — R10后续：集合级相对比较与传统节点级InfoNCE的直接先例核查
+
+### 本轮目标
+
+完成R10记录的下一项工作：检查集合级相对比较是否已有方法在保留传统节点级InfoNCE的同时直接使用，并区分相近但不等价的目标组合。
+
+### 实际工作
+
+- 定向复核RELGCL、GraphRank、SUGRL、NeRS、C2F和POT；
+- 比较各方法的正向对象、真实负样本来源、目标形式，以及是否保留标准节点身份InfoNCE；
+- 区分集合级相对比较、单正单负排序、多参照triplet、signed relation目标、粗细ListNet目标和正样本—平均负向表示判别。
+
+### 主要认识
+
+- RELGCL直接比较不同结构距离的真实节点集合，但没有保留传统节点身份InfoNCE。
+- GraphRank和SUGRL使用真实节点负样本和相对距离要求，但分别采用单负hinge和多参照triplet，不是标准InfoNCE。
+- NeRS保留节点身份InfoNCE，并增加signed relation目标；该目标不是多个负样本子集之间的相对排序。
+- C2F在同一真实负候选矩阵上联合粗/细ListNet关系目标，但不保留标准InfoNCE作为独立损失。
+- POT保留InfoNCE并增加正样本与平均负向表示的整体判别；它不显式比较多个负样本子集之间的相对关系。
+- 因此，在本轮重点方法中，未发现完全相同的“标准节点身份InfoNCE+多个真实负样本子集之间显式相对比较”组织方式。但这只是有限方法范围内的直接先例判断，不能据此认定创新。
+
+### 研究判断与接续
+
+下一步判断集合级相对比较是否表达了共同InfoNCE分母和逐负权重没有明确表达的学习要求。若集合关系只是对原有负样本重新分组或加权，则不构成独立研究问题；只有说明不同真实负样本集合之间的相对关系为何对节点表示有用，才继续考虑其研究价值。不设计新损失或实验。
+
+### 更新位置
+
+- 更新报告：w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md；
+- 更新W005 STATE、ROADMAP、README和LOG；
+- 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
