@@ -21,13 +21,13 @@
 | 阶段4：实验方案商议与验证 | 未开始 | 实验设置需单独商议；当前没有新实验授权 |
 | 阶段5：研究方向确定与持续发展 | 未开始 | 根据后续研究和证据决定 |
 
-**阶段1关闭依据：** [最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)。用户于2026-11-30确认通过，接受其范围与证据限制。
+**阶段1关闭依据：** [最终验收意见](stage1/final-acceptance-review-2026-11-30.md)。用户于2026-11-30确认通过，接受其范围与证据限制。
 
 ## 3. 阶段1完成了什么
 
 ### 3.1 总体研究认识
 
-当前权威成果为[阶段1总体GCL研究认识（修订整合版）](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)。
+当前权威成果为[阶段1总体GCL研究认识（修订整合版）](stage1/final-overall-gcl-understanding-2026-11-29.md)。
 
 它明确区分三套互相关联但职责不同的结构：
 
@@ -51,13 +51,13 @@
 
 | 用途 | 当前权威文件 |
 |---|---|
-| 总体认识 | [总体GCL研究认识](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md) |
-| 最终验收 | [阶段1最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md) |
-| 论文身份与专题进度 | [202篇论文台账](W005_STAGE1_ALL_PAPERS_REVIEW_REGISTER_2026-11-29.md) |
-| 总体覆盖导航 | [B/E/F资产覆盖导航](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md) |
-| 研究问题 | [GCL问题地图](W005_STAGE1_GCL_RESEARCH_PROBLEM_MAP_2026-11-29.md) · [问题关系](W005_STAGE1_GCL_RESEARCH_PROBLEM_RELATIONSHIPS_2026-11-29.md) |
-| 跨专题整合 | [交叉关系图](W005_STAGE1_CROSS_TOPIC_INTERACTION_MAP_R1_2026-11-30.md) |
-| N专题最终审查 | [R7-6差异校正版](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_6_BLIND_REVIEW_REVISED_2026-11-30.md) |
+| 总体认识 | [总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md) |
+| 最终验收 | [阶段1最终验收意见](stage1/final-acceptance-review-2026-11-30.md) |
+| 论文身份与专题进度 | [202篇论文台账](stage1/all-papers-review-register-2026-11-29.md) |
+| 总体覆盖导航 | [B/E/F资产覆盖导航](stage1/final-coverage-map-2026-11-29.md) |
+| 研究问题 | [GCL问题地图](stage1/gcl-research-problem-map-2026-11-29.md) · [问题关系](stage1/gcl-research-problem-relationships-2026-11-29.md) |
+| 跨专题整合 | [交叉关系图](stage1/cross-topic-interaction-map-r1-2026-11-30.md) |
+| N专题最终审查 | [R7-6差异校正版](stage1/topic-n-negative-learning-r7-6-blind-review-revised-2026-11-30.md) |
 | 总体独立审查 | [独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md) |
 | 过程记录 | [LOG](LOG.md) |
 

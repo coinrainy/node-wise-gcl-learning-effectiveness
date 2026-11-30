@@ -706,10 +706,10 @@ B/E/F三个分支保持完成和待机；R3-R1来源恢复已完成；此前提�
 
 ### 新增固定报告
 
-- [B分支独立认识恢复](W005_STAGE1_R1_B_INDEPENDENT_RESTORATION_2026-11-29.md)
-- [E分支独立认识恢复](W005_STAGE1_R1_E_INDEPENDENT_RESTORATION_2026-11-29.md)
-- [F分支独立认识恢复](W005_STAGE1_R1_F_INDEPENDENT_RESTORATION_2026-11-29.md)
-- [R1质量审查与下一步建议](W005_STAGE1_R1_QUALITY_AND_NEXT_STEP_2026-11-29.md)
+- [B分支独立认识恢复](stage1/r1-b-independent-restoration-2026-11-29.md)
+- [E分支独立认识恢复](stage1/r1-e-independent-restoration-2026-11-29.md)
+- [F分支独立认识恢复](stage1/r1-f-independent-restoration-2026-11-29.md)
+- [R1质量审查与下一步建议](stage1/r1-quality-and-next-step-2026-11-29.md)
 
 ### 实际完成
 
@@ -751,7 +751,7 @@ R1达到独立认识恢复要求，但不等于总体研究认识建立。主要
 
 ### 固定报告
 
-[W005阶段1 R2：跨分支共享完整方法案例核验](W005_STAGE1_R2_CROSS_BRANCH_CASE_AUDIT_2026-11-29.md)。
+[W005阶段1 R2：跨分支共享完整方法案例核验](stage1/r2-cross-branch-case-audit-2026-11-29.md)。
 
 ### 主要完成
 
@@ -801,7 +801,7 @@ R2完成了案例级交叉核验，取得了可验证的事实纠正和机制澄
 
 ### 固定决定记录
 
-[W005阶段1 R2后续范围调整：暂不开展大范围文献拓展](W005_STAGE1_SCOPE_ADJUSTMENT_AFTER_R2_2026-11-29.md)。
+[W005阶段1 R2后续范围调整：暂不开展大范围文献拓展](stage1/scope-adjustment-after-r2-2026-11-29.md)。
 
 ### 更新边界
 
@@ -873,8 +873,8 @@ R3第一轮形成了总体认识初稿，能够解释完整GCL学习过程及不
 ### 总协调成果
 
 新增：
-- [R4独立反向审查结果与R3修订决定](W005_STAGE1_R4_REVIEW_AND_R3_REVISION_2026-11-29.md)
-- [R3经R4修订版总体GCL认识](W005_STAGE1_R3_REVISED_AFTER_R4_2026-11-29.md)
+- [R4独立反向审查结果与R3修订决定](stage1/r4-review-and-r3-revision-2026-11-29.md)
+- [R3经R4修订版总体GCL认识](stage1/r3-revised-after-r4-2026-11-29.md)
 
 保留原R3初稿，不覆盖历史版本。修订版吸收R4新增学习方式，补充严格GCL与邻近图自监督的术语边界、真实节点负样本/corruption负对象/无负样本目标的区别，并记录尚未解决的源文档维护问题。
 
@@ -968,7 +968,7 @@ R1独立恢复、R2案例核验、R3总体认识整理和R4独立反向审查均
 ### 新增报告与更新
 
 新增：
-- [W005阶段1总体认识覆盖审查：单篇论文覆盖与认识压缩问题](W005_STAGE1_ACCEPTANCE_COVERAGE_AUDIT_2026-11-29.md)
+- [W005阶段1总体认识覆盖审查：单篇论文覆盖与认识压缩问题](stage1/acceptance-coverage-audit-2026-11-29.md)
 
 更新：
 - 当前代表案例验收稿状态：标记为快速导览，不作为最终验收稿；
@@ -1019,7 +1019,7 @@ R1独立恢复、R2案例核验、R3总体认识整理和R4独立反向审查均
 ### 仓库更新
 
 - main AGENTS.md：补充术语必须跟随论文实际表述，anchor/query/key不作为通用分析字段。
-- W005 W005_STAGE1_ACCEPTANCE_COVERAGE_AUDIT_2026-11-29.md：修订此前过度强调Anchor/Key及F任务索引的建议，明确三层成果及各自职责。
+- W005 acceptance-coverage-audit-2026-11-29.md：修订此前过度强调Anchor/Key及F任务索引的建议，明确三层成果及各自职责。
 - W005 RESEARCH_GUIDE.md、STATE.md、W005_RESEARCH_ROADMAP.md：记录研究目的、成果组织和下一步边界。
 
 未修改main RESEARCH_TOPIC、B/E/F源分支和Suitable；未使用W001–W004历史研究或Suitable实验；未提出具体研究问题、方法候选或实验方案。
@@ -1049,7 +1049,7 @@ R1独立恢复、R2案例核验、R3总体认识整理和R4独立反向审查均
 
 ### 新增报告
 
-[W005阶段1资产盘点R1：B/E/F目录基线与文件名级重复检查](W005_STAGE1_ASSET_INVENTORY_R1_2026-11-29.md)。
+[W005阶段1资产盘点R1：B/E/F目录基线与文件名级重复检查](stage1/asset-inventory-r1-2026-11-29.md)。
 
 报告附有214份本地文件的分支路径清单、文件名级重复候选、外部引用及README重复登记检查。保留原分支README和单篇文档，不批量复制、合并或删除。
 
@@ -1110,7 +1110,7 @@ B/E两份gCooL文档把论文题名写成“Graph Contrastive Learning via Learn
 
 ### 新增报告
 
-[W005阶段1资产身份核对R2：七组同名论文及主入口判断](W005_STAGE1_ASSET_IDENTITY_R2_SAME_NAME_RECONCILIATION_2026-11-29.md)。
+[W005阶段1资产身份核对R2：七组同名论文及主入口判断](stage1/asset-identity-r2-same-name-reconciliation-2026-11-29.md)。
 
 ### 下一步
 
@@ -1149,7 +1149,7 @@ B/E两份gCooL文档把论文题名写成“Graph Contrastive Learning via Learn
 
 ### 新增报告
 
-[W005阶段1资产身份核对R3：12项跨分支共享方法引用](W005_STAGE1_ASSET_IDENTITY_R3_SHARED_REFERENCE_RECONCILIATION_2026-11-29.md)。
+[W005阶段1资产身份核对R3：12项跨分支共享方法引用](stage1/asset-identity-r3-shared-reference-reconciliation-2026-11-29.md)。
 
 ### 本轮未执行事项
 
@@ -1192,7 +1192,7 @@ R2报告曾将七组同名文档写成21份实例，这是算术错误。实际�
 
 ### 新增报告
 
-[W005阶段1资产身份核对R4：不同文件名下的同论文记录与近似名称排查](W005_STAGE1_ASSET_IDENTITY_R4_DIFFERENT_FILENAME_DUPLICATE_RECONCILIATION_2026-11-29.md)。
+[W005阶段1资产身份核对R4：不同文件名下的同论文记录与近似名称排查](stage1/asset-identity-r4-different-filename-duplicate-reconciliation-2026-11-29.md)。
 
 ### 未执行事项
 
@@ -1310,13 +1310,13 @@ B/E/F三份去重资产索引均已完成。转入阶段1总体研究认识最�
 
 ### 本轮目标
 
-在B/E/F三份去重资产索引完成后，处理原[阶段1覆盖审查](W005_STAGE1_ACCEPTANCE_COVERAGE_AUDIT_2026-11-29.md)指出的交付问题：代表案例数量少于单篇资产规模，且R3没有充分保留B/E/F已经形成的关键机制差异。此次不新增论文、不进行大范围搜索，也不把B/E/F主题改造成领域分类。
+在B/E/F三份去重资产索引完成后，处理原[阶段1覆盖审查](stage1/acceptance-coverage-audit-2026-11-29.md)指出的交付问题：代表案例数量少于单篇资产规模，且R3没有充分保留B/E/F已经形成的关键机制差异。此次不新增论文、不进行大范围搜索，也不把B/E/F主题改造成领域分类。
 
 ### 主要工作
 
-- 新建[W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md)，分别导航B的关系/候选/负对象/多目标知识、E的群体形成/成员参与/多粒度知识、F的完整任务组织方式；所有内容回到分支纯文献综合、任务地图和单篇方法文档。
+- 新建[final-coverage-map-2026-11-29.md](stage1/final-coverage-map-2026-11-29.md)，分别导航B的关系/候选/负对象/多目标知识、E的群体形成/成员参与/多粒度知识、F的完整任务组织方式；所有内容回到分支纯文献综合、任务地图和单篇方法文档。
 - 修订[阶段1代表方法验收材料](archive/stage1-superseded/W005_STAGE1_ACCEPTANCE_REVIEW_GCL_COMPLETE_LEARNING_MODES_2026-11-29.md)：明确14篇案例只承担代表性完整方法说明，新增资产覆盖导航与索引的分工，补充三层成果的关系。
-- 更新[覆盖审查报告](W005_STAGE1_ACCEPTANCE_COVERAGE_AUDIT_2026-11-29.md)的修订结果，保留原始审查诊断，不抹去此前问题。
+- 更新[覆盖审查报告](stage1/acceptance-coverage-audit-2026-11-29.md)的修订结果，保留原始审查诊断，不抹去此前问题。
 - 同步更新STATE、RESEARCH_GUIDE、整体路线和本LOG，使当前状态与已完成工作一致。
 
 ### 资料边界
@@ -1357,7 +1357,7 @@ B/E/F三份去重资产索引均已完成。转入阶段1总体研究认识最�
 
 ### 新增报告
 
-[W005阶段1：GCL实际研究问题初步梳理](W005_STAGE1_GCL_RESEARCH_PROBLEM_MAP_2026-11-29.md)。
+[W005阶段1：GCL实际研究问题初步梳理](stage1/gcl-research-problem-map-2026-11-29.md)。
 
 ### 下一步
 
@@ -1390,7 +1390,7 @@ B/E/F三份去重资产索引均已完成。转入阶段1总体研究认识最�
 
 ### 新增报告
 
-[W005阶段1：GCL研究问题之间的联系、区别与贡献形成逻辑](W005_STAGE1_GCL_RESEARCH_PROBLEM_RELATIONSHIPS_2026-11-29.md)。
+[W005阶段1：GCL研究问题之间的联系、区别与贡献形成逻辑](stage1/gcl-research-problem-relationships-2026-11-29.md)。
 
 ### 下一步
 
@@ -1424,7 +1424,7 @@ B/E/F三份去重资产索引均已完成。转入阶段1总体研究认识最�
 
 ### 新增报告
 
-[W005阶段1：GCL研究问题的发展脉络与论文之间的实际关系](W005_STAGE1_GCL_RESEARCH_DEVELOPMENT_LINEAGES_2026-11-29.md)。
+[W005阶段1：GCL研究问题的发展脉络与论文之间的实际关系](stage1/gcl-research-development-lineages-2026-11-29.md)。
 
 ### 下一步
 
@@ -1462,7 +1462,7 @@ R专题24篇主入口已完成第一轮机制综合，另纳入16项直接交叉
 
 ### 新增报告
 
-[W005阶段1：正向关系与节点关系学习的发展脉络](W005_STAGE1_POSITIVE_RELATION_AND_NODE_RELATION_LINEAGES_2026-11-30.md)。
+[W005阶段1：正向关系与节点关系学习的发展脉络](stage1/positive-relation-and-node-relation-lineages-2026-11-30.md)。
 
 ### 下一步
 
@@ -1506,7 +1506,7 @@ R专题24篇主入口已完成第一轮机制综合，另纳入16项直接交叉
 
 ### 新增报告
 
-[W005阶段1：群体、成员与多粒度对象的发展关系](W005_STAGE1_GROUP_MEMBER_AND_MULTIGRANULAR_DEVELOPMENT_LINEAGES_2026-11-30.md)。
+[W005阶段1：群体、成员与多粒度对象的发展关系](stage1/group-member-and-multigranular-development-lineages-2026-11-30.md)。
 
 ### 下一步
 
@@ -1555,7 +1555,7 @@ R专题24篇主入口已完成第一轮机制综合，另纳入16项直接交叉
 
 ### 新增报告
 
-[W005阶段1：多视图与表示来源的发展关系](W005_STAGE1_MULTI_VIEW_AND_REPRESENTATION_SOURCE_LINEAGES_2026-11-30.md)。
+[W005阶段1：多视图与表示来源的发展关系](stage1/multi-view-and-representation-source-lineages-2026-11-30.md)。
 
 ### 下一步
 
@@ -1596,7 +1596,7 @@ R专题24篇主入口已完成第一轮机制综合，另纳入16项直接交叉
 
 ### 新增报告
 
-[W005阶段1：多任务与训练组织的发展关系](W005_STAGE1_MULTI_TASK_AND_TRAINING_ORGANIZATION_LINEAGES_2026-11-30.md)。
+[W005阶段1：多任务与训练组织的发展关系](stage1/multi-task-and-training-organization-lineages-2026-11-30.md)。
 
 ### 下一步
 
@@ -1637,7 +1637,7 @@ R专题24篇主入口已完成第一轮机制综合，另纳入16项直接交叉
 
 ### 新增报告
 
-[W005阶段1：对比目标与替代自监督目标的发展关系](W005_STAGE1_CONTRASTIVE_AND_ALTERNATIVE_OBJECTIVES_LINEAGES_2026-11-30.md)。
+[W005阶段1：对比目标与替代自监督目标的发展关系](stage1/contrastive-and-alternative-objectives-lineages-2026-11-30.md)。
 
 ### 下一步
 
@@ -1677,7 +1677,7 @@ R专题24篇主入口已完成第一轮机制综合，另纳入16项直接交叉
 
 ### 新增报告
 
-[W005阶段1：七类GCL研究问题的交叉关系与完整学习机制初步整合（R1）](W005_STAGE1_CROSS_TOPIC_INTERACTION_MAP_R1_2026-11-30.md)。
+[W005阶段1：七类GCL研究问题的交叉关系与完整学习机制初步整合（R1）](stage1/cross-topic-interaction-map-r1-2026-11-30.md)。
 
 ### 下一步
 
@@ -1718,9 +1718,9 @@ R2：核对没有五项专题报告直接链接的77项台账入口，对照N专
 
 ### 新增报告与同步更新
 
-[W005阶段1 R2：剩余台账入口与跨专题覆盖核对](W005_STAGE1_R2_REMAINING_ASSET_COVERAGE_AUDIT_2026-11-30.md)。
+[W005阶段1 R2：剩余台账入口与跨专题覆盖核对](stage1/r2-remaining-asset-coverage-audit-2026-11-30.md)。
 
-同步更新全量论文台账和[总体覆盖导航](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md)。
+同步更新全量论文台账和[总体覆盖导航](stage1/final-coverage-map-2026-11-29.md)。
 
 ### 下一步
 
@@ -1795,7 +1795,7 @@ R2剩余入口核对和10项相邻机制/支撑资产的第一轮总体补充已
 
 ### 新增报告
 
-[W005阶段1 R3：主要前序关系与论文贡献边界审计（R1）](W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R1_2026-11-30.md)。
+[W005阶段1 R3：主要前序关系与论文贡献边界审计（R1）](stage1/r3-predecessor-and-contribution-audit-r1-2026-11-30.md)。
 
 ### 下一步
 
@@ -1836,7 +1836,7 @@ GRAIL的balanced loss完整公式/核心实现缺失；PNS的DPP核存在公式/
 
 ### 新增报告
 
-[W005阶段1 R3-2：负样本学习发展关系与贡献边界审计](W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R2_2026-11-30.md)。
+[W005阶段1 R3-2：负样本学习发展关系与贡献边界审计](stage1/r3-predecessor-and-contribution-audit-r2-2026-11-30.md)。
 
 同步在R3-1主报告中增加后续轮次接续记录，并更新STATE和RESEARCH_GUIDE。
 
@@ -1879,7 +1879,7 @@ MGDRL为匿名审稿稿且有子图关系定义疑点；CueGCL v2正文/代码�
 
 ### 新增报告
 
-[W005阶段1 R3-3：群体、邻居、原型、子图与多粒度比较对象的发展关系审计](W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R3_2026-11-30.md)。
+[W005阶段1 R3-3：群体、邻居、原型、子图与多粒度比较对象的发展关系审计](stage1/r3-predecessor-and-contribution-audit-r3-2026-11-30.md)。
 
 同步更新STATE、RESEARCH_GUIDE，并在R3-1主报告中记录R3-3完成及下一轮接续。
 
@@ -1921,7 +1921,7 @@ ASP-adaptive存在参数顺序/损失/读出实现边界；MUX-GCL公开代码�
 
 ### 新增报告
 
-[W005阶段1 R3-4：多视图、表示来源与跨层学习的发展关系审计](W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R4_2026-11-30.md)。
+[W005阶段1 R3-4：多视图、表示来源与跨层学习的发展关系审计](stage1/r3-predecessor-and-contribution-audit-r4-2026-11-30.md)。
 
 同步更新STATE、RESEARCH_GUIDE，并在R3-1主报告中记录R3-4完成及下一轮接续。
 
@@ -1958,7 +1958,7 @@ R3-5进行R3-1至R3-4整体发展关系与贡献边界复核；不扩大论文�
 
 ### 新增报告
 
-[W005阶段1 R3-5：R3-1至R3-4整体发展关系与贡献边界复核](W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R5_2026-11-30.md)。
+[W005阶段1 R3-5：R3-1至R3-4整体发展关系与贡献边界复核](stage1/r3-predecessor-and-contribution-audit-r5-2026-11-30.md)。
 
 同步修订R3-1、R3-2、R3-3中的关系身份和标签表述，并更新STATE、RESEARCH_GUIDE。
 
@@ -1991,7 +1991,7 @@ R3-5进行R3-1至R3-4整体发展关系与贡献边界复核；不扩大论文�
 
 ### 固定报告
 
-[W005阶段1：202篇论文前序关系与贡献覆盖台账对照（R3-6 R1）](W005_STAGE1_R3_REGISTER_RECONCILIATION_R1_2026-11-30.md)。
+[W005阶段1：202篇论文前序关系与贡献覆盖台账对照（R3-6 R1）](stage1/r3-register-reconciliation-r1-2026-11-30.md)。
 
 ### 下一批
 
@@ -2020,7 +2020,7 @@ P057/P058/P060更新为主要前序关系已核；P052/P062保留待核并记录
 
 ### 固定报告
 
-[W005阶段1：202篇论文前序关系与贡献覆盖台账对照（R3-6 R2）](W005_STAGE1_R3_REGISTER_RECONCILIATION_R2_2026-11-30.md)。
+[W005阶段1：202篇论文前序关系与贡献覆盖台账对照（R3-6 R2）](stage1/r3-register-reconciliation-r2-2026-11-30.md)。
 
 ### 同步更新
 
@@ -2053,7 +2053,7 @@ P122/P150/P151/P173更新为主要前序关系已核；P090保留待核。明确
 
 ### 固定报告
 
-[W005阶段1：202篇论文前序关系与贡献覆盖台账对照（R3-6 R3）](W005_STAGE1_R3_REGISTER_RECONCILIATION_R3_2026-11-30.md)。
+[W005阶段1：202篇论文前序关系与贡献覆盖台账对照（R3-6 R3）](stage1/r3-register-reconciliation-r3-2026-11-30.md)。
 
 ### 同步更新
 
@@ -2084,7 +2084,7 @@ P184/P194更新为主要前序关系已核。明确待核R主入口由9项降为
 
 ### 固定报告
 
-[W005阶段1：202篇论文前序关系与贡献覆盖台账对照（R3-6 R4）](W005_STAGE1_R3_REGISTER_RECONCILIATION_R4_2026-11-30.md)。
+[W005阶段1：202篇论文前序关系与贡献覆盖台账对照（R3-6 R4）](stage1/r3-register-reconciliation-r4-2026-11-30.md)。
 
 ### 下一步
 
@@ -2207,7 +2207,7 @@ AMPGCL公开代码有辅助MSE广播及test-selection问题；CDLG正式出版�
 
 ### 新增报告与同步更新
 
-[W005阶段1：其他专题五项论文的前序关系与贡献边界核查（R3-6 R8）](W005_STAGE1_R3_REGISTER_RECONCILIATION_R8_2026-11-30.md)。
+[W005阶段1：其他专题五项论文的前序关系与贡献边界核查（R3-6 R8）](stage1/r3-register-reconciliation-r8-2026-11-30.md)。
 
 同步更新五份单篇方法文档、202项台账、STATE和RESEARCH_GUIDE。
 
@@ -2249,7 +2249,7 @@ AutoSSL、PARETOGNN、GraphTCM、ControlG均含重建、预测、corruption或�
 
 ### 新增报告
 
-[W005阶段1：多任务自监督协调、任务关系建模与梯度信号的前序关系核查（R3-6 R9）](W005_STAGE1_R3_REGISTER_RECONCILIATION_R9_2026-11-30.md)。
+[W005阶段1：多任务自监督协调、任务关系建模与梯度信号的前序关系核查（R3-6 R9）](stage1/r3-register-reconciliation-r9-2026-11-30.md)。
 
 同步更新202项台账、STATE和RESEARCH_GUIDE。
 
@@ -2278,7 +2278,7 @@ R3-6 R9及原W005 STATE将P085误写为DCLN。202篇论文身份台账显示P085
 ### 质量与边界
 R10目标完成。DCLN完整论文正文未取得、代码未运行；GGD的summary分析不推广为普遍结论；DGD资料仍部分受限。没有扩大论文池、没有使用W001–W004/Suitable项目实验、没有提出项目方法或实验。
 
-固定报告：[R3-6 R10 DCLN/GGD/DGI/MVGRL核查](W005_STAGE1_R3_REGISTER_RECONCILIATION_R10_DCLN_GGD_DGI_MVGRL_2026-11-30.md)。
+固定报告：[R3-6 R10 DCLN/GGD/DGI/MVGRL核查](stage1/r3-register-reconciliation-r10-dcln-ggd-dgi-mvgrl-2026-11-30.md)。
 
 ### 下一步
 暂停机械增加R3-6批次，进入阶段1总体反向审查与收尾。对剩余资料受限和前序关系未完全核实项明确标记；严格盲审若未在真正独立上下文执行，不声称已完成。
@@ -2316,7 +2316,7 @@ R10目标完成。DCLN完整论文正文未取得、代码未运行；GGD的summ
 - 在读取R7-2至R7-5之前，依据B/E/F去重索引、单篇论文文档和可追溯原始来源形成N专题独立报告初稿，并先向用户提交。
 - 初稿提交后才恢复R7-2、R7-3、R7-4、R7-5，逐项比较已有机制、覆盖和证据判断。
 - 发现初稿遗漏多项已存在于B/E/F的资产，并对GRASS、TriCL/H²CL、G-Zoom、GraphACL、Local-GCL、ML²-GCL、HomoGCL、S3-CL、DCLN、POT等作出机制或实现层面的修正。
-- 形成R7-6差异校正版报告：[R7-6独立盲审差异校正版](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_6_BLIND_REVIEW_REVISED_2026-11-30.md)。
+- 形成R7-6差异校正版报告：[R7-6独立盲审差异校正版](stage1/topic-n-negative-learning-r7-6-blind-review-revised-2026-11-30.md)。
 - 形成阶段1总体独立反向审查交接：[阶段1总体独立反向审查交接](archive/stage1-superseded/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_HANDOFF_2026-11-30.md)。
 - 本轮没有修改R7-2—R7-5、B/E/F单篇方法资产、Suitable或其他历史实验资料。
 
@@ -2346,7 +2346,7 @@ R7-6初稿先于读取R7-2至R7-5形成，满足本轮独立初稿的先后顺�
 ### 使用依据
 
 - [W005阶段1总体GCL研究认识独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)；
-- [W005阶段1总协调反向自查（非盲审）](W005_STAGE1_COORDINATOR_REVERSE_REVIEW_2026-11-30.md)；
+- [W005阶段1总协调反向自查（非盲审）](stage1/coordinator-reverse-review-2026-11-30.md)；
 - 六项专题报告、七类问题地图、R1跨专题整合、R2剩余资产核对、R3-6 R1—R10及N专题R7-6差异校正版；
 - main AGENTS和阶段0约定中的GCL术语、证据及资料隔离要求。
 
@@ -2384,7 +2384,7 @@ R7-6初稿先于读取R7-2至R7-5形成，满足本轮独立初稿的先后顺�
 1. 逐项对照阶段0的七项标准，检查资产认识、完整学习过程、论文关系、B/E/F以外盲区、证据可追溯性、独立反向审查及已知/未知边界。
 2. 结合总体独立审查与总协调自查，确认两者在核心判断上基本一致，主要发现已整合进总体认识主文档及导航。
 3. 确认当前没有必须推翻总体框架、重做六项专题或重新扩大论文池的重大问题。
-4. 形成[W005阶段1总体研究认识最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)。
+4. 形成[W005阶段1总体研究认识最终验收意见](stage1/final-acceptance-review-2026-11-30.md)。
 
 ### 验收判断
 

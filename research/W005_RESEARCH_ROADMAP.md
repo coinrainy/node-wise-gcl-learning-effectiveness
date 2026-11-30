@@ -27,7 +27,7 @@
 
 ## 3. 阶段1完成情况
 
-阶段1的当前权威总结见[总体GCL研究认识（修订整合版）](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)，最终验收依据见[阶段1最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)。
+阶段1的当前权威总结见[总体GCL研究认识（修订整合版）](stage1/final-overall-gcl-understanding-2026-11-29.md)，最终验收依据见[阶段1最终验收意见](stage1/final-acceptance-review-2026-11-30.md)。
 
 主要工作包括：
 
@@ -46,11 +46,11 @@
 
 | 资料层级 | 用途 | 入口 |
 |---|---|---|
-| 总体认识 | 当前阶段1的综合结论和范围限制 | [总体认识报告](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md) |
+| 总体认识 | 当前阶段1的综合结论和范围限制 | [总体认识报告](stage1/final-overall-gcl-understanding-2026-11-29.md) |
 | 专题报告 | 比较不同研究问题和解决方式 | [六项专题导航](README.md) |
-| 论文台账 | 查找202篇论文身份、专题入口和证据状态 | [全部论文台账](W005_STAGE1_ALL_PAPERS_REVIEW_REGISTER_2026-11-29.md) |
+| 论文台账 | 查找202篇论文身份、专题入口和证据状态 | [全部论文台账](stage1/all-papers-review-register-2026-11-29.md) |
 | 单篇方法资产 | 核对具体论文公式、实现、实验和未知内容 | [B/E/F去重资产索引](README.md#4论文与证据入口) |
-| 审查记录 | 了解独立审查、差异修正和验收依据 | [最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md) |
+| 审查记录 | 了解独立审查、差异修正和验收依据 | [最终验收意见](stage1/final-acceptance-review-2026-11-30.md) |
 | 历史过程 | 追溯每轮研究和仓库变更 | [LOG](LOG.md)及[archive](archive/README.md) |
 
 ## 5. 阶段2启动前需要重新确定的事项

@@ -31,30 +31,30 @@ W005阶段1已经形成：
 2. W005阶段0约定：
    - research/W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md
 3. 阶段1的总体成果（作为审查对象，而不是预设正确结论）：
-   - research/W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md
-   - research/W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md
-   - research/W005_STAGE1_GCL_RESEARCH_PROBLEM_MAP_2026-11-29.md
-   - research/W005_STAGE1_GCL_RESEARCH_PROBLEM_RELATIONSHIPS_2026-11-29.md
-   - research/W005_STAGE1_GCL_RESEARCH_DEVELOPMENT_LINEAGES_2026-11-29.md
-   - research/W005_STAGE1_POSITIVE_RELATION_AND_NODE_RELATION_LINEAGES_2026-11-30.md
-   - research/W005_STAGE1_GROUP_MEMBER_AND_MULTIGRANULAR_DEVELOPMENT_LINEAGES_2026-11-30.md
-   - research/W005_STAGE1_MULTI_VIEW_AND_REPRESENTATION_SOURCE_LINEAGES_2026-11-30.md
-   - research/W005_STAGE1_MULTI_TASK_AND_TRAINING_ORGANIZATION_LINEAGES_2026-11-30.md
-   - research/W005_STAGE1_CONTRASTIVE_AND_ALTERNATIVE_OBJECTIVES_LINEAGES_2026-11-30.md
-   - research/W005_STAGE1_CROSS_TOPIC_INTERACTION_MAP_R1_2026-11-30.md
-   - research/W005_STAGE1_R2_REMAINING_ASSET_COVERAGE_AUDIT_2026-11-30.md
-   - research/W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R1_2026-11-30.md
-   - research/W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R2_2026-11-30.md
-   - research/W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R3_2026-11-30.md
-   - research/W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R4_2026-11-30.md
-   - research/W005_STAGE1_R3_PREDECESSOR_AND_CONTRIBUTION_AUDIT_R5_2026-11-30.md
-   - research/W005_STAGE1_R3_REGISTER_RECONCILIATION_R1_2026-11-30.md 至 R10 对应报告；
-   - N专题最终审查对象：research/W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_6_BLIND_REVIEW_REVISED_2026-11-30.md。
+   - research/stage1/final-overall-gcl-understanding-2026-11-29.md
+   - research/stage1/final-coverage-map-2026-11-29.md
+   - research/stage1/gcl-research-problem-map-2026-11-29.md
+   - research/stage1/gcl-research-problem-relationships-2026-11-29.md
+   - research/stage1/gcl-research-development-lineages-2026-11-29.md
+   - research/stage1/positive-relation-and-node-relation-lineages-2026-11-30.md
+   - research/stage1/group-member-and-multigranular-development-lineages-2026-11-30.md
+   - research/stage1/multi-view-and-representation-source-lineages-2026-11-30.md
+   - research/stage1/multi-task-and-training-organization-lineages-2026-11-30.md
+   - research/stage1/contrastive-and-alternative-objectives-lineages-2026-11-30.md
+   - research/stage1/cross-topic-interaction-map-r1-2026-11-30.md
+   - research/stage1/r2-remaining-asset-coverage-audit-2026-11-30.md
+   - research/stage1/r3-predecessor-and-contribution-audit-r1-2026-11-30.md
+   - research/stage1/r3-predecessor-and-contribution-audit-r2-2026-11-30.md
+   - research/stage1/r3-predecessor-and-contribution-audit-r3-2026-11-30.md
+   - research/stage1/r3-predecessor-and-contribution-audit-r4-2026-11-30.md
+   - research/stage1/r3-predecessor-and-contribution-audit-r5-2026-11-30.md
+   - research/stage1/r3-register-reconciliation-r1-2026-11-30.md 至 R10 对应报告；
+   - N专题最终审查对象：research/stage1/topic-n-negative-learning-r7-6-blind-review-revised-2026-11-30.md。
 4. B/E/F去重资产索引、单篇方法文档、对应原论文、作者代码和补充材料。仅对重要判断、冲突或证据缺口定向核查，不要求重新逐篇阅读全部论文。
 
 ### 不得读取或使用
 
-- research/W005_STAGE1_COORDINATOR_REVERSE_REVIEW_2026-11-30.md：这是总协调自查结论，不能作为独立审查依据；
+- research/stage1/coordinator-reverse-review-2026-11-30.md：这是总协调自查结论，不能作为独立审查依据；
 - 当前协调对话及其总结、历史摘要或口头结论；
 - research/STATE.md、research/LOG.md、research/RESEARCH_GUIDE.md、research/W005_RESEARCH_ROADMAP.md中的当前协调结论和接续判断；
 - N专题R7-2、R7-3、R7-4、R7-5原报告及其专题分类结论。N专题请以R7-6差异校正版报告作为阶段1当前审查对象；必要时只回到B/E/F单篇资产和原始来源核验事实；

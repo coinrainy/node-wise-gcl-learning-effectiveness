@@ -32,12 +32,12 @@
 - `research/STATE.md` 中R7-2之后的N专题综合状态；
 - `research/RESEARCH_GUIDE.md` 中N专题当前结论；
 - `research/W005_RESEARCH_ROADMAP.md` 中R7-2至R7-5的总结；
-- `W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_COMPARATIVE_SYNTHESIS_2026-11-29.md`；
-- `W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_SCOPE_AND_MEMBERSHIP_2026-11-29.md`；
-- `W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEX_SWEEP_APPENDIX_2026-11-29.md`；
-- `W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_INDEPENDENT_REVIEW_2026-11-29.md`；
-- `W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_4_DOCUMENT_LEVEL_FOLLOWUP_2026-11-29.md`；
-- `W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_5_SOURCE_AUDIT_2026-11-29.md`；
+- `topic-n-negative-learning-comparative-synthesis-2026-11-29.md`；
+- `topic-n-negative-learning-scope-and-membership-2026-11-29.md`；
+- `topic-n-negative-learning-index-sweep-appendix-2026-11-29.md`；
+- `topic-n-negative-learning-independent-review-2026-11-29.md`；
+- `topic-n-negative-learning-r7-4-document-level-followup-2026-11-29.md`；
+- `topic-n-negative-learning-r7-5-source-audit-2026-11-29.md`；
 - 本次总协调对话的研究结论及历史摘要。
 
 不要使用W001–W004历史研究、Suitable实验或混合历史报告作为正反证据。若B/E/F单篇文档引用了这些历史材料，跳过相关内容，只使用可追溯的原论文、作者实现及本阶段允许的纯文献研究资产。

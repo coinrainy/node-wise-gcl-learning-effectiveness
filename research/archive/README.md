@@ -4,7 +4,7 @@
 
 ## 1. pre-stage0：阶段0之前的历史材料
 
-路径：[pre-stage0](pre-stage0/)
+路径：[pre-stage0](pre-stage0)
 
 包括：
 - 2026-11-28 W005分支保存的[SHARED_METHOD_DEVELOPMENT历史快照](pre-stage0/W005_SHARED_METHOD_DEVELOPMENT_SNAPSHOT_2026-11-28.md)，现已由main的共同研究基础取代；
@@ -16,7 +16,7 @@
 
 ## 2. stage1-superseded：阶段1中已被替代的文档
 
-路径：[stage1-superseded](stage1-superseded/)
+路径：[stage1-superseded](stage1-superseded)
 
 包括：
 - 以少量代表案例形成的早期验收材料；
@@ -30,8 +30,8 @@
 
 - [W005研究资料导航](../README.md)
 - [当前研究状态](../STATE.md)
-- [总体GCL研究认识（修订整合版）](../W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)
-- [阶段1最终验收意见](../W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)
+- [总体GCL研究认识（修订整合版）](../stage1/final-overall-gcl-understanding-2026-11-29.md)
+- [阶段1最终验收意见](../stage1/final-acceptance-review-2026-11-30.md)
 
 当前状态以STATE和研究资料导航为准。归档材料中的阶段状态、下一步建议和旧分类均只代表当时记录。
 

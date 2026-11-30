@@ -102,7 +102,7 @@ B原README登记64份本地方法/项目文档。R4身份核对确认其中 `PNS
 | *Graph Communal Contrastive Learning* | B/gCooL.md | E/gCooL.md为补充文档；B/E源文档标题存在正式题名错误，本索引按正式出版题名登记，不在本轮修改源文件。 |
 | *Uncertainty-guided Graph Contrastive Learning from a Unified Perspective*（IJCAI 2025） | F/UGCL_IJCAI2025.md | B/UGCL.md为补充分析。不得与ICDM 2022的UGCL（*Unifying Graph Contrastive Learning with Flexible Contextual Scopes*）合并。 |
 
-其他跨分支重复关系见[R2同名身份核对](W005_STAGE1_ASSET_IDENTITY_R2_SAME_NAME_RECONCILIATION_2026-11-29.md)及[R4不同文件名身份核对](W005_STAGE1_ASSET_IDENTITY_R4_DIFFERENT_FILENAME_DUPLICATE_RECONCILIATION_2026-11-29.md)。例如CDLG、DCMSL、Str-GCL、SubG-Con、Injective Multi-Scale GCL等并非B本地独有资产，主入口归属以总协调身份核对结果为准。
+其他跨分支重复关系见[R2同名身份核对](stage1/asset-identity-r2-same-name-reconciliation-2026-11-29.md)及[R4不同文件名身份核对](stage1/asset-identity-r4-different-filename-duplicate-reconciliation-2026-11-29.md)。例如CDLG、DCMSL、Str-GCL、SubG-Con、Injective Multi-Scale GCL等并非B本地独有资产，主入口归属以总协调身份核对结果为准。
 
 ## 3. 跨分支共享资产
 

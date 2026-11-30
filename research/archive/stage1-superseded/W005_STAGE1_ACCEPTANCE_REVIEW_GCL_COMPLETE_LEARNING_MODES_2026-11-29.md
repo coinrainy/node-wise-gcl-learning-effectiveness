@@ -5,11 +5,11 @@
 用途：供用户判断阶段1形成的总体GCL研究认识是否清楚、可靠，并足以支撑后续研究讨论。  
 状态：**R1–R5和代表性案例验收材料已完成，但用户要求的全部论文逐篇梳理尚未完成；本材料仅作初步认识参考，阶段1保持开放。**
 
-**2026-11-29修订说明：** 原9组/14篇案例仍只承担代表性完整方法说明，不声称覆盖全部论文。现已完成B/E/F三份去重资产索引，并新增[阶段1总体认识覆盖导航](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md)，将三个分支实际建立的主要知识、关键机制差异和详细证据入口连接起来。资产索引解决查找与身份去重，覆盖导航解决已有知识如何对应，单篇文档仍负责具体事实；三者不能互相替代。
+**2026-11-29修订说明：** 原9组/14篇案例仍只承担代表性完整方法说明，不声称覆盖全部论文。现已完成B/E/F三份去重资产索引，并新增[阶段1总体认识覆盖导航](final-coverage-map-2026-11-29.md)，将三个分支实际建立的主要知识、关键机制差异和详细证据入口连接起来。资产索引解决查找与身份去重，覆盖导航解决已有知识如何对应，单篇文档仍负责具体事实；三者不能互相替代。
 
 当前材料不声称所有资产均已重新逐篇核验，也不声称GCL文献已经穷尽。R5已补充研究问题—解决方式—论文贡献形成逻辑，详见第8.2节。**不开展大范围新文献搜索，不修改B/E/F源分支，不自动启动阶段2。**
 
-> **重要范围修订（2026-11-29）：** 本验收材料原先选取少量代表方法帮助用户判断总体认识。用户明确要求，研究问题、解决方式、前序工作和论文贡献必须覆盖B/E/F全部论文，允许分多轮完成。因此本材料不能作为全量梳理的替代，也不能单独支持阶段1最终关闭。全量进度以[全部论文逐篇梳理总台账](W005_STAGE1_ALL_PAPERS_REVIEW_REGISTER_2026-11-29.md)为准。
+> **重要范围修订（2026-11-29）：** 本验收材料原先选取少量代表方法帮助用户判断总体认识。用户明确要求，研究问题、解决方式、前序工作和论文贡献必须覆盖B/E/F全部论文，允许分多轮完成。因此本材料不能作为全量梳理的替代，也不能单独支持阶段1最终关闭。全量进度以[全部论文逐篇梳理总台账](all-papers-review-register-2026-11-29.md)为准。
 
 ---
 
@@ -349,7 +349,7 @@
 
 ### 4.10 代表案例与B/E/F全量资产如何衔接
 
-本节14篇代表案例用于解释完整方法之间的实质差异，不承担逐篇覆盖B/E/F所有资产的任务。三份资产索引分别列出本地资产的研究内容、证据状态和唯一入口；新增的[总体认识覆盖导航](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md)则概括B/E/F实际建立的主要知识，并指出应回到哪些方向内综合和单篇文档核查。
+本节14篇代表案例用于解释完整方法之间的实质差异，不承担逐篇覆盖B/E/F所有资产的任务。三份资产索引分别列出本地资产的研究内容、证据状态和唯一入口；新增的[总体认识覆盖导航](final-coverage-map-2026-11-29.md)则概括B/E/F实际建立的主要知识，并指出应回到哪些方向内综合和单篇文档核查。
 
 - **B：** 代表案例ProGCL/E2Neg只说明负项可靠性与直接训练节点范围两种不同变化；B的完整认识还包括关系信息作用位置、候选/active集合、负对象表示角色及多目标分母组织。
 - **E：** gCooL/S3-CL/G-Zoom/FOSSIL/TriCL展示群体、成员、子图及多粒度的部分组织；E的资产还涉及固定/在线群体形成、群体池化特征、成员分配向量、成员结构匹配和跨来源节点表示。
@@ -545,32 +545,32 @@ R2三个案例已经显示论文和公开代码可能不一致：
 - 怎样判断论文相对最接近的前序工作真正新增了什么，以及证据支持到什么程度。
 
 R5三部分已完成：
-- [R5第一部分：负样本与群体关系中的问题—解决方式比较](W005_STAGE1_R5_PROBLEM_SOLUTION_AND_CONTRIBUTION_LOGIC_2026-11-29.md)
-- [R5第二部分：上下文学习与多任务组织](W005_STAGE1_R5_TASK_ORGANIZATION_AND_CONTEXT_LEARNING_2026-11-29.md)
-- [R5第三部分：前序工作、实际新增贡献与证据边界](W005_STAGE1_R5_PREDECESSOR_COMPARISON_AND_CONTRIBUTION_BOUNDARIES_2026-11-29.md)
+- [R5第一部分：负样本与群体关系中的问题—解决方式比较](r5-problem-solution-and-contribution-logic-2026-11-29.md)
+- [R5第二部分：上下文学习与多任务组织](r5-task-organization-and-context-learning-2026-11-29.md)
+- [R5第三部分：前序工作、实际新增贡献与证据边界](r5-predecessor-comparison-and-contribution-boundaries-2026-11-29.md)
 
-总协调已将R3和R5整合为[最终总体GCL研究认识](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)，并完成[阶段1最终质量复审](W005_STAGE1_FINAL_QUALITY_REVIEW_2026-11-29.md)。
+总协调已将R3和R5整合为[最终总体GCL研究认识](final-overall-gcl-understanding-2026-11-29.md)，并完成[阶段1最终质量复审](W005_STAGE1_FINAL_QUALITY_REVIEW_2026-11-29.md)。
 
 验收边界：这些案例支持我们分析研究贡献逻辑，但不能反推出审稿人的实际接受理由；R5是代表性案例研究，不是对B/E/F所有论文逐篇重做相关工作审查，也不声称文献穷尽。
 
 ## 9. 本材料的来源索引
 
 ### W005总协调成果
-- [R1-B独立认识恢复](W005_STAGE1_R1_B_INDEPENDENT_RESTORATION_2026-11-29.md)
-- [R1-E独立认识恢复](W005_STAGE1_R1_E_INDEPENDENT_RESTORATION_2026-11-29.md)
-- [R1-F独立认识恢复](W005_STAGE1_R1_F_INDEPENDENT_RESTORATION_2026-11-29.md)
-- [R2跨分支完整方法案例核验](W005_STAGE1_R2_CROSS_BRANCH_CASE_AUDIT_2026-11-29.md)
-- [R3经R4修订版总体GCL认识](W005_STAGE1_R3_REVISED_AFTER_R4_2026-11-29.md)
-- [最终总体GCL研究认识（整合R3与R5）](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)
-- [R5第一部分](W005_STAGE1_R5_PROBLEM_SOLUTION_AND_CONTRIBUTION_LOGIC_2026-11-29.md)
-- [R5第二部分](W005_STAGE1_R5_TASK_ORGANIZATION_AND_CONTEXT_LEARNING_2026-11-29.md)
-- [R5第三部分](W005_STAGE1_R5_PREDECESSOR_COMPARISON_AND_CONTRIBUTION_BOUNDARIES_2026-11-29.md)
+- [R1-B独立认识恢复](r1-b-independent-restoration-2026-11-29.md)
+- [R1-E独立认识恢复](r1-e-independent-restoration-2026-11-29.md)
+- [R1-F独立认识恢复](r1-f-independent-restoration-2026-11-29.md)
+- [R2跨分支完整方法案例核验](r2-cross-branch-case-audit-2026-11-29.md)
+- [R3经R4修订版总体GCL认识](r3-revised-after-r4-2026-11-29.md)
+- [最终总体GCL研究认识（整合R3与R5）](final-overall-gcl-understanding-2026-11-29.md)
+- [R5第一部分](r5-problem-solution-and-contribution-logic-2026-11-29.md)
+- [R5第二部分](r5-task-organization-and-context-learning-2026-11-29.md)
+- [R5第三部分](r5-predecessor-comparison-and-contribution-boundaries-2026-11-29.md)
 - [阶段1最终质量复审](W005_STAGE1_FINAL_QUALITY_REVIEW_2026-11-29.md)
-- [R4独立审查与R3修订决定](W005_STAGE1_R4_REVIEW_AND_R3_REVISION_2026-11-29.md)
+- [R4独立审查与R3修订决定](r4-review-and-r3-revision-2026-11-29.md)
 - [B分支去重资产索引](W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
 - [E分支去重资产索引](W005_E_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
 - [F分支去重资产索引](W005_F_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
-- [B/E/F总体认识覆盖导航](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md)
+- [B/E/F总体认识覆盖导航](final-coverage-map-2026-11-29.md)
 
 ### B/E/F原始研究资产
 - [B阶段3纯文献整体综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_SYNTHESIS_2026-11-29.md)

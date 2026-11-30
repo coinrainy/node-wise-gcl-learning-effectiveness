@@ -29,11 +29,11 @@
 
 阶段1已完成并关闭。当前权威总体认识是：
 
-[W005阶段1总体GCL研究认识（修订整合版）](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)
+[W005阶段1总体GCL研究认识（修订整合版）](stage1/final-overall-gcl-understanding-2026-11-29.md)
 
 最终验收依据和用户确认记录：
 
-[W005阶段1最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)
+[W005阶段1最终验收意见](stage1/final-acceptance-review-2026-11-30.md)
 
 阶段1主要成果包括：
 - 六项专题的第一轮跨论文综合；
@@ -58,34 +58,34 @@
 
 ### 总体认识与问题地图
 
-- [总体GCL研究认识](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)
-- [GCL研究问题地图](W005_STAGE1_GCL_RESEARCH_PROBLEM_MAP_2026-11-29.md)
-- [研究问题之间的联系与区别](W005_STAGE1_GCL_RESEARCH_PROBLEM_RELATIONSHIPS_2026-11-29.md)
-- [跨专题交叉关系](W005_STAGE1_CROSS_TOPIC_INTERACTION_MAP_R1_2026-11-30.md)
-- [总体认识覆盖导航](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md)
+- [总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)
+- [GCL研究问题地图](stage1/gcl-research-problem-map-2026-11-29.md)
+- [研究问题之间的联系与区别](stage1/gcl-research-problem-relationships-2026-11-29.md)
+- [跨专题交叉关系](stage1/cross-topic-interaction-map-r1-2026-11-30.md)
+- [总体认识覆盖导航](stage1/final-coverage-map-2026-11-29.md)
 
 ### 六项专题
 
-- [N：负样本学习R7-6差异校正版](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_6_BLIND_REVIEW_REVISED_2026-11-30.md)
-- [R：正向关系与节点关系](W005_STAGE1_POSITIVE_RELATION_AND_NODE_RELATION_LINEAGES_2026-11-30.md)
-- [G：比较对象与学习粒度](W005_STAGE1_GROUP_MEMBER_AND_MULTIGRANULAR_DEVELOPMENT_LINEAGES_2026-11-30.md)
-- [V：多视图与表示来源](W005_STAGE1_MULTI_VIEW_AND_REPRESENTATION_SOURCE_LINEAGES_2026-11-30.md)
-- [T：多任务与训练组织](W005_STAGE1_MULTI_TASK_AND_TRAINING_ORGANIZATION_LINEAGES_2026-11-30.md)
-- [O：对比目标与替代自监督目标](W005_STAGE1_CONTRASTIVE_AND_ALTERNATIVE_OBJECTIVES_LINEAGES_2026-11-30.md)
+- [N：负样本学习R7-6差异校正版](stage1/topic-n-negative-learning-r7-6-blind-review-revised-2026-11-30.md)
+- [R：正向关系与节点关系](stage1/positive-relation-and-node-relation-lineages-2026-11-30.md)
+- [G：比较对象与学习粒度](stage1/group-member-and-multigranular-development-lineages-2026-11-30.md)
+- [V：多视图与表示来源](stage1/multi-view-and-representation-source-lineages-2026-11-30.md)
+- [T：多任务与训练组织](stage1/multi-task-and-training-organization-lineages-2026-11-30.md)
+- [O：对比目标与替代自监督目标](stage1/contrastive-and-alternative-objectives-lineages-2026-11-30.md)
 
 ### 论文与证据
 
-- [202篇论文身份台账](W005_STAGE1_ALL_PAPERS_REVIEW_REGISTER_2026-11-29.md)
+- [202篇论文身份台账](stage1/all-papers-review-register-2026-11-29.md)
 - [B资产索引](W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
 - [E资产索引](W005_E_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
 - [F资产索引](W005_F_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
-- [R3-6 R10关系核查](W005_STAGE1_R3_REGISTER_RECONCILIATION_R10_DCLN_GGD_DGI_MVGRL_2026-11-30.md)
+- [R3-6 R10关系核查](stage1/r3-register-reconciliation-r10-dcln-ggd-dgi-mvgrl-2026-11-30.md)
 
 ### 独立审查
 
-- [N专题R7-6差异校正版](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_6_BLIND_REVIEW_REVISED_2026-11-30.md)
+- [N专题R7-6差异校正版](stage1/topic-n-negative-learning-r7-6-blind-review-revised-2026-11-30.md)
 - [总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)
-- [总协调反向自查（非盲审）](W005_STAGE1_COORDINATOR_REVERSE_REVIEW_2026-11-30.md)
+- [总协调反向自查（非盲审）](stage1/coordinator-reverse-review-2026-11-30.md)
 
 ## 4. 证据与术语要求
 
