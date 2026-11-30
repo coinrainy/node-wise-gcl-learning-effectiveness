@@ -256,10 +256,9 @@ R3-6 R10纠正了P085/P140编号错误：P085为DGD，P140为DCLN。相关修订
 
 ### 11.3 当前未完成项
 
-1. 总体认识修订后的仓库导航一致性检查；
-2. 阶段1最终验收及是否关闭的用户决定。
+1. 等待用户确认是否接受阶段1最终验收意见并正式关闭阶段1。
 
-N专题R7-6严格独立审查及差异校正已完成；阶段1总体独立反向审查已提交独立报告并与总协调自查完成差异比较。总体主文档已修订整合，见[阶段1总体GCL研究认识修订整合版](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)及[总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)。
+N专题R7-6严格独立审查及差异校正已完成；阶段1总体独立反向审查已提交独立报告并与总协调自查完成差异比较。总体主文档及相关导航已修订同步，见[阶段1总体GCL研究认识修订整合版](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)、[总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)及[阶段1最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)。
 
 本导航不把专题纳入、台账链接或静态代码检查等同于完整核实或复现。资料受限和未确认的前序关系必须继续保留，不得为完成率而升级证据。
 
@@ -274,4 +273,4 @@ N专题R7-6严格独立审查及差异校正已完成；阶段1总体独立反�
 - [总协调反向自查（非盲审）](W005_STAGE1_COORDINATOR_REVERSE_REVIEW_2026-11-30.md)
 - [总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)
 
-**阶段1尚未正式关闭。** 当前只待导航一致性检查和用户最终验收；不扩大论文池、不重读全部论文、不自动进入阶段2。
+**最终验收意见：** [W005阶段1最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)建议通过总体研究认识成果验收（附范围和证据限制）。**阶段1尚未正式关闭**，等待用户确认；不扩大论文池、不重读全部论文、不自动进入阶段2。
