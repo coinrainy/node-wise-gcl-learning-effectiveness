@@ -9,7 +9,7 @@
 
 主要复用：
 - [首轮地图（质量修订版）](w005-bef-cross-direction-problem-solution-map-2026-11-30.md)；
-- B方向的[关系证据与节点学习角色综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_SYNTHESIS_2026-11-29.md)及ProGCL、AUGCL、PHASES、GRAPE、NML-GCL单篇文档；
+- B方向的[关系证据与节点学习角色综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_SYNTHESIS_2026-11-29.md)及ProGCL、Node Similarity、AUGCL、PHASES、GRAPE、NML-GCL单篇文档；
 - E方向的[群体关系机制综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_STAGE3_SYNTHESIS_2026-11-28.md)及HomoGCL、DPCAC、S3-CL、gCooL单篇文档；
 - F方向中有关多种比较要求和梯度路径的既有综合；
 - W001、W003、W004的Suitable历史报告。
@@ -18,7 +18,7 @@
 
 ### 核心结论
 
-1. ProGCL、AUGCL、PHASES、GRAPE、NML-GCL、HomoGCL、DPCAC、S3-CL确实存在共同的上位问题：**关系证据怎样转化为节点之间的实际学习作用。** 但它们不是在解决同一个狭义问题，不能简单称为八种假负样本识别方法。NML-GCL尤其说明，可学习负度量与编码器交替更新这一宽泛思路已经有直接先例。
+1. ProGCL、Node Similarity、AUGCL、PHASES、GRAPE、NML-GCL、HomoGCL、DPCAC、S3-CL确实存在共同的上位问题：**关系证据怎样转化为节点之间的实际学习作用。** 但它们不是在解决同一个狭义问题，不能简单称为八种假负样本识别方法。NML-GCL尤其说明，可学习负度量与编码器交替更新这一宽泛思路已经有直接先例。
 2. 必须区分关系依据与关系用途。相似度分布、边界不确定性、当前困难程度、自表达关系、图邻接、聚类成员和动态原型表达的不是同一种关系。
 3. 关系信息至少被用于改变负项权重、移除负项、增加正向关系、筛选负候选和建立群体/原型比较任务。这些作用可能同时出现，但不是同一操作。
 4. **减弱某个负项不等于给它增加正向作用；加入群体任务也不等于改变原节点级负样本。** gCooL是一个重要边界案例：它保留其他真实节点负样本，另外增加节点—社区学习。
@@ -49,6 +49,7 @@
 | 方法 | 关系依据 | 该依据实际表达什么 | 不能直接解释成什么 |
 |---|---|---|---|
 | ProGCL | 当前跨视图节点相似度分布的二分量Beta混合后验 | 候选更符合作者所定义的潜在真实负分布的程度，再结合相似度 | 经真实标签校准的真负概率 |
+| Node Similarity | 原始属性余弦与PPR结构关系，按比例混合 | 同一节点对可分别获得正向和负向关系权重；两类权重独立归一 | 同一节点对只能是正或负的互斥概率 |
 | AUGCL | 当前节点与候选节点的相对亲和分组及其边界不确定性 | 候选在当前节点条件下是否处于难以明确归组的边界区域 | 假负概率或真实类别概率 |
 | PHASES | 当前表示中候选节点的相似度排序 | 当前节点最难区分的候选 | 语义关系可靠性 |
 | GRAPE | 自表达重构得到的节点间系数 | 其他节点对当前节点表示的共同解释关系 | 直接的同类概率或普通余弦相似度 |
@@ -187,7 +188,26 @@ DPCAC和S3-CL不仅改变节点间的负样本关系，还让节点与群体中�
 
 因此，不能预设“利用群体关系”必然意味着移除同群负样本，也不能预设“解决假负”必然需要额外群体损失。
 
-### 3.5 学习负度量：NML-GCL
+### 3.5 外部属性/结构关系同时改变正负角色：Node Similarity
+
+Node Similarity（KDD 2024）是这一组中一个重要的不同类型先例。它不是从当前训练表示估计假负，也不是只调整负项权重，而是从原始节点属性和图结构构造关系依据：
+
+- 属性关系来自原始特征余弦相似度；
+- 结构关系来自PPR扩散关系或PPR行之间的相似度；
+- 两种关系按比例混合，形成节点对关系矩阵；
+- 再分别构造正向权重和负向权重，并分别归一化；
+- 正向权重进入正向比较，负向权重进入真实节点负项，二者不是互补概率，也不要求严格互斥。
+
+因此，一个节点对可能在正向关系和负向关系两侧都保留非零作用。它与NML-GCL的实质差异是：
+- Node Similarity使用原始属性/结构关系，权重预先形成并固定；
+- NML-GCL使用当前跨视图表示和可学习负度量网络，训练中与编码器交替更新；
+- Node Similarity同时改变正向和负向作用；NML-GCL主要改变负向权重。
+
+作者预印本Table4显示，正权、负权和两者共同使用在Cora、CiteSeer、PubMed、DBLP上的效果存在数据集差异；不能将其整体增益简单归因于其中一个权重。固定作者代码的主路径已经静态核查，但正式KDD全文与早期预印本的逐式差异仍未解决，不能把预印本所有公式和消融未经核对地称为正式出版版事实。
+
+这篇论文说明，关系信息可以分别承担正向吸引和负向排斥职责；它已经覆盖“关系证据同时影响正负两侧”这一宽泛思路。具体实现和评价边界见[Node Similarity单篇资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/Node_Similarity.md)。
+
+### 3.6 学习负度量：NML-GCL
 
 NML-GCL不通过预设图邻接、聚类成员或固定相似度阈值来直接确定负样本权重，而是引入可学习的负度量网络 \(M\)，为每个节点与所有跨视图候选形成归一化权重。它与编码器交替更新：
 
