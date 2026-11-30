@@ -1,6 +1,6 @@
 # GCL Research Workspace
 
-面向真实同配属性图的无监督节点级图对比学习，发展具有独立研究贡献、能够改善冻结节点表示分类效果的完整GCL方法。项目目标和正式约束见[RESEARCH_TOPIC](research/RESEARCH_TOPIC.md)，共同研究规则见[AGENTS](AGENTS.md)。
+面向真实同配属性图的无监督节点级图对比学习，发展具有独立研究贡献、能够改善冻结节点表示分类效果的完整GCL方法。项目目标和正式约束见[RESEARCH_TOPIC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)，共同研究规则见[AGENTS](AGENTS.md)。
 
 ## 共同研究入口
 
