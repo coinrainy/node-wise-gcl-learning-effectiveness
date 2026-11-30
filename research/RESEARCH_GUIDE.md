@@ -122,7 +122,7 @@ RQ1阶段的初步问题地图不等于研究机会清单。中性复核时应�
 
 ## 6. 当前接续与待决定事项
 
-当前研究从B、E、F三个开放研究兴趣出发，但不把它们当成三个固定选题。首轮整体问题重组已完成，固定报告为[ B/E/F整体研究问题重组与方法发展机会地图](w005-bef-research-problem-reorganization-and-method-opportunity-map-2026-11-30.md)。
+当前研究从B、E、F三个开放研究兴趣出发，但不把它们当成三个固定选题。首轮整体问题重组已完成，固定报告为[B/E/F整体研究问题重组与方法发展机会地图](w005-bef-research-problem-reorganization-and-method-opportunity-map-2026-11-30.md)。
 
 当前问题地图分为四类：
 1. 节点关系信息如何改变正负比较角色；
