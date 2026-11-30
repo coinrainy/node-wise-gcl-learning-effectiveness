@@ -1,6 +1,6 @@
 # W005当前研究指南
 
-**当前状态（2026-11-30）：阶段0完成；阶段1已完成六项专题第一轮综合、七类研究问题地图、R1跨专题整合、R2剩余资产核对、R3-6 R1—R10定向关系审计及N专题R7-6差异校正。202篇论文身份均已登记，但不代表全部论文完成同等深度的全文/代码审计。阶段1总体独立反向审查已在独立分支提交，并与总协调自查完成差异比较；总体认识主文档已整合修订，相关导航与状态文件已同步，最终验收意见已形成并建议通过（附范围限制）；当前待用户确认是否正式关闭阶段1。阶段1尚未关闭。
+**当前状态（2026-11-30）：阶段0完成；阶段1已完成六项专题第一轮综合、七类研究问题地图、R1跨专题整合、R2剩余资产核对、R3-6 R1—R10定向关系审计及N专题R7-6差异校正。202篇论文身份均已登记，但不代表全部论文完成同等深度的全文/代码审计。阶段1总体独立反向审查已在独立分支提交，并与总协调自查完成差异比较；总体认识主文档已整合修订，相关导航与状态文件已同步，最终验收意见已通过；用户于2026-11-30确认正式关闭阶段1。阶段2尚未启动。
 当前研究范围和资料边界以[阶段0约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)为准；本指南只提供执行导航，不另行扩大或改变其范围。
 
 ## 1. 新对话必读顺序
@@ -207,7 +207,7 @@ F的部分综合报告包含Suitable项目实验。阶段1只使用能够明确�
 
 **R3-6 R10第十批已完成**：[DCLN、GGD及DGI/MVGRL机制关系报告](W005_STAGE1_R3_REGISTER_RECONCILIATION_R10_DCLN_GGD_DGI_MVGRL_2026-11-30.md)。P140 DCLN、P092 GGD已核；P085实际为DGD，已修正R9编号。R10区分DGI单视图local-global、MVGRL跨视图local-global、GGD来源组BCE和DCLN的真实节点/维度DCCM。
 
-**当前状态：** N专题R7-6独立审查及差异校正已完成；阶段1总体独立反向审查已在独立分支提交，并与总协调自查完成差异比较。总体认识主文档已修订整合，见[阶段1总体GCL研究认识（修订整合版）](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)。独立报告见[总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)。最终验收意见见[W005阶段1最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)，建议通过（附范围限制）；当前仅待用户确认是否正式关闭阶段1。
+**当前状态：** N专题R7-6独立审查及差异校正已完成；阶段1总体独立反向审查已在独立分支提交，并与总协调自查完成差异比较。总体认识主文档已修订整合，见[阶段1总体GCL研究认识（修订整合版）](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)。独立报告见[总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)。最终验收意见见[W005阶段1最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)，用户已确认通过并正式关闭阶段1（附范围和证据限制）。
 阶段0前的旧研究指南已归档：[旧版RESEARCH_GUIDE快照](archive/W005_RESEARCH_GUIDE_PRE_STAGE0_2026-11-29.md)。该快照只作历史追溯，不是当前执行指令。
 
 
@@ -219,8 +219,8 @@ F的部分综合报告包含Suitable项目实验。阶段1只使用能够明确�
 - [总协调反向自查（非盲审）](W005_STAGE1_COORDINATOR_REVERSE_REVIEW_2026-11-30.md)；
 - [总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)。
 
-**当前阶段：** 阶段1总体认识已完成修订收束；[最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)建议通过（附范围限制），当前待用户确认是否正式关闭阶段1。202篇论文身份及八个暂定主入口已登记，但不代表全部论文完成同等深度的全文、代码和前序关系审计。G专题正式名称为“比较对象与学习粒度”。WLGCL论文定义与作者代码差异、GCLPS早期公开技术方案等贡献边界已在总体主文档中明确。
+**阶段1状态：** 总体认识已完成修订收束；[最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)已获用户确认，阶段1于2026-11-30正式关闭（附范围和证据限制）。202篇论文身份及八个暂定主入口已登记，但不代表全部论文完成同等深度的全文、代码和前序关系审计。G专题正式名称为“比较对象与学习粒度”。WLGCL论文定义与作者代码差异、GCLPS早期公开技术方案等贡献边界已在总体主文档中明确。
 
-**最终验收意见：** [W005阶段1总体研究认识最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)建议通过阶段1总体研究认识成果验收（附范围和证据限制）。总体认识、覆盖导航、台账、STATE、LOG和ROADMAP已完成同步。**阶段1正式关闭仍待用户确认**；即使确认关闭，也不自动启动阶段2，不提出项目方法候选或实验方案。
+**最终验收结果：** [W005阶段1总体研究认识最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)已获用户确认通过，阶段1正式关闭。总体认识、覆盖导航、台账、STATE、LOG和ROADMAP已完成同步。**阶段2尚未启动**；关闭阶段1不自动创建研究问题、方法候选或实验任务。
 
 继续遵循阶段0资料边界：不使用W001–W004历史研究和Suitable项目实验作为当前阶段研究证据；传统节点级负样本项目约束是否调整、实验协议均留待后续分别讨论。
