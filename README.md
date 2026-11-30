@@ -20,8 +20,8 @@ B分支整理GCL中负向比较的完整学习方式：负向关系如何判断�
 - [B当前STATE](research/STATE.md)：本分支完成情况、主要认识和证据边界。
 - [单篇方法资产目录](research/w005_methods/README.md)：本分支论文和相关方法的唯一主文档及证据状态。
 - [B去重资产索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)：跨分支去重后的总体导航。
-- [W005阶段1总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)：B知识在六项专题和完整GCL学习过程中的位置。
-- [N专题R7-6差异校正版](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_6_BLIND_REVIEW_REVISED_2026-11-30.md)：负向学习专题的独立审查与最终差异修正。
+- [W005阶段1总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-overall-gcl-understanding-2026-11-29.md)：B知识在六项专题和完整GCL学习过程中的位置。
+- [N专题R7-6差异校正版](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/topic-n-negative-learning-r7-6-blind-review-revised-2026-11-30.md)：负向学习专题的独立审查与最终差异修正。
 - [B研究指南](research/RESEARCH_GUIDE.md) · [历史过程LOG](research/LOG.md)
 
 ## 继续使用本分支时
