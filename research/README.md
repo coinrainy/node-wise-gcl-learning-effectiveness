@@ -137,4 +137,7 @@
 最新研究报告：[R06：群体关系的产生、更新与反馈路径](w005-group-relation-generation-update-and-feedback-2026-11-30.md)及[R07：关系更新路径的作者证据与项目实验核查](w005-group-relation-feedback-evidence-review-2026-11-30.md)。R07发现作者消融通常没有隔离关系更新路径本身，Suitable历史也不支持将关系诊断改善、梯度变化或目标更稳定直接等同于冻结分类收益；当前没有证据证明关系自我强化或滞后构成项目实际研究缺陷。下一步返回B/E/F整体问题地图，比较额外群体/成员/邻域对象的独立学习价值及多种比较任务的组织困难。
 
 
-最新研究报告：[R07：关系更新路径的作者证据与项目实验核查](w005-group-relation-feedback-evidence-review-2026-11-30.md)。R06/R07已完成；关系反馈暂不作为独立研究方向。下一步返回B/E/F整体问题地图，继续比较其他尚未充分判断的学习困难。
+最新研究报告：[R07：关系更新路径的作者证据与项目实验核查](w005-group-relation-feedback-evidence-review-2026-11-30.md)及[R08：群体/成员任务的独立价值与最终表示组织](w005-group-member-task-value-and-final-representation-organization-2026-11-30.md)。R04–R07的宽泛关系/群体置信度及反馈线索均不再作为独立研究机会。R08发现群体/成员任务的独立分类价值尚未得到项目历史支持；当前下一步定向比较融合后的最终表示是否需要直接接受节点级对比训练。
+
+
+最新研究报告：[R08：群体/成员任务的独立价值与最终表示组织](w005-group-member-task-value-and-final-representation-organization-2026-11-30.md)。当前下一步比较融合表示直接训练与分支训练后组合的不同GCL学习方式，尚未确认研究空白。
