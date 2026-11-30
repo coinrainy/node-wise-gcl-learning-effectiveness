@@ -110,18 +110,20 @@ W005-B/E/F及阶段1总体认识是当前主要文献基础。充分复用202篇
 5. **结合W001—W004历史研究。** 对相关论文和问题及时回查历史方法、正式决定和实验复盘，区分已探索的具体实现、尚有价值的宽泛问题及历史证据限制。
 6. **形成研究问题与解决方式地图。** 将共同问题、代表论文、不同解决方式、完整方法差异、作者证据、历史研究联系、项目适配和可能的发展空间放在一起，供后续比较和选择。
 
-### 首轮地图、三组深入比较及整体评估（2026-11-30）
+### 首轮地图、三组深入比较、整体评估及A方向补充核查（2026-11-30）
 
 已完成[R03首轮B/E/F跨方向地图](w005-bef-cross-direction-problem-solution-map-2026-11-30.md)及质量修订。
 
 已完成三组深入比较：
-1. [关系证据如何改变节点的实际学习作用](w005-bef-comparison-01-relation-evidence-and-node-learning-roles-2026-11-30.md)；
+1. [关系证据如何改变节点的实际学习作用](w005-bef-comparison-01-relation-evidence-and-node-learning-roles-2026-11-30.md)，已补入NML-GCL；
 2. [群体、成员与局部上下文对象如何参与节点表示学习](w005-bef-comparison-02-group-member-objects-and-node-representation-2026-11-30.md)；
 3. [多个负对象与多种比较要求如何共同组织](w005-bef-comparison-03-negative-set-and-multiple-comparison-organization-2026-11-30.md)。
 
-已完成[三组比较整体评估与研究机会初筛](w005-bef-three-comparisons-integrated-assessment-and-opportunity-screening-2026-11-30.md)，暂时保留A关系—负向角色、B群体/成员任务、C多负对象/多比较要求三个待核验问题领域，并提出关系证据与节点当前学习状态如何共同决定真实负样本参与及比较作用这一上位线索。它们不是正式选题或创新结论，后续允许撤回。
+已完成[三组比较整体评估](w005-bef-three-comparisons-integrated-assessment-and-opportunity-screening-2026-11-30.md)，并完成[A方向NML-GCL补充核查](w005-a-negative-role-followup-nml-gcl-and-learned-metric-2026-11-30.md)。
 
-**当前工作：研究机会核验。** 逐项检查最接近已有方法、W001—W004历史证据、简单替代、项目适配和可验证的具体困难。先核验上位线索是否能收敛成具体问题；不再机械增加论文专题，不自动进入方法构思或实验。
+**当前判断：** A的宽泛关系—负向角色协调线索已有大量直接先例，尤其NML-GCL覆盖了可学习负度量与编码器交替反馈；不再将A作为优先研究机会。B/C仍是回看已有资产的观察范围，不是必须依次核验的候选。
+
+**当前工作：** 继续从B/E/F和总体GCL研究认识中寻找真实、有依据的研究问题。根据具体论文和完整学习过程推进，不机械扩展专题，不要求“最强替代”作为研究机会筛选环节，也不自动进入方法构思或实验。
 
 ### 预期成果
 
