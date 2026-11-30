@@ -129,9 +129,9 @@ B原README还列有AdNGCL v2与DropMix两个指向旧`phase2/integrated-review`�
 
 | 线索入口 | 正式题名/论文身份 | 当前可确认内容 | 证据缺口 |
 |---|---|---|---|
-| [AGCL](w005_gcl_method_leads/AGCL.md) | *Adaptive Graph Contrastive Learning*（Neurocomputing 2024；DOI 10.1016/j.neucom.2023.127019） | 摘要称通过扩散形成局部/全局结构信息，并迭代选择相似与不相似节点对。 | 全文、具体关系分数、负池/分母、标签/类别数边界、冻结读出和作者实现未核。 |
-| [ECLA](w005_gcl_method_leads/ECLA.md) | *Enhancing Contrastive Learning on Learnable Graph Augmentation*（IEEE Transactions on Big Data；DOI 10.1109/TBDATA.2026.3703236） | 摘要称以可学习边增强和双权对比目标分别处理语义相似正关系与潜在假负。 | 全文、训练标签边界、正负候选、损失公式、冻结线性评价和代码未核。 |
-| [PUGCL](w005_gcl_method_leads/PUGCL.md) | *Pairwise Uncertainty-Based Graph Contrastive Learning*（IEEE TCSS 2026；DOI 10.1109/TCSS.2026.3713233） | 摘要称按anchor构造affinity/estrangement样本，并用pairwise uncertainty estimator评估节点对。 | 全文、估计器监督来源、负池/目标、训练反馈、标签/类别数和读出未核。 |
+| [AGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_gcl_method_leads/AGCL.md) | *Adaptive Graph Contrastive Learning*（Neurocomputing 2024；DOI 10.1016/j.neucom.2023.127019） | 摘要称通过扩散形成局部/全局结构信息，并迭代选择相似与不相似节点对。 | 全文、具体关系分数、负池/分母、标签/类别数边界、冻结读出和作者实现未核。 |
+| [ECLA](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_gcl_method_leads/ECLA.md) | *Enhancing Contrastive Learning on Learnable Graph Augmentation*（IEEE Transactions on Big Data；DOI 10.1109/TBDATA.2026.3703236） | 摘要称以可学习边增强和双权对比目标分别处理语义相似正关系与潜在假负。 | 全文、训练标签边界、正负候选、损失公式、冻结线性评价和代码未核。 |
+| [PUGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_gcl_method_leads/PUGCL.md) | *Pairwise Uncertainty-Based Graph Contrastive Learning*（IEEE TCSS 2026；DOI 10.1109/TCSS.2026.3713233） | 摘要称按anchor构造affinity/estrangement样本，并用pairwise uncertainty estimator评估节点对。 | 全文、估计器监督来源、负池/目标、训练反馈、标签/类别数和读出未核。 |
 
 ## 5. 数量校正与使用边界
 

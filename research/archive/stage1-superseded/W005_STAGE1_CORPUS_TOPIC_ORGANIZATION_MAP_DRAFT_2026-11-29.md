@@ -153,7 +153,7 @@ AutoSSL、PARETOGNN、GraphTCM、ControlG、CurGL等需要放在同一大专题�
 
 ### 4.6 负样本学习专题的初步范围核对
 
-已完成第一轮跨B/E/F专题边界审查，详见[负样本学习专题边界与全量关联论文初步核对](topic-n-negative-learning-scope-and-membership-2026-11-29.md)。当前将负样本学习区分为真实节点负样本、生成/腐化负对象、子图/社区/群体负对象等不同对象；识别出47篇主入口不在N、但直接改变节点正负角色、负对象或负向任务的跨专题论文，包括P021 GALE、P022 GCL-GT、P038 IFL-GCL、P048 NeRS、P050 Node Similarity、P062 WLGCL、P067 AUAR、P071 CAMEL、P080 Community-CL、P105 MCGRL、P107 MGDRL、P110 MTGCL、P135 C-AFGCL、P139 CurGL、P158 HALO和P161 HyperGCL等；保留19篇原第二圈边界/邻近方法，扩展边界共65篇。另有15篇资料受限、8篇普通负样本背景、1篇与N专题无关、2篇支撑性分析/基准、2篇不计入负样本方法。详见N专题综合报告和[R7-5来源文档反向核查](topic-n-negative-learning-r7-5-source-audit-2026-11-29.md)。
+已完成第一轮跨B/E/F专题边界审查，详见[负样本学习专题边界与全量关联论文初步核对](../../stage1/topic-n-negative-learning-scope-and-membership-2026-11-29.md)。当前将负样本学习区分为真实节点负样本、生成/腐化负对象、子图/社区/群体负对象等不同对象；识别出47篇主入口不在N、但直接改变节点正负角色、负对象或负向任务的跨专题论文，包括P021 GALE、P022 GCL-GT、P038 IFL-GCL、P048 NeRS、P050 Node Similarity、P062 WLGCL、P067 AUAR、P071 CAMEL、P080 Community-CL、P105 MCGRL、P107 MGDRL、P110 MTGCL、P135 C-AFGCL、P139 CurGL、P158 HALO和P161 HyperGCL等；保留19篇原第二圈边界/邻近方法，扩展边界共65篇。另有15篇资料受限、8篇普通负样本背景、1篇与N专题无关、2篇支撑性分析/基准、2篇不计入负样本方法。详见N专题综合报告和[R7-5来源文档反向核查](../../stage1/topic-n-negative-learning-r7-5-source-audit-2026-11-29.md)。
 
 ## 5. 横向比较维度（不作为互斥分类）
 

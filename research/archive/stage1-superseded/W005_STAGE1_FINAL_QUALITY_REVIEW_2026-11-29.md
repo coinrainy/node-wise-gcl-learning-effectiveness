@@ -4,7 +4,7 @@
 分支：phase2/w005-open-gcl  
 状态：**此前基于代表性案例的阶段性复审；不构成阶段1最终验收，已被用户提出的全量论文梳理要求扩展。阶段1保持开放。**
 
-> **2026-11-29范围修订：** 本报告原先依据R1–R5和少量代表案例判断阶段1达到完成标准。用户随后明确要求，对B/E/F全部论文逐篇梳理研究问题、解决方式、前序工作和论文贡献，不能只分析代表性论文。原复审结论因此不再作为阶段1最终完成依据。现以[全部论文逐篇梳理总台账](all-papers-review-register-2026-11-29.md)和R6全量梳理为新的完成门槛；在全量梳理及交叉复审完成前，阶段1不关闭。
+> **2026-11-29范围修订：** 本报告原先依据R1–R5和少量代表案例判断阶段1达到完成标准。用户随后明确要求，对B/E/F全部论文逐篇梳理研究问题、解决方式、前序工作和论文贡献，不能只分析代表性论文。原复审结论因此不再作为阶段1最终完成依据。现以[全部论文逐篇梳理总台账](../../stage1/all-papers-review-register-2026-11-29.md)和R6全量梳理为新的完成门槛；在全量梳理及交叉复审完成前，阶段1不关闭。
 
 ## 1. 复审范围
 
@@ -85,14 +85,14 @@ R5对ProGCL、HomoGCL、CSGCL、ControlG和GraphTCM开展了前序工作比较�
 
 ## 6. 最终成果入口
 
-- [最终总体GCL研究认识（整合R3与R5）](final-overall-gcl-understanding-2026-11-29.md)
-- [B/E/F总体认识覆盖导航](final-coverage-map-2026-11-29.md)
+- [最终总体GCL研究认识（整合R3与R5）](../../stage1/final-overall-gcl-understanding-2026-11-29.md)
+- [B/E/F总体认识覆盖导航](../../stage1/final-coverage-map-2026-11-29.md)
 - [阶段1代表方法验收材料](W005_STAGE1_ACCEPTANCE_REVIEW_GCL_COMPLETE_LEARNING_MODES_2026-11-29.md)
-- [R5第一部分：研究问题、解决方式与论文贡献形成逻辑](r5-problem-solution-and-contribution-logic-2026-11-29.md)
-- [R5第二部分：上下文学习与多任务组织](r5-task-organization-and-context-learning-2026-11-29.md)
-- [R5第三部分：前序工作、实际新增贡献与证据边界](r5-predecessor-comparison-and-contribution-boundaries-2026-11-29.md)
-- [B去重资产索引](W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
-- [E去重资产索引](W005_E_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
-- [F去重资产索引](W005_F_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
+- [R5第一部分：研究问题、解决方式与论文贡献形成逻辑](../../stage1/r5-problem-solution-and-contribution-logic-2026-11-29.md)
+- [R5第二部分：上下文学习与多任务组织](../../stage1/r5-task-organization-and-context-learning-2026-11-29.md)
+- [R5第三部分：前序工作、实际新增贡献与证据边界](../../stage1/r5-predecessor-comparison-and-contribution-boundaries-2026-11-29.md)
+- [B去重资产索引](../../W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
+- [E去重资产索引](../../W005_E_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
+- [F去重资产索引](../../W005_F_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
 
 本报告是总协调质量复审，不代替用户对阶段1正式结束和阶段2安排的决定。

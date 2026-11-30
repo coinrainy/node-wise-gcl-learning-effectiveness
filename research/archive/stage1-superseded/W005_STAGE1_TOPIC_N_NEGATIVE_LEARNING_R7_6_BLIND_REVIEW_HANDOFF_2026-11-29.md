@@ -21,7 +21,7 @@
 先恢复：
 1. main 的 `AGENTS.md`；
 2. main 的 `research/RESEARCH_TOPIC.md`；
-3. 本分支的[阶段0研究边界、资料来源与反路径依赖约定](W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。
+3. 本分支的[阶段0研究边界、资料来源与反路径依赖约定](../../W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。
 
 随后直接从以下三个分支的去重资产索引、单篇方法文档及对应原始论文/作者代码开展独立研究：
 - B：`phase2/w005-b-negative-learning`，`research/W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md`；
