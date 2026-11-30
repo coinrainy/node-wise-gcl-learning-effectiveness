@@ -3725,3 +3725,39 @@ P113–P128共16篇完成首轮逐篇整理。对P116跨领域、P119异常检�
 - 新增：research/paperwise_problem_collection/batch-15-p113-p120.md、batch-16-p121-p128.md；
 - 更新：paperwise问题总索引、W005 README/STATE/LOG/RESEARCH_GUIDE/ROADMAP及main STATE；
 - 未修改Suitable，未启动训练，未确定正式选题。
+
+
+---
+
+## 2026-11-30 — 逐篇论文研究问题收集批次17（P129–P136）
+
+### 本轮工作
+
+按阶段1论文台账处理P129–P136，复用F分支单篇资产，新增[批次17](paperwise_problem_collection/batch-17-p129-p136.md)。继续按完整学习过程记录，不将论文压缩成方法模块列表。
+
+### 主要认识
+
+- AdaGCL+关注大图采样引入的topological bias，摘要称使用子图对比、Node-IB和动态edge-drop；公开代码使用真实标签构造正负mask并联合分类CE，属于监督节点分类。
+- Architecture Matters分析GRACE的显式正向对齐、负向竞争和编码器消息传递，不是新的GCL算法；NO Pos仍保留同身份跨视图候选在分母中。
+- AutoSSL用五项自监督任务共同训练共享encoder，并通过ES/可微元梯度搜索全局任务权重；只有DGI为MI对比且负例为腐化特征，PAIRSIM/PAIRDIS是伪节点对关系任务。
+- C2F用增强强度先验形成coarse目标、原图关系形成fine目标，并在同一候选矩阵上联合优化；公式方向和stop-gradient仍待核。
+- CGWD节点级负对象是其他簇centroid，另有cluster-centroid对比；公开代码预设真实类别数且无传统节点实例负池。
+- COIN原文有generator/encoder不同学习职责及信息保持目标，但公开代码缺文件、detach和更新路径存在重大差异，评价使用test-selection。
+- C-AFGCL正式摘要确认局部邻居对比、全局传播和节点属性重建三分支；完整公式和真实负池仍未知。
+- CaliGCL以分区相似度与结构/特征关系判断器交替改变节点正负角色，保留真实节点候选；公式Eq12和具体实现待核。
+
+### 质量与边界
+
+本批8篇均完成首轮记录。监督方法、机制分析、任务组合框架、聚类级对比和部分证据方法均标注任务边界；作者论文事实与公开代码静态发现分开记录。没有将作者报告数字当作本项目复现。
+
+### 当前进度与下一步
+
+- 当前已完成P001–P136首轮逐篇收集。
+- 下一批按台账顺序为P137–P144。
+- 继续保留完整方法链条，特别说明任务之间的关系、负样本实际对象、目标函数和最终表示形成。
+
+### 更新位置
+
+- 新增：research/paperwise_problem_collection/batch-17-p129-p136.md；
+- 更新：paperwise问题总索引、W005 README/STATE/LOG/RESEARCH_GUIDE/ROADMAP及main STATE；
+- 未修改Suitable，未启动训练，未确定正式选题。
