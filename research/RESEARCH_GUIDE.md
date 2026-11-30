@@ -207,7 +207,7 @@ F的部分综合报告包含Suitable项目实验。阶段1只使用能够明确�
 
 **R3-6 R10第十批已完成**：[DCLN、GGD及DGI/MVGRL机制关系报告](W005_STAGE1_R3_REGISTER_RECONCILIATION_R10_DCLN_GGD_DGI_MVGRL_2026-11-30.md)。P140 DCLN、P092 GGD已核；P085实际为DGD，已修正R9编号。R10区分DGI单视图local-global、MVGRL跨视图local-global、GGD来源组BCE和DCLN的真实节点/维度DCCM。
 
-**当前状态：** N专题R7-6独立审查及差异校正已完成；阶段1总体独立反向审查已在独立分支提交，并与总协调自查完成差异比较。总体认识主文档已修订整合，见[阶段1总体GCL研究认识（修订整合版）](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)。独立报告见[总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)。当前只待导航一致性检查和用户最终验收；阶段1尚未正式关闭。
+**当前状态：** N专题R7-6独立审查及差异校正已完成；阶段1总体独立反向审查已在独立分支提交，并与总协调自查完成差异比较。总体认识主文档已修订整合，见[阶段1总体GCL研究认识（修订整合版）](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)。独立报告见[总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)。最终验收意见见[W005阶段1最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)，建议通过（附范围限制）；当前仅待用户确认是否正式关闭阶段1。
 阶段0前的旧研究指南已归档：[旧版RESEARCH_GUIDE快照](archive/W005_RESEARCH_GUIDE_PRE_STAGE0_2026-11-29.md)。该快照只作历史追溯，不是当前执行指令。
 
 
