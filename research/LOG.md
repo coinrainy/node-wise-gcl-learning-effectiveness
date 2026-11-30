@@ -2360,6 +2360,7 @@ R7-6初稿先于读取R7-2至R7-5形成，满足本轮独立初稿的先后顺�
 6. 保留GCLPS与CN119202713A的早期公开技术流程相似线索；不推断直接影响、合作、抄袭或法律结论。
 7. 明确202篇资产身份登记、专题入口覆盖、文档级范围筛查和同等深度证据审计是不同状态。
 8. 更新RESEARCH_GUIDE、W005_RESEARCH_ROADMAP、FINAL_COVERAGE_MAP、ALL_PAPERS_REVIEW_REGISTER及STATE；同步本LOG。
+9. 最后一轮一致性检查中，修正RESEARCH_GUIDE/ROADMAP中的旧接续状态、覆盖导航中“四层成果”误称，以及DCLN正式全文未取得这一证据边界。
 
 ### 当前判断
 
