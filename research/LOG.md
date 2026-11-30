@@ -3110,3 +3110,41 @@ W005-RQ1的两个遗漏维度尚未完成定向比较；尚未形成经过历史
 ### R04补充：群体任务梯度路径与最终读出
 
 在完成节点参与方式比较后，进一步核对gCooL、S3-CL、DPCAC、CurGL和HALO的节点侧梯度、群体中心/分配更新及最终读出，并将对照表补入R04报告。主要结论：群体中心不进入最终分类读出，不代表群体目标不影响节点表示；只要节点侧梯度经过共享编码器，就可能改变最终冻结表示。反之，任务存在也不代表每个节点获得相同梯度或参与范围。后续应同时检查任务参与、梯度路径和最终读出。
+
+
+---
+
+## 2026-11-30 — R04关键直接先例补核：Input-aware and Cluster-aware Regularization
+
+### 本轮目标
+
+反向检查R04关于“群体任务是否需要按节点采用不同参与方式”的判断，避免把已经存在的节点级群体贡献加权误判为研究空白。
+
+### 实际工作
+
+- 定向查找并取得ECML-PKDD 2023论文*Graph Contrastive Representation Learning with Input-aware and Cluster-aware Regularization*的会议预印本正文；
+- 阅读摘要、引言、Graph-IOMIMax、Cluster-GLMIMax、Graph-Cut、完整目标、节点分类评价和消融表；
+- 视觉核对PDF第8页Cluster-GLMIMax的Normalized Silhouette权重公式；
+- 检查作者代码和独立附录的可获得性；本轮未取得可核实作者代码，独立附录Google Drive链接不可访问；
+- 新增独立方法核查文档，并修订R04报告、STATE、ROADMAP和README。
+
+### 主要认识
+
+- ICAR以群体中心为比较中心，群体成员为正向对象，其他真实节点为负向对象；每个成员的正向对比项乘以自身Normalized Silhouette Coefficient。
+- 该方法在保留节点级真实负向比较的同时，已经覆盖“按节点群体置信度调整群体任务成员贡献”的宽泛思路。
+- 它不是逐节点任务路由：低置信节点没有从群体任务或比较分母中被移除，仍作为其他群体的负向候选。
+- 公式只对正向成员项加权，没有用同一节点的置信度统一调整它作为其他群体负向候选的作用。这个正负角色不对称是公式事实，不是已证实的性能缺陷。
+- 作者Table 5中去掉整个Cluster-GLMIMax后Cora/CiteSeer/PubMed为84.38/73.50/81.70，完整方法为84.65/73.70/81.70；没有单独消融Silhouette权重，不能归因其独立收益。
+- 论文报告冻结预训练表示后的Logistic Regression节点分类，但K-means的K如何在不使用真实类别数的条件下确定，正文未说明；不能直接判定完全符合项目约束。
+
+### 研究判断修订
+
+R04原先“群体任务是否需要按节点自适应参与”的宽泛问题不再作为研究机会。下一步应定向比较节点群体置信度在所属群体正向成员、其他群体负向候选和节点身份负向任务中的作用，并检查S3-CL、DPCAC、HALO及B方向ProGCL、NML-GCL、Node Similarity是否已经覆盖。该问题仍未确认为研究空白，不提出新公式或方法。
+
+### 更新位置
+
+- 新增方法核查：W005_METHOD_INPUT_AWARE_CLUSTER_AWARE_REGULARIZATION_2023.md；
+- 修订R04报告：w005-group-task-participation-and-node-identity-contrast-2026-11-30.md；
+- 更新W005 STATE、ROADMAP、README和LOG；
+- 后续同步跨W可复用机制区别到main SHARED_METHOD_DEVELOPMENT；
+- 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
