@@ -1,21 +1,31 @@
-# GCL Research Workspace
+# W005-B：负样本学习知识资产
 
-面向真实同配属性图的无监督节点级图对比学习，发展有实质贡献、改善冻结节点表示分类的完整 GCL 方法。当前目标见 [RESEARCH_TOPIC](research/RESEARCH_TOPIC.md)，协作方式见 [AGENTS](AGENTS.md)。
+<badge color="success">方向内部研究已完成</badge>
 
-## 共同研究入口
-- [共同研究基础与方法发展](research/SHARED_METHOD_DEVELOPMENT.md)：成熟完整方法、正面实验、关键反例、四 W 的证据及协作方式。
-- [共同研究状态](research/STATE.md)：各 W 的最新工作导航及整体下一步。
-- [历史正式决定](research/DECISIONS.md)：按适用范围及最新共同指导解释。
+B分支整理GCL中负向比较的完整学习方式：负向关系如何判断、候选对象如何形成、哪些对象实际参与比较、负向对象是什么，以及多个比较要求如何共同影响节点表示。
 
-main 维护共同知识与导航；各 W 保留独立研究状态、报告、论文索引和日志。新对话先读对应分支 AGENTS、STATE 和 main 共同研究基础，再按问题进入实际证据。后续方法开发不预设 GRACE 或其他默认底座，根据成熟完整学习方式及实际价值选择；历史 H/Z 和 GRACE 都是可用资产。
+本分支是W005的知识资产来源，不是项目唯一研究方向，也不是当前正在执行的方法开发任务。
 
-## 当前研究分支
+## 当前状态
 
-| 工作 | 分支 | 当前状态 |
-|---|---|---|
-| W001 | [phase2/integrated-review](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/integrated-review) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/STATE.md) |
-| W002 | [phase2/w002-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w002-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w002-open-gcl/research/STATE.md) |
-| W003 | [phase2/w003-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w003-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/STATE.md) |
-| W004 | [phase2/w004-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w004-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md) |
+- R1–R16关联方法研究已完成；
+- S3.1统一学习过程地图已完成；
+- S3.2四项主题比较与覆盖检查已完成；
+- S3.3作者证据与项目历史实验对照已完成；
+- S3.4纯文献综合及分支内部质量、术语终审已完成；
+- 当前暂无待执行任务，保持暂停。
 
-四 W 是可并行、交叉、待机的独立研究工作，不是四个固定论文题目。方向二/三及其他历史实验分支保留。详细证据见各分支 RESEARCH_GUIDE、literature、methods、experiments；实验仓库 [Suitable](https://github.com/coinrainy/Suitable) 的记录按共同知识入口中的来源使用。
+## 主要入口
+
+- [B当前STATE](research/STATE.md)：本分支完成情况、主要认识和证据边界。
+- [单篇方法资产目录](research/w005_methods/README.md)：本分支论文和相关方法的唯一主文档及证据状态。
+- [B去重资产索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)：跨分支去重后的总体导航。
+- [W005阶段1总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)：B知识在六项专题和完整GCL学习过程中的位置。
+- [N专题R7-6差异校正版](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_6_BLIND_REVIEW_REVISED_2026-11-30.md)：负向学习专题的独立审查与最终差异修正。
+- [B研究指南](research/RESEARCH_GUIDE.md) · [历史过程LOG](research/LOG.md)
+
+## 继续使用本分支时
+
+项目级研究目标、正式约束和协作规则以[main AGENTS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)、[RESEARCH_TOPIC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)、[SHARED_METHOD_DEVELOPMENT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)为准。
+
+W005阶段1的W001–W004/Suitable资料隔离已结束，不自动成为后续研究的永久禁令。若用户重新启动B方向，应先明确具体研究问题，再按需调用单篇资产、原论文、作者代码及相关历史实验；不因历史报告中的“下一步”自动恢复旧候选或实验。
