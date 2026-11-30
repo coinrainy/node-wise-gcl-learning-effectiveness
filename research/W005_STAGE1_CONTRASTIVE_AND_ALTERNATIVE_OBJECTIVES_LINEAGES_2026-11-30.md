@@ -86,7 +86,7 @@ NT-Xent通常是带温度、对称计算的InfoNCE形式，不应将它与InfoNC
 以GRACE式节点实例任务为例：
 - 同一节点在两个图观察中的表示构成正样本；
 - 其他真实节点在同视图/跨视图中的表示参与负向比较；
-- 每个anchor的正样本概率由整个分母决定。
+- 每个当前节点的正样本概率由整个分母决定。
 
 在固定logit下，softmax概率为p时，单个logit的梯度与p及正样本目标有关。一个候选的贡献不仅由它自身的相似度决定，也受其他候选及正样本影响。
 
@@ -133,7 +133,7 @@ MVGRL使用原图和扩散图两种观察，建立跨视图local-global目标：
 ### 3.1 SimGRL：单图节点三元组距离约束
 
 SimGRL在单图编码表示上构造：
-- anchor：中心节点；
+- 比较中心：中心节点；
 - positive：真实邻居节点；
 - negative：随机真实节点。
 
@@ -143,7 +143,7 @@ SimGRL在单图编码表示上构造：
 
 ### 3.2 GraphRank：跨视图身份正对与单个真实负节点的排序
 
-GraphRank保留双视图编码及同ID跨视图正对，但每个anchor随机抽取一个异ID真实节点负样本，采用hinge排序目标。
+GraphRank保留双视图编码及同ID跨视图正对，但每个当前节点随机抽取一个异ID真实节点负样本，采用hinge排序目标。
 
 它与InfoNCE的区别不是“有没有正负样本”，而是：
 - InfoNCE通过softmax分母让多个候选共同竞争；
@@ -153,18 +153,18 @@ GraphRank当前证据来自预印本，正式发表身份、作者代码和严�
 
 ### 3.3 SUGRL：多个参照关系和上下界要求
 
-SUGRL使用MLP节点表示作为anchor，并构造：
+SUGRL使用MLP节点表示作为比较中心，并构造：
 - GCN结构表示正参照；
 - 邻居均值表示正参照；
 - 随机置换的真实节点表示作为负参照。
 
-作者设计两个下界式triplet要求和一个上界式约束。它不是简单把两个正样本合并成一个平均向量，而是让同一anchor同时满足不同参照关系。
+作者设计两个下界式triplet要求和一个上界式约束。它不是简单把两个正样本合并成一个平均向量，而是让同一当前节点同时满足不同参照关系。
 
 公开代码与论文在距离是否平方、负样本采样、stop-gradient及损失归一化上存在差异。其分类消融支持具体配方，但不能据此证明多参照目标普遍优于普通节点实例对比。
 
 ### 3.4 RELGCL：节点集合之间的相对相似度质量
 
-RELGCL不逐对规定一个正节点和一个负节点，而是按结构距离为每个anchor形成多个节点集合。
+RELGCL不逐对规定一个正节点和一个负节点，而是按结构距离为每个当前节点形成多个节点集合。
 
 - Pair目标：比较较近距离集合与较远距离集合的指数相似度质量；
 - List目标：让较近集合与多个更远集合的并集比较。
@@ -449,6 +449,6 @@ SGCL（Smoothed Graph Contrastive Learning）与GSCL（Graph Soft-Contrastive Le
 
 SimGRL明确从视觉领域的Triplet loss出发，将其改造为基于图邻接采样的单编码器、单负节点自监督目标；其Related Work同时回顾DGI/InfoGraph、GRACE/GraphCL/GCA和BGRL。它不是标准双视图InfoNCE，也不是RELGCL的简化版本。
 
-RELGCL按结构距离形成多个真实节点集合，使用Pairwise/Listwise集合相似度比例组织相对比较；SimGRL对单个anchor、正节点和负节点使用triplet hinge margin。两者均涉及相对比较，但比较单位、损失、候选组织及停止条件不同，未发现相互引用或直接算法继承证据。
+RELGCL按结构距离形成多个真实节点集合，使用Pairwise/Listwise集合相似度比例组织相对比较；SimGRL对单个当前节点、正节点和负节点使用triplet hinge margin。两者均涉及相对比较，但比较单位、损失、候选组织及停止条件不同，未发现相互引用或直接算法继承证据。
 
 来源：[SimGRL正式全文](https://link.springer.com/article/10.1007/s40747-023-00997-6)、[RELGCL正式论文](https://www.ijcai.org/proceedings/2025/0358.pdf)。
