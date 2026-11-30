@@ -383,7 +383,7 @@
 
 - 202篇论文身份均已登记；N/R/G/V/A/T/O/X八个暂定主入口数量分别为43/24/58/36/7/10/6/18。主入口用于检索，不是互斥分类。
 - 六项专题第一轮综合、R1跨专题整合、R2对77项剩余入口的核对、R3-6 R1—R10定向关系核查均已完成。
-- N专题R7-6独立审查及差异校正已完成；阶段1总体独立反向审查已在独立分支提交报告，并与总协调自查完成差异比较。
+- N专题R7-6独立审查及差异校正已完成；阶段1总体独立反向审查已提交[独立审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)，并与[总协调自查](W005_STAGE1_COORDINATOR_REVERSE_REVIEW_2026-11-30.md)完成差异比较。
 - 总体认识主文档已修订整合，见[W005阶段1总体GCL研究认识（修订整合版）](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)。G专题正式名称为“比较对象与学习粒度”；群体和成员关系是其重要内容。
 - R3-6 R10确认P140为DCLN、P092为GGD、P085为DGD；R9中的P085/P140编号误写已校正。
 - 专题纳入、报告链接或静态代码检查不等于完整原文核实或作者代码复现；每项证据限制继续以本表及单篇方法文档为准。
