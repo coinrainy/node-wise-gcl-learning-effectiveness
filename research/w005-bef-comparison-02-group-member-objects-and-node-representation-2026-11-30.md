@@ -14,7 +14,8 @@
 - [第一组深入比较：关系证据如何改变节点的实际学习作用](w005-bef-comparison-01-relation-evidence-and-node-learning-roles-2026-11-30.md)；
 - E方向gCooL、S3-CL、DPCAC、DCMSL、Community-CL、N2N、NCLA、GSC、FOSSIL单篇方法文档；
 - F方向G-Zoom及相关任务组织综合；
-- Suitable W001群体竞争报告和W004实验阶段复盘。
+- Suitable [W001群体竞争报告](https://github.com/coinrainy/Suitable/blob/ec862dd43e48c83c28a44675c6e1a1db9b529c0a/reports/w001/report.md)和[W004实验阶段复盘](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/W004_EXPERIMENT_PHASE_REVIEW_2026-11-28.md)。
+- 代表单篇资产：[gCooL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/gCooL.md)、[S3-CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/S3_CL.md)、[DPCAC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DPCAC.md)、[DCMSL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/DCMSL.md)、[Community-CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/Community_CL.md)、[N2N](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/N2N.md)、[NCLA](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/NCLA.md)、[G-Zoom](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/G_Zoom.md)、[GSC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/GSC.md)、[FOSSIL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/FOSSIL.md)。
 
 本轮没有重新逐篇精读全部论文，没有开展大规模搜索，没有运行新实验。
 
@@ -325,7 +326,26 @@ FOSSIL的子图匹配采用FGWD，在同一运输计划下考虑成员特征和�
 | GSC | 作者子图对比结果 | 子图成员/结构整体比较有作者证据 | 可以直接满足节点级真实负样本要求 |
 | FOSSIL | 同配四图两优两劣，消融及简单池化控制 | 节点与子图任务存在联合空间 | FGWD成员匹配普遍优于简单池化 |
 
-### 7.2 W004：成员辅助是否具有成员特异性价值？
+### 7.2 项目适配边界必须逐方法判断
+
+项目正式要求包括：无监督节点级GCL预训练不使用真实标签或真实类别数；保留传统真实节点级负样本机制；最终评价冻结节点表示。不能因为一篇论文包含群体任务就默认适配。
+
+| 方法 | 预训练对象/负样本情况 | 主要适配边界 |
+|---|---|---|
+| gCooL | 保留其他真实节点负样本，并增加节点—社区比较 | 论文附录建议K接近真实类别数；公开代码社区分配/key有detach，评价有测试选择风险。若借鉴需重新确定无标签群体粒度与选参 |
+| S3-CL | 保留真实节点负样本，但按不同伪原型筛选；另加节点—原型任务 | 论文DPMM自动推断原型数，不直接依赖真实类别数；公开main代码不是论文完整训练实现，需独立实现 |
+| DPCAC | 保留跨视图真实节点负样本并按双视图群体关系降权 | 公开配置K与真实类别数相同，未见无标签选K流程；评价存在测试驱动停止/结果选择，不能原样使用 |
+| DCMSL | 节点级真实负样本保留，另加群体池化对比 | 固定Leiden不依赖类别数；公开评价的NNI路径有测试参与选择风险，动态社区强度代码存在索引疑点，需重建评价与核验关系计算 |
+| Community-CL | 主要学习群体成员分配/社区检测 | 社区头维度使用真实类别数，含图自编码器重构；作者评价是社区检测NMI，不是本项目冻结节点线性分类 |
+| N2N | 其他真实节点表示参与分母，但目标是节点—邻域对齐，不是标准双视图身份对比 | 公开旧URL代码将类别数用于预训练输出维度；不能直接作为本项目底座 |
+| NCLA | 真实非邻居节点仍参与负向比较，但邻居同时进入正向质量，原节点身份正负关系已改变 | 多头邻居学习和少标签分类协议与本项目不同；不能说完全保留原有节点实例负样本机制 |
+| G-Zoom | Micro保留真实目标节点负样本；Meso/Macro使用特征腐化负样本 | 无真实类别数依赖，但真实节点负只在Micro任务且受目标batch限制；官方代码未确认 |
+| GSC | 子图级比较，没有传统节点实例负样本池 | 不满足本项目完整节点级负样本要求；公开评价有测试驱动checkpoint选择 |
+| FOSSIL | 有节点InfoNCE，但v2节点负池受采样子图成员并集限制；另有子图结构匹配 | 不是全图真实节点负池；评价和训练更新需重新适配，作者结果也未显示复杂FGWD普遍优于简单池化 |
+
+因此，本轮把这些论文作为学习对象和完整机制的研究资产，不是直接推荐复现或底座。项目约束用于判断未来方法适配性，不反过来缩窄对GCL问题本身的理解。
+
+### 7.3 W004：成员辅助是否具有成员特异性价值？
 
 W004的结果对本轮判断尤其重要。
 
@@ -347,7 +367,7 @@ CiteSeer中，成员方案低于GRACE H。
 
 只胜过删掉辅助任务的弱对照，不能证明成员信息本身有贡献。
 
-### 7.3 W001：群体成员不能直接转化为局部困难负样本
+### 7.4 W001：群体成员不能直接转化为局部困难负样本
 
 W001强配方中的R21式局部任务在三个独立编码器种子上的验证均值为81.2716%，身份任务为84.8272%，全局多正为84.7407%；最终锁定测试中局部任务82.1433%，全局多正84.9877%。
 
@@ -355,7 +375,7 @@ W001强配方中的R21式局部任务在三个独立编码器种子上的验证�
 
 这说明在该实现中，群体成员和局部竞争关系造成了有害的同类节点集中。但这不是对所有群体比较任务的否定：节点—群体代表、群体池化和子图匹配并不等于让群体成员互相承担局部负向竞争。
 
-### 7.4 第一组比较中的W003补充约束
+### 7.5 第一组比较中的W003补充约束
 
 W003的条件关系目标确实改变了节点梯度，但没有超过匹配的统一鲁棒目标。新增作用主要落在相对容易的高关系支持节点对上。
 
