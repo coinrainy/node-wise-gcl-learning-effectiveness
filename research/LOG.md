@@ -3948,3 +3948,39 @@ P113–P128共16篇完成首轮逐篇整理。对P116跨领域、P119异常检�
 - 新增：research/paperwise_problem_collection/batch-22-p169-p176.md；
 - 更新：paperwise问题总索引、W005 README/STATE/LOG/RESEARCH_GUIDE/ROADMAP及main STATE；
 - 未修改Suitable，未启动训练，未确定正式选题。
+
+
+---
+
+## 2026-12-01 — 逐篇论文研究问题收集批次23（P177–P184）
+
+### 本轮工作
+
+按阶段1论文台账处理P177–P184，复用F分支单篇方法文档、原文/代码核查及既有专题综合，新增[批次23](paperwise_problem_collection/batch-23-p177-p184.md)。没有重复精读已完整核查的MVGRL、POT、ParetoGNN等论文；重点恢复其完整学习过程和跨论文关系。
+
+### 主要认识
+
+- **MUX-GCL：** 两个增强视图共享多层GCN，最终层节点表示与另一视图各中间层节点表示形成跨尺度身份对比；其他真实节点继续作为负样本，拓扑patch亲和度降低潜在重叠patch的负向贡献。中间层参与训练但不进入最终读出。代码缺依赖/配置且存在test-selection边界。
+- **MVGRL：** 原始邻接和PPR/heat diffusion两种视图分别编码；一个视图的节点表示与另一个视图全图摘要做local-global互信息，反方向对称。单图节点任务负样本来自特征corruption，不是其他真实节点embedding；最终节点表示为两个视图节点表示之和。
+- **MVMI-FT：** 属性KNN图和原始拓扑图分别编码，先做跨视图local-global MI，再建立common representation，并联合common MI、两视图邻接重构和分歧正则；最终平均feature、topology和common三种节点表示。MI负样本来自corruption，邻接重构的非边负对象不是节点身份InfoNCE负样本。
+- **NHGMI：** 异构图meta-path和network-schema两种视图共同训练，逐节点根据相似度矩阵选择正负候选；当前代码正样本为top-num_pos、负样本为sim<=0的真实节点，不是全量其他节点负池。schema参与训练但最终只读聚合meta-path表示。相似度依赖缺失，公开验证使用test指标选checkpoint。
+- **ParetoGNN：** 五项自监督任务共享GNN encoder，各自projection/decoder不同；只有MI-NSG是直接节点级真实负样本对比，其余任务包括属性重建、边预测、表示去相关和node-global MI。MGDA每步协调共享encoder梯度，不是逐节点任务路由；作者节点分类相对固定加权和的平均rank增量有限。
+- **POT：** 保留GRACE式同身份正样本及同/跨视图真实节点负样本，增加node compactness辅助正则；它不改变负候选集合。既有理论/代码诊断指出论文bound与公开实现不能直接视为完全一致，不重新启动实验。
+- **RCLG：** 多尺度局部节点表示与全局簇中心注意力上下文共同形成节点表示，另有实例InfoNCE和聚类目标。簇中心主要作为上下文而非原型对比对象；代码使用真实类别数、邻接BCE重构并以聚类指标选模型。
+- **RelGCL：** 根据原图结构距离将真实节点划分为不同距离集合，通过Pair或List目标保持近远集合间相对相似度；Pair/List为替代实现。它不使用传统同身份跨视图InfoNCE，不能把真实节点分组比较等同于保留传统节点负样本池。
+
+### 质量与边界
+
+本批8篇均完成首轮整理。重点区分跨尺度节点身份比较与节点—全局互信息、逐节点候选选择与逐节点任务分配、任务表示迁移与共享参数梯度协调、节点compactness正则与负样本重加权、簇中心上下文与原型对比、相对距离组比较与传统节点身份InfoNCE。对代码不完整、外部依赖缺失、测试集选择及POT理论/实现边界均保留。没有将作者结果当作项目复现，也没有形成正式研究空白或方法候选。
+
+### 当前进度与下一步
+
+- 当前已完成P001–P184首轮逐篇收集。
+- 下一批按台账顺序为P185–P192。
+- 后续继续复用已核论文，逐篇说明作者问题、完整解决方式、正负比较对象、任务组织、最终读出和证据边界；不为凑论文数量重复精读。
+
+### 更新位置
+
+- 新增：research/paperwise_problem_collection/batch-23-p177-p184.md；
+- 更新：paperwise问题总索引、W005 README/STATE/LOG/RESEARCH_GUIDE/ROADMAP及main STATE；
+- 未修改Suitable，未启动训练，未确定正式选题。
