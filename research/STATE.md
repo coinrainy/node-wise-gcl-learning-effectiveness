@@ -125,6 +125,7 @@ R01已完成第一轮问题识别，详见[RQ1 R01研究机会档案](rq1-r01-pr
 **下一项工作：W005-RQ1 R02——深化问题线索一。** 围绕Node Similarity、NCLA、HomoGCL、gCooL、IFL-GCL、CaliGCL和GTCA，比较关系依据、正负角色、目标组织、关系反馈及最终节点读出；核对最接近的前序关系和证据边界。问题边界更清楚后，再选择性调用W001—W004历史研究检查重复工作和反例。Suitable仍不作为问题发现的先验来源。
 
 问题线索二、三继续保留，不因先深化问题一而关闭。多任务训练协调暂不单独立题。当前不构造完整新方法，不确定最终方向，不启动实验。
+
 新对话恢复顺序：
 1. main最新AGENTS.md、RESEARCH_TOPIC.md和STATE.md；
 2. 本分支STATE.md、ROADMAP和[research/README.md](README.md)；
