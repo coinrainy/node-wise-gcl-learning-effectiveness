@@ -163,3 +163,10 @@ R04随后补核了[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023
 已新增[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023）](W005_METHOD_INPUT_AWARE_CLUSTER_AWARE_REGULARIZATION_2023.md)方法核查，并修订R04报告。该方法使用Normalized Silhouette Coefficient调整群体成员的正向对比贡献，说明节点级群体贡献加权已有直接先例。
 
 下一步不再研究宽泛的“群体任务节点自适应参与”，而是定向比较群体置信度对正向成员、其他群体负向候选和节点身份负向作用的不同影响；检查已有E/B方法是否已覆盖。该问题尚未确认是研究机会，不构成方法或实验授权。
+
+
+### R05：群体置信度在正向成员与负向候选中的作用（2026-11-30）
+
+已完成[群体置信度正负角色比较](w005-group-confidence-positive-negative-role-comparison-2026-11-30.md)。本轮对照ICAR、HomoGCL、S3-CL、DPCAC、HALO、Node Similarity、GRAPE、ProGCL、NML-GCL、CurGL及2025/2026邻近方法，发现群体正向成员加权、负向候选筛选、节点对贡献调整和负样本可靠性已有多种直接先例。R04/R05的宽泛节点群体置信度角色协调线索不再作为研究机会。
+
+**下一步：** 转向群体关系的产生、更新与反馈路径。比较固定外部关系、在线软/硬分配、DPMM、双视图分配、Sinkhorn及EMA原型的更新机制、梯度路径和稳定性；检查关系估计是否通过共享编码器形成自我强化。该任务只用于建立研究认识，不预设新方法或空白。
