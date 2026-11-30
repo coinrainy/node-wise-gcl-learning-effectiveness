@@ -6,6 +6,8 @@
 
 ## W005总体研究认识阶段的资料隔离例外（2026-11-29）
 
+> **状态说明（2026-11-30）：W005阶段1已通过验收并正式关闭。以下内容记录阶段1执行时的专项资料边界，不是后续阶段的自动生效规则。阶段2尚未启动；后续资料范围应根据用户明确的研究任务重新确定。**
+
 当W005总协调STATE标记当前处于“总体研究认识”阶段时，优先遵循W005的[阶段0研究边界、资料来源与反路径依赖约定](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)。该阶段对本文件中一般性的“先读SHARED_METHOD_DEVELOPMENT”要求作如下专门例外：
 
 - 阶段1只以W005-B、W005-E、W005-F的原始研究资产及对应论文、作者代码和作者实验为主要知识来源；分支报告中混入的Suitable或W001–W004内容必须跳过。
