@@ -35,7 +35,7 @@
 | [B2-Sampling](B2_Sampling.md) | B6/H2；部分已核：正式摘要、作者主页/报告文字；新定位作者PDF但超时，全文/实现未得 |
 | [ImGCL](ImGCL.md) | B6；正式原文核心机制/实验，真实类别数及不均衡协议限制 |
 | [DPCAC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a88479277577710f6cd88dcbeee70b484ee4df63/research/w005_methods/DPCAC.md) | B6/E；共享E主文档，双同组降权与节点—社区目标、任务边界 |
-| [DCMSL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/536857ffd0f152ad8ef8990d2000e8c54d177c30/research/w005_methods/DCMSL.md) | B6/E/F；共享F主文档及E补充证据，实际delta<1与联合任务；重复归属待总协调 |
+| [DCMSL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/536857ffd0f152ad8ef8990d2000e8c54d177c30/research/w005_methods/DCMSL.md) | B6/E/F；F为主入口、E为补充证据，B通过共享链接调用；W005去重索引已明确唯一主入口，源分支文档保留互补证据 |
 | [RELGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/536857ffd0f152ad8ef8990d2000e8c54d177c30/research/w005_methods/RELGCL.md) | B6/F；共享F主文档，距离集合相对比较，源框架标准节点实例对比任务边界 |
 | [HiTCo-GCL](HiTCo_GCL.md) | B7；正式预览/固定ZIP关键代码已核，论文全文/消融、入口与目标边界 |
 | [WLGCL](WLGCL.md) | B7；可读稿及固定7cd958dc实现，最终稿/实际依赖与真实类数输入边界 |
