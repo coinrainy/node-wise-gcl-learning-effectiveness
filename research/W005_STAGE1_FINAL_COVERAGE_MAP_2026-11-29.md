@@ -237,7 +237,7 @@ F的T1–T8、C1–C6是F内部资产映射工具，不是总体GCL分类。详�
 
 ### 11.1 已完成的六项专题第一轮综合
 
-- [N：负样本学习专题比较与机制综合](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_COMPARATIVE_SYNTHESIS_2026-11-29.md)，以及R7-1至R7-5范围、内部检查和来源文档复核；
+- [N：负样本学习R7-6独立审查差异校正版](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_6_BLIND_REVIEW_REVISED_2026-11-30.md)；R7-2至R7-5原报告保留为历史过程记录；
 - [R：正向关系与节点关系学习的发展脉络](W005_STAGE1_POSITIVE_RELATION_AND_NODE_RELATION_LINEAGES_2026-11-30.md)；
 - [G：比较对象与学习粒度（专题报告重点展开群体、成员与多粒度对象）](W005_STAGE1_GROUP_MEMBER_AND_MULTIGRANULAR_DEVELOPMENT_LINEAGES_2026-11-30.md)；
 - [V：多视图与表示来源的发展关系](W005_STAGE1_MULTI_VIEW_AND_REPRESENTATION_SOURCE_LINEAGES_2026-11-30.md)；
@@ -254,13 +254,11 @@ F的T1–T8、C1–C6是F内部资产映射工具，不是总体GCL分类。详�
 
 R3-6 R10纠正了P085/P140编号错误：P085为DGD，P140为DCLN。相关修订以R9报告、R10报告和W005 STATE为准。
 
-### 11.3 当前未完成项
+### 11.3 当前状态
 
-1. 阶段1已正式关闭；后续是否开展阶段2由用户另行决定。
+阶段1已于2026-11-30通过验收并正式关闭；本阶段没有尚待执行的研究任务。N专题R7-6独立审查及差异校正、总体独立反向审查和最终总体认识修订均已完成。总体主文档及相关导航已同步更新，见[阶段1总体GCL研究认识](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)、[总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)及[阶段1最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)。
 
-N专题R7-6严格独立审查及差异校正已完成；阶段1总体独立反向审查已提交独立报告并与总协调自查完成差异比较。总体主文档及相关导航已修订同步，见[阶段1总体GCL研究认识修订整合版](W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)、[总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)及[阶段1最终验收意见](W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)。
-
-本导航不把专题纳入、台账链接或静态代码检查等同于完整核实或复现。资料受限和未确认的前序关系必须继续保留，不得为完成率而升级证据。
+资料受限和未确认的前序关系仍应保留，不得为完成率而升级证据。阶段2尚未启动；是否开始及其具体任务由用户另行决定。
 
 
 ## 12. 总体认识修订与当前验收状态（2026-11-30）
