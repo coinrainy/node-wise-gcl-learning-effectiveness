@@ -1162,8 +1162,9 @@ F方向内部知识整合S3.1与S3.2已完成，下一步进入W005总协调的B
 
 来源：[A方向补充核查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/w005-a-negative-role-followup-nml-gcl-and-learned-metric-2026-11-30.md)、[NML-GCL单篇文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/NML_GCL.md)。
 
+- **Node Similarity（KDD2024）**使用原始属性余弦和PPR结构关系构造节点对关系，再分别形成正向与负向权重；两类权重独立归一，并非互补概率。关系在训练前形成并固定。正式版与预印本差异仍待核，机制及作者代码边界见B单篇资产。
 - NML-GCL（IJCAI2025）使用可学习负度量网络，为每个节点形成行归一化负权，并与GCN编码器交替更新。它保留其他真实节点负候选，并把同一节点跨视图正对也纳入潜在负候选。
-- 因此，“关系估计与编码器共同更新”以及“根据当前节点状态学习负样本作用”已经有直接先例，不能再作为宽泛研究空白。
+- 因此，“外部关系依据同时改变正负角色”已有Node Similarity直接先例；“关系估计与编码器共同更新”以及“根据当前节点状态学习负样本作用”已有NML-GCL等直接先例，不能再作为宽泛研究空白。
 - 论文Theorem 2以互信息最优编码器为前提；负度量权重是自监督学习的相对分配，不是校准的假负概率。
 - 固定作者代码（mitsuha0258/NML-GCL，提交32b6013）实际使用共享MLP映射后的余弦度量，而非论文pairwise MLP写法；编码器更新时负权矩阵仍可通过输入回传梯度；固定脚本一个预训练seed，10次repeat属于下游评价。静态检查未运行。
 - A的宽泛关系—负向角色线索当前不作为优先研究机会；这不等于负样本学习方向整体饱和。若未来从具体论文中出现更窄且有依据的问题，再重新评估。
