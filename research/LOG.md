@@ -245,7 +245,7 @@
 ## 2026-11-25 — Candidate One Phase 1: initial broad literature sweep
 
 - Restored the active topic and constraints from the current repository; the earlier literature master was treated as historical evidence, not copied wholesale.
-- Created `research/PHASE1_INITIAL_SURVEY.md` with an initial broad pool across node-wise difficulty/imbalance, positive/negative sampling, neighborhood relations, message-passing conflict, representation geometry, and optimization.
+- Created `research/archive/pre-W005/PHASE1_INITIAL_SURVEY.md` with an initial broad pool across node-wise difficulty/imbalance, positive/negative sampling, neighborhood relations, message-passing conflict, representation geometry, and optimization.
 - Identified direct/close precedents: POT, HCHSM, G2CL, MIRAGE, ASPECT; and a wider mechanism pool including NeCo, HomoGCL, NCLA, ROSEN, HEATS, GPS, RELGCL, GRAPE, ReGCL, PiGCL, SPGCL, AdaS, AUGCL, PUGCL, and NeRS.
 - Checked PiGCL's public implementation: the loss retains a GRACE-like two-view contrastive objective and updates a pairwise negative mask from changes in pairwise similarity; the mask is not a node-level learning-quality measurement.
 - Recorded task-fit caveats: class-count-dependent clustering in ImGCL; class-count-dependent block count in HEATS; label-derived information in the degree-bias paper; domain shifts in temporal/text-attributed/heterophilic settings; and negative-free or reconstruction-based methods as adjacent references rather than direct candidates.
@@ -258,7 +258,7 @@
 - 恢复历史 v0.4 文献母库（289 条），按候选一的相关性初筛；保留原 30 条索引编号，增加 82 条条目，形成 112 条唯一索引。共 101 条来自 2023—2026 年，11 条经典论文；13 条 method_verified、1 条 code_checked、39 条 abstract_read、59 条 unread，含历史继承状态，不夸大精读数量。
 - 原文核查 GRADE、CSGCL、UGCL、NML-GCL 的核心框架，补足社区机制、节点条件化视图/目标、关系学习反馈、编码与正样本相互作用、训练动态及表示几何等认识。
 - 修正 NML-GCL、NegAmplify、SGRL、CaliGCL 历史身份/简称；MIRAGE 主要来源受限，降级为待核线索，第三方镜像显示提交实现中的标签派生辅助选项需要核对；IRGCL 仅确认投稿信息。
-- 在 PHASE1_INITIAL_SURVEY.md 第 6 节记录文献来源、核心机制比较、任务边界、整体分析和未完成事项。更新 STATE.md 与 INDEX.csv；不增加冗余论文总表。
+- 在 archive/pre-W005/PHASE1_INITIAL_SURVEY.md 第 6 节记录文献来源、核心机制比较、任务边界、整体分析和未完成事项。更新 STATE.md 与 INDEX.csv；不增加冗余论文总表。
 - 不认定节点差异必然有害，不把损失、梯度贡献、表示变化及分类结果等同。尚未形成方向决策，无方法和实验变更。
 - 局限：部分原文受限，59 条题录级候选尚待机制核查，若干近期工作需确认类别数、节点级负样本及冻结评价协议。仍处于第一阶段。
 
@@ -269,7 +269,7 @@
 - 原索引去重后登记 12 条新候选（包括前轮尚未登记线索）：124 条候选（2023—2026 年 113 条，经典工作 11 条）；15 条 method_verified、2 条 code_checked、50 条 abstract_read、57 条 unread。保持唯一索引及原编号。部分为邻近任务/诊断参考，非直接方法候选。
 - 重点核查 SPGCL 官方同配图脚本、ASPECT v2、CaliGCL 原文；补查 Architecture Matters、G2CL、NeRS、ASFS、PaGCL、FA-GCL、Sp2GCL 等。以完整框架比较编码、表示构造、关系与学习目标之间的相互作用。
 - 核实 NeurIPS 2026 会议名单五条题名及 MIRAGE 身份；不将会议题名当已发表全文。不掩盖标签协议、完整损失/原文缺失等未核项。
-- 更新 PHASE1_INITIAL_SURVEY.md 第 7 节、INDEX.csv、STATE.md；无新实验、方法及研究方向决策。第一阶段继续，补查困难节点及训练动态等机制。
+- 更新 archive/pre-W005/PHASE1_INITIAL_SURVEY.md 第 7 节、INDEX.csv、STATE.md；无新实验、方法及研究方向决策。第一阶段继续，补查困难节点及训练动态等机制。
 
 ### 2026-11-25｜第一阶段第四轮
 - 恢复第三轮124条候选，扩展去重10条至134条；累积机制21、代码2、摘要58、未读53。
@@ -288,19 +288,19 @@
 ## 2026-11-25 — 第一阶段学习机制综合研究及阶段评估
 
 - 依据独立复盘，不扩充145条索引；核对原始论文关键实验和消融，按证据更新阅读状态（机制28、代码8、摘要66、未读43）。修正AUGCL DOI。
-- 详见 `research/PHASE1_INITIAL_SURVEY.md` §11：从传播与对比的耦合、局部结构和传播差异、优化代理与分类、困难及代表节点参与等实际学习机制形成综合理解，明确RGCCL传播深度及超级节点负对边界，纠正潜在误解。GraphFM补查评价协议。作者实验与独立推断区分，未运行实验。
+- 详见 `research/archive/pre-W005/PHASE1_INITIAL_SURVEY.md` §11：从传播与对比的耦合、局部结构和传播差异、优化代理与分类、困难及代表节点参与等实际学习机制形成综合理解，明确RGCCL传播深度及超级节点负对边界，纠正潜在误解。GraphFM补查评价协议。作者实验与独立推断区分，未运行实验。
 - 结论：第一阶段核心目标基本达到，具备进入开放式方向发现的条件；阶段正式切换待用户确认。近期全文缺失及具体代码/评价协议按后续方向补核，未作方法或方向决策。
 
 ## 2026-11-25 — 第一阶段整体知识整合及收束
 
-- 恢复研究主题、145条索引、五轮文献研究、第10节独立复盘和第11节机制综合。建立独立的 `research/PHASE1_SYNTHESIS.md`，将机制、学习行为、实验及证据边界综合为后续研究的知识基础；不是简单汇总论文或固定方向分类。
+- 恢复研究主题、145条索引、五轮文献研究、第10节独立复盘和第11节机制综合。建立独立的 `research/archive/pre-W005/PHASE1_SYNTHESIS.md`，将机制、学习行为、实验及证据边界综合为后续研究的知识基础；不是简单汇总论文或固定方向分类。
 - 补核GRACE/CSGCL损失代码、HomoGCL/NeCo/RELGCL/NML-GCL/CSGCL/ASPECT原文与实验；以CSGCL公共anchor偏置抵消、NML度量与ASPECT门控的反馈差异等说明实际学习作用，更新既有文献记录，未增篇数。当前27机制、10代码、67摘要、41未读，合计145。
 - 独立判断第一阶段知识目标已达到，可结束一般性第一阶段研究；第二阶段正式启动待用户确认。保留近期原文、实际训练/冻结评价和具体创新边界的不确定性，不进行实验、方法或正式方向选择。
 
 ## 2026-11-25 — 候选一第二阶段第一轮：开放方向发现
 
 - 用户正式确认进入第二阶段。恢复研究主题、整体知识、145条索引及历史记录；不重复一般综述。
-- 新建 research/PHASE2_DIRECTION_DISCOVERY.md，从已有研究归纳图传播与对比协同、面向判别性表示的节点关系学习、适应节点学习进程、节点间协同学习与训练组织四类开放候选；前三优先级高，四继续探索，方向一与三建议优先比较。不是模块分类、不是最终选题。
+- 新建 research/archive/pre-W005/PHASE2_DIRECTION_DISCOVERY.md，从已有研究归纳图传播与对比协同、面向判别性表示的节点关系学习、适应节点学习进程、节点间协同学习与训练组织四类开放候选；前三优先级高，四继续探索，方向一与三建议优先比较。不是模块分类、不是最终选题。
 - AdaS（C1-017）与CurGL（C1-045）原文核心机制及作者实验核实；SAGCL部分原文、E2Neg补核，G2CL/NeRS/PUGCL/Fuzzy Boundaries/MIRAGE保持证据边界。AdaS类别先验及CurGL类别数/聚类中心负对需特别区分。
 - 更新STATE及唯一索引（145条，29机制、10代码、65摘要、41未读）；不新增论文、代码、实验或正式方向去留决策。
 - 下一步具体阅读比较方向一与三，同时保持二、四开放；必要时补核最相关近期研究。
