@@ -110,42 +110,42 @@
 
 **R16不同负比较任务协同补充：** [固定报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b0a9ca3cf761d03e685ea7ffbe01b2c88924d8c4/research/W005_B_R16_NEGATIVE_COMPARISON_TASK_COORDINATION_2026-11-28.md)。新增LCN直接方法资产，比较LCN/GraphECL/SUGRL/C2F/NCLA/RELGCL/HCHSM等不同协同形式；为后续研究比较提供了不同协同形式的证据，但不同方法的任务适配与证据等级仍需区分。
 
-**阶段3.1统一学习过程地图：** [W005-B阶段3.1工作底图](W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。以单篇论文文档为机制事实入口、R1–R16关联报告为比较入口，将关系证据、候选池/实际参与、负对象构造、比较目标、动态更新、共同优化和最终读出放回完整GCL过程。此为第一版地图，尚非B方向最终综合。
+**阶段3.1统一学习过程地图：** [W005-B阶段3.1工作底图](../W005_B_STAGE3_LEARNING_PROCESS_MAP_2026-11-28.md)。以单篇论文文档为机制事实入口、R1–R16关联报告为比较入口，将关系证据、候选池/实际参与、负对象构造、比较目标、动态更新、共同优化和最终读出放回完整GCL过程。此为第一版地图，尚非B方向最终综合。
 
-**阶段3.2工作安排与当前成果：** S3.2现采用四个比较主题（关系证据与学习角色；负样本集合形成/选择/组织；负样本对象构造/组合；比较目标与任务共同形成表示）及三个贯穿维度（训练动态与反馈、目标相互作用、节点表示与最终读出）。[阶段3整合计划](W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)。主题一第一轮已形成[关系证据与节点学习角色比较报告](W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)，不是主题一最终综合。
-主题一第二轮已形成[关系处置方式与梯度比较报告](W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)，比较软降权、mask、额外正匹配、硬角色重分配及采样分布调整对分母、梯度、归一化和反馈路径的不同影响。随后完成[PU/伪簇、局部结构与群体关系证据覆盖检查](W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)：补充分布级负质量去偏（DCL/HBNM跨域基础、MDGCL部分图上证据）与CGDS模糊关系渐进参与边界；确认DGCL-PU/GDCL/SAGCL、LocWGCL/PNS、UGCL/DPCAC/DCMSL主要提供不同关系来源或跨任务耦合，并未形成大量新的负处置家族。主题一已阶段性收束，下一步转入主题二“负样本集合如何形成、选择和组织”。
+**阶段3.2工作安排与当前成果：** S3.2现采用四个比较主题（关系证据与学习角色；负样本集合形成/选择/组织；负样本对象构造/组合；比较目标与任务共同形成表示）及三个贯穿维度（训练动态与反馈、目标相互作用、节点表示与最终读出）。[阶段3整合计划](../W005_B_STAGE3_INTEGRATION_PLAN_2026-11-28.md)。主题一第一轮已形成[关系证据与节点学习角色比较报告](../W005_B_S3_2_THEME1_RELATION_EVIDENCE_TO_LEARNING_ROLE_2026-11-28.md)，不是主题一最终综合。
+主题一第二轮已形成[关系处置方式与梯度比较报告](../W005_B_S3_2_THEME1_TREATMENT_GRADIENT_COMPARISON_2026-11-28.md)，比较软降权、mask、额外正匹配、硬角色重分配及采样分布调整对分母、梯度、归一化和反馈路径的不同影响。随后完成[PU/伪簇、局部结构与群体关系证据覆盖检查](../W005_B_S3_2_THEME1_RELATION_SOURCE_COVERAGE_CHECK_2026-11-28.md)：补充分布级负质量去偏（DCL/HBNM跨域基础、MDGCL部分图上证据）与CGDS模糊关系渐进参与边界；确认DGCL-PU/GDCL/SAGCL、LocWGCL/PNS、UGCL/DPCAC/DCMSL主要提供不同关系来源或跨任务耦合，并未形成大量新的负处置家族。主题一已阶段性收束，下一步转入主题二“负样本集合如何形成、选择和组织”。
 
-**主题二第一轮已形成[候选集合、实际参与集合与Anchor/Key角色比较报告](W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)**：比较PNS集合级选择、NegAmplify逐anchor难度分层与全局数量日程、AdNGCL v2固定候选池/全局组预算/跨epoch身份管理、E2Neg中心anchor/key缩减及训练图重构。明确anchor、key、active负集合和message source的区别，以及集合内部多样性、难度覆盖、跨epoch身份刷新和全局代表节点选择的差异。下一步开展主题二第二轮，比较PHASES、CGDS、ConCur的动态参与日程及GraphTP/GRAIL/B²-Sampling的区域/代表性组织（按证据等级定向核查）。
+**主题二第一轮已形成[候选集合、实际参与集合与Anchor/Key角色比较报告](../W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)**：比较PNS集合级选择、NegAmplify逐anchor难度分层与全局数量日程、AdNGCL v2固定候选池/全局组预算/跨epoch身份管理、E2Neg中心anchor/key缩减及训练图重构。明确anchor、key、active负集合和message source的区别，以及集合内部多样性、难度覆盖、跨epoch身份刷新和全局代表节点选择的差异。下一步开展主题二第二轮，比较PHASES、CGDS、ConCur的动态参与日程及GraphTP/GRAIL/B²-Sampling的区域/代表性组织（按证据等级定向核查）。
 
-**主题二第二轮已形成[动态参与日程、候选刷新与区域/代表性组织报告](W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)**：比较PHASES逐步屏蔽hard negatives、CGDS正负集合扩展/fuzzy zone缩小、ConCur easy-to-hard memory bank、GraphTP原型条件过滤、GRAIL伪簇区域等量hard-negative与balanced loss、B²-Sampling代表性覆盖/高风险关系纠正。同步修订PHASES、CGDS、ConCur、GRAIL、B²单篇文档；下一步主题二第三轮研究多个负样本如何共同形成不同竞争要求。
+**主题二第二轮已形成[动态参与日程、候选刷新与区域/代表性组织报告](../W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)**：比较PHASES逐步屏蔽hard negatives、CGDS正负集合扩展/fuzzy zone缩小、ConCur easy-to-hard memory bank、GraphTP原型条件过滤、GRAIL伪簇区域等量hard-negative与balanced loss、B²-Sampling代表性覆盖/高风险关系纠正。同步修订PHASES、CGDS、ConCur、GRAIL、B²单篇文档；下一步主题二第三轮研究多个负样本如何共同形成不同竞争要求。
 
-**主题二第三轮已形成[多个负样本在对比损失中的组织与梯度作用报告](W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)**：区分负集合选择与对比损失本身。常见节点级InfoNCE中，各负样本分别与anchor计算相似度并共同进入分母，梯度通过共同分母归一化耦合，但不等于负样本之间直接对比。NegAmplify/AdNGCL按难度分组后仍使用共同分母；PNS的DPP作用于集合选择且核索引有疑点；GRAIL提出balanced contrastive loss但公式/实现缺失；B²修订正负pair关系不等于负样本间直接对比。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二已阶段性收束，下一步转入主题三“负样本对象如何构造与组合”。
+**主题二第三轮已形成[多个负样本在对比损失中的组织与梯度作用报告](../W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)**：区分负集合选择与对比损失本身。常见节点级InfoNCE中，各负样本分别与anchor计算相似度并共同进入分母，梯度通过共同分母归一化耦合，但不等于负样本之间直接对比。NegAmplify/AdNGCL按难度分组后仍使用共同分母；PNS的DPP作用于集合选择且核索引有疑点；GRAIL提出balanced contrastive loss但公式/实现缺失；B²修订正负pair关系不等于负样本间直接对比。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二已阶段性收束，下一步转入主题三“负样本对象如何构造与组合”。
 
-**主题三第一轮已形成[负样本表示的构造方式及其在GCL中的实际角色报告](W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)**：比较ProGCL-mix额外负样本key、M-Mix混合anchor、ID-MixGCL混合anchor与身份目标、HNGCL共享生成负样本集合、WLGCL关系不一致候选及插值负样本、HiTCo-GCL扰动特征后重新编码、DropMix节点—图摘要BCE及DCGCL对象粒度未知。明确混合/生成不都意味着新增负样本；需区分新表示承担anchor、正样本或负样本角色，以及原真实节点负样本是否保留、损失形式和梯度路径。下一步主题三第二轮补充非混合式负样本表示构造、图/特征扰动生成与反事实负样本。
-
-
-**S3.2主题三第二轮已形成[非混合式图/特征扰动与生成视图比较报告](W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)**：新增ArieL、ACGA、DNGCL单篇文档，并补齐CGC、CCGC、BalanceGCL图级负样本文档。ArieL对抗视图作为第三个节点级视图，同节点为正、其他节点为负key，保留真实节点负样本；ACGA论文的负生成图中同一节点承担triplet负角色，intra-GCL按度辅助变量确定真实节点负，但公开节点分类代码使用真实标签且未直接实现论文Eq.(14)；DNGCL学习原始/增强节点差异并用特征行shuffle构造跨尺度MI负样本，不等于传统节点负池；CGC/CCGC/BalanceGCL均为图级负样本，不计节点级直接覆盖。主题三继续开放，下一轮定向补充真正改变节点级负对象/负样本表示而非仅改变正视图或图级负图的成熟方法。
-
-**主题三第三轮已形成[节点级负对象的身份与实际参与报告](W005_B_S3_2_THEME3_NODE_NEGATIVE_OBJECT_IDENTITY_AND_PARTICIPATION_2026-11-28.md)**：新增DAENS单篇方法文档，并更新LAD/AD-RGCL/DCGCL证据边界。DAENS官方代码只使用跨视图真实节点负样本，不使用同视图负项，也没有额外生成负key；其2D特征mask通过随机选择特征维度并对所选节点—特征位置逐元素mask实现。DAENS作者评价代码跨预训练epoch按test F1选最佳结果且评估划分变化，不符合项目测试隔离协议。LAD局部kNN/一阶邻居同时用于局部分布生成视图和潜在假负加权，但精确分母/权重形式未知；AD-RGCL联合对抗视图非对称处理和负分布去偏，但正负项/分母未核；DCGCL明确后期注入扰动生成困难负对象，但对象粒度与原真实负池关系仍未知。
+**主题三第一轮已形成[负样本表示的构造方式及其在GCL中的实际角色报告](../W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)**：比较ProGCL-mix额外负样本key、M-Mix混合anchor、ID-MixGCL混合anchor与身份目标、HNGCL共享生成负样本集合、WLGCL关系不一致候选及插值负样本、HiTCo-GCL扰动特征后重新编码、DropMix节点—图摘要BCE及DCGCL对象粒度未知。明确混合/生成不都意味着新增负样本；需区分新表示承担anchor、正样本或负样本角色，以及原真实节点负样本是否保留、损失形式和梯度路径。下一步主题三第二轮补充非混合式负样本表示构造、图/特征扰动生成与反事实负样本。
 
 
-**主题三定向覆盖检查已完成**：[覆盖检查报告](W005_B_S3_2_THEME3_TARGETED_COVERAGE_CHECK_2026-11-28.md)。本轮补入GROC（2021）和SP-AGCL（KDD2023）两个此前未进入B方法目录的节点级对抗/辅助视图方法；明确它们都通过保持节点实例对应关系的视图对比改变正负节点表示，不生成独立负样本向量。NeurIPS2023 GraphACL（非增强式邻居预测+uniformity负项）转为主题四入口；TKDD2024 GraphACL和AFANS是图级方法，不计节点级覆盖。主题三达到阶段性收束条件，LAD/AD-RGCL/DCGCL等公式/代码缺口保留，不阻塞主题四。
+**S3.2主题三第二轮已形成[非混合式图/特征扰动与生成视图比较报告](../W005_B_S3_2_THEME3_NONMIXED_GRAPH_PERTURBATION_AND_GENERATED_VIEW_COMPARISON_2026-11-28.md)**：新增ArieL、ACGA、DNGCL单篇文档，并补齐CGC、CCGC、BalanceGCL图级负样本文档。ArieL对抗视图作为第三个节点级视图，同节点为正、其他节点为负key，保留真实节点负样本；ACGA论文的负生成图中同一节点承担triplet负角色，intra-GCL按度辅助变量确定真实节点负，但公开节点分类代码使用真实标签且未直接实现论文Eq.(14)；DNGCL学习原始/增强节点差异并用特征行shuffle构造跨尺度MI负样本，不等于传统节点负池；CGC/CCGC/BalanceGCL均为图级负样本，不计节点级直接覆盖。主题三继续开放，下一轮定向补充真正改变节点级负对象/负样本表示而非仅改变正视图或图级负图的成熟方法。
+
+**主题三第三轮已形成[节点级负对象的身份与实际参与报告](../W005_B_S3_2_THEME3_NODE_NEGATIVE_OBJECT_IDENTITY_AND_PARTICIPATION_2026-11-28.md)**：新增DAENS单篇方法文档，并更新LAD/AD-RGCL/DCGCL证据边界。DAENS官方代码只使用跨视图真实节点负样本，不使用同视图负项，也没有额外生成负key；其2D特征mask通过随机选择特征维度并对所选节点—特征位置逐元素mask实现。DAENS作者评价代码跨预训练epoch按test F1选最佳结果且评估划分变化，不符合项目测试隔离协议。LAD局部kNN/一阶邻居同时用于局部分布生成视图和潜在假负加权，但精确分母/权重形式未知；AD-RGCL联合对抗视图非对称处理和负分布去偏，但正负项/分母未核；DCGCL明确后期注入扰动生成困难负对象，但对象粒度与原真实负池关系仍未知。
+
+
+**主题三定向覆盖检查已完成**：[覆盖检查报告](../W005_B_S3_2_THEME3_TARGETED_COVERAGE_CHECK_2026-11-28.md)。本轮补入GROC（2021）和SP-AGCL（KDD2023）两个此前未进入B方法目录的节点级对抗/辅助视图方法；明确它们都通过保持节点实例对应关系的视图对比改变正负节点表示，不生成独立负样本向量。NeurIPS2023 GraphACL（非增强式邻居预测+uniformity负项）转为主题四入口；TKDD2024 GraphACL和AFANS是图级方法，不计节点级覆盖。主题三达到阶段性收束条件，LAD/AD-RGCL/DCGCL等公式/代码缺口保留，不阻塞主题四。
 
 
 
-**S3.2主题四第一轮已形成[多个比较目标如何共同影响节点表示报告](W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)**：恢复并比较GraphACL（NeurIPS2023）、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16已有SUGRL/C2F/NCLA。区分独立目标共享表示、多个负比较分区进入同一目标、多视图复用同一对比目标、同一负集合承担不同参照要求和替代目标。GraphACL以邻居预测和uniformity为核心，因项目不以预测任务为主而仅作邻近参照；gCooL的DeCA代码分支主要更新社区中心，社区对比和节点对比更新节点编码器；GraphECL在单一广义目标内整合不同负比较分区；LCN代码含层间与输入—浅层辅助对比；HCHSM的多层次BCE负对象不是传统真实节点负样本。主题四继续开放。
+**S3.2主题四第一轮已形成[多个比较目标如何共同影响节点表示报告](../W005_B_S3_2_THEME4_MULTI_OBJECTIVES_AND_SHARED_NODE_REPRESENTATIONS_2026-11-28.md)**：恢复并比较GraphACL（NeurIPS2023）、gCooL、GraphECL、LCN、DNGCL、HCHSM、RELGCL、ArieL、SP-AGCL及R16已有SUGRL/C2F/NCLA。区分独立目标共享表示、多个负比较分区进入同一目标、多视图复用同一对比目标、同一负集合承担不同参照要求和替代目标。GraphACL以邻居预测和uniformity为核心，因项目不以预测任务为主而仅作邻近参照；gCooL的DeCA代码分支主要更新社区中心，社区对比和节点对比更新节点编码器；GraphECL在单一广义目标内整合不同负比较分区；LCN代码含层间与输入—浅层辅助对比；HCHSM的多层次BCE负对象不是传统真实节点负样本。主题四继续开放。
 
 
-**S3.2主题四第二轮已形成[比较目标之间的梯度相互作用与节点角色变化报告](W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)**：明确共同分母中的多比较项与独立loss相加的区别，比较GraphACL/GraphECL共同分母、gCooL/LCN/DNGCL/HCHSM独立目标、ArieL/SP-AGCL多视图损失、SUGRL/C2F同一负集合多参照，以及stop-gradient/EMA对节点编码器的实际梯度边界。主题四继续开放。
+**S3.2主题四第二轮已形成[比较目标之间的梯度相互作用与节点角色变化报告](../W005_B_S3_2_THEME4_GRADIENT_INTERACTIONS_AND_NODE_ROLE_CHANGES_2026-11-28.md)**：明确共同分母中的多比较项与独立loss相加的区别，比较GraphACL/GraphECL共同分母、gCooL/LCN/DNGCL/HCHSM独立目标、ArieL/SP-AGCL多视图损失、SUGRL/C2F同一负集合多参照，以及stop-gradient/EMA对节点编码器的实际梯度边界。主题四继续开放。
 
 
-**S3.2主题四第三轮已形成[作者消融、训练日程与最终冻结读出证据报告](W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)**：核查gCooL、GraphECL、LCN、SUGRL、C2F、NCLA等作者组合消融，ArieL/SP-AGCL/DNGCL/HCHSM等训练日程和最终读出。作者证据支持特定协议下的组合收益，但数据集依赖与论文—代码日程差异明显；尚无普遍多目标互补/冲突结论。下一轮主题四第四轮只补机制上真正不同的成熟多目标GCL框架并做覆盖检查。
+**S3.2主题四第三轮已形成[作者消融、训练日程与最终冻结读出证据报告](../W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)**：核查gCooL、GraphECL、LCN、SUGRL、C2F、NCLA等作者组合消融，ArieL/SP-AGCL/DNGCL/HCHSM等训练日程和最终读出。作者证据支持特定协议下的组合收益，但数据集依赖与论文—代码日程差异明显；尚无普遍多目标互补/冲突结论。下一轮主题四第四轮只补机制上真正不同的成熟多目标GCL框架并做覆盖检查。
 
 
-**S3.2主题四第四轮已形成[机制不同的成熟多目标GCL组织报告](W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)**：复用E/F已完成的MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM单篇研究，并补充S3-CL。新增组织类别包括不同表示来源的节点实例对比与融合（MUSE/ASP）、节点实例负与子图结构匹配（FOSSIL）、DPMM伪原型筛选真实节点负并与节点—原型语义目标联合（S3-CL）、共享encoder梯度协调（PARETOGNN，邻近参考）、独立任务训练后迁移性融合（GraphTCM，邻近参考）。不复制E/F文档、不新增重复论文资产。下一步主题四定向覆盖检查。
+**S3.2主题四第四轮已形成[机制不同的成熟多目标GCL组织报告](../W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)**：复用E/F已完成的MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM单篇研究，并补充S3-CL。新增组织类别包括不同表示来源的节点实例对比与融合（MUSE/ASP）、节点实例负与子图结构匹配（FOSSIL）、DPMM伪原型筛选真实节点负并与节点—原型语义目标联合（S3-CL）、共享encoder梯度协调（PARETOGNN，邻近参考）、独立任务训练后迁移性融合（GraphTCM，邻近参考）。不复制E/F文档、不新增重复论文资产。下一步主题四定向覆盖检查。
 
 
-**S3.2主题四定向覆盖检查已完成并阶段性收束**：[覆盖检查报告](W005_B_S3_2_THEME4_TARGETED_COVERAGE_CHECK_2026-11-28.md)。对照B方法目录/R1–R16及E/F完整资产，确认已覆盖同类InfoNCE多视图、共同分母多负分区、同一负集合多参照、节点—社区/原型、节点—子图、不同表示来源比较与融合、online/EMA、辅助表示/稳定性目标、共享encoder梯度协调、任务级调度、独立任务训练后融合及代表节点参与。GTCA、COIN、GradGCL、E²GCL、ControlG、AutoSSL已归入既有类别或邻近参考，没有发现仍缺失的一整类高价值项目合规多目标组织方式。论文/代码/评价缺口继续保留，不以覆盖收束等同于全部证据完备。下一项进入B-S3.3作者证据与项目历史实验整合。
+**S3.2主题四定向覆盖检查已完成并阶段性收束**：[覆盖检查报告](../W005_B_S3_2_THEME4_TARGETED_COVERAGE_CHECK_2026-11-28.md)。对照B方法目录/R1–R16及E/F完整资产，确认已覆盖同类InfoNCE多视图、共同分母多负分区、同一负集合多参照、节点—社区/原型、节点—子图、不同表示来源比较与融合、online/EMA、辅助表示/稳定性目标、共享encoder梯度协调、任务级调度、独立任务训练后融合及代表节点参与。GTCA、COIN、GradGCL、E²GCL、ControlG、AutoSSL已归入既有类别或邻近参考，没有发现仍缺失的一整类高价值项目合规多目标组织方式。论文/代码/评价缺口继续保留，不以覆盖收束等同于全部证据完备。下一项进入B-S3.3作者证据与项目历史实验整合。
 
 
 ---
