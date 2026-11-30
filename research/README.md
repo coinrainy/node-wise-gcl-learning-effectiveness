@@ -15,7 +15,7 @@
 5. [W005研究指南](RESEARCH_GUIDE.md)——了解资料使用、术语和连续性要求；
 6. [阶段1总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)及[最终验收意见](stage1/final-acceptance-review-2026-11-30.md)——恢复阶段1最终成果与完成边界。
 
-[研究路线](W005_RESEARCH_ROADMAP.md)用于了解阶段安排；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
+[研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
 
 ## 二、阶段1的核心成果
 
