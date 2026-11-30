@@ -2,9 +2,9 @@
 
 > 2026-11-28：W001—W004 整体研究整合与研究方式调整完成。main 从旧候选一方向发现状态转为共同知识与研究导航，不承担具体 W 的工作状态。
 
-> 2026-12-01：W005逐篇论文收集已推进至P001–P192；当前下一批P193–P200。P185–P192记录及索引已更新，详见W005逐篇论文收集索引。尚未完成全量归纳或正式选题。
+> 2026-12-01：W005逐篇论文收集已推进至P001–P200；当前下一批P201–P202。P193–P200记录及索引已更新，详见W005逐篇论文收集索引。尚未完成全量归纳或正式选题。
 
-> 2026-11-30：W005阶段1总体GCL研究认识已通过最终验收并正式关闭；B/E/F首轮地图、深入比较及整体问题重组首轮已完成。根据用户最新要求，当前先按阶段1论文台账P001–P202逐篇收集作者实际研究问题、规范化问题表述、解决方式和证据边界，再进行跨论文整理。P001–P192已完成首轮提取，各批次保留资料完整度及任务边界；P065–P072、P105–P112、P113–P120、P121–P128、P129–P136、P137–P144、P145–P152、P153–P160、P161–P168、P169–P176、P177–P184及P185–P192均保留完整学习过程描述。详见[逐篇论文问题收集索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/README.md)。此前两个待深化观察继续保留为历史研究资产，不预设为当前选题；尚无已确认研究空白、正式选题或完整方法。各W当前任务仍以对应分支STATE和用户最新要求为准。
+> 2026-11-30：W005阶段1总体GCL研究认识已通过最终验收并正式关闭；B/E/F首轮地图、深入比较及整体问题重组首轮已完成。根据用户最新要求，当前先按阶段1论文台账P001–P202逐篇收集作者实际研究问题、规范化问题表述、解决方式和证据边界，再进行跨论文整理。P001–P200已完成首轮提取，各批次保留资料完整度及任务边界；P065–P072、P105–P112、P113–P120、P121–P128、P129–P136、P137–P144、P145–P152、P153–P160、P161–P168、P169–P176、P177–P184及P185–P192及P193–P200均保留完整学习过程描述。详见[逐篇论文问题收集索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/README.md)。此前两个待深化观察继续保留为历史研究资产，不预设为当前选题；尚无已确认研究空白、正式选题或完整方法。各W当前任务仍以对应分支STATE和用户最新要求为准。
 
 ## 当前研究目标
 面向真实同配属性图，发展有独立贡献、改善冻结节点表示分类的完整无监督节点级 GCL。任务定义见 [RESEARCH_TOPIC](RESEARCH_TOPIC.md)。原节点间学习效果差异保留为开放研究视角，原五阶段安排不恢复。具体研究问题与框架开放；正式方向由用户决定。原整合轮未提出新方法、未启动新实验；W005后续探索见其独立状态。
@@ -19,9 +19,9 @@
 | W002 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w002-open-gcl/research/STATE.md)：3轮，具体参照、交替关系及完整/部分观察候选暂缓，无实验；独立开放构思。 |
 | W003 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/STATE.md)：8轮，R8已实际完成48条件训练并停止该实现，后续内容校准无新训练；不默认继续困难正。 |
 | W004 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md)：8轮，179组训练/续训条件及Diag20已记录，逐对负作用有有限线索，成员独立价值与跨图收益未证；V20仅计划于已提交记录。 |
-| W005 | [研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md) · [W005 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-overall-gcl-understanding-2026-11-29.md) · [逐篇论文问题收集](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/README.md)：整体问题重组首轮已完成；当前开展P001–P202逐篇问题收集，P001–P192首轮完成，各批次保留资料完整度及任务边界；尚无全量归纳、正式选题或完整方法。 |
+| W005 | [研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md) · [W005 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-overall-gcl-understanding-2026-11-29.md) · [逐篇论文问题收集](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/README.md)：整体问题重组首轮已完成；当前开展P001–P202逐篇问题收集，P001–P200首轮完成，各批次保留资料完整度及任务边界；尚无全量归纳、正式选题或完整方法。 |
 
-当前W005状态：阶段0、阶段1、B/E/F首轮地图、深入比较及整体问题重组首轮均已完成。用户最新要求将当前工作调整为逐篇论文研究问题收集：按P001–P202顺序记录作者实际问题、规范化表述、解决方式和证据边界；P001–P192已完成首轮提取，各批次已标注资料完整度和任务边界。全量收集完成后再整理共同问题、不同解决方式及其联系。此前两个待深化观察保留为历史资产，不预设优先级。详见[逐篇论文问题收集索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/README.md)。
+当前W005状态：阶段0、阶段1、B/E/F首轮地图、深入比较及整体问题重组首轮均已完成。用户最新要求将当前工作调整为逐篇论文研究问题收集：按P001–P202顺序记录作者实际问题、规范化表述、解决方式和证据边界；P001–P200已完成首轮提取，各批次已标注资料完整度和任务边界。全量收集完成后再整理共同问题、不同解决方式及其联系。此前两个待深化观察保留为历史资产，不预设优先级。详见[逐篇论文问题收集索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/README.md)。
 
 ## 历史连续性
 旧 main STATE 保留在[调整前快照 abef63d4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/abef63d4ce199420ef46039612fb35fe77ad8133/research/STATE.md)，其中阶段、候选优先级与待办仅作历史。各 W 的完整报告、索引、日志、正式决定、实验及旧专题分支保留不删。本轮未改 Suitable、未审计所有原始产物或重新训练。
