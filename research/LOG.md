@@ -1530,3 +1530,15 @@ NeurIPS2023 **GraphACL: Simple and Asymmetric Graph Contrastive Learning without
 进一步修正主题三中混合节点表示的表述：明确混合表示是节点级损失的计算对象，不将其描述为真实节点身份；同步校准B方法目录中的主题摘要和历史交接措辞。
 
 本次仅修订表达与历史状态说明，不改变单篇论文事实、作者实验或方向研究结论。
+
+
+---
+
+## 2026-11-30 — NML-GCL作者代码补核（W005总体研究调用）
+
+- 在W005总体第一组关系—节点学习角色比较中，发现NML-GCL此前虽已登记但未进入核心比较，且官方代码状态仍为待核。
+- 通过GitHub检索找到作者仓库mitsuha0258/NML-GCL，固定提交32b601339fee5749aedc203f06e58f00c3d467a7。
+- 静态检查NML-GCL.py、layers.py、eval.py、utils.py，核实实际负度量参数化、交替更新、输入梯度路径、预训练与冻结读出。
+- 更新NML_GCL.md和w005_methods/README.md。代码未运行，未将静态检查称为复现。
+- 主要修订：作者代码用共享MLP映射后的余弦相似度形成负度量，与论文pairwise MLP写法不同；编码器更新时负权矩阵对输入保留梯度；固定脚本一个预训练seed、10次repeat用于下游评价。
+- 本次补核不重启B分支，不增加论文资产数量，不修改Suitable。
