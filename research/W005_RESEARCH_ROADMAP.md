@@ -76,7 +76,7 @@ R01主要使用W005阶段1总体认识、专题报告和B/E/F单篇资产；没�
 
 ### R02下一步：深化节点身份区分与关系学习
 
-下一轮围绕Node Similarity、NCLA、HomoGCL、gCooL、IFL-GCL、CaliGCL和GTCA，重点比较：
+先深化问题线索一只是为了检验不同问题边界及其交叉关系，不代表对三条问题线索的正式优先级判断或最终选题倾向。下一轮围绕Node Similarity、NCLA、HomoGCL、gCooL、IFL-GCL、CaliGCL和GTCA，重点比较：
 - 不同关系依据及其可靠性；
 - 同一节点对在正向、负向和独立关系目标中的作用；
 - 关系估计是否依赖当前表示并形成训练反馈；
