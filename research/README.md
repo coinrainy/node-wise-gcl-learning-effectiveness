@@ -52,6 +52,7 @@
 - [B去重资产索引](W005_B_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
 - [E去重资产索引](W005_E_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
 - [F去重资产索引](W005_F_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)
+- [单篇方法研究资产规范](W005_METHOD_ASSET_GUIDE.md)：说明B/E/F单篇论文文档的内容、证据和去重要求。
 - [R2剩余资产核对](W005_STAGE1_R2_REMAINING_ASSET_COVERAGE_AUDIT_2026-11-30.md)：核对未直接进入五项专题报告的资产。
 - [R3-6 R10关系核查](W005_STAGE1_R3_REGISTER_RECONCILIATION_R10_DCLN_GGD_DGI_MVGRL_2026-11-30.md)：最后一批定向前序关系与机制核查。
 
@@ -70,9 +71,10 @@
 
 **阶段2尚未启动。** 不从六项专题中自动选方向，不默认保留或取消传统节点级负样本项目约束，不自动开展方法构思或实验。
 
-## 五、历史与归档
+## 五、其他历史研究资产与归档
 
+- [研究方式调整与Suitable历史实验校准](W005_RESEARCH_WORKFLOW_AND_EVIDENCE_CALIBRATION_2026-11-29.md)：2026-11-29形成的并行历史记录，整理了实验解释边界；它不是阶段1总体认识的证据来源，也不是当前待执行任务。是否在后续研究中使用，按用户指定的问题决定。
 - [LOG](LOG.md)：按时间追加的研究记录。
-- [archive](archive/README.md)：阶段0前材料、被替代的草稿和已完成交接文件的归档说明。
+- [archive](archive/README.md)：阶段0前材料、被替代草稿、旧的共同研究基础快照及已完成交接文件的归档说明。
 
 当前状态以[STATE.md](STATE.md)为准；历史LOG和旧报告中的“下一步”只表示当时计划，不构成当前待办。
