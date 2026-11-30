@@ -17,7 +17,7 @@
 - 作者消融、训练日程和读出协议。
 
 本轮只补充**组织方式确实不同**的成熟方法，不以多分支、多视图或loss数量作为新机制证据。比较维度：
-1. 各目标的anchor、正样本、负样本和其他比较对象；
+1. 各目标的当前节点、正样本、负样本和其他比较对象；
 2. 是否保留传统真实节点负样本；
 3. 目标之间共享哪些编码器、投影头或融合表示；
 4. 是共同分母、独立loss相加、交替更新、不同粒度目标，还是共享编码器梯度协调；
@@ -274,7 +274,7 @@ MERIT将两种比较目标共同训练：
 - **Cross-view \(L_{cv}\)**：两个online predictor输出之间做同ID正样本比较，其他真实节点进入同视图/跨视图负项。
 - 总目标为 \(\beta L_{cv}+(1-\beta)L_{cn}\)，online encoder/projector/predictor接收梯度，target分支停止梯度并通过EMA更新。
 
-最终读出使用原图GCN与扩散图GCN的online pre-projector表示求和，不读取教师/投影头。它不是单纯多视图同类InfoNCE：一项使用EMA target作为正/负key，另一项在online表示之间竞争。传统真实节点负样本在两类任务中均保留。
+最终读出使用原图GCN与扩散图GCN的online pre-projector表示求和，不读取教师/投影头。它不是单纯多视图同类InfoNCE：一项使用EMA target作为正/负节点表示，另一项在online表示之间竞争。传统真实节点负样本在两类任务中均保留。
 
 边界：固定代码的cross-view分母与论文Eq.(10)不等价；每轮只在连续索引裁剪的2000节点池内比较；公开evaluation按test accuracy选早停/结果，不符合项目严格测试隔离。作者Table2 Cora/CiteSeer/PubMed的GRACE→MERIT为80.0→83.1、71.7→74.0、79.5→80.1；Table3移除单个目标后的差异有限，不能说历史教师或双任务普遍带来大幅增益。
 
@@ -295,7 +295,7 @@ MERIT将两种比较目标共同训练：
 
 来源：F分支[POT单篇文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/POT.md)，复用此前integrated-review的完整历史机制报告及NeurIPS2023原文/作者GRACE代码核查。
 
-POT保留普通双视图身份正与真实异节点负的NCE，同时对每个节点构造 \(W_i=\mathrm{normalize}(z_i)-\mathrm{mean}_{j\ne i}\mathrm{normalize}(z_j)\)，用另一观察的anchor与 \(W_i\) 的关系形成worst-case lower-bound/compactness分数，再将两个方向的分数作为BCE logit与全1目标训练。总目标为 \((1-\kappa)L_{NCE}+\kappa L_{POT}\)。
+POT保留普通双视图身份正与真实异节点负的NCE，同时对每个节点构造 \(W_i=\mathrm{normalize}(z_i)-\mathrm{mean}_{j\ne i}\mathrm{normalize}(z_j)\)，用另一观察的当前节点与 \(W_i\) 的关系形成worst-case lower-bound/compactness分数，再将两个方向的分数作为BCE logit与全1目标训练。总目标为 \((1-\kappa)L_{NCE}+\kappa L_{POT}\)。
 
 这不是新的负样本采样或困难负挖掘；它用同一个正样本和平均真实负集合形成的方向，额外约束另一个视图的节点表示。最终冻结读出仍为原图encoder。
 
@@ -307,7 +307,7 @@ POT保留普通双视图身份正与真实异节点负的NCE，同时对每个�
 
 HALO并不是另加一个centroid InfoNCE：
 - 节点级对比仍以同节点跨视图为正，其他真实节点全部进入分母；
-- 两视图cluster assignment差异与节点相似度结合，形成pairwise weight，改变不同真实节点负项对anchor的贡献；
+- 两视图cluster assignment差异与节点相似度结合，形成pairwise weight，改变不同真实节点负项对当前节点的贡献；
 - 另有Sinkhorn/swapped assignment一致性目标训练cluster head和共享encoder。
 
 因此它提供一种“群体分配关系改变节点比较权重，但不替换真实节点负对象”的不同组织方式。与S3-CL按伪原型筛选负候选不同，HALO保留其他真实节点在分母中，通过pair weight改变其贡献。
