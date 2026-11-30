@@ -87,6 +87,14 @@
 - [总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)
 - [总协调反向自查（非盲审）](stage1/coordinator-reverse-review-2026-11-30.md)
 
+## 3.1 论文价值与研究问题判定
+
+后续识别研究机会时，必须区分研究主题、真实研究问题、研究机会和论文方向。不能因某类方法已存在就认定存在研究空白，也不能因某种机制尚未使用就制造问题。
+
+项目级判定标准见main [AGENTS：论文价值与研究问题判定](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md#论文价值与研究问题判定)。核心是说明具体学习困难、已有完整方法的实际覆盖、尚未充分处理的能力、自然完整的方法发展方式，以及通过冻结节点表示分类验证其价值的路径。
+
+RQ1阶段的初步问题地图不等于研究机会清单。中性复核时应允许保留、改写、合并、拆分或撤回问题，不预设优先级；不得把问题存在直接升级为创新空白或可发表方法。
+
 ## 4. 证据与术语要求
 
 后续使用阶段1成果时，继续区分：
