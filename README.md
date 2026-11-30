@@ -17,7 +17,7 @@
 | W002 | [phase2/w002-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w002-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w002-open-gcl/research/STATE.md) |
 | W003 | [phase2/w003-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w003-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/STATE.md) |
 | W004 | [phase2/w004-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w004-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md) |
-| W005 | [phase2/w005-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-open-gcl) | 阶段1总体GCL研究认识已通过验收并关闭；阶段2尚未启动。见[W005研究导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md)和[STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)。 |
+| W005 | [phase2/w005-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-open-gcl) | 阶段1总体GCL研究认识已通过验收并关闭；B/E/F整体研究问题重组与方法发展机会首轮判断已完成，当前保留两个待深化观察。见[W005研究导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md)和[STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)。 |
 
 各W分支保留独立研究状态、报告、论文资产和日志。具体任务以对应分支STATE及用户最新要求为准；不因某个分支完成一个阶段就自动启动下一阶段。
 
