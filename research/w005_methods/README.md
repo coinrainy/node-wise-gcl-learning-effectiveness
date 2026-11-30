@@ -14,7 +14,7 @@
 | [Node Similarity](Node_Similarity.md) | B1/F1；早期预印本与作者官方38bc4549主实现/读出已核，正式ACM全文、版本差异及严格测试隔离待核 |
 | [AUGCL](AUGCL.md) | B1/F3；原文节点级机制及结果已核；官方仓库仅图级GraphCL路径，节点GCA代码缺失 |
 | [GRAPE](GRAPE.md) | B1/H2；WWW2024作者全文/表1/2及核心代码已核，论文/代码机制差异明确，未运行 |
-| [NML-GCL](NML_GCL.md) | B1；原文核心已核，源码及协议待核 |
+| [NML-GCL](NML_GCL.md) | B1；IJCAI2025原文/算法/实验及官方32b6013代码已静态核；代码的pairwise度量参数化、E更新输入梯度和单预训练seed与论文描述/10次运行需区分，未运行 |
 | [PNS](PNS.md) | B2；正式身份、公开稿核心框架/消融已核；合法DPP核、官方代码及推理评价细节待核 |
 | [NegAmplify](NegAmplify.md) | B2/F3；v1原文、固定主代码已核；补记作者反对过度清除假负的反向立场 |
 | [AdNGCL v2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7943c98e6b2883c64dff2f4187be8ca58832d9aa/research/PHASE3_B_ADNGCL_V2_MECHANISM_REVIEW_2026-11-26.md) | B2；复用整合分支既有完整主文档，R2复核v2正文；官方代码/S1待核 |
