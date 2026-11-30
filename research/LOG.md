@@ -3222,3 +3222,42 @@ R04/R05的宽泛“节点群体置信度角色协调”线索不再作为研究�
 - 更新W005 STATE、ROADMAP、README和LOG；
 - 后续同步跨W可复用的关系反馈机制区分与历史证据到main SHARED_METHOD_DEVELOPMENT；
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
+
+
+---
+
+## 2026-11-30 — W005 R07：关系更新路径的作者证据与项目实验核查
+
+### 本轮目标
+
+完成R06的后续任务：检查停止梯度、可微反馈、周期重估和EMA/动量反馈的作者消融是否真正隔离更新路径本身，并结合Suitable历史判断这些机制是否有独立冻结分类价值。
+
+### 实际工作
+
+- 对照gCooL、GRAPE、DPCAC、Input-aware and Cluster-aware Regularization、HomoGCL、HALO；
+- 对照S3-CL、NML-GCL、CaliGCL、RGRL、ProGCL及SR-SPG的关系估计/动量机制和作者消融；
+- 重新读取Suitable W001后续局部负对象对照、W004 V14在线后验刷新、W003条件关系目标及RGRL clean-teacher配对结果；
+- 区分完整目标消融、关系估计器消融、更新路径消融和最终冻结分类证据。
+
+### 主要认识
+
+- gCooL的作者消融支持节点实例与社区任务的组合价值，但没有比较detach与可微群体分配。
+- HomoGCL的hard/soft邻居及同配辅助消融支持软关系和同配目标的配方价值，但没有“同一软分配停止梯度”的匹配控制，不能归因于可微反馈路径。
+- S3-CL的结构/语义消融支持两个任务互补，没有单独消融DPMM、动量编码器或E/M交替。
+- NML-GCL的负度量网络消融、CaliGCL的关系判断器/分块相似度消融，均未隔离交替更新路径本身；GRAPE也没有固定关系与周期刷新关系的匹配对照。
+- RGRL作者实验比较全局/局部目标、参考采样和温度，没有EMA on/off对照；SR-SPG只有摘要/预览证据。
+- Suitable W004 V14在线刷新没有稳定超过固定后验，尽管部分排序诊断改善；W003条件目标改变梯度但没有超过匹配统一目标；RGRL clean teacher使JS近零但冻结分类下降。
+- W001局部群体竞争负对象的后续修订对照显示，原实际局部B库低于全图非P随机对象及全局多正。该结果约束具体局部负向比较，不是动态关系更新的直接消融。
+
+### 研究判断与接续
+
+作者消融尚未充分隔离关系更新路径本身；Suitable历史也不支持将关系诊断、梯度变化或目标稳定直接等同于冻结分类收益。当前没有证据证明关系自我强化或滞后已构成项目实际研究缺陷。
+
+R06/R07完成后，不继续把关系更新/反馈作为默认研究入口。下一步返回B/E/F整体问题地图，比较额外群体/成员/邻域对象是否提供节点身份任务和自身属性辅助无法替代的学习要求，以及多种比较任务共同训练时是否存在具体、影响最终节点表示的组织困难。
+
+### 更新位置
+
+- 新增报告：w005-group-relation-feedback-evidence-review-2026-11-30.md；
+- 更新W005 STATE、ROADMAP、README和LOG；
+- 后续同步跨W可复用的作者消融证据边界与Suitable历史反例到main SHARED_METHOD_DEVELOPMENT；
+- 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
