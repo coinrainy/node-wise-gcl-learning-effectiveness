@@ -153,6 +153,13 @@ W005的[STATE](STATE.md)记录当前工作、完成情况、证据限制和下�
 
 已完成[群体比较任务的节点参与方式与节点身份对比](w005-group-task-participation-and-node-identity-contrast-2026-11-30.md)的针对性比较。该比较区分逐节点样本选择、节点对关系调整、额外群体/原型任务、逐节点任务分配及全局任务组织，并结合CurGL、gCooL、S3-CL、DPCAC、HomoGCL、HSAN、HALO等完整机制及W001—W004历史证据。
 
-**当前待继续理解的问题：** 群体/原型比较是否需要按节点的关系状态采用不同参与方式，同时持续保留所有节点的身份对比和真实节点负样本。该问题尚未确认是研究空白；不能直接把它转成置信度门控方法。
+R04随后补核了[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023）](W005_METHOD_INPUT_AWARE_CLUSTER_AWARE_REGULARIZATION_2023.md)。该方法已使用节点级Normalized Silhouette Coefficient调整群体成员正向贡献，同时保留真实节点负向候选。因此，群体任务按节点自适应贡献的宽泛思路不再作为研究空白。
 
-已完成群体任务的节点侧梯度、中心/分配更新及最终读出比较。下一步判断节点级群体任务参与是否提供现有软成员分配、节点对关系权重和全局任务日程尚未表达的独立学习要求。没有必要重新扩大论文池，也不进入实验。
+**当前待继续比较的问题：** 节点群体置信度如何影响其作为所属群体正向成员、其他群体负向候选及节点身份对比负向对象的作用？ICAR只在正向成员项乘Silhouette权重，其他节点仍保留在分母；需要进一步与S3-CL、DPCAC、HALO及B方向ProGCL、NML-GCL、Node Similarity比较，判断这一正负角色差异是否已被覆盖。当前不提出新公式或方法，也不进入实验。
+
+
+### R04定向补核：节点级群体成员贡献加权（2026-11-30）
+
+已新增[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023）](W005_METHOD_INPUT_AWARE_CLUSTER_AWARE_REGULARIZATION_2023.md)方法核查，并修订R04报告。该方法使用Normalized Silhouette Coefficient调整群体成员的正向对比贡献，说明节点级群体贡献加权已有直接先例。
+
+下一步不再研究宽泛的“群体任务节点自适应参与”，而是定向比较群体置信度对正向成员、其他群体负向候选和节点身份负向作用的不同影响；检查已有E/B方法是否已覆盖。该问题尚未确认是研究机会，不构成方法或实验授权。
