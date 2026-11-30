@@ -86,7 +86,7 @@ NCLA的原文和实现还说明，邻居虽然作为正向项，仍可能出现�
 ### 2.4 其他邻居正向学习方式
 
 - **SimGRL**：在单图表示上，从邻居中采样正节点，从全图采样真实节点负样本，使用triplet间隔目标。它不采用双视图身份正样本，也不构造完整InfoNCE分母。
-- **SUGRL**：以MLP节点表示为anchor，GCN同节点表示和邻居均值表示作为不同正参照，并用随机置换节点表示作为负对象。它不是把邻居逐个加入正集合，而是设置多个不同参照的triplet学习要求。
+- **SUGRL**：以MLP节点表示作为当前损失计算对象，GCN同节点表示和邻居均值表示作为不同正参照，并用随机置换节点表示作为负对象。它不是把邻居逐个加入正集合，而是设置多个不同参照的triplet学习要求。
 - **Local-GCL**：一跳邻居形成局部正向质量，所有真实节点共同提供全局竞争质量。它是单视图局部—全局目标，不是普通跨视图实例对比。
 - **GraphECL**：用MLP属性表示和GNN结构表示建立跨模型节点—邻域关系，并让不同模型中的真实节点表示参与比较。它的贡献不只是增加邻居正样本，还涉及表示来源和最终读出之间的关系。
 
@@ -196,7 +196,7 @@ IFL-GCL先进行普通节点实例对比，作者认为标准InfoNCE在一定排
 - 被选中的正关系不从原分母中删除；
 - 未被选中的真实节点仍留在分母；
 - 额外正项不是把所有正样本指数相加后只计算一个正项；
-- 新增项数量和权重会改变不同anchor的总训练贡献。
+- 新增项数量和权重会改变不同节点对应损失项对总训练目标的贡献。
 
 这是一种“从当前对比学习状态发现关系，再把关系反馈给对比目标”的路线。
 
@@ -220,7 +220,7 @@ CaliGCL不只是周期性挑选高相似节点，而是引入关系判断器：�
 
 AGE不是标准节点级GCL，但提供一个重要的邻近先例：先对属性进行图平滑，再根据当前节点表示形成全局相似度排序，逐步选择高端和低端节点对作为正/负伪关系训练。
 
-它明确继承图低通滤波、SGC/AGC及DAC式节点对伪监督思想，但其学习目标是全局节点对二元判别，不是同一节点跨视图InfoNCE。它说明节点关系可以直接成为训练对象，而不必先定义为某个anchor的正样本集合。
+它明确继承图低通滤波、SGC/AGC及DAC式节点对伪监督思想，但其学习目标是全局节点对二元判别，不是同一节点跨视图InfoNCE。它说明节点关系可以直接成为训练对象，而不必先定义为当前节点的正样本集合。
 
 ---
 
@@ -260,7 +260,7 @@ R专题与E方向的群体/成员研究有大量交叉，但“群体信息”�
 | P052 | [PMGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/PMGCL.md) | 用二分量Beta混合模型估计潜在正关系，并将选中关系加入多正比较；其他真实节点仍在候选分母。 | 正式版算法图/题录已核；完整目标主要来自身份对应未确认的匿名稿 |
 | P057 | [SGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SGCL.md) | 将节点身份关系经图滤波平滑为软正负目标，使用平方吸引/排斥损失；不是普通InfoNCE的正样本筛选。 | 作者v2核心机制和代码已核；论文与实现的目标形式不同 |
 | P058 | [SIGNA](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SIGNA.md) | 单视图中原图邻居为正，随机遮蔽的部分邻居转为负；正负项分别归一，不是相似度驱动的假负检测。 | 正式论文和固定作者代码主路径已静态核查 |
-| P060 | [SUGRL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SUGRL.md) | 以MLP节点表示为anchor，GCN同节点表示和邻居均值表示作不同正参照，随机置换节点表示作负；用多个triplet要求共同学习。 | 论文核心和同配小图代码已核；公式/代码与评价边界保留 |
+| P060 | [SUGRL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SUGRL.md) | 以MLP节点表示作为当前损失计算对象，GCN同节点表示和邻居均值表示作不同正参照，随机置换节点表示作负；用多个triplet要求共同学习。 | 论文核心和同配小图代码已核；公式/代码与评价边界保留 |
 | P062 | [WLGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/WLGCL.md) | 结合WL结构相似与当前表示相似，交集作为正关系、异或作为困难负来源，并涉及混合负表示。 | 作者可读稿与代码已静态核查；正式版本、负池与索引实现有疑点 |
 | P081 | [CueGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CueGCL.md) | 以medoid形成群体伪监督，并用独立聚类空间与对齐目标协调，同时保留基础节点对比。 | 部分核查；v2全文和作者代码未取得 |
 | P090 | [GCLPS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/GCLPS.md) | 把原图一跳邻居集合与基于k-hop子图核的特征相似集合取交集，形成节点正样本；剩余节点对作负。 | 仅出版社摘要/方法片段；公式、分母、代码和读出未核 |
@@ -410,7 +410,7 @@ R专题与E方向的群体/成员研究有大量交叉，但“群体信息”�
 
 ## R3-6 R2补充：SUGRL与SIGNA的邻居学习发展关系（2026-11-30）
 
-SIGNA正式论文的Related Works明确介绍SUGRL：SUGRL使用GCN和MLP，anchor节点的正向对象包含其GCN表示与邻居节点的MLP表示。SIGNA将SUGRL作为neighborhood-aware GCL代表，进一步指出邻居关系不应被永久视为可靠正关系，并通过soft neighborhood awareness使部分邻居在不同epoch间切换正负角色。
+SIGNA正式论文的Related Works明确介绍SUGRL：SUGRL使用GCN和MLP，当前节点的正向比较对象包括其GCN表示与邻居节点的MLP表示。SIGNA将SUGRL作为neighborhood-aware GCL代表，进一步指出邻居关系不应被永久视为可靠正关系，并通过soft neighborhood awareness使部分邻居在不同epoch间切换正负角色。
 
 统一关系标签为**作者明确的问题递进与机制发展**，不是算法直接继承：SUGRL采用固定的邻居正关系及multiplet目标；SIGNA采用单视图随机扰动表示和邻居角色随机切换，损失形式也不同。
 
@@ -437,8 +437,8 @@ R3-6对P021/P038/P048/P050的前序关系核查补充了四种不同的节点关
 
 - **GALE：** 结构自同构等价与属性等价取交集，形成离散正负关系，并采用成对目标；不等同于连续相似度加权InfoNCE。
 - **IFL-GCL：** 由InfoNCE训练后的表示相似度发现潜在正关系；明确延续同团队NaP，但其PU视角并非首次用于GCL，DGCL-PU已是被引用的先前方法。
-- **NeRS：** 以一阶、二阶拓扑关系构造signed target，非邻居目标系数为负；不同于ProGCL式可靠性估计、Node Similarity式anchor条件分布和SGCL式非负平滑目标。
-- **Node Similarity：** 用原始属性和PPR结构相似度估计anchor条件的正负分布；与IFL-GCL的问题近似，但关系信息来源不同，当前无直接继承证据。
+- **NeRS：** 以一阶、二阶拓扑关系构造signed target，非邻居目标系数为负；不同于ProGCL式可靠性估计、Node Similarity式当前节点条件下的分布和SGCL式非负平滑目标。
+- **Node Similarity：** 用原始属性和PPR结构相似度估计当前节点条件下的正负分布；与IFL-GCL的问题近似，但关系信息来源不同，当前无直接继承证据。
 
 另对GCLPS（P090）恢复了作者引用链：NCLA是最接近的节点正关系前序，GCLPS将特征子图核相似性与拓扑一跳候选求交；GIB local-dependence不能被解释为邻居语义同类保证。另发现CN119202713A在2024-12-27已公开高度相似的技术流程，需作为潜在prior-art线索，不推断双方存在影响或抄袭。
 
