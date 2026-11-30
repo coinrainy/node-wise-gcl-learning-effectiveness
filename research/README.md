@@ -143,4 +143,7 @@
 最新研究报告：[R08：群体/成员任务的独立价值与最终表示组织](w005-group-member-task-value-and-final-representation-organization-2026-11-30.md)及[R09：融合表示直接训练与分支训练后组合](w005-fused-representation-direct-contrast-vs-branch-training-2026-11-30.md)。群体任务独立价值和融合表示直接训练均已有丰富先例，当前没有确认新的B/E/F研究机会。下一步返回阶段1总体GCL问题地图，检查B/E/F之外尚未充分比较的具体学习困难。
 
 
-最新研究报告：[R09：融合表示直接训练与分支训练后组合](w005-fused-representation-direct-contrast-vs-branch-training-2026-11-30.md)。该组织差异已有成熟先例，尚未形成独立研究机会。下一步返回阶段1总体GCL问题地图，检查B/E/F之外尚未充分比较的学习困难。
+最新研究报告：[R09：融合表示直接训练与分支训练后组合](w005-fused-representation-direct-contrast-vs-branch-training-2026-11-30.md)及[R10：负样本集合选择与集合级比较目标](w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md)。R10区分候选集合选择、共同分母竞争和集合级相对比较；下一步核查现有方法是否在保留传统节点级真实负样本的同时使用集合级相对目标。
+
+
+最新研究报告：[R10：负样本集合选择与集合级比较目标](w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md)。下一步定向核查集合级相对比较与传统节点级InfoNCE的结合是否已有直接先例。
