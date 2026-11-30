@@ -3148,3 +3148,41 @@ R04原先“群体任务是否需要按节点自适应参与”的宽泛问题�
 - 更新W005 STATE、ROADMAP、README和LOG；
 - 后续同步跨W可复用机制区别到main SHARED_METHOD_DEVELOPMENT；
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
+
+
+---
+
+## 2026-11-30 — W005 R05：群体置信度在正向成员与负向候选中的作用
+
+### 本轮目标
+
+检查R04缩窄后的问题是否已被现有GCL方法覆盖，避免把正向成员加权、负向候选筛选和节点对权重的简单组合误判为新研究机会。
+
+### 实际工作
+
+- 对照Input-aware and Cluster-aware Regularization、HomoGCL、S3-CL、DPCAC、HALO；
+- 结合B方向Node Similarity、GRAPE、ProGCL、NML-GCL，检查正向关系和负向关系是否分别或共同受到关系证据影响；
+- 补充Prototype-based Contrastive Graph Clustering Network（Scientific Reports 2025）的高置信样本硬筛选及正向MSE机制；
+- 补充SR-SPG（Neural Networks 2026）的节点自适应特征门控和EMA原型指导摘要证据，明确其完整负池/读出尚未核；
+- 结合W001—W004历史实验，判断群体置信度角色协调是否具有独立的研究价值。
+
+### 主要认识
+
+- Input-aware and Cluster-aware Regularization用Silhouette系数调整群体成员正向项，但其他节点仍在群体比较分母中，并作为其他群体的负向候选。
+- HomoGCL用软成员saliency调整邻居正向贡献，但图邻居无论saliency高低都从负样本池排除。
+- S3-CL用DPMM成员分配筛选真实节点负样本，同时增加节点—原型语义任务；DPCAC和HALO也分别用群体关系改变节点负项或节点对贡献。
+- Node Similarity和GRAPE已有分别改变正负角色的关系机制；ProGCL和NML-GCL已有成熟的真实节点负样本可靠性/度量学习方式。
+- CurGL以任务路由改变节点当前承担的比较任务，但部分节点退出真实节点负样本任务。
+- Prototype-based Contrastive Graph Clustering（2025）用高置信筛选与正向MSE，未保留传统节点负样本；SR-SPG（2026）只取得摘要和部分预览证据，不能确认其节点负池和冻结读出。
+- 因此，节点群体置信度的正向成员加权、负候选筛选、节点对权重和任务路由已有多种先例。仅组合这些作用不足以形成研究机会。
+
+### 研究判断与接续
+
+R04/R05的宽泛“节点群体置信度角色协调”线索不再作为研究机会。下一步转向群体关系的产生、更新与反馈路径，比较固定外部关系、在线软/硬分配、DPMM、双视图分配、Sinkhorn及EMA原型的更新机制、梯度路径和稳定性。该任务不预设新方法或研究空白。
+
+### 更新位置
+
+- 新增报告：w005-group-confidence-positive-negative-role-comparison-2026-11-30.md；
+- 更新W005 STATE、ROADMAP、README和LOG；
+- 后续同步跨W可复用的角色区分与历史证据到main SHARED_METHOD_DEVELOPMENT；
+- 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
