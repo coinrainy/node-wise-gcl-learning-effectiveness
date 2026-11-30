@@ -4,7 +4,7 @@
 
 ## 文献身份与证据状态
 
-- 作者：L. Zhang、Z. Liu、Z. Chen、J. Wu、Y. Wang。
+- 作者：Yuqiang Li、Yi Zhang、Chun Liu（以Springer正式题录为准）。
 - 期刊：Neural Processing Letters，2024。
 - DOI：<https://doi.org/10.1007/s11063-024-11672-3>
 - 原文：出版方全文可读。
