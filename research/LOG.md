@@ -245,7 +245,7 @@
 ## 2026-11-25 — Candidate One Phase 1: initial broad literature sweep
 
 - Restored the active topic and constraints from the current repository; the earlier literature master was treated as historical evidence, not copied wholesale.
-- Created `research/PHASE1_INITIAL_SURVEY.md` with an initial broad pool across node-wise difficulty/imbalance, positive/negative sampling, neighborhood relations, message-passing conflict, representation geometry, and optimization.
+- Created `research/archive/pre-stage0/PHASE1_INITIAL_SURVEY.md` with an initial broad pool across node-wise difficulty/imbalance, positive/negative sampling, neighborhood relations, message-passing conflict, representation geometry, and optimization.
 - Identified direct/close precedents: POT, HCHSM, G2CL, MIRAGE, ASPECT; and a wider mechanism pool including NeCo, HomoGCL, NCLA, ROSEN, HEATS, GPS, RELGCL, GRAPE, ReGCL, PiGCL, SPGCL, AdaS, AUGCL, PUGCL, and NeRS.
 - Checked PiGCL's public implementation: the loss retains a GRACE-like two-view contrastive objective and updates a pairwise negative mask from changes in pairwise similarity; the mask is not a node-level learning-quality measurement.
 - Recorded task-fit caveats: class-count-dependent clustering in ImGCL; class-count-dependent block count in HEATS; label-derived information in the degree-bias paper; domain shifts in temporal/text-attributed/heterophilic settings; and negative-free or reconstruction-based methods as adjacent references rather than direct candidates.
@@ -258,7 +258,7 @@
 - 恢复历史 v0.4 文献母库（289 条），按候选一的相关性初筛；保留原 30 条索引编号，增加 82 条条目，形成 112 条唯一索引。共 101 条来自 2023—2026 年，11 条经典论文；13 条 method_verified、1 条 code_checked、39 条 abstract_read、59 条 unread，含历史继承状态，不夸大精读数量。
 - 原文核查 GRADE、CSGCL、UGCL、NML-GCL 的核心框架，补足社区机制、节点条件化视图/目标、关系学习反馈、编码与正样本相互作用、训练动态及表示几何等认识。
 - 修正 NML-GCL、NegAmplify、SGRL、CaliGCL 历史身份/简称；MIRAGE 主要来源受限，降级为待核线索，第三方镜像显示提交实现中的标签派生辅助选项需要核对；IRGCL 仅确认投稿信息。
-- 在 PHASE1_INITIAL_SURVEY.md 第 6 节记录文献来源、核心机制比较、任务边界、整体分析和未完成事项。更新 STATE.md 与 INDEX.csv；不增加冗余论文总表。
+- 在 archive/pre-stage0/PHASE1_INITIAL_SURVEY.md 第 6 节记录文献来源、核心机制比较、任务边界、整体分析和未完成事项。更新 STATE.md 与 INDEX.csv；不增加冗余论文总表。
 - 不认定节点差异必然有害，不把损失、梯度贡献、表示变化及分类结果等同。尚未形成方向决策，无方法和实验变更。
 - 局限：部分原文受限，59 条题录级候选尚待机制核查，若干近期工作需确认类别数、节点级负样本及冻结评价协议。仍处于第一阶段。
 
@@ -269,7 +269,7 @@
 - 原索引去重后登记 12 条新候选（包括前轮尚未登记线索）：124 条候选（2023—2026 年 113 条，经典工作 11 条）；15 条 method_verified、2 条 code_checked、50 条 abstract_read、57 条 unread。保持唯一索引及原编号。部分为邻近任务/诊断参考，非直接方法候选。
 - 重点核查 SPGCL 官方同配图脚本、ASPECT v2、CaliGCL 原文；补查 Architecture Matters、G2CL、NeRS、ASFS、PaGCL、FA-GCL、Sp2GCL 等。以完整框架比较编码、表示构造、关系与学习目标之间的相互作用。
 - 核实 NeurIPS 2026 会议名单五条题名及 MIRAGE 身份；不将会议题名当已发表全文。不掩盖标签协议、完整损失/原文缺失等未核项。
-- 更新 PHASE1_INITIAL_SURVEY.md 第 7 节、INDEX.csv、STATE.md；无新实验、方法及研究方向决策。第一阶段继续，补查困难节点及训练动态等机制。
+- 更新 archive/pre-stage0/PHASE1_INITIAL_SURVEY.md 第 7 节、INDEX.csv、STATE.md；无新实验、方法及研究方向决策。第一阶段继续，补查困难节点及训练动态等机制。
 
 ### 2026-11-25｜第一阶段第四轮
 - 恢复第三轮124条候选，扩展去重10条至134条；累积机制21、代码2、摘要58、未读53。
@@ -288,19 +288,19 @@
 ## 2026-11-25 — 第一阶段学习机制综合研究及阶段评估
 
 - 依据独立复盘，不扩充145条索引；核对原始论文关键实验和消融，按证据更新阅读状态（机制28、代码8、摘要66、未读43）。修正AUGCL DOI。
-- 详见 `research/PHASE1_INITIAL_SURVEY.md` §11：从传播与对比的耦合、局部结构和传播差异、优化代理与分类、困难及代表节点参与等实际学习机制形成综合理解，明确RGCCL传播深度及超级节点负对边界，纠正潜在误解。GraphFM补查评价协议。作者实验与独立推断区分，未运行实验。
+- 详见 `research/archive/pre-stage0/PHASE1_INITIAL_SURVEY.md` §11：从传播与对比的耦合、局部结构和传播差异、优化代理与分类、困难及代表节点参与等实际学习机制形成综合理解，明确RGCCL传播深度及超级节点负对边界，纠正潜在误解。GraphFM补查评价协议。作者实验与独立推断区分，未运行实验。
 - 结论：第一阶段核心目标基本达到，具备进入开放式方向发现的条件；阶段正式切换待用户确认。近期全文缺失及具体代码/评价协议按后续方向补核，未作方法或方向决策。
 
 ## 2026-11-25 — 第一阶段整体知识整合及收束
 
-- 恢复研究主题、145条索引、五轮文献研究、第10节独立复盘和第11节机制综合。建立独立的 `research/PHASE1_SYNTHESIS.md`，将机制、学习行为、实验及证据边界综合为后续研究的知识基础；不是简单汇总论文或固定方向分类。
+- 恢复研究主题、145条索引、五轮文献研究、第10节独立复盘和第11节机制综合。建立独立的 `research/archive/pre-stage0/PHASE1_SYNTHESIS.md`，将机制、学习行为、实验及证据边界综合为后续研究的知识基础；不是简单汇总论文或固定方向分类。
 - 补核GRACE/CSGCL损失代码、HomoGCL/NeCo/RELGCL/NML-GCL/CSGCL/ASPECT原文与实验；以CSGCL公共anchor偏置抵消、NML度量与ASPECT门控的反馈差异等说明实际学习作用，更新既有文献记录，未增篇数。当前27机制、10代码、67摘要、41未读，合计145。
 - 独立判断第一阶段知识目标已达到，可结束一般性第一阶段研究；第二阶段正式启动待用户确认。保留近期原文、实际训练/冻结评价和具体创新边界的不确定性，不进行实验、方法或正式方向选择。
 
 ## 2026-11-25 — 候选一第二阶段第一轮：开放方向发现
 
 - 用户正式确认进入第二阶段。恢复研究主题、整体知识、145条索引及历史记录；不重复一般综述。
-- 新建 research/PHASE2_DIRECTION_DISCOVERY.md，从已有研究归纳图传播与对比协同、面向判别性表示的节点关系学习、适应节点学习进程、节点间协同学习与训练组织四类开放候选；前三优先级高，四继续探索，方向一与三建议优先比较。不是模块分类、不是最终选题。
+- 新建 research/archive/pre-stage0/PHASE2_DIRECTION_DISCOVERY.md，从已有研究归纳图传播与对比协同、面向判别性表示的节点关系学习、适应节点学习进程、节点间协同学习与训练组织四类开放候选；前三优先级高，四继续探索，方向一与三建议优先比较。不是模块分类、不是最终选题。
 - AdaS（C1-017）与CurGL（C1-045）原文核心机制及作者实验核实；SAGCL部分原文、E2Neg补核，G2CL/NeRS/PUGCL/Fuzzy Boundaries/MIRAGE保持证据边界。AdaS类别先验及CurGL类别数/聚类中心负对需特别区分。
 - 更新STATE及唯一索引（145条，29机制、10代码、65摘要、41未读）；不新增论文、代码、实验或正式方向去留决策。
 - 下一步具体阅读比较方向一与三，同时保持二、四开放；必要时补核最相关近期研究。
@@ -328,14 +328,14 @@
 
 ## 2026-11-28 — W005 R1
 
-从main建立独立分支。恢复共同研究、W001已覆盖候选及Suitable有关反例；定向核ProGCL-mix、M-Mix作者论文及近邻。形成[先构造群体负对象再进行困难竞争](W005_R1_NEGATIVE_GROUP_MIXING_2026-11-28.md)完整初始原型，保留原始真实负和H读出。比较原ProGCL-mix、M-Mix、普通组均值与关系打散；明确组混合不等于已证分类收益。未跑实验、未定题。累计1轮；按用户判断开放发展或转向。
+从main建立独立分支。恢复共同研究、W001已覆盖候选及Suitable有关反例；定向核ProGCL-mix、M-Mix作者论文及近邻。形成[先构造群体负对象再进行困难竞争](archive/pre-stage0/W005_R1_NEGATIVE_GROUP_MIXING_2026-11-28.md)完整初始原型，保留原始真实负和H读出。比较原ProGCL-mix、M-Mix、普通组均值与关系打散；明确组混合不等于已证分类收益。未跑实验、未定题。累计1轮；按用户判断开放发展或转向。
 
 
 ---
 
 ## 2026-11-28 — W005 R2
 
-恢复main与W005、定向核W001历史群体任务及Suitable历史匹配10seed结果/损失。确认历史H对角正目标关系组合不同于多正soft target。补核i-Mix、M-Mix及DACL图级边界；从构造困难负key转向相关竞争节点共同承担两层对比任务：[R2报告](W005_R2_SHARED_COMPETITOR_TASKS_2026-11-28.md)。保留原完整H/Z与真实负，H匹配组合关系目标、Z软身份区分；说明共同query梯度及简单成熟替代。当前为未验证原型，不宣称共同特征、分类提升或发表贡献。未训练、未改Suitable；累计2轮。
+恢复main与W005、定向核W001历史群体任务及Suitable历史匹配10seed结果/损失。确认历史H对角正目标关系组合不同于多正soft target。补核i-Mix、M-Mix及DACL图级边界；从构造困难负key转向相关竞争节点共同承担两层对比任务：[R2报告](archive/pre-stage0/W005_R2_SHARED_COMPETITOR_TASKS_2026-11-28.md)。保留原完整H/Z与真实负，H匹配组合关系目标、Z软身份区分；说明共同query梯度及简单成熟替代。当前为未验证原型，不宣称共同特征、分类提升或发表贡献。未训练、未改Suitable；累计2轮。
 
 
 ---
@@ -349,14 +349,14 @@
 
 ## 2026-11-28 — W005 R3
 
-[第3轮：负样本关系的可复用判别学习](W005_R3_REUSABLE_NEGATIVE_DISCRIMINATION_2026-11-28.md)。暂离混合学习，围绕多个实际负关系共享判别依据开展方法发展。选定可具体判断的完整原型：真实负参考对(i,j)提供同一比较依据h_i-h_j，利用原图属性/结构相关成员U/V（排除端点/重叠/明显歧义）对多个其他实际成员对作相对判别；原完整节点对比和真实负库保留，训练后只冻结同一H。不是新的负权、几何方向对齐或固定伪类学习；公式等价于正确/交换对应总分的二项对比，核心在负关系组织与共享判别任务。历史W001 support/query是直接思想前身，原型/同关系普通多正等是必要强替代；不能主张首创可复用判别、语义保证或已证分类增量。定向核ProGCL、RELGCL、gCooL、对比特征抑制、WCL、PC-CLIP及DNGCL可见原文/摘要等（详细边界见报告），部分PDF截图失败，未重审作者代码/穷尽查重。未训练或正式选题。当前研究价值：比R1/R2更直接围绕共享线性判别能力，仍需判断用户兴趣及实际独立增量。
+[第3轮：负样本关系的可复用判别学习](archive/pre-stage0/W005_R3_REUSABLE_NEGATIVE_DISCRIMINATION_2026-11-28.md)。暂离混合学习，围绕多个实际负关系共享判别依据开展方法发展。选定可具体判断的完整原型：真实负参考对(i,j)提供同一比较依据h_i-h_j，利用原图属性/结构相关成员U/V（排除端点/重叠/明显歧义）对多个其他实际成员对作相对判别；原完整节点对比和真实负库保留，训练后只冻结同一H。不是新的负权、几何方向对齐或固定伪类学习；公式等价于正确/交换对应总分的二项对比，核心在负关系组织与共享判别任务。历史W001 support/query是直接思想前身，原型/同关系普通多正等是必要强替代；不能主张首创可复用判别、语义保证或已证分类增量。定向核ProGCL、RELGCL、gCooL、对比特征抑制、WCL、PC-CLIP及DNGCL可见原文/摘要等（详细边界见报告），部分PDF截图失败，未重审作者代码/穷尽查重。未训练或正式选题。当前研究价值：比R1/R2更直接围绕共享线性判别能力，仍需判断用户兴趣及实际独立增量。
 
 
 ---
 
 ## 2026-11-28 — W005 R4
 
-[第4轮：从gCooL与GraphECL完整框架发展方法](W005_R4_MATURE_FRAMEWORK_DEVELOPMENT_2026-11-28.md)。按用户要求先读两篇完整原文的机制/消融/读出及作者公开代码，再构思。gCooL原论文节点/DeCA/社区三项及WikiCS消融支持联合学习；代码存在detach分配、实际成员均值、单方向重复、社区项早期退场、真实类数附近设K和test最大值评价边界。GraphECL原跨模型邻域正与两类负及MLP读出，代码实际负分区索引/方向不同，两个编码器共同训练；Suitable固定结果每图一encoder seed，不可排名。具体发展A：保留gCooL节点对比与DeCA，替换社区对比为软群体参照组织实际节点的两级竞争；由群体间概率与组内真实节点条件概率共同识别实际节点，最终仍读GCN。无标签粒度定K、保留普通真实节点负，说明普通softmax退化及历史条件任务近邻。B：GraphECL从其实际负职责出发，将原GNN内负作用发展为完整GNN实例对比、保留跨模型邻居学习，联合读出但与历史多来源接近；不强行组合。A优先深化，未确认独立论文贡献或分类收益。未训练/运行作者代码/穷尽近邻。当前4轮，不另开方式复盘。
+[第4轮：从gCooL与GraphECL完整框架发展方法](archive/pre-stage0/W005_R4_MATURE_FRAMEWORK_DEVELOPMENT_2026-11-28.md)。按用户要求先读两篇完整原文的机制/消融/读出及作者公开代码，再构思。gCooL原论文节点/DeCA/社区三项及WikiCS消融支持联合学习；代码存在detach分配、实际成员均值、单方向重复、社区项早期退场、真实类数附近设K和test最大值评价边界。GraphECL原跨模型邻域正与两类负及MLP读出，代码实际负分区索引/方向不同，两个编码器共同训练；Suitable固定结果每图一encoder seed，不可排名。具体发展A：保留gCooL节点对比与DeCA，替换社区对比为软群体参照组织实际节点的两级竞争；由群体间概率与组内真实节点条件概率共同识别实际节点，最终仍读GCN。无标签粒度定K、保留普通真实节点负，说明普通softmax退化及历史条件任务近邻。B：GraphECL从其实际负职责出发，将原GNN内负作用发展为完整GNN实例对比、保留跨模型邻居学习，联合读出但与历史多来源接近；不强行组合。A优先深化，未确认独立论文贡献或分类收益。未训练/运行作者代码/穷尽近邻。当前4轮，不另开方式复盘。
 
 
 ---
@@ -404,7 +404,7 @@ R25分支头记录：F分支phase2/w005-f-task-organization当前HEAD为05522c86
 
 ## 2026-11-28 — W005总体整合第一轮：B/E/F完整GCL学习过程交叉地图（部分）
 
-新增[固定交叉整合报告](W005_INTEGRATION_R1_B_E_F_CROSS_PROCESS_MAP_2026-11-28.md)。读取B@2299cb4f、E@7130af8f、F@3f182655最新STATE；整合E方向R1/R2统一地图、B-S3.1及S3.2当前主题成果、F-R25任务组织与多粒度研究。形成B负样本候选/参与/负表示，E群体/成员/多层次对象，F任务协同/表示职责在完整GCL过程中的交叉坐标。当前是部分整合：E方向内部整合已完成，B主题三第二轮和F-R26仍在进行；未形成W005最终综合、方法候选或训练授权。
+新增[固定交叉整合报告](archive/pre-stage0/W005_INTEGRATION_R1_B_E_F_CROSS_PROCESS_MAP_2026-11-28.md)。读取B@2299cb4f、E@7130af8f、F@3f182655最新STATE；整合E方向R1/R2统一地图、B-S3.1及S3.2当前主题成果、F-R25任务组织与多粒度研究。形成B负样本候选/参与/负表示，E群体/成员/多层次对象，F任务协同/表示职责在完整GCL过程中的交叉坐标。当前是部分整合：E方向内部整合已完成，B主题三第二轮和F-R26仍在进行；未形成W005最终综合、方法候选或训练授权。
 
 
 ## 2026-11-28 — W005-F R26状态汇合
@@ -497,7 +497,7 @@ F形成五种完整学习组织认识和四个有依据的发展入口；作者�
 - F：S3.1统一任务地图、S3.2 R1/R2比较及R3完整学习组织综合；
 - Suitable：experiment_phenomena、W001群体竞争/负集合、W003、W004固定报告。
 
-固定报告：[W005总体整合R2](W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)。
+固定报告：[W005总体整合R2](archive/pre-stage0/W005_INTEGRATION_R2_CROSS_DIRECTION_LEARNING_ORGANIZATION_2026-11-29.md)。
 
 ### 主要工作与增量
 
@@ -611,7 +611,7 @@ R3第一项建议为“来源材料恢复与完整学习过程重建”：分别
 
 ### 固定报告
 
-[W005 R3第一轮来源恢复与方向内学习过程重建](W005_R3_R1_SOURCE_RESTORATION_2026-11-29.md)。
+[W005 R3第一轮来源恢复与方向内学习过程重建](archive/pre-stage0/W005_R3_R1_SOURCE_RESTORATION_2026-11-29.md)。
 
 ### 实际完成
 
@@ -818,7 +818,7 @@ R2完成了案例级交叉核验，取得了可验证的事实纠正和机制澄
 
 ### 固定报告
 
-[W005阶段1 R3第一轮：基于现有资产的总体GCL研究认识初步整理](W005_STAGE1_R3_INITIAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)。
+[W005阶段1 R3第一轮：基于现有资产的总体GCL研究认识初步整理](archive/stage1-superseded/W005_STAGE1_R3_INITIAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)。
 
 ### 主要认识
 
@@ -899,7 +899,7 @@ R1独立恢复、R2案例核验、R3总体认识整理和R4独立反向审查均
 
 ### 固定验收材料
 
-[W005阶段1总体认识验收材料：GCL完整学习方式与代表方法对照](W005_STAGE1_ACCEPTANCE_REVIEW_GCL_COMPLETE_LEARNING_MODES_2026-11-29.md)。
+[W005阶段1总体认识验收材料：GCL完整学习方式与代表方法对照](archive/stage1-superseded/W005_STAGE1_ACCEPTANCE_REVIEW_GCL_COMPLETE_LEARNING_MODES_2026-11-29.md)。
 
 材料选取9组代表性完整方法案例，涉及14篇论文：
 - ProGCL、E2Neg：节点实例对比中的负项可靠性/难度与直接训练节点参与；
@@ -1315,7 +1315,7 @@ B/E/F三份去重资产索引均已完成。转入阶段1总体研究认识最�
 ### 主要工作
 
 - 新建[W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md](W005_STAGE1_FINAL_COVERAGE_MAP_2026-11-29.md)，分别导航B的关系/候选/负对象/多目标知识、E的群体形成/成员参与/多粒度知识、F的完整任务组织方式；所有内容回到分支纯文献综合、任务地图和单篇方法文档。
-- 修订[阶段1代表方法验收材料](W005_STAGE1_ACCEPTANCE_REVIEW_GCL_COMPLETE_LEARNING_MODES_2026-11-29.md)：明确14篇案例只承担代表性完整方法说明，新增资产覆盖导航与索引的分工，补充三层成果的关系。
+- 修订[阶段1代表方法验收材料](archive/stage1-superseded/W005_STAGE1_ACCEPTANCE_REVIEW_GCL_COMPLETE_LEARNING_MODES_2026-11-29.md)：明确14篇案例只承担代表性完整方法说明，新增资产覆盖导航与索引的分工，补充三层成果的关系。
 - 更新[覆盖审查报告](W005_STAGE1_ACCEPTANCE_COVERAGE_AUDIT_2026-11-29.md)的修订结果，保留原始审查诊断，不抹去此前问题。
 - 同步更新STATE、RESEARCH_GUIDE、整体路线和本LOG，使当前状态与已完成工作一致。
 
@@ -2317,7 +2317,7 @@ R10目标完成。DCLN完整论文正文未取得、代码未运行；GGD的summ
 - 初稿提交后才恢复R7-2、R7-3、R7-4、R7-5，逐项比较已有机制、覆盖和证据判断。
 - 发现初稿遗漏多项已存在于B/E/F的资产，并对GRASS、TriCL/H²CL、G-Zoom、GraphACL、Local-GCL、ML²-GCL、HomoGCL、S3-CL、DCLN、POT等作出机制或实现层面的修正。
 - 形成R7-6差异校正版报告：[R7-6独立盲审差异校正版](W005_STAGE1_TOPIC_N_NEGATIVE_LEARNING_R7_6_BLIND_REVIEW_REVISED_2026-11-30.md)。
-- 形成阶段1总体独立反向审查交接：[阶段1总体独立反向审查交接](W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_HANDOFF_2026-11-30.md)。
+- 形成阶段1总体独立反向审查交接：[阶段1总体独立反向审查交接](archive/stage1-superseded/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_HANDOFF_2026-11-30.md)。
 - 本轮没有修改R7-2—R7-5、B/E/F单篇方法资产、Suitable或其他历史实验资料。
 
 ### 主要判断
@@ -2426,3 +2426,28 @@ R7-6初稿先于读取R7-2至R7-5形成，满足本轮独立初稿的先后顺�
 - 复核全部论文台账，发现P001 ACGA、P004 AUGCL、P005 AdaS仍显示“待专题比较”，但它们已进入N专题第一轮比较及R7-6范围筛查，现已更新其状态并保留各自代码证据边界。
 - P002 AD-RGCL继续标记为受资料限制未完成；进入专题范围筛查不等于证据完成。
 - STATE新增7.47记录本轮校正。历史日志中的旧待办文字保留为历史记录，以最新STATE、指南和路线图为准。
+
+
+## 2026-11-30 — W005阶段1完成后的文档表述与仓库整理
+
+### 本轮目标
+在阶段1已通过验收并正式关闭后，统一已完成成果的描述、修正过期状态、明确文档层级，并清理当前工作区中的历史草稿和已完成交接文件。
+
+### 主要修订
+- 将W005 STATE收敛为当前状态和成果入口，不再把历史过程重复堆叠在当前状态文件中；
+- 重写RESEARCH_GUIDE和W005_RESEARCH_ROADMAP，明确阶段1已关闭、阶段2尚未启动；
+- 新建research/README.md作为W005统一导航；
+- 更新main和W005分支README，加入W005入口；
+- 修订总体认识主文档的验收状态、审查结论和WLGCL公式记号；
+- 修订R/G/V/T/O专题报告及跨专题报告的过期“下一步”内容，改为报告定位和完成边界；
+- 更新论文台账中的R7-5/R7-6状态；
+- 更新R3-6 R9/R10、阶段0约定及总协调自查的后续状态；
+- 将阶段0前的旧候选和旧整合材料移入archive/pre-stage0；
+- 将已被替代的阶段1草稿、早期验收稿和已完成交接文件移入archive/stage1-superseded；
+- 新建archive/README.md说明归档范围，并修复LOG中的历史文件链接。
+
+### 整理原则
+保留单篇方法资产、六项专题报告、论文台账、独立审查、最终验收和有独立证据价值的历史记录。归档只改变资料入口，不改变历史研究事实；阶段1资料隔离规则不自动成为阶段2的永久禁令。
+
+### 当前状态
+阶段1已正式关闭，阶段2尚未启动。本轮未提出新的项目研究问题或方法候选，未启动Suitable实验，也未修改B/E/F源分支的研究结论。
