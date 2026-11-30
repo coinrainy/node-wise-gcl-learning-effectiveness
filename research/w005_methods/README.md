@@ -121,7 +121,7 @@
 
 **主题二第一轮已形成[候选集合、实际参与范围与节点表示比较角色报告](../W005_B_S3_2_THEME2_CANDIDATE_ACTIVE_ANCHOR_KEY_COMPARISON_2026-11-28.md)**：比较PNS的集合级选择、NegAmplify按当前节点难度分组抽样、AdNGCL v2固定候选容量与全图共享组预算/跨轮次负样本刷新，以及E2Neg缩小损失计算节点范围并重构训练图。重点区分损失计算节点集合、候选比较对象集合、实际负样本集合和消息来源节点集合，以及集合内部多样性、难度覆盖、跨轮次参与变化和全局代表节点选择。主题二后续比较已在S3.2完成，文末下一轮计划仅为历史交接。
 
-**主题二第二轮已形成[动态参与日程、候选刷新与区域/代表性组织报告](../W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)**：比较PHASES逐步屏蔽hard negatives、CGDS正负集合扩展/fuzzy zone缩小、ConCur easy-to-hard memory bank、GraphTP原型条件过滤、GRAIL伪簇区域等量hard-negative与balanced loss、B²-Sampling代表性覆盖/高风险关系纠正。同步修订PHASES、CGDS、ConCur、GRAIL、B²单篇文档；下一步主题二第三轮研究多个负样本如何共同形成不同竞争要求。
+**主题二第二轮已形成[动态参与日程、候选刷新与区域/代表性组织报告](../W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)**：比较PHASES逐步屏蔽hard negatives、CGDS正负集合扩展/fuzzy zone缩小、ConCur easy-to-hard memory bank、GraphTP原型条件过滤、GRAIL伪簇区域等量hard-negative与balanced loss、B²-Sampling代表性覆盖/高风险关系纠正。同步修订PHASES、CGDS、ConCur、GRAIL、B²单篇文档；当时计划开展主题二第三轮，后续已完成多个负样本在对比损失中的组织与梯度比较。
 
 **主题二第三轮已形成[多个负样本在对比损失中的组织与梯度作用报告](../W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)**：区分负集合选择与对比损失本身。常见节点级InfoNCE中，各负样本分别与当前节点计算相似度并共同进入分母，梯度通过共同分母归一化耦合，但不等于负样本之间直接对比。NegAmplify/AdNGCL按难度分组后仍使用共同分母；PNS的DPP作用于集合选择且核索引有疑点；GRAIL提出balanced contrastive loss但公式/实现缺失；B²修订正负pair关系不等于负样本间直接对比。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二已阶段性收束，下一步转入主题三“负样本对象如何构造与组合”。
 
@@ -146,7 +146,7 @@
 **S3.2主题四第三轮已形成[作者消融、训练日程与最终冻结读出证据报告](../W005_B_S3_2_THEME4_ABLATION_SCHEDULE_AND_FROZEN_READOUT_EVIDENCE_2026-11-28.md)**：核查gCooL、GraphECL、LCN、SUGRL、C2F、NCLA等作者组合消融，ArieL/SP-AGCL/DNGCL/HCHSM等训练日程和最终读出。作者证据支持特定协议下的组合收益，但数据集依赖与论文—代码日程差异明显；尚无普遍多目标互补/冲突结论。当时计划补充机制上真正不同的成熟多目标GCL框架并做覆盖检查，后续已完成。
 
 
-**S3.2主题四第四轮已形成[机制不同的成熟多目标GCL组织报告](../W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)**：复用E/F已完成的MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM单篇研究，并补充S3-CL。新增组织类别包括不同表示来源的节点实例对比与融合（MUSE/ASP）、节点实例负与子图结构匹配（FOSSIL）、DPMM伪原型筛选真实节点负并与节点—原型语义目标联合（S3-CL）、共享encoder梯度协调（PARETOGNN，邻近参考）、独立任务训练后迁移性融合（GraphTCM，邻近参考）。不复制E/F文档、不新增重复论文资产。下一步主题四定向覆盖检查。
+**S3.2主题四第四轮已形成[机制不同的成熟多目标GCL组织报告](../W005_B_S3_2_THEME4_FOURTH_ROUND_DISTINCT_MULTI_OBJECTIVE_GCL_FRAMEWORKS_2026-11-28.md)**：复用E/F已完成的MUSE、ASP、FOSSIL、PARETOGNN、GraphTCM单篇研究，并补充S3-CL。新增组织类别包括不同表示来源的节点实例对比与融合（MUSE/ASP）、节点实例负与子图结构匹配（FOSSIL）、DPMM伪原型筛选真实节点负并与节点—原型语义目标联合（S3-CL）、共享encoder梯度协调（PARETOGNN，邻近参考）、独立任务训练后迁移性融合（GraphTCM，邻近参考）。不复制E/F文档、不新增重复论文资产。当时计划开展主题四定向覆盖检查，后续已完成并阶段性收束。
 
 
 **S3.2主题四定向覆盖检查已完成并阶段性收束**：[覆盖检查报告](../W005_B_S3_2_THEME4_TARGETED_COVERAGE_CHECK_2026-11-28.md)。对照B方法目录/R1–R16及E/F完整资产，确认已覆盖同类InfoNCE多视图、共同分母多负分区、同一负集合多参照、节点—社区/原型、节点—子图、不同表示来源比较与融合、online/EMA、辅助表示/稳定性目标、共享encoder梯度协调、任务级调度、独立任务训练后融合及代表节点参与。GTCA、COIN、GradGCL、E²GCL、ControlG、AutoSSL已归入既有类别或邻近参考，没有发现仍缺失的一整类高价值项目合规多目标组织方式。论文/代码/评价缺口继续保留，不以覆盖收束等同于全部证据完备。下一项进入B-S3.3作者证据与项目历史实验整合。
