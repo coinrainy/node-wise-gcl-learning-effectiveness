@@ -118,7 +118,7 @@
 
 当前工作是形成B/E/F研究问题与解决方式地图：识别三个兴趣范围内的重要共同问题，比较不同完整方法，并分析有依据的自然交叉。成果用于后续确定核心研究点，不预设候选数量，不强制提出新问题，不启动未经授权的实验。
 
-首轮跨方向地图质量修订及三组深入比较已完成。报告分别为：[首轮地图（质量修订版）](w005-bef-cross-direction-problem-solution-map-2026-11-30.md)、[第一组：关系证据与节点学习角色](w005-bef-comparison-01-relation-evidence-and-node-learning-roles-2026-11-30.md)、[第二组：群体、成员与局部上下文对象](w005-bef-comparison-02-group-member-objects-and-node-representation-2026-11-30.md)、[第三组：负集合组织与多种比较要求](w005-bef-comparison-03-negative-set-and-multiple-comparison-organization-2026-11-30.md)。当前整体评估三组结果，不机械增加专题；尚未确认研究机会，不启动方法构思或实验。 已形成[三组比较整体评估与研究机会初筛](w005-bef-three-comparisons-integrated-assessment-and-opportunity-screening-2026-11-30.md)，并完成[A方向NML-GCL补充核查](w005-a-negative-role-followup-nml-gcl-and-learned-metric-2026-11-30.md)。Node Similarity与NML-GCL是A方向的重要直接先例，A的宽泛线索暂不作为优先研究机会；后续继续开放寻找有依据的GCL问题，不执行固定A/B/C核验流程。 最新完成[群体比较任务的节点参与方式与节点身份对比](w005-group-task-participation-and-node-identity-contrast-2026-11-30.md)，并补核[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023）](W005_METHOD_INPUT_AWARE_CLUSTER_AWARE_REGULARIZATION_2023.md)。该先例已按节点置信度调整群体成员正向贡献，因此宽泛的节点级群体贡献加权不再作为研究空白；下一步定向比较群体置信度在正向成员、群体负向候选和节点身份负向任务中的作用。
+首轮跨方向地图质量修订及三组深入比较已完成。报告分别为：[首轮地图（质量修订版）](w005-bef-cross-direction-problem-solution-map-2026-11-30.md)、[第一组：关系证据与节点学习角色](w005-bef-comparison-01-relation-evidence-and-node-learning-roles-2026-11-30.md)、[第二组：群体、成员与局部上下文对象](w005-bef-comparison-02-group-member-objects-and-node-representation-2026-11-30.md)、[第三组：负集合组织与多种比较要求](w005-bef-comparison-03-negative-set-and-multiple-comparison-organization-2026-11-30.md)。当前整体评估三组结果，不机械增加专题；尚未确认研究机会，不启动方法构思或实验。 已形成[三组比较整体评估与研究机会初筛](w005-bef-three-comparisons-integrated-assessment-and-opportunity-screening-2026-11-30.md)，并完成[A方向NML-GCL补充核查](w005-a-negative-role-followup-nml-gcl-and-learned-metric-2026-11-30.md)。Node Similarity与NML-GCL是A方向的重要直接先例，A的宽泛线索暂不作为优先研究机会；后续继续开放寻找有依据的GCL问题，不执行固定A/B/C核验流程。 最新完成[群体比较任务的节点参与方式与节点身份对比](w005-group-task-participation-and-node-identity-contrast-2026-11-30.md)，并补核[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023）](W005_METHOD_INPUT_AWARE_CLUSTER_AWARE_REGULARIZATION_2023.md)。该先例已按节点置信度调整群体成员正向贡献。随后R05对照HomoGCL、S3-CL、DPCAC、HALO、Node Similarity、GRAPE、ProGCL、NML-GCL等，确认群体正向成员加权、负向候选筛选和节点对作用已有多种先例，R04/R05宽泛线索不再作为研究机会。当前下一步转向群体关系的产生、更新与反馈路径。
 
 项目正式约束继续以main的RESEARCH_TOPIC为准，包括暂时保留传统节点级负样本机制。是否调整该约束、确定正式研究方向或投入新实验，仍由用户决定。
 
@@ -129,3 +129,6 @@
 - [archive](archive/README.md)：阶段0前材料、被替代草稿、旧的共同研究基础快照及已完成交接文件的归档说明。
 
 当前状态以[STATE.md](STATE.md)为准；阶段过程报告中的“下一步/待办”只表示报告形成时的计划，是否执行以当前STATE和用户最新要求为准。历史LOG不代替当前状态。
+
+
+最新比较报告：[R05：群体置信度在正向成员与负向候选中的作用](w005-group-confidence-positive-negative-role-comparison-2026-11-30.md)。R04/R05的宽泛节点级群体置信度角色协调线索不再作为研究机会；当前转向群体关系的产生、更新与反馈路径。
