@@ -1,6 +1,6 @@
 # W005-F 单篇方法与项目资产目录
 
-统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。持续维护单篇主文档；F-R1–R29、F-S3.1 R1–R3、F-S3.2 R1–R3均已完成；F-S3.3已完成分支内部质量收尾与四个发展入口成熟度审查。当前目录有84份本地方法/项目Markdown资产，R2全量映射覆盖84项。用户明确要求暂时不开展B/E/F交叉综合；F分支保持独立，等待用户选择具体发展入口，不自动进入方法构思或训练。C5/C6及部分方法证据缺口仍保留，不宣称覆盖穷尽。
+统一规范：[W005_METHOD_ASSET_GUIDE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_METHOD_ASSET_GUIDE.md)。F-R1–R29、F-S3.1 R1–R3、F-S3.2 R1–R3及F-S3.3内部质量审查均已完成；F的研究资产已纳入W005阶段1总体认识，阶段1于2026-11-30正式关闭。当前目录有84份本地方法/项目Markdown资产，R2全量映射覆盖84项。F分支保持暂停，不自动进入方法构思或训练；后续是否选择某个观察入口由用户决定。C5/C6及部分方法证据缺口仍保留，不宣称覆盖穷尽。
 
 | 主文档 | 证据状态及关联组 |
 |---|---|
