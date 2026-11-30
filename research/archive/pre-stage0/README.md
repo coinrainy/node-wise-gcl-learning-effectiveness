@@ -10,6 +10,12 @@
 
 这些文件来自更早的项目阶段，已被W005总体研究路线和阶段0约定取代。
 
+## W005阶段性共同知识快照
+
+- `W005_SHARED_METHOD_DEVELOPMENT_SNAPSHOT_2026-11-28.md`
+
+这是W005分支在2026-11-28保存的共同研究基础快照。当前完整版本由main的[SHARED_METHOD_DEVELOPMENT.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)维护；归档快照仅用于追溯当时的共同知识状态。
+
 ## W005早期整合和方法候选
 
 - `W005_INTEGRATION_R1_B_E_F_CROSS_PROCESS_MAP_2026-11-28.md`
