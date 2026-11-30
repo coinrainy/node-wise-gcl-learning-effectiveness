@@ -3559,3 +3559,37 @@ R06/R07完成后，不继续把关系更新/反馈作为默认研究入口。下
 - 新增：research/paperwise_problem_collection/batch-02-p009-p016.md；
 - 更新：research/paperwise_problem_collection/README.md、research/README.md、research/STATE.md、research/LOG.md；
 - 未修改Suitable，未启动训练，未改变项目正式约束。
+
+
+---
+
+## 2026-11-30 — 逐篇论文研究问题收集第三批（P017–P024）
+
+### 本轮工作
+
+按阶段1论文台账继续处理P017–P024，复用B分支单篇文档；对DNGCL、GCL-GT、GCNSS的正式摘要/引言补核，并建立[批次03记录](paperwise_problem_collection/batch-03-p017-p024.md)。
+
+### 主要认识
+
+- DNGCL关注原图与增强图之间的节点级差异，作者使用原始/增强节点判别、差异幅度约束和跨尺度对比；这不是传统节点身份InfoNCE。
+- E2Neg改变直接承担损失的节点集合及训练子图组织，邻居提供消息而中心节点承担直接比较，不只是为每个anchor缩减负key。
+- FD4GCL通过属性与PPR结构双条件识别潜在假负并改变其关系角色；完整额外正关系损失仍有证据缺口。
+- FNC是跨领域视觉SSL，区分将潜在假负移出负分母与增加为额外正样本两种不同处理方式。
+- GALE通过结构等价与属性等价的交集直接构造节点正关系，其成对目标与标准InfoNCE不同。
+- GCL-GT关注局部结构和全局语义依赖的共同建模，但损失和正负对象细节未完全核实。
+- GCNSS明确使用真实训练标签和类别数，是半监督负样本筛选先例，不满足本项目无标签预训练约束。
+- GDCL使用联合聚类关系筛除同簇负候选，但公开代码依赖真实类别数和标签选择checkpoint，不能认证为本项目合规实现。
+
+### 证据边界与质量
+
+本批8篇完成首轮问题提取。P022保留损失与对象角色缺口；P020明确标为跨领域方法，P023明确标为半监督方法。未将差异学习、节点参与选择、假负检测、聚类筛选和等价关系构造混成一个研究问题。
+
+### 下一步
+
+按台账顺序处理P025–P032。完成全部论文收集后再统一整理问题和解决方式。
+
+### 更新位置
+
+- 新增：research/paperwise_problem_collection/batch-03-p017-p024.md；
+- 更新：research/paperwise_problem_collection/README.md、research/README.md、research/STATE.md、research/LOG.md；
+- 未修改Suitable，未启动训练，未改变项目正式约束。
