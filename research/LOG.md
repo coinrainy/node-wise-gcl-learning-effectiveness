@@ -2469,7 +2469,7 @@ W005本地AGENTS仍保留阶段1资料隔离和旧研究入口的执行式表述
 - 重写W005本地AGENTS，改为分支管理规则，明确main的AGENTS、RESEARCH_TOPIC、DECISIONS和SHARED_METHOD_DEVELOPMENT是项目级权威入口；
 - 将W005本地RESEARCH_TOPIC、DECISIONS和SHARED_METHOD_DEVELOPMENT改为指向main的入口文件；
 - 将原W005 SHARED_METHOD_DEVELOPMENT快照移入archive/pre-stage0，保留历史追溯；
-- 更新main AGENTS中的W005资料隔离例外，明确阶段1已关闭、隔离规则不自动延续；
+- 更新main AGENTS中的W005资料隔离例外及main STATE日期/状态，明确阶段1已关闭、隔离规则不自动延续；
 - 将W005研究方式与Suitable历史实验校准报告标记为并行历史记录，不与阶段1总体认识混淆，也不作为当前任务；
 - 扩充W005 README，增加R5贡献逻辑和R3-6 R1—R10定向前序关系报告导航；
 - 修订R7-6报告的历史写入范围说明，避免与后续STATE/指南同步产生表述冲突；
