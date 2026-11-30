@@ -206,3 +206,10 @@ R04随后补核了[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023
 **当前判断：** 仍缺少跨同配属性图、相同节点级GCL任务、匹配容量和训练预算的统一比较，但这一证据缺口本身不构成研究问题。当前不保留“直接训练融合表示是否必要”作为独立研究机会。
 
 **下一步：** 返回W005阶段1总体GCL研究问题地图，检查正向关系、多视图/表示来源和对比目标组织等B/E/F之外尚未充分比较的具体学习困难。复用现有台账和专题资产，不重新逐篇精读，不预设研究空白或方法。
+
+
+### R10：负样本集合选择与集合级比较目标（2026-11-30）
+
+已完成[负样本集合选择与集合级比较目标比较](w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md)。本轮区分候选集合选择、负样本权重/参与、共同InfoNCE分母、间隔/Triplet/Pair/List相对比较及signed/多层关系目标。W001 R24/R25分别测试anchor条件负权与集合选择，没有测试集合级相对比较。RELGCL、GraphRank、SUGRL、NeRS、C2F等已有不同形式，但项目约束下是否存在值得发展的结合方式尚未确认。
+
+**下一步：** 定向核查RELGCL、GraphRank、SUGRL、NeRS、C2F及POT等方法是否在同一完整目标中结合集合级相对比较与传统节点级InfoNCE；核查真实负池和最终冻结读出。不设计新损失或启动实验。
