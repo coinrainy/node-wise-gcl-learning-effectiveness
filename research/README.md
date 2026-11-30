@@ -148,5 +148,4 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [批次11：P081–P088](paperwise_problem_collection/batch-11-p081-p088.md)
 - [批次12：P089–P096](paperwise_problem_collection/batch-12-p089-p096.md)
 - [批次13：P097–P104](paperwise_problem_collection/batch-13-p097-p104.md)
-- [批次03：P017–P024](paperwise_problem_collection/batch-03-p017-p024.md)
 - 下一批：P105–P112。
