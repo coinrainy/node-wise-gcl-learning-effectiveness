@@ -281,6 +281,7 @@ HomoGCL与DPCAC都使用聚类关系，但前者的软分配和saliency有可微
 
 | 方法 | 作者实验依据 | 可以支持的结论 | 不能推出的结论 |
 |---|---|---|---|
+| Node Similarity | 预印本Table4分别报告正权、负权及两者共同使用的消融；作者代码固定提交已静态核 | 原始属性/PPR关系同时影响正向和负向作用有作者证据 | 正式KDD版与预印本逐项差异仍待核；不能把两权当作互补概率 |
 | ProGCL | 作者Table5报告GCA到ProGCL完整mix配方在Photo、Computers、Coauthor-CS等数据上有提升 | 可靠性与困难负组织的完整配方有作者正面证据 | 不能把完整mix增益全部归因于weight或BMM |
 | AUGCL | 节点级GCA在Wiki-CS、Computers、Photo分别从78.08/87.80/91.99提升到78.59/88.94/93.43 | 节点条件下的不确定性加权有作者正面证据 | 不确定性不是校准的假负概率；节点任务各组件没有完整消融 |
 | PHASES | 作者预印本相对GRACE在Wiki-CS、Photo、Computers、Coauthor-CS、Coauthor-Physics报告正面结果 | 渐进困难负屏蔽在作者预印本协议下有正面依据 | 正式期刊全文与代码未核；不能证明越难的负样本越应屏蔽 |
