@@ -13,7 +13,7 @@
 - main的[项目目标](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)、[共同研究规则](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)、[正式决定](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/DECISIONS.md)和[跨W共同研究基础](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)；
 - W005阶段1[总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)、[GCL研究问题地图](stage1/gcl-research-problem-map-2026-11-29.md)及[跨专题关系图](stage1/cross-topic-interaction-map-r1-2026-11-30.md)；
 - [R03首轮B/E/F跨方向地图](w005-bef-cross-direction-problem-solution-map-2026-11-30.md)、[第一组深入比较](w005-bef-comparison-01-relation-evidence-and-node-learning-roles-2026-11-30.md)、[第二组深入比较](w005-bef-comparison-02-group-member-objects-and-node-representation-2026-11-30.md)、[第三组深入比较](w005-bef-comparison-03-negative-set-and-multiple-comparison-organization-2026-11-30.md)及[三组比较整体评估](w005-bef-three-comparisons-integrated-assessment-and-opportunity-screening-2026-11-30.md)；
-- B、E、F分支已完成的方向内综合、统一学习过程地图、任务—机制映射、作者证据和单篇论文文档；
+- B分支[阶段3负样本学习综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_SYNTHESIS_2026-11-29.md)及[论文方法索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)；E分支[阶段3群体学习综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_STAGE3_SYNTHESIS_2026-11-28.md)及[论文方法索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)；F分支[完整学习组织与证据综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/W005_F_S3_2_R3_INTEGRATED_LEARNING_ORGANIZATION_AND_EVIDENCE_2026-11-29.md)及[论文方法索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/README.md)；
 - W001—W004历史研究、正式决定和Suitable历史实验的已记录结果。历史实验只用于约束项目判断，不当作未经校准的性能结论。
 
 本轮对影响问题判断的代表性单篇文档进行了定向回看，包括Node Similarity、ProGCL、NML-GCL、PNS、NegAmplify、E2Neg、NHGMI、CurGL、gCooL、HomoGCL、S3-CL、FOSSIL、GraphECL、C2F、LCN、MUX-GCL、FB-GCL、ASPECT、AutoSSL、PARETOGNN、GraphTCM和ControlG等。没有重新逐篇精读全部202篇论文，也没有开展新的大规模论文搜索。原文、代码和作者实验的证据等级沿用各单篇文档；未核实的细节不在本报告中补写。
@@ -179,18 +179,19 @@ Suitable历史提供了重要约束：
 
 **可发展的具体问题：**
 
-在节点级GCL中，是否有必要根据节点关系或当前学习状态，分别组织其负样本参与和其他比较任务？如果需要，如何在不同节点获得不同辅助比较方式的同时，仍然保留节点级实例区分和传统其他真实节点负样本机制？
+在节点级GCL中，是否需要让不同节点承担不同的辅助比较要求，同时保留节点级实例区分和传统真实节点负样本比较作为完整训练中的持续任务？如果需要，哪些节点应参与哪种辅助比较，依据是什么，实际如何与节点身份比较共同形成表示？
 
 **为什么值得继续理解：**
 
 - 它直接连接B中的候选/实际参与和F中的逐节点任务分配，不只是把两个机制并列；
-- 现有论文分别提供了逐节点样本选择和逐节点任务分配实例；
-- CurGL的聚类任务会使部分节点不再执行原节点级实例负比较，不能直接满足项目要求；NHGMI则仍在同一对比任务中选择候选，并没有解决任务类型分配；
-- 因而项目适配的关键不是简单复制其中任一方法，而是判断节点级身份区别与节点特定的其他比较要求是否存在真实互补。
+- NHGMI体现逐节点候选选择，AdNGCL v2组织anchor条件候选与active预算，E2Neg改变直接训练的中心节点范围；这些都不是任务类型分配；
+- CurGL确实按节点分配实例判别或聚类任务，但进入聚类任务的节点不再执行原节点级真实负比较；
+- 另一方面，S3-CL、DPCAC等已将节点级负候选调整与群体/原型任务放在同一完整方法中，但其群体任务并非CurGL式的逐节点任务路由；
+- 因此，当前真正值得判断的是：逐节点分配辅助比较要求，是否能与持续的节点级真实负样本比较自然共存并提供互补学习，而不是把NHGMI、S3-CL和CurGL的局部机制直接拼接。
 
-**当前限制：** 尚未证明不同节点需要不同的辅助任务，也未证明将样本选择和任务分配结合会改善冻结节点表示。现有资产范围内尚未确认与项目约束完全匹配的直接解决方式，但这不是整个GCL领域不存在先例的证明。不能把NHGMI与CurGL直接组合当成创新。
+**当前限制：** 尚未证明不同节点需要不同的辅助任务，也未证明逐节点任务路由比统一辅助任务或只调整候选集合更有价值。S3-CL/DPCAC等已是节点级关系调整与群体任务并存的近邻，CurGL已是逐节点任务路由的先例。当前观察只是在这些不同组织之间寻找项目适配的完整学习方式；它在已审阅资产中的覆盖情况不能代替对整个GCL领域的查重。不能把NHGMI、S3-CL和CurGL直接组合当成创新。
 
-**判断：** 这是当前较值得继续发展的一项观察，但仍是待进一步形成具体问题的研究入口，不是已经确认的研究空白或方法候选。
+**判断：** 这是当前较值得继续发展的观察，但仍需先确认节点特定辅助任务是否有真实学习必要、与已有节点—群体联合方法有何实质区别，以及真实节点负向比较在完整训练中如何保留。它不是已经确认的研究空白或方法候选。
 
 #### 观察二：成员关系中哪些信息不能被简单聚合或自身属性辅助替代？（E×F，可与B交叉）
 
