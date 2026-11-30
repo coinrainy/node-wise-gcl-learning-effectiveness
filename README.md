@@ -1,21 +1,23 @@
-# GCL Research Workspace
+# W005总体独立反向审查记录
 
-面向真实同配属性图的无监督节点级图对比学习，发展有实质贡献、改善冻结节点表示分类的完整 GCL 方法。当前目标见 [RESEARCH_TOPIC](research/RESEARCH_TOPIC.md)，协作方式见 [AGENTS](AGENTS.md)。
+**分支性质：阶段1独立审查的归档分支，不是当前W005研究工作区。**
 
-## 共同研究入口
-- [共同研究基础与方法发展](research/SHARED_METHOD_DEVELOPMENT.md)：成熟完整方法、正面实验、关键反例、四 W 的证据及协作方式。
-- [共同研究状态](research/STATE.md)：各 W 的最新工作导航及整体下一步。
-- [历史正式决定](research/DECISIONS.md)：按适用范围及最新共同指导解释。
+本分支用于保存独立审查者在未阅读总协调最终结论前形成的总体反向审查报告，以及审查时适用的项目目标和阶段0范围约定。
 
-main 维护共同知识与导航；各 W 保留独立研究状态、报告、论文索引和日志。新对话先读对应分支 AGENTS、STATE 和 main 共同研究基础，再按问题进入实际证据。后续方法开发不预设 GRACE 或其他默认底座，根据成熟完整学习方式及实际价值选择；历史 H/Z 和 GRACE 都是可用资产。
+## 核心文件
 
-## 当前研究分支
+- [总体独立反向审查报告](research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)
+- [独立审查分支状态](research/STATE.md)
+- [审查时适用的阶段0约定](research/W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)
+- [项目研究目标](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)
+- [main共同研究规则](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)
 
-| 工作 | 分支 | 当前状态 |
-|---|---|---|
-| W001 | [phase2/integrated-review](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/integrated-review) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/STATE.md) |
-| W002 | [phase2/w002-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w002-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w002-open-gcl/research/STATE.md) |
-| W003 | [phase2/w003-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w003-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/STATE.md) |
-| W004 | [phase2/w004-open-gcl](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w004-open-gcl) | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md) |
+## 审查结果的后续处理
 
-四 W 是可并行、交叉、待机的独立研究工作，不是四个固定论文题目。方向二/三及其他历史实验分支保留。详细证据见各分支 RESEARCH_GUIDE、literature、methods、experiments；实验仓库 [Suitable](https://github.com/coinrainy/Suitable) 的记录按共同知识入口中的来源使用。
+独立报告已提交并与总协调自查比较；审查发现已纳入W005总体认识修订和[阶段1最终验收意见](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_FINAL_ACCEPTANCE_REVIEW_2026-11-30.md)。用户于2026-11-30确认通过，W005阶段1正式关闭。
+
+当前W005研究状态和全部成果导航请进入：
+- [W005研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md)
+- [W005当前STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)
+
+本分支不再承担独立研究任务。重复复制的B/E/F方法资产、专题报告和过程文档已从本分支清理；其权威版本保留在W005及B/E/F源分支。独立审查报告中的引用均指向原始来源或W005正式报告。
