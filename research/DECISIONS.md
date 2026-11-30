@@ -65,6 +65,6 @@
 
 ### 相关记录
 
-- [第二阶段方向发现](PHASE2_DIRECTION_DISCOVERY.md)
-- [第一阶段整体研究认识](PHASE1_SYNTHESIS.md)
+- [第二阶段方向发现](archive/pre-W005/PHASE2_DIRECTION_DISCOVERY.md)
+- [第一阶段整体研究认识](archive/pre-W005/PHASE1_SYNTHESIS.md)
 - 历史研究上下文：SPGCL、ReGCL、PiGCL、传播依赖校正及自适应传播方案的既往研究与排除记录。
