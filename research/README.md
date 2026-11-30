@@ -118,7 +118,7 @@
 
 当前工作是形成B/E/F研究问题与解决方式地图：识别三个兴趣范围内的重要共同问题，比较不同完整方法，并分析有依据的自然交叉。成果用于后续确定核心研究点，不预设候选数量，不强制提出新问题，不启动未经授权的实验。
 
-首轮跨方向地图质量修订及两组深入比较已完成。报告分别为：[首轮地图（质量修订版）](w005-bef-cross-direction-problem-solution-map-2026-11-30.md)、[第一组：关系证据与节点学习角色](w005-bef-comparison-01-relation-evidence-and-node-learning-roles-2026-11-30.md)、[第二组：群体、成员与局部上下文对象](w005-bef-comparison-02-group-member-objects-and-node-representation-2026-11-30.md)。当前先整体评估两组结果，不机械增加专题；尚未确认研究机会，不启动方法构思或实验。
+首轮跨方向地图质量修订及三组深入比较已完成。报告分别为：[首轮地图（质量修订版）](w005-bef-cross-direction-problem-solution-map-2026-11-30.md)、[第一组：关系证据与节点学习角色](w005-bef-comparison-01-relation-evidence-and-node-learning-roles-2026-11-30.md)、[第二组：群体、成员与局部上下文对象](w005-bef-comparison-02-group-member-objects-and-node-representation-2026-11-30.md)、[第三组：负集合组织与多种比较要求](w005-bef-comparison-03-negative-set-and-multiple-comparison-organization-2026-11-30.md)。当前整体评估三组结果，不机械增加专题；尚未确认研究机会，不启动方法构思或实验。
 
 项目正式约束继续以main的RESEARCH_TOPIC为准，包括暂时保留传统节点级负样本机制。是否调整该约束、确定正式研究方向或投入新实验，仍由用户决定。
 
