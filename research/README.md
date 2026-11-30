@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-11-30）：阶段0、阶段1、B/E/F首轮地图、深入比较及整体问题重组首轮已完成；根据用户最新要求，当前转入逐篇论文研究问题收集。P001–P024已完成首轮提取，P002、P007、P011、P012、P014、P022保留部分证据状态；P020为跨领域方法、P023为半监督方法；尚未完成全量归纳、正式选题或完整方法。**
+**当前状态（2026-11-30）：阶段0、阶段1、B/E/F首轮地图、深入比较及整体问题重组首轮已完成；根据用户最新要求，当前转入逐篇论文研究问题收集。P001–P104已完成首轮提取；各批次已分别标注资料完整程度、任务范围和未核实机制；尚未完成全量归纳、正式选题或完整方法。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -138,4 +138,15 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
 - [批次02：P009–P016](paperwise_problem_collection/batch-02-p009-p016.md)
 - [批次03：P017–P024](paperwise_problem_collection/batch-03-p017-p024.md)
-- 下一批：P025–P032。
+- [批次04：P025–P032](paperwise_problem_collection/batch-04-p025-p032.md)
+- [批次05：P033–P040](paperwise_problem_collection/batch-05-p033-p040.md)
+- [批次06：P041–P048](paperwise_problem_collection/batch-06-p041-p048.md)
+- [批次07：P049–P056](paperwise_problem_collection/batch-07-p049-p056.md)
+- [批次08：P057–P064](paperwise_problem_collection/batch-08-p057-p064.md)
+- [批次09：P065–P072](paperwise_problem_collection/batch-09-p065-p072.md)
+- [批次10：P073–P080](paperwise_problem_collection/batch-10-p073-p080.md)
+- [批次11：P081–P088](paperwise_problem_collection/batch-11-p081-p088.md)
+- [批次12：P089–P096](paperwise_problem_collection/batch-12-p089-p096.md)
+- [批次13：P097–P104](paperwise_problem_collection/batch-13-p097-p104.md)
+- [批次03：P017–P024](paperwise_problem_collection/batch-03-p017-p024.md)
+- 下一批：P105–P112。
