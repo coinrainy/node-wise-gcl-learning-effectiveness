@@ -140,4 +140,7 @@
 最新研究报告：[R07：关系更新路径的作者证据与项目实验核查](w005-group-relation-feedback-evidence-review-2026-11-30.md)及[R08：群体/成员任务的独立价值与最终表示组织](w005-group-member-task-value-and-final-representation-organization-2026-11-30.md)。R04–R07的宽泛关系/群体置信度及反馈线索均不再作为独立研究机会。R08发现群体/成员任务的独立分类价值尚未得到项目历史支持；当前下一步定向比较融合后的最终表示是否需要直接接受节点级对比训练。
 
 
-最新研究报告：[R08：群体/成员任务的独立价值与最终表示组织](w005-group-member-task-value-and-final-representation-organization-2026-11-30.md)。当前下一步比较融合表示直接训练与分支训练后组合的不同GCL学习方式，尚未确认研究空白。
+最新研究报告：[R08：群体/成员任务的独立价值与最终表示组织](w005-group-member-task-value-and-final-representation-organization-2026-11-30.md)及[R09：融合表示直接训练与分支训练后组合](w005-fused-representation-direct-contrast-vs-branch-training-2026-11-30.md)。群体任务独立价值和融合表示直接训练均已有丰富先例，当前没有确认新的B/E/F研究机会。下一步返回阶段1总体GCL问题地图，检查B/E/F之外尚未充分比较的具体学习困难。
+
+
+最新研究报告：[R09：融合表示直接训练与分支训练后组合](w005-fused-representation-direct-contrast-vs-branch-training-2026-11-30.md)。该组织差异已有成熟先例，尚未形成独立研究机会。下一步返回阶段1总体GCL问题地图，检查B/E/F之外尚未充分比较的学习困难。
