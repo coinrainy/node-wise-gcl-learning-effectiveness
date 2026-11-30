@@ -20,7 +20,7 @@ F分支整理不同学习要求如何共同形成节点表示，包括比较对�
 - [单篇方法与项目资产目录](research/w005_methods/README.md)：84项本地方法/项目资产及证据状态。
 - [F去重资产索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_F_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)：跨分支去重后的总体导航。
 - [F-S3.2完整学习组织综合](research/W005_F_S3_2_R3_INTEGRATED_LEARNING_ORGANIZATION_AND_EVIDENCE_2026-11-29.md)：任务对象、训练协调、梯度路径和最终读出的综合。
-- [W005阶段1总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)
+- [W005阶段1总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-overall-gcl-understanding-2026-11-29.md)
 - [F研究指南](research/RESEARCH_GUIDE.md) · [历史过程LOG](research/LOG.md)
 
 ## 继续使用本分支时
