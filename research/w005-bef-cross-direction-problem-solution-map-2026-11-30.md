@@ -19,6 +19,7 @@
 本轮主要依据：
 - 阶段1总体认识、问题地图、问题关系分析、跨专题交叉图及N/R/G/V/T/O专题报告；
 - B、E、F三个分支的阶段综合、专题比较和单篇方法文档；
+- [B方法资产索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/README.md)、[E方法资产索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)、[F方法资产索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/README.md)及其中的单篇方法文档；
 - main的[SHARED_METHOD_DEVELOPMENT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)；
 - Suitable的[W001群体竞争报告](https://github.com/coinrainy/Suitable/blob/ec862dd43e48c83c28a44675c6e1a1db9b529c0a/reports/w001/report.md)、[W001负集合报告](https://github.com/coinrainy/Suitable/blob/90178214d6fd5531de994a5447bd0c04b26d1128/reports/w001_negative_set/report.md)、[W003关系条件目标报告](https://github.com/coinrainy/Suitable/blob/43412707d857c4328324db61f33876c07b9ea095/reports/w003/REPORT.md)和[W004实验阶段复盘](https://github.com/coinrainy/Suitable/blob/e1b7b897eb7bd853796f253a6d930eb7edebb620/reports/w004/README.md)。
 
@@ -393,6 +394,11 @@ W002参照式编码曾有具体实现探索，但用户已明确表示不感兴�
 - GSC主要比较子图，不提供本项目要求的传统节点级实例负样本机制；FOSSIL增加了节点实例对比，但其节点负池仍受采样子图成员并集限制，且公开评价代码存在test-guided边界。
 - G-Zoom只有micro任务明确保留真实节点负样本，meso/macro使用corruption负对象；可以作为多粒度任务组织的参考，但不能把三个任务都说成传统节点负样本学习。
 - gCooL、S3-CL等方法的群体K选择、原文/代码对应和最终读出必须分别核查，不能因为预训练不直接读取标签就自动认定完全符合项目要求。
+- gCooL的K是独立设置，但论文附录给出接近真实类别数的经验建议；项目若借鉴，必须另行规定不依赖真实类别数的选择方式。
+- DPCAC公开配置中的K与各数据集真实类别数相同，未看到作者提供无标签选K流程；其公开评价还存在测试驱动的结果选择。不能把“训练loss没有读取标签”直接等同于完整项目适配。
+- GSC公开代码主要进行子图级比较，没有本项目要求的传统节点级实例负样本机制，且代码按测试结果选择checkpoint；FOSSIL增加节点InfoNCE，但其节点负池仅来自采样子图成员并集，公开评价代码也存在test-guided选择边界。
+- G-Zoom的论文全文机制清楚，但没有找到可确认的作者官方代码；其三种任务的负对象来源不同，不能把corruption负样本描述成其他真实节点负样本。
+- LCN论文与固定代码的训练目标和评价划分存在差异；MUX-GCL公开代码快照缺少依赖/配置，且可见评价路径存在测试选择问题。二者适合作为方法机制资产，不应未经重实现就作为项目复现基线。
 - 作者报告冻结线性评价，不等于作者公开代码一定严格执行验证/测试隔离；代码静态阅读也不等于复现。
 
 ---
