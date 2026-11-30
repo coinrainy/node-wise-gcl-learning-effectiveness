@@ -22,7 +22,7 @@ E不是单纯的社区检测研究，也不等于在节点级GCL中增加一个�
 - [E去重资产索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_E_DEDUPLICATED_ASSET_INDEX_2026-11-29.md)：跨分支去重后的总体导航。
 - [E方向阶段3整体综合](research/W005_E_STAGE3_SYNTHESIS_2026-11-28.md)：四个发展观察入口及其交叉关系。
 - [GCL术语与内容终审](research/W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)：术语、机制描述及证据边界复核。
-- [W005阶段1总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)
+- [W005阶段1总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-overall-gcl-understanding-2026-11-29.md)
 - [E研究指南](research/RESEARCH_GUIDE.md) · [历史过程LOG](research/LOG.md)
 
 ## 继续使用本分支时

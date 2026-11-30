@@ -25,7 +25,7 @@
 
 本分支的单篇方法资产、专题报告及方向内部综合，已作为W005阶段1总体GCL研究认识的知识来源。W005阶段1已于2026-11-30通过验收并正式关闭。
 
-当前总体认识见[W005阶段1总体GCL研究认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_FINAL_OVERALL_GCL_UNDERSTANDING_2026-11-29.md)，总体资料入口见[W005研究导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md)。
+当前总体认识见[W005阶段1总体GCL研究认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-overall-gcl-understanding-2026-11-29.md)，总体资料入口见[W005研究导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md)。
 
 阶段1曾执行的W001–W004/Suitable资料隔离已经结束，不自动成为后续研究的永久禁令。后续是否调用本分支的作者论文、作者代码或Suitable历史实验，取决于用户明确指定的研究问题，并须区分论文事实、作者结果、项目结果和研究者分析。
 
@@ -44,3 +44,12 @@
 单篇论文机制、公式、代码和作者实验细节，以本分支方法文档及原始来源为准。W005总体认识负责跨方向比较，不取代单篇证据。静态代码检查不称为运行复现；进入专题表格不代表资料证据等级提升。
 
 有跨W复用价值的认识，应保留本分支详细来源，并按main AGENTS的更新规则同步main共同研究基础；不在多个分支重复维护独立的项目级规则副本。
+
+
+## 文件命名与目录维护
+
+- 固定入口文件使用稳定名称，如 `README.md`、`STATE.md`、`LOG.md`、`DECISIONS.md`、`RESEARCH_TOPIC.md` 和 `RESEARCH_GUIDE.md`，不附加轮次或日期。
+- 单篇论文/方法资产以论文官方简称命名；不重复添加项目、分支和日期前缀。同名冲突时再补充年份或会议。
+- 新研究报告使用小写 kebab-case；保留必要的研究编号（如 `r01-`、`s3-2-theme1-`、`e14-m01-`），日期统一放在末尾。阶段信息已由目录表达时，不在文件名中重复堆叠。
+- 既有B/E/F研究记录保留已建立的轮次编号和论文资产身份，不为表面统一而批量改名。
+- 归档文件保留原始名称以便追溯。移动或重命名文件时，必须在同一提交中更新所有相对链接、跨分支链接、索引和交接文档，并检查链接有效性。
