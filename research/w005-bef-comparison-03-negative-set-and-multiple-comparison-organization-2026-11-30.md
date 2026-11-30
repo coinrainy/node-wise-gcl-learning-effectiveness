@@ -15,6 +15,8 @@
 
 本轮主要复用B方向PNS、NegAmplify、AdNGCL v2、E2Neg，以及F方向GraphECL、SUGRL、C2F、LCN、MUX-GCL单篇资产，并结合Suitable W001 R24/R25、W003历史结果。
 
+逐节点选择/任务路由边界补充复用：[NHGMI](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/NHGMI.md)、[CurGL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/CurGL.md)、[AutoSSL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/AutoSSL.md)、[GraphTCM](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/GraphTCM.md)。
+
 本轮没有重新逐篇精读全部论文，没有大规模搜索，没有训练新模型。
 
 ### 核心结论
@@ -25,7 +27,8 @@
 4. GraphECL、SUGRL和C2F说明，多种比较要求可以在一个共同目标中组织，但具体方式不同：跨表示来源的比较分区、同一负集合承担多个距离要求、同一候选矩阵承担不同关系目标。
 5. LCN和MUX-GCL说明跨层表示不自动形成独立语义任务；它们主要仍是同一节点身份任务在不同表示来源之间执行。
 6. W001 R25没有证明复杂负集合选择稳定优于随机、质量排序或简单去重复；W003关系条件目标也没有超过匹配的统一鲁棒目标。复杂组织需要证明其相对于简单替代的独立价值。
-7. 当前仍没有足够证据确定新的狭义研究机会。本轮的主要价值是明确候选选择、参与预算、训练节点范围、比较目标和任务协调之间的边界。
+7. 逐节点候选集合（NHGMI）、逐节点任务分配（CurGL）、全图任务权重（AutoSSL）和独立训练后表示融合（GraphTCM）也是不同控制单位，不能与AdNGCL v2的全图共享难度组利用率混为一谈。
+8. 当前仍没有足够证据确定新的狭义研究机会。本轮的主要价值是明确候选选择、参与预算、训练节点范围、比较目标和任务协调之间的边界。
 
 ---
 
