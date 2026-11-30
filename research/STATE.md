@@ -2,7 +2,7 @@
 
 > 2026-11-28：W001—W004 整体研究整合与研究方式调整完成。main 从旧候选一方向发现状态转为共同知识与研究导航，不承担具体 W 的工作状态。
 
-> 2026-11-30：W005阶段1总体GCL研究认识已通过最终验收并正式关闭；W005-RQ1 R01已形成初步问题地图，三条暂定问题族尚未确认未解决研究空白，当前先进行中性复核，不预设方向优先级。各W的当前任务仍以对应分支STATE和用户最新要求为准。
+> 2026-11-30：W005阶段1总体GCL研究认识已通过最终验收并正式关闭；W005-RQ1 R02第一轮中性复核已完成，R01三条问题族尚未确认独立研究机会；当前继续检查直接损失节点参与和多表示来源互补等遗漏维度，不预设方向优先级。各W的当前任务仍以对应分支STATE和用户最新要求为准。
 
 ## 当前研究目标
 面向真实同配属性图，发展有独立贡献、改善冻结节点表示分类的完整无监督节点级 GCL。任务定义见 [RESEARCH_TOPIC](RESEARCH_TOPIC.md)。原节点间学习效果差异保留为开放研究视角，原五阶段安排不恢复。具体研究问题与框架开放；正式方向由用户决定。原整合轮未提出新方法、未启动新实验；W005后续探索见其独立状态。
@@ -17,7 +17,7 @@
 | W002 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w002-open-gcl/research/STATE.md)：3轮，具体参照、交替关系及完整/部分观察候选暂缓，无实验；独立开放构思。 |
 | W003 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/STATE.md)：8轮，R8已实际完成48条件训练并停止该实现，后续内容校准无新训练；不默认继续困难正。 |
 | W004 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md)：8轮，179组训练/续训条件及Diag20已记录，逐对负作用有有限线索，成员独立价值与跨图收益未证；V20仅计划于已提交记录。 |
-| W005 | [研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md) · [W005 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-overall-gcl-understanding-2026-11-29.md) · [最终验收](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-acceptance-review-2026-11-30.md) · [RQ1 R01问题档案](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/rq1-r01-problem-opportunity-map-2026-11-30.md)：B/E/F方向内部研究及索引已完成；W005阶段0、1已完成；W005-RQ1 R01已形成节点关系学习、负样本集合整体组织、上下文/多粒度任务三条暂定问题族；当前开展R02中性复核，检查未解决问题是否成立及是否存在遗漏，不预设方向优先级。 |
+| W005 | [研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md) · [W005 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [总体认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-overall-gcl-understanding-2026-11-29.md) · [最终验收](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-acceptance-review-2026-11-30.md) · [RQ1 R01问题档案](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/rq1-r01-problem-opportunity-map-2026-11-30.md)：B/E/F方向内部研究及索引已完成；W005阶段0、1已完成；W005-RQ1 R01形成的三条暂定问题族经R02第一轮复核后，确认其混合不同学习过程层次，尚未确认为独立研究机会；R02补入直接损失节点参与/逐节点任务分配、多视图/多表示来源互补与融合两个待检验维度，当前继续中性复核并查漏。 |
 
 当前W005状态：阶段1已于2026-11-30通过验收并正式关闭。后续不再把旧阶段2—5作为严格顺序，而采用以具体研究问题为单位的持续研究循环。W005-RQ1 R01已形成三条暂定问题族，但尚未确认潜在创新空间或正式选题；下一步中性复核三条线索并查漏，允许保留、改写、合并、拆分或撤回，不预设方向优先级。阶段1资料隔离已结束，后续按具体问题选择性调用W001—W004和Suitable历史资产。项目正式约束暂时保持不变，传统节点级负样本要求尚未调整；本次组织调整不授权新实验。当前详情见[W005研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md)。
 
