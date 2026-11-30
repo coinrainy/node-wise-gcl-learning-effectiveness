@@ -8,7 +8,7 @@
 
 面向真实同配属性图上的无监督节点级图对比学习，发展具有独立研究贡献、能够改善冻结节点表示分类效果的完整GCL方法。项目目标和正式约束以main的[RESEARCH_TOPIC.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)为准。
 
-当前没有确定新的项目研究问题、方法框架、默认底座或实验协议。关闭阶段1不自动启动阶段2。
+当前尚未确定正式研究问题、方法框架、默认底座或实验协议。阶段1关闭不自动推出选题、方法或实验；当前下一项工作已按用户确认确定为W005-RQ1研究机会识别。
 
 ## 2. 当前研究组织与工作状态
 
