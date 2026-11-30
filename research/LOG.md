@@ -1499,3 +1499,12 @@ NeurIPS2023 **GraphACL: Simple and Asymmetric Graph Contrastive Learning without
 ## 2026-11-30 — B分支状态文件整理
 
 将STATE从累计过程记录改为当前研究状态、主要认识、资产入口、证据边界和接续说明。R1–R16、S3.1–S3.4的详细轮次与历史安排继续保留在LOG和固定报告中；本分支方向内部研究已完成，暂无自动待办。
+
+
+## 2026-11-30 — W005阶段1关闭后的分支入口整理
+
+- 将分支README调整为B方向知识资产导航，明确方向内部研究已完成、当前暂停和主要资料入口；
+- 将分支AGENTS调整为知识资产分支规则，项目级目标与正式约束统一指向main；
+- 将本地RESEARCH_TOPIC、DECISIONS和SHARED_METHOD_DEVELOPMENT改为main权威文件入口，避免维护重复副本；
+- 在RESEARCH_GUIDE顶部标明历史指南属性，并修正STATE入口；
+- 本轮仅整理导航和连续性规则，未新增论文研究、方法候选或Suitable实验。
