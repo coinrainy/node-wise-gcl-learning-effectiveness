@@ -91,13 +91,15 @@
 
 **R9后最新专项覆盖审查（优先于原B10安排）：** [困难负样本、假负样本专项文献覆盖复核](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/5bb1124c466c5b9a403efffd9444835ab5952e13/research/W005_B_HARD_FALSE_NEGATIVE_COVERAGE_AUDIT_2026-11-28.md)。44入口不是专项充分覆盖依据；PHASES及统一GCL负挖掘对照为本次新明确遗漏，其余候选按证据级别与真实任务边界保留。专项补强任务见STATE。此次审查不新增精读/主文档计数。
 
-**B10-H1实质补深：** [渐进屏蔽与统一基准报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1ff3cfa0df6a0deeb4a1037abf0d96c50f59adb5/research/W005_B10_H1_HARD_NEGATIVE_PROGRESSIVE_MASKING_AND_BENCHMARK_2026-11-28.md)。新增3份资产（1直接方法、1基准、1历史近邻），47入口不是专项充分覆盖或完整复现计数。下一轮继续H2；假负专项B10-F仍待完成。
+**B10专项历史状态说明：** 下列H1/H2/F1/F2/F3记录的是当时对困难负样本与假负样本专项覆盖的补充审查及未核线索。它们不是当前待执行任务，也不与B分支已完成的R1–R16及S3.1–S3.4状态冲突；未取得原文/代码的条目继续保留为证据缺口，不代表当前必须逐项补完。
 
-**B10-H2实质补深（目标部分完成）：** [关系识别与动态选择报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/248b805b88e7eba58a7049f29459203f507f02fc/research/W005_B10_H2_HARD_NEGATIVE_RELATION_AND_DYNAMIC_SELECTION_2026-11-28.md)。GRAPE/B2原文档修订，新增LocWGCL/ConCur两份明确部分证据主文档；未核五项保留，49入口不作充分覆盖或完整精读计数。下一项B10-F1，困难负缺口仍开放。
+**B10-H1实质补深：** [渐进屏蔽与统一基准报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/1ff3cfa0df6a0deeb4a1037abf0d96c50f59adb5/research/W005_B10_H1_HARD_NEGATIVE_PROGRESSIVE_MASKING_AND_BENCHMARK_2026-11-28.md)。新增3份资产（1直接方法、1基准、1历史近邻），47入口不是专项充分覆盖或完整复现计数。当时计划继续H2及B10-F；后续专项任务按历史证据记录保留，当前不构成待办。
 
-**B10-F1补深（目标部分完成）：** [有限比较与正负角色报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/360ca68757792082368fb7b215f16f0cb355380b/research/W005_B10_F1_FALSE_NEGATIVE_ROLE_AND_FINITE_COMPARISON_2026-11-28.md)。新增GraphRank与PMGCL（部分）两主文档，更新Node Similarity作者实现及版本/评价边界；下一项F2，两专项仍有真实缺口。51入口不是精读计数。
+**B10-H2实质补深（目标部分完成）：** [关系识别与动态选择报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/248b805b88e7eba58a7049f29459203f507f02fc/research/W005_B10_H2_HARD_NEGATIVE_RELATION_AND_DYNAMIC_SELECTION_2026-11-28.md)。GRAPE/B2原文档修订，新增LocWGCL/ConCur两份明确部分证据主文档；未核五项保留，49入口不作充分覆盖或完整精读计数。当时计划进入B10-F1；相关未核缺口按原证据等级保留。
 
-**B10-F2补深（部分完成）：** [整体去偏与关系反馈报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a2d6acbe63ab546f6ec6fd88d157f8fb8b46e483/research/W005_B10_F2_FALSE_NEGATIVE_DEBIASING_AND_STRUCTURE_FEEDBACK_2026-11-28.md)。新增3主文档（1直接、2跨域基础），更新FD4GCL/DGCL-PU协议证据；54入口不等于直接论文精读数。下一项F3定向补证与覆盖复查，H/F缺口开放。
+**B10-F1补深（目标部分完成）：** [有限比较与正负角色报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/360ca68757792082368fb7b215f16f0cb355380b/research/W005_B10_F1_FALSE_NEGATIVE_ROLE_AND_FINITE_COMPARISON_2026-11-28.md)。新增GraphRank与PMGCL（部分）两主文档，更新Node Similarity作者实现及版本/评价边界；当时计划进入F2；相关未核缺口按原证据等级保留。51入口不是精读计数。
+
+**B10-F2补深（部分完成）：** [整体去偏与关系反馈报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a2d6acbe63ab546f6ec6fd88d157f8fb8b46e483/research/W005_B10_F2_FALSE_NEGATIVE_DEBIASING_AND_STRUCTURE_FEEDBACK_2026-11-28.md)。新增3主文档（1直接、2跨域基础），更新FD4GCL/DGCL-PU协议证据；54入口不等于直接论文精读数。当时计划进入F3定向补证与覆盖复查；相关未核缺口按原证据等级保留。
 
 ## B10-F3新增研究线索（非完整方法文档）
 以下三项仍是有效的摘要/线索级研究记录，分别为AGCL、ECLA、PUGCL；DAENS已迁入完整单篇方法文档，下面的DAENS条目仅作历史导航指针，不另计资产。
@@ -121,7 +123,7 @@
 
 **主题二第二轮已形成[动态参与日程、候选刷新与区域/代表性组织报告](../W005_B_S3_2_THEME2_DYNAMIC_SCHEDULE_REGION_ORGANIZATION_2026-11-28.md)**：比较PHASES逐步屏蔽hard negatives、CGDS正负集合扩展/fuzzy zone缩小、ConCur easy-to-hard memory bank、GraphTP原型条件过滤、GRAIL伪簇区域等量hard-negative与balanced loss、B²-Sampling代表性覆盖/高风险关系纠正。同步修订PHASES、CGDS、ConCur、GRAIL、B²单篇文档；下一步主题二第三轮研究多个负样本如何共同形成不同竞争要求。
 
-**主题二第三轮已形成[多个负样本在对比损失中的组织与梯度作用报告](../W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)**：区分负集合选择与对比损失本身。常见节点级InfoNCE中，各负样本分别与anchor计算相似度并共同进入分母，梯度通过共同分母归一化耦合，但不等于负样本之间直接对比。NegAmplify/AdNGCL按难度分组后仍使用共同分母；PNS的DPP作用于集合选择且核索引有疑点；GRAIL提出balanced contrastive loss但公式/实现缺失；B²修订正负pair关系不等于负样本间直接对比。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二已阶段性收束，下一步转入主题三“负样本对象如何构造与组合”。
+**主题二第三轮已形成[多个负样本在对比损失中的组织与梯度作用报告](../W005_B_S3_2_THEME2_NEGATIVE_SET_OBJECTIVE_INTERACTION_2026-11-28.md)**：区分负集合选择与对比损失本身。常见节点级InfoNCE中，各负样本分别与当前节点计算相似度并共同进入分母，梯度通过共同分母归一化耦合，但不等于负样本之间直接对比。NegAmplify/AdNGCL按难度分组后仍使用共同分母；PNS的DPP作用于集合选择且核索引有疑点；GRAIL提出balanced contrastive loss但公式/实现缺失；B²修订正负pair关系不等于负样本间直接对比。同步修订PNS、GRAIL、B²-Sampling、NegAmplify单篇文档。主题二已阶段性收束，下一步转入主题三“负样本对象如何构造与组合”。
 
 **主题三第一轮已形成[负样本表示的构造方式及其在GCL中的实际角色报告](../W005_B_S3_2_THEME3_NEGATIVE_REPRESENTATION_CONSTRUCTION_AND_ROLE_2026-11-28.md)**：比较ProGCL-mix构造额外负样本表示、M-Mix使用混合后的当前节点表示、ID-MixGCL混合节点表示与身份目标、HNGCL共享生成负样本集合、WLGCL关系不一致候选及插值负样本、HiTCo-GCL扰动特征后重新编码、DropMix节点—图摘要BCE及DCGCL对象粒度未知。明确混合/生成不都意味着新增负样本；需区分新表示在实际训练中承担的作用，以及原真实节点负样本是否保留、损失形式和梯度路径。主题三后续比较已完成，原下一轮计划仅为历史交接。
 
