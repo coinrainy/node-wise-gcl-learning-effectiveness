@@ -2,7 +2,7 @@
 
 > 2026-11-28：W001—W004 整体研究整合与研究方式调整完成。main 从旧候选一方向发现状态转为共同知识与研究导航，不承担具体 W 的工作状态。
 
-> 2026-12-01：W005 MD-02负样本学习三种解决路线比较已完成，详见[MD-02报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。路线A为节点关系角色调整，B为候选参与组织，C为多种比较要求；三者相关但不等价。当前A与C的学习关系最值得继续核查，B作为必要候选组织环节但不宜单独承担主贡献。下一项MD-03核查A/C真实联系及可借鉴的完整解决方式。
+> 2026-12-01：W005 MD-03已完成，见[报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/MD-03-negative-comparison-requirements-and-mature-method-development-2026-12-01.md)。R1/R2及R3首轮筛查、MD-01至MD-03已完成。负样本学习暂为优先工作入口；MD-03不再将A/C交叉作为目标，区分负权/加性logit间隔、同候选矩阵目标质量及实际有限比较要求。下一项MD-04转入成熟方法的实质性完整发展比较（不强行组合、不再默认寻找空白），尚未确定正式选题或方法。
 
 > 2026-11-30：W005阶段1总体GCL研究认识已通过最终验收并正式关闭；B/E/F首轮地图、深入比较及整体问题重组首轮已完成。根据用户最新要求，当前先按阶段1论文台账P001–P202逐篇收集作者实际研究问题、规范化问题表述、解决方式和证据边界，再进行跨论文整理。P001–P202现已完成首轮提取，各批次保留资料完整度及任务边界；早期记录相对简略，后续按需恢复单篇文档和原文证据。详见[逐篇论文问题收集索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/README.md)。此前两个待深化观察继续保留为历史研究资产，不预设为当前选题；尚无已确认研究空白、正式选题或完整方法。各W当前任务仍以对应分支STATE和用户最新要求为准。
 
@@ -19,9 +19,9 @@
 | W002 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w002-open-gcl/research/STATE.md)：3轮，具体参照、交替关系及完整/部分观察候选暂缓，无实验；独立开放构思。 |
 | W003 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/STATE.md)：8轮，R8已实际完成48条件训练并停止该实现，后续内容校准无新训练；不默认继续困难正。 |
 | W004 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md)：8轮，179组训练/续训条件及Diag20已记录，逐对负作用有有限线索，成员独立价值与跨图收益未证；V20仅计划于已提交记录。 |
-| W005 | [研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md) · [W005 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [R1共同GCL研究问题地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)：R1已从P001–P202及B/E/F补漏成果凝练六个共同问题，并将C1–C3作为跨问题维度；下一项进入R2完整方法比较。 |
+| W005 | [研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md) · [W005 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [R1共同GCL研究问题地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)：MD-03定向比较已完成，下一项MD-04进入成熟完整方法发展比较；[MD-03报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/MD-03-negative-comparison-requirements-and-mature-method-development-2026-12-01.md)。 |
 
-当前W005状态：R1/R2及R3首轮筛查已完成；MD-01/MD-02成熟负样本学习问题的发展入口比较已完成。当前以负样本学习作为优先深入的问题家族，但尚未选定A/B/C路线。下一项MD-03比较关系角色调整与多种比较要求之间的实际联系，核对已有完整方法和可借鉴算法。尚未确定正式研究方向或方法；详见[MD-02报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。
+当前W005状态：R1/R2及R3首轮筛查、MD-01至MD-03已完成。负样本学习暂为优先工作入口；MD-03不再将A/C交叉作为目标，区分负权/加性logit间隔、同候选矩阵目标质量及实际有限比较要求。下一项MD-04转入成熟方法的实质性完整发展比较（不强行组合、不再默认寻找空白），尚未确定正式选题或方法。 详见[MD-03报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/MD-03-negative-comparison-requirements-and-mature-method-development-2026-12-01.md)。
 
 ## 历史连续性
 旧 main STATE 保留在[调整前快照 abef63d4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/abef63d4ce199420ef46039612fb35fe77ad8133/research/STATE.md)，其中阶段、候选优先级与待办仅作历史。各 W 的完整报告、索引、日志、正式决定、实验及旧专题分支保留不删。本轮未改 Suitable、未审计所有原始产物或重新训练。
