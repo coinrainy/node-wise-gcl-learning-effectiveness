@@ -107,6 +107,7 @@ p(j\mid i)=\frac{N}{K}Q^*_{ij}
 - GRAIL主要控制每个锚节点从不同伪群体获得的困难负样本数量及组级贡献；这里直接控制具体负样本节点在全体锚节点之间的参与量。
 - AdNGCL v2已有全图难度组利用率控制和跨轮次身份刷新，但当前B资产显示其全局控制对象主要是难度组利用率；本思路关注具体负样本节点的跨锚节点总参与量。
 - E2Neg使用谱聚类选取少量代表中心、重构互不重叠子图，并只在代表中心上计算InfoNCE；本思路保留所有节点作为锚节点和潜在负样本，针对每个锚节点动态分配固定数量的真实节点负样本，并对具体负样本节点施加跨锚节点参与约束。
+- BatchSampler（KDD 2023）构造实例相似度邻接图，并通过随机游走形成含有困难负样本的mini-batch；它是全局mini-batch构造，不是对所有锚节点—具体负样本节点关系施加列边际参与容量。本思路的差异必须落在跨锚节点的具体负样本身份分配，而不能泛称“全局采样”。
 - B²-Sampling涉及代表性覆盖和关系修订，属于重要近邻；其完整方法尚未核实，不能据当前材料宣称该思路已被排除或确认新颖。
 
 ### 3.5 主要风险
@@ -255,5 +256,6 @@ E方向仍有独立发展空间。例如，可以考虑成员对群体区分能�
 - E2Neg，AAAI 2025，论文：[Does GCL Need a Large Number of Negative Samples?](https://ojs.aaai.org/index.php/AAAI/article/view/33925)。其完整流程包括谱聚类、中心节点选择、互不重叠子图重构和中心节点InfoNCE。它强调减少拓扑耦合负样本及控制负样本数量；本轮全局分配则关注固定负样本预算如何跨锚节点分配到具体真实节点。
 - GALOPA，NeurIPS 2023，论文：[GALOPA: Graph Transport Learning with Optimal Plan Alignment](https://proceedings.neurips.cc/paper_files/paper/2023/hash/1d35af80e775e342f4cd3792e4405837-Abstract-Conference.html)。其最优传输计划用于图输入与表示空间的计划对齐，不是节点级负样本分配。
 - StableGM，UAI 2023，论文：[Contrastive learning for supervised graph matching](https://proceedings.mlr.press/v216/ratnayaka23a.html)。其Sinkhorn排序服务于监督图匹配中的节点对应，不是无监督节点级GCL负样本分配。
+- BatchSampler，KDD 2023，论文：[Sampling Mini-Batches for Contrastive Learning in Vision, Language, and Graphs](https://doi.org/10.1145/3580305.3599263)。其通过实例相似度邻接图和随机游走构造困难负样本mini-batch；论文明确区分pairwise negative sampling与mini-batch sampling。它是重要近邻，但不等于本思路提出的跨锚节点负样本节点参与容量。
 
-**核查结论：** OT/Sinkhorn工具本身已有图学习和匹配应用，不能作为创新点；目前未据此发现与“跨锚节点的真实负样本节点参与容量”完全相同的机制，但这不是全面新颖性结论。E2Neg、AdNGCL v2和B²-Sampling仍是需要继续对照的近邻。
+**核查结论：** OT/Sinkhorn工具本身已有图学习和匹配应用，不能作为创新点；BatchSampler已经进行全局mini-batch构造，E2Neg已经选择全局代表中心，AdNGCL v2已有难度组全图利用率控制。当前思路只有在“具体真实负样本节点跨锚节点的参与容量”这一对象和约束上形成清晰区别，才值得继续发展。目前未据定向核查发现完全相同的机制，但这不是全面新颖性结论。E2Neg、BatchSampler、AdNGCL v2和B²-Sampling均是重要近邻。
