@@ -16,7 +16,8 @@
 | [CurGL](CurGL.md) | F4；正式原文核心任务转换、聚类结果已核；代码、k选择待核；非项目合规源框架 |
 | [WCL](WCL.md) | F4；跨领域，原文两编码器相对难度及线性结果已核；源码/梯度边界待核 |
 | [TS](Temperature_Schedules.md) | F4；跨领域，原文及SimCLR主代码已核；MoCo/评价实现待核 |
-| [ASPECT](ASPECT.md) | 互补能力；2026预印本v2原文核心已核；源码、门控梯度和实际采样待核 |
+| [ASPECT v2](ASPECT.md) | 2026预印本v2；保留版本历史与原文机制，不能代表最新v3 |
+| [AlignGate v3](AlignGate_v3.md) | arXiv:2604.01878v3（2026-11-26）；完整方法与作者实验已核，代码未核；重点是通道InfoNCE与alignment-only门控的梯度分工 |
 | [MHGCL-HA](MHGCL_HA.md) | 互补能力；正式预览及核心训练/读出代码已核；全文、作者消融待核 |
 | [IFM](IFM.md) | 特征学习；跨域，原文及MoCo核心目标已核；统一margin等价分析，公开脚本可运行性与严格评估待核 |
 | [MUL](MUL.md) | 特征学习；原文框架、跨图真实负及消融已核；图内公式、实际读出/冻结及源码待核 |
