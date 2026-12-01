@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**已完成两个候选审查、候选一近邻对照、A/B/C训练组织推演，以及完整GCL方法谱系与前作发展研究。已深入复用GSC/FOSSIL、ProGCL、ASP/ASP-adaptive、N2N/NCLA等完整方法，纠正AAAI 2023 ASP与TNNLS 2025同名ASP框架的谱系误读。候选一仍保留A/B/C比较，核心差异是属性与结构关系是否应分别保留相对节点顺序；候选二仍为待澄清的成员集合比较问题。新颖性和分类价值均未确认。下一步继续候选一与NeRS、MUSE、ASPECT、CDLG/SMDGCL的逐式对照，不启动训练。**
+- 当前状态：**已完成两个候选审查、方法谱系研究，以及A/B/C与NeRS、MUSE、AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F等的直接对照。A/B/C已降级为训练组织草图，pairwise rank的独立价值未证；原方案两个投影头共享同一GNN输入，不能直接称为独立属性/结构表示。候选二继续暂停。新的重点入口是多来源表示与融合任务的训练职责分配，AlignGate v3提供完整方法证据，但向属性/结构来源迁移尚未验证。下一步比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL的完整训练组织，不启动训练。**
 
 本路线说明W005后续研究如何组织。阶段历史、论文机制和证据保留在对应报告及[LOG](LOG.md)中；当前工作以[STATE](STATE.md)为准。
 
@@ -567,3 +567,21 @@ MD-02报告：[负样本学习三种解决路线的完整方法比较](paperwise
 - 候选二的自适应log-mean-exp还只是成员平均与最大相似度之间的连续插值，尚未形成相对N2N/NCLA/FOSSIL的独立学习贡献。
 
 **下一项：** 继续候选一与NeRS、MUSE、ASPECT、CDLG/SMDGCL的逐式对照，判断A/B/C三种组织的真实差异、负样本池、梯度路径、共享/独立编码器和最终读出。保持总表示维度可比，不启动Suitable训练。
+
+
+## 31. 候选一直接前作对照后的研究入口调整（2026-12-01）
+
+报告：[候选一A/B/C与成熟多来源GCL方法的完整对照（第六轮）](w005-candidate-one-direct-predecessor-comparison-round6-2026-12-01.md)。
+
+本轮对A/B/C与NeRS、MUSE、AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F及FD4GCL作定向完整方法比较。
+
+**重要修正：**
+- 当前候选一的两个投影头读取同一个共享GNN表示，不是两个独立属性/结构输入来源；
+- pairwise rank不把关系较强节点转成正样本，只规定不同真实负样本之间的相对相似顺序，且可通过降低另一负样本满足；
+- A/B/C的主要训练组成已有成熟前作，rank任务的独立学习价值尚未证明。
+
+因此A/B/C降级为训练组织草图，不再作为三个同层级方法候选。候选二继续暂停。
+
+**新发展入口：** 多来源节点表示与融合任务的训练职责分配。AlignGate v3通过通道各自InfoNCE、alignment-only门控及stop-gradient，给出了从门控偏差/正反馈诊断发展完整GCL方法的清晰案例。该方法的通道是低/高频谱表示，不能直接外推为属性/结构来源方案。
+
+**下一项：** 围绕MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL，比较输入来源、分支编码、身份负样本、关系目标、融合目标、参数更新及最终读出；判断alignment-only门控原则能否自然用于属性/结构来源，并检查pairwise rank是否应撤回。未确定正式选题、未修改Suitable、未启动训练。
