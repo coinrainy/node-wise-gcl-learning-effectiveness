@@ -29,6 +29,7 @@
 - **R06：** [其他B×E交叉方式的学习要求比较](paperwise_problem_collection/be-alternative-crossings-learning-requirements-r06-2026-12-01.md)
 - **R07：** [群体—节点区分与关系来源分歧审查](paperwise_problem_collection/be-group-node-distinction-and-relation-disagreement-r07-2026-12-01.md)
 - **R08：** [群体关系来源分歧定向审查](paperwise_problem_collection/be-group-relation-source-disagreement-audit-r08-2026-12-01.md)
+- **R09：** [B×E阶段性收束与项目适配判断](paperwise_problem_collection/be-cross-overall-synthesis-and-project-fit-r09-2026-12-01.md)
 - 当前状态与下一项任务：[STATE](STATE.md)
 - 下一步R02：比较各类完整方法及前序发展，之后独立反向检查；不从公式或模块组合起步。
  
