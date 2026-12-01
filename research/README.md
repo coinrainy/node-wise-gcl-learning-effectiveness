@@ -120,7 +120,7 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 
 ## 当前工作：开放式方法发展第一轮
 
-本轮从两个初步候选出发，已完成完整训练过程审查、成熟方法谱系比较、候选一近邻前作核查及三种训练组织推演。当前候选一保留A/B/C三种组织，尚未确定哪种更自然；候选二保持为成员集合比较问题，暂不继续增加温度或门控。下一步根据STATE第72节，对照ASP/ASP-adaptive、NeRS、MUSE/ASPECT、CDLG/SMDGCL等完整方法，检查A/B/C是否已有直接前作，并进一步判断共享GNN与独立来源编码器的必要性。历史实验只作线索，不启动Suitable训练。
+本轮从两个初步候选出发，已完成完整训练过程审查、候选一近邻前作核查、A/B/C节点级推演，以及完整GCL方法谱系与前作发展研究。通过GSC→FOSSIL、ProGCL、N2N/NCLA及ASP/ASP-adaptive等案例，进一步明确了完整方法如何在前作基础上改变学习过程，并修正了AAAI 2023 ASP与TNNLS 2025同名框架的谱系关系。当前候选一仍保留A/B/C三种组织；候选二暂不继续增加温度或门控。下一步继续对照NeRS、MUSE、ASPECT、CDLG/SMDGCL，判断来源特定相对排序是否有独立学习价值，以及共享GNN/独立来源编码器的必要性。历史实验只作线索，不启动Suitable训练。
 
 - [逐篇论文问题收集总索引](paperwise_problem_collection/README.md)
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
