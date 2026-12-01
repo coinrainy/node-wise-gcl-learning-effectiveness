@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态：R1共同研究问题凝练已完成；R2-01（RQ1节点对关系角色与RQ2负样本集合/实际参与）已完成首轮完整方法比较；下一项进入R2-02比较RQ3与RQ4。尚未确定正式选题或方法。**
+**当前状态：R1问题凝练已完成；R2-01（RQ1/RQ2）和R2-02（RQ3/RQ4）两组完整方法比较已完成首轮；下一项进入R2-03比较RQ5多表示来源与最终节点表示。尚未确定正式选题或方法。**
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -146,8 +146,9 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：[E方向遗漏补充与反向核查](paperwise_problem_collection/E-group-member-omission-supplement-and-reverse-check-2026-12-01.md)，并修订E深入比较原报告。
 - 已完成：[F方向遗漏补充与反向核查](paperwise_problem_collection/F-task-organization-omission-supplement-and-reverse-check-2026-12-01.md)，并修订F深入比较原报告。
 - 已完成：R1共同研究问题凝练，详见[共同GCL研究问题地图](paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)。
-- 已完成：R2-01节点关系角色与负样本集合组织比较，详见[报告](paperwise_problem_collection/R2-01-node-relation-roles-and-negative-set-organization-2026-12-01.md)。
-- 下一项：R2-02比较RQ3群体/成员共同学习与RQ4多粒度对象学习，重点区分群体成员关系与邻域/子图/全局对象粒度。随后比较RQ5多表示来源；RQ6按需调用，C1–C3作为跨问题维度。
+- 已完成：R2-01节点关系角色与负样本集合比较，详见[报告](paperwise_problem_collection/R2-01-node-relation-roles-and-negative-set-organization-2026-12-01.md)。
+- 已完成：R2-02群体成员共同学习与多粒度对象比较，详见[报告](paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)。
+- 下一项：R2-03比较RQ5多表示来源与最终节点表示，重点检查不同表示承担什么学习要求、辅助表示的梯度路径及最终冻结读出。RQ6按需调用，C1–C3作为跨问题维度。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
-P001–P202首轮收集、全量问题重组及三组深入比较、遗漏补充均已完成。R1问题凝练已完成；R2-01已完成RQ1/RQ2第一组完整方法比较。后续按问题比较已有完整解决方式，不重读全部论文、不将跨问题训练组织维度预设为独立创新方向，也不提前宣布研究空白或正式选题。
+P001–P202首轮收集、全量问题重组及三组深入比较、遗漏补充均已完成。R1问题凝练已完成；R2-01和R2-02分别完成RQ1/RQ2、RQ3/RQ4两组完整方法比较首轮。下一项比较RQ5，不重读全部论文、不将跨问题训练组织维度预设为独立创新方向，也不提前宣布研究空白或正式选题。
