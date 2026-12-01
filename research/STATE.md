@@ -1117,7 +1117,7 @@
 - **总量：** 同一行全部负样本的softmax质量为 (1-p_i^+)，总负样本logit梯度质量为 ((1-p_i^+)/\tau)，与正样本logit梯度绝对值严格相等。很多单项小梯度可以形成较大总标量质量，负样本数量和log-sum-exp分布共同决定结果。
 - **向量梯度：** 总标量质量不等于节点表示的实际梯度范数。负样本向量方向、L2归一化投影、节点作为其他行负样本的key侧贡献，以及共享编码器参数Jacobian都会影响最终梯度。
 - **关系来源分析框架：** 后续需要分别统计属性/结构关系组的同视图和跨视图负样本概率质量、每项平均概率、候选数、有效候选数、向量梯度贡献和方向夹角；不能只比较关系分数或负样本相似度。
-- **历史实验边界：** Suitable的negative_context_gradient和negative_gradient_replication是自定义预测式GCL中的上下文负目标梯度干预，不是标准GRACE逐负样本InfoNCE分解；CiteSeer仅2个不同seed条件，且存在test-guided development、未匹配完整更新向量/Adam轨迹等边界。affinity_gradient_probe是无优化器步骤的关系目标梯度探针，也不是标准InfoNCE。历史结果只作线索，不作方向级判断。
+- **历史实验边界：** Suitable的negative_context_gradient和negative_gradient_replication是自定义预测式GCL中的上下文负目标梯度干预，不是标准GRACE逐负样本InfoNCE分解。negative_gradient_replication的own_node seed4与scaled_full seed0各自匹配同seed基准，但属于两种不同控制且每种仅一个seed；对应差异分别为−0.2516pp和+0.2028pp，方向相反。仍存在test-guided development、完整梯度/Adam轨迹未匹配等边界。affinity_gradient_probe是无优化器步骤的关系目标梯度探针，也不是标准InfoNCE。历史结果只作线索，不作方向级判断。
 - **当前研究修正：** 撤回“InfoNCE持续以很大强度推远每个负样本”的宽泛说法。更准确的问题是：属性/结构关系不同的真实负样本是否形成不同的负向概率质量分布和梯度方向，这些差异是否实际影响冻结节点表示。该问题尚未实测，不构成已确认研究缺陷。
 - **下一项：** 检查现有可复核冻结检查点及图数据是否可用，优先开展零优化步梯度分解；需要报告正样本概率、每个负样本概率、总负样本质量、有效候选数、关系组分布、query/key向量梯度和编码器参数梯度。没有可读取检查点时，记录证据缺口，不为获得结果启动未经授权训练。
 - **边界：** 未确定正式选题、未修改Suitable、未启动训练。
