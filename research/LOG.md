@@ -4448,3 +4448,17 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **当前判断：** 这条路线比pairwise rank更有成熟方法依据，但新颖性和分类价值尚未确认。候选一A/B/C不再作为同层级候选；候选二继续暂停。
 - **下一项：** 严格审查MUSE的门控加权梯度、AlignGate的alignment-only门控在属性/上下文视图中的适用性，以及相对ASP-adaptive、AMPGCL、NeRS、FB-GCL的实质差异。先形成完整方法发展方案，不启动训练。
 - **边界：** 未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 2026-12-01 — MUSE与AlignGate的完整训练机制审查及路线修订（第八轮）
+
+- **成果：** [w005-muse-aligngate-transfer-audit-and-route-revision-round8-2026-12-01.md](w005-muse-aligngate-transfer-audit-and-route-revision-round8-2026-12-01.md)。
+- **原文核查：** 重新逐式核对MUSE作者预印本Eq.3–18、交替训练策略、Fig.3组件消融及同配图Table2；复核AlignGate v3关于uniformity偏差、门控—通道梯度反馈、alignment-only门控和stop-gradient的完整机制。
+- **MUSE机制修正：** MUSE控制器由独立的来源相似度/全图权重约束目标Lφ更新，并非由融合InfoNCE直接训练。固定控制器参数不等于自动detach控制器输入；论文没有说明融合损失是否经λ的输入路径回传，作者代码未核。融合表示的上下文分量直接梯度受λ影响，但反馈强度未知。
+- **AlignGate迁移边界：** AlignGate的uniformity偏差针对融合InfoNCE直接训练门控的朴素方案，不能直接套到MUSE的独立Lφ控制器。MUSE已有分支身份InfoNCE，融合InfoNCE是额外目标；它与AlignGate朴素谱通道门控的训练情形不相同。
+- **重要作者证据：** MUSE Fig.3文字报告删除融合对比后包括Cora在内的四图性能下降，因此直接以alignment-only替换融合InfoNCE有失去最终融合节点身份区分的风险。MUSE主要面向异配图，其Cora/CiteSeer/PubMed作者结果也未超过同表DSSL，不作为本项目默认底座。
+- **研究判断修订：** MUSE→AlignGate直接迁移路线降级为待验证假设，不再作为优先方法路线。AlignGate仍是有价值的训练职责分配案例，但谱通道结果不能直接外推到属性/上下文来源。
+- **当前研究问题：** 分支节点身份对比与最终融合节点身份对比如何共同组织；融合目标如何影响来源分支、门控和最终冻结节点表示。已有ASP 2023、ASP-adaptive、MUSE、NeRS、AlignGate、AMPGCL、FB-GCL等不同完整解决方式，尚未确认新的研究空白。
+- **下一项：** 统一比较上述方法的分支身份目标、融合身份/关系目标、真实负样本池、参数梯度路径和最终读出；结合Suitable历史H/Z与W004读出证据只作线索，不据此一次性肯定或否定方法。
+- **仓库更新：** 新建W005第八轮报告；修订E分支MUSE单篇文档；更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP及本LOG。后续同步main共同研究基础中的方法发展认识。
+- **边界：** 未确定正式选题、未修改Suitable、未启动训练。
