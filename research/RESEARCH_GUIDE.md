@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态（2026-12-01）：B/E资产交叉映射R01、完整方法谱系比较R02、独立反向审查R03、负样本集合组织同题多解比较R04及方法发展脉络比较R05已完成。当前未确认研究问题或方法底座。原候选一、候选二及MD-03/MD-04有限比较路线暂停，零优化步梯度分解暂停。下一步R02按交叉方式比较完整GCL方法和前序发展，随后进行独立反向审查；不重新精读全部论文、不先写公式、不启动训练。详见[当前STATE](STATE.md)和[R01资产交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。
+**当前状态（2026-12-01）：B/E资产交叉映射R01、完整方法谱系比较R02、独立反向审查R03、负样本集合组织同题多解比较R04、方法发展脉络比较R05及其他交叉方式比较R06已完成。当前未确认研究问题或方法底座。原候选一、候选二及MD-03/MD-04有限比较路线暂停，零优化步梯度分解暂停。下一步R02按交叉方式比较完整GCL方法和前序发展，随后进行独立反向审查；不重新精读全部论文、不先写公式、不启动训练。详见[当前STATE](STATE.md)和[R01资产交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -171,7 +171,7 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：R3-04 R1剩余共同问题与跨问题维度复核，详见[报告](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)。
 - 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
 - 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。A/B/C的比较是历史研究记录，不构成当前研究路线。
-- **当前工作：** R01–R05已完成资产映射、完整方法比较、反向补漏、负样本集合同题多解及方法发展脉络比较。下一步R06比较其他B×E交叉位置是否存在更具体的学习要求，重点考察节点实例竞争与群体比较、成员贡献与群体表示、群体关系对正负学习的分工，以及不同群体来源/层次的任务职责。允许撤回具体入口，不先写公式，不预设研究空白或方法底座，不修改Suitable或启动训练。详见[R04报告](paperwise_problem_collection/be-negative-set-organization-same-problem-multiple-solutions-r04-2026-12-01.md)和[R05报告](paperwise_problem_collection/be-method-development-lineages-and-contribution-boundaries-r05-2026-12-01.md)。
+- **当前工作：** R01–R06已完成资产映射、完整方法比较、反向补漏、负样本集合同题多解、方法发展脉络和其他交叉方式比较。下一步R07对两个待核观察进行更严格的前作和学习过程审查：群体任务如何帮助节点区分而不削弱群体内部个体差异；不同群体关系来源的分歧如何影响节点正负样本角色。允许撤回具体入口，不先写公式，不预设研究空白或方法底座，不修改Suitable或启动训练。详见[R05报告](paperwise_problem_collection/be-method-development-lineages-and-contribution-boundaries-r05-2026-12-01.md)和[R06报告](paperwise_problem_collection/be-alternative-crossings-learning-requirements-r06-2026-12-01.md)。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
 P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉。候选及近邻方法核查以W005 STATE和开放式方法发展报告为准。
