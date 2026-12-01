@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：R1问题凝练、R2三组完整方法比较和整体校准已完成；R3-01研究机会初筛与历史证据校准已完成。当前保留机会A（逐节点负样本参与与负向比较职责共同组织）作定向核查，机会B（成员关系独立学习价值）作高风险备选。下一项进入R3-02核查机会A。尚未确定正式选题或方法。**
+**当前状态（2026-12-01）：R1/R2已完成；R3-01和R3-02已完成。机会A宽泛表述被已有方法大幅覆盖，严格交集版本暂不确认为研究机会。下一项R3-03中性复核群体成员信息是否具有超出自身属性和简单聚合的独立学习价值。尚未确定正式选题或方法。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -120,7 +120,7 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 
 ## 当前工作：R3研究机会判断
 
-R1已形成六个有论文依据的共同研究问题；R2-01、R2-02、R2-03已分别比较RQ1/RQ2、RQ3/RQ4、RQ5的不同完整解决方式，R2整体校准也已完成。R3-01已完成论文初筛和历史证据校准，暂保留机会A（逐节点负样本参与与负向比较职责共同组织，B×F）作定向核查，以及机会B（群体成员信息的独立学习价值，B×E/E×F）作高风险备选。下一项进入R3-02，只核查机会A是否已被已有完整方法覆盖；不设计方法、不从未使用模块倒推研究空白。RQ6按需调用，C1–C3作为跨问题维度。
+R1已形成六个有论文依据的共同研究问题；R2-01、R2-02、R2-03已分别比较RQ1/RQ2、RQ3/RQ4、RQ5的不同完整解决方式，R2整体校准也已完成。R3-01完成论文初筛和历史证据校准后，R3-02进一步核查机会A。结果表明候选集合/实际参与/负向作用联合组织、多个负比较要求及逐节点任务路由均有直接先例；机会A宽泛表述撤回。其严格交集版本未找到完全对应方法，但缺乏独立价值证据。下一项R3-03中性复核机会B：群体成员关系能否提供超出自身属性和简单聚合的独立学习要求；若证据不足，允许撤回。RQ6按需调用，C1–C3作为跨问题维度。
 
 - [逐篇论文问题收集总索引](paperwise_problem_collection/README.md)
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
@@ -155,6 +155,7 @@ R1已形成六个有论文依据的共同研究问题；R2-01、R2-02、R2-03已
 - [R2-02群体成员共同学习与多粒度对象学习](paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)：已完成RQ3/RQ4第二组比较，区分群体关系、成员贡献、邻域/子图/集合/全局对象及层次训练。
 - [R2-03不同表示来源与最终节点表示](paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)：已完成RQ5第三组比较，区分表示来源、比较任务、参数更新及最终读出。
 - [R3-01研究机会初筛与历史证据校准](paperwise_problem_collection/R3-01-paper-grounded-opportunity-screening-and-history-calibration-2026-12-01.md)：已完成RQ1–RQ6及C1的首轮机会筛查，并用W001/W003/W004历史证据排除直接重复路线。
+- [R3-02逐节点负样本参与与比较任务组织定向覆盖核查](paperwise_problem_collection/R3-02-node-wise-negative-task-and-candidate-role-coverage-audit-2026-12-01.md)：已撤回机会A宽泛表述，严格交集版本暂不确认为研究机会。
 - [负样本学习完整方法与研究发展空间](paperwise_problem_collection/negative-learning-comparative-development-2026-12-01.md)：第一轮比较及补漏修订已完成。
 - [B方向遗漏补充与反向核查](paperwise_problem_collection/B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)：已完成。
 - [群体与成员共同学习完整方法与研究发展空间](paperwise_problem_collection/group-member-colearning-comparative-development-2026-12-01.md)：第一轮比较及补漏修订已完成。
@@ -167,4 +168,5 @@ R1已形成六个有论文依据的共同研究问题；R2-01、R2-02、R2-03已
 - [W005 R2-02：群体成员共同学习与多粒度对象学习](paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)：RQ3/RQ4第二组比较已完成。
 - [W005 R2-03：不同表示来源与最终节点表示](paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)：RQ5第三组比较已完成。
 - [W005 R2整体校准](paperwise_problem_collection/R2-cross-problem-calibration-2026-12-01.md)：已完成RQ1–RQ5边界、跨报告论文身份与自然交叉校准。
-- [W005 R3-01研究机会初筛与历史证据校准](paperwise_problem_collection/R3-01-paper-grounded-opportunity-screening-and-history-calibration-2026-12-01.md)：保留机会A（B×F）作定向核查、机会B（B×E/E×F）作高风险备选；下一项进入R3-02。
+- [W005 R3-01研究机会初筛与历史证据校准](paperwise_problem_collection/R3-01-paper-grounded-opportunity-screening-and-history-calibration-2026-12-01.md)：已完成初筛与历史证据校准。
+- [W005 R3-02逐节点负样本参与与比较任务组织](paperwise_problem_collection/R3-02-node-wise-negative-task-and-candidate-role-coverage-audit-2026-12-01.md)：机会A宽泛表述已撤回；下一项中性复核机会B。
