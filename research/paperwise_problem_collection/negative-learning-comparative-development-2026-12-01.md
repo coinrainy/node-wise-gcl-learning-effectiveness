@@ -186,9 +186,9 @@ NegAmplify、AdNGCL已直接研究不同难度对象的实际参与与训练进�
 
 单独改进负样本可靠性估计仍是有效研究路线，不因NML-GCL已经发表而排除。如果能发现有明确学习意义的关系来源或不同训练方式，允许独立发展；本轮只是认为没有必要再以“设计一个更好的分数”作为构思默认起点。动态参与、非单调困难度、代表性选择可以成为完整方法中成熟的配合机制。没有选择重理论、图增强主导、真实标签、类别数或预测/重建作为核心任务。
 
-## 六、完成质量与下一步
+## 六、第一轮比较的完成质量与当时的下一步
 
-本轮已从全量问题组织推进到负样本相关完整学习方式的深入比较。具体恢复六种主要方法、AdNGCL共享文献及直接相关节点关系、群体与多表示方法，结合各自的作者结果、实现边界和具体节点示例形成A/B两个可讨论的发展内容。本轮的新增认识不是新的分类，而是：可从不同表示来源承担的真实节点区别、以及节点与群体成员的共同学习出发发展已有负样本问题。
+本轮第一轮比较已从全量问题组织推进到负样本相关完整学习方式的深入比较。具体恢复六种主要方法、AdNGCL共享文献及直接相关节点关系、群体与多表示方法，结合各自的作者结果、实现边界和具体节点示例形成A/B两个可讨论的发展内容。本轮的新增认识不是新的分类，而是：可从不同表示来源承担的真实节点区别、以及节点与群体成员的共同学习出发发展已有负样本问题。
 
 仍未完成：A/B两者没有形成定稿算法和独立实验依据，也没有认定研究空白；GRAIL核心损失、PNS核及AUGCL节点代码、AdaS代码、AdNGCL官方实现等原有缺口保留。没有为解决这些缺口新开大范围审查或延迟后续研究。作者结果只支持原配方，不能预估本项目新方案的精度。
 
@@ -204,3 +204,32 @@ NegAmplify、AdNGCL已直接研究不同难度对象的实际参与与训练进�
 - [GRAIL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/GRAIL.md)；[E2Neg](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/E2Neg.md)；[Node Similarity](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/Node_Similarity.md)；[NeRS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/NeRS.md)。
 - [MUX-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MUX_GCL.md)；[FB-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/FB_GCL.md)；[DPCAC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DPCAC.md)。
 - 其他方法的完整机制、作者论文及证据边界见[26批次总索引](README.md)及[202篇台账](../stage1/all-papers-review-register-2026-11-29.md)。
+
+
+## 七、遗漏补充后的反向核查与原判断修订（2026-12-01）
+
+本节接续[ B方向遗漏补充与反向核查报告](B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)，该补充报告中的完整机制比较、作者证据和项目边界优先于本报告第一轮选择性比较中的简化表述。
+
+### 7.1 已补齐但此前没有充分进入本报告的解决方式
+
+| 补充位置 | 主要方法 | 对原报告的实质补充 |
+|---|---|---|
+| 关系判断与负向处置 | FD4GCL、IFL-GCL、DGCL-PU、GDCL、GraphTP、WLGCL | 双关系条件转正、额外逐项匹配且保留原分母、PU倾向软权、伪簇硬筛选、原型概率筛选、关系不一致困难负构造不是同一类方法 |
+| 负样本/当前节点表示构造 | M-Mix、ID-MixGCL、HNGCL、WLGCL、HiTCo-GCL | 额外负样本表示、混合当前节点、混合身份目标、共享生成负库、扰动输入后重新编码需要按实际损失角色区分 |
+| 节点直接参与范围 | ImGCL、B²-Sampling、HSAN、HCHSM | 直接训练节点子集、负候选预算、pair关系权重和腐化任务中的困难节点选择不是同一控制对象 |
+| 替代比较目标 | SUGRL、C2F、LCN | 同一负集合服务于多个距离约束、同一候选矩阵接受粗细关系目标、不同层节点表示共同进入一个负样本分母是不同组织方式 |
+
+其中FD4GCL、IFL-GCL、WLGCL、M-Mix、ID-MixGCL、HNGCL、SUGRL和LCN等此前已在B分支专题或S3.4中研究；本轮补充是将其重新放回12月1日的完整方法比较，不是首次发现这些论文。C2F由F分支唯一主文档复用，不重复建档。B²-Sampling、HNGCL等部分证据方法按原证据等级保留，不将摘要或静态代码升级为完整论文核查。
+
+### 7.2 对原A/B发展观察的修订
+
+- 原A“不同表示来源中的节点关系与负样本利用”仍是可以继续研究的兴趣，但Node Similarity、FD4GCL、GRAPE、NML-GCL、IFL-GCL、DPCAC、GraphTP、WLGCL、FB-GCL、MUX-GCL和NeRS等已经覆盖多种关系来源、角色处理和表示组织。不能仅以多来源关系、双分支负权或融合表示作为新贡献。当前尚未确定足够具体且区别明确的完整学习要求。
+- 原B“节点区分与负群体/成员共同学习”应与E方向一起校准。gCooL、DCMSL、S3-CL、DPCAC、G-Zoom、FOSSIL、STAR及RELGCL等已有完整先例；不能将群体/成员负样本共同学习作为尚未研究的宽泛问题。
+
+因此，原A/B不再视为已完成充分比较后的两个成熟方法候选，只保留为待进一步明确的研究观察。负样本可靠性、PU关系、生成负表示、节点参与和替代比较目标均未被整体否定；是否值得发展取决于具体学习行为、项目约束和最终冻结节点表示的价值。
+
+### 7.3 B方向补漏后的质量判断
+
+B方向此次补漏已完成：主要关系判断路线、表示构造方式、节点参与范围和替代比较目标均已纳入同一比较框架；作者实验、代码实现与项目适配边界分开记录。仍有FD4GCL额外正项、DGCL-PU标签/K、WLGCL论文—代码差异、HNGCL完整论文、B²-Sampling全文、C2F公式方向等证据缺口，但不需要为此重做全部论文阅读。
+
+**B方向当前可以作为已完成补漏的知识基础，不能据此宣布研究空白或选定方法。** 下一项转入E方向遗漏补充，完成B/E/F三组补漏后再开展整体校准。
