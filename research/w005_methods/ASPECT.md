@@ -1,4 +1,6 @@
-# ASPECT — Node-Level Adaptive Spectral Fusion for Graph Contrastive Learning
+# ASPECT v2 — Node-Level Adaptive Spectral Fusion for Graph Contrastive Learning
+
+> **版本说明（2026-12-01）：** 本文档只记录arXiv:2604.01878v2。该arXiv编号已于2026-11-26更新为v3，题名改为 *Why Node-wise Gates Fail Without Labels: A Bias–Variance Analysis of Spectral Graph Contrastive Learning*，方法改为AlignGate。v3已单独建立[AlignGate_v3.md](AlignGate_v3.md)。不得混用v2的ASPECT/ASPECT-S目标与v3的AlignGate目标和实验。
 Li, Yang, Chen, arXiv:2604.01878v2（2026，预印本，未确认正式发表）。[修订稿v2 HTML](https://arxiv.org/html/2604.01878v2)，[初稿v1](https://arxiv.org/html/2604.01878v1)。W005-F R6。**完整原文核心机制已核（v2 §3–4、Eq8–20、Table1/3、附录E.5–6）；官方源码未取得**。正文HTML可读，指定PDF访问失败，未获得PDF截图；不将附录伪代码称为运行过的实现。旧[方向三记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-3/research/PHASE2_DIRECTION3_DYNAMIC_STATE_FEEDBACK_COMPARISON_2026-11-25.md)已核节点级通道效用思想；此处补完整主文档，不另起同名变体档。v1将鲁棒minimax作为核心，v2将ASPECT干净学习与可选ASPECT-S分开；以下结果和目标均来自v2，不混用v1。
 
 ## 完整学习组织
