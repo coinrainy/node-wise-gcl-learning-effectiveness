@@ -854,4 +854,4 @@ HCHSM有全体节点基础任务和困难节点子集额外任务，但负对象
 
 **当前研究修正：** 不再宽泛地说InfoNCE会持续以很大强度推远每个负样本。更准确的待验证问题是：属性和结构关系不同的真实负样本，是否形成不同的负向概率质量分布和梯度方向，这些差异是否实际影响冻结节点表示。该问题尚未实测，不构成已确认研究缺陷。
 
-**下一项：** 检查现有可复核冻结检查点和图数据，优先开展零优化步梯度分解；记录正样本概率、逐负样本概率、总负样本质量、有效候选数、关系组分布、query/key向量梯度和编码器参数梯度。若缺少可读取产物，记录证据缺口，不为获得结果启动未经授权训练。
+**现有产物边界与下一项：** Suitable元数据记录了meta_positive/Cora_identity的epoch-150 checkpoint及raw/projected embedding哈希，但该模型是GRACE Z identity contrast加H identity contrast，并非纯GRACE；clean_negative/Cora_global_seed0含negative context prior。二进制向量和对应图数据当前不能从可用读取路径恢复。下一步先从Suitable原始远端产物位置恢复候选checkpoint及图数据并验证哈希；若可恢复，先对Cora identity分支做零优化步诊断试跑，再判断是否需要标准GRACE快照和多seed。若恢复失败，记录证据缺口，不启动未经授权训练。
