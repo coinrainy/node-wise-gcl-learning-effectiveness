@@ -1658,3 +1658,30 @@ MUSE的同配图Table2结果（Cora/CiteSeer/PubMed：82.24/71.14/82.90）未超
 **待研究问题：** 当各来源分支已通过真实节点负样本学会节点身份区分时，最终融合表示是否仍需要独立身份负样本比较？若需要，怎样组织梯度以改善最终融合读出，而不不合理地改变各来源分支训练程度？
 
 这仍是已有GCL方法中存在多种解决方式的问题，不是已确认研究空白。历史Suitable结果只作线索；不按损失数量或参数复杂度推断方法价值。
+
+
+---
+
+## 2026-12-01 — GraphCBV：Anchor Contrast与Feature Fusion Contrast的直接近邻
+
+来源：[W005第十一轮GraphCBV审查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/w005-graphcbv-near-predecessor-audit-round11-2026-12-01.md)、[Pattern Recognition论文DOI](https://doi.org/10.1016/j.patcog.2026.113986)、[作者公开代码固定提交](https://github.com/StudentTYH/GraphCBV/tree/f40b36f32cd8f759279ad63dc6fd7788bea1eca8)。
+
+GraphCBV直接提出两种节点对比策略：
+- **Anchor Contrast：** 原始属性视图分别与多个拉普拉斯滤波视图比较；同一节点的自身项和跨视图项共同作为正向贡献，其他真实节点在视图内及跨视图分母中参与负向竞争。
+- **Feature Fusion Contrast：** 将同一节点的多个滤波视图拼接，再对拼接表示执行节点间对比，其他真实节点参与分母。
+- 两种对比目标通过一个可学习的全局标量alpha自适应融合。
+- 另有高置信度聚类引导的多视图对齐：对融合表示KMeans，再用各视图伪标签训练分类头。
+
+### 项目适配与证据边界
+
+该方法是“分支/锚点对比与最终融合身份对比如何共同组织”的直接近邻，不能把两种对比目标自适应组合本身作为宽泛创新。
+
+但其整体方法不符合本项目正式约束：
+- 作者代码从真实标签计算cluster_num，并将其用于分类头维度和KMeans簇数，预训练依赖真实类别数；
+- 方法目标是聚类，不是冻结编码器线性分类；
+- 公开代码使用全体真实标签ACC选择训练轮次；
+- 固定公开提交中train.py缺少optimizer.zero_grad()，导致梯度跨轮次累积；high_confidence通过argwhere(...)[0]只返回第一个索引；alpha未显式限制范围；训练入口只循环EAT/BAT，虽然setup.py提供其他数据集配置。
+
+出版社全文访问受限，本轮未逐式核对正式论文；以上机制区分以作者摘要/方法概述和固定公开代码为依据。未运行作者代码，不推断代码问题对论文表格的具体影响。
+
+**使用边界：** GraphCBV作为直接近邻和对比目标组织的机制参照，不作为本项目合规底座或实验基线。后续若研究节点级目标参与，需要进一步对照CurGL、ASPECT/AlignGate等节点级任务/表示门控，判断是否已有不依赖真实类别数且保留所有节点身份负样本的方案。
