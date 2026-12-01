@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：** W005已完成B、E方向基础研究及B×E R01–R11第一轮比较，当前开展开放式GCL方法构思与发展。主要使用B/E论文资产及W005已有报告；方法构思与定向文献核查交替推进。不接续旧R12（B×F）待办，不调用W001–W004历史研究、Suitable历史实验或main的SHARED_METHOD_DEVELOPMENT，不启动实验。当前状态以[STATE](STATE.md)为准。
+**当前状态（2026-12-01）：** W005已完成B、E方向基础研究及B×E R01–R11第一轮比较，当前开展开放式GCL方法构思与发展。首轮R01已形成B独立与B×E交叉两条完整方法线，均未定稿。主要使用B/E论文资产及W005已有报告；方法构思与定向文献核查交替推进。不接续旧R12（B×F）待办，不调用W001–W004历史研究、Suitable历史实验或main的SHARED_METHOD_DEVELOPMENT，不启动实验。当前状态以[STATE](STATE.md)为准。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -21,6 +21,11 @@
 B、E方向的论文资产和方向综合已完成；W005 B×E R01–R11已完成第一轮交叉资产映射、完整方法比较、前序发展和项目适配审查。当前工作重心由整理与排查转向主动方法构思。
 
 论文资产用于积累方法认识、启发构思和支持定向核查，不作为必须逐项审查的清单。构思与文献研究交替推进；不要求先证明研究空白，不预设B、E必须组合，不恢复旧候选或旧R12任务。
+
+**首轮开放方法构思成果**
+
+- [R01：全局负样本参与分配与群体来源分层竞争](open-method-development/r01-global-negative-role-allocation-and-group-conditioned-negative-competition-2026-12-01.md)：形成B独立的全局负样本参与分配，以及B×E的群体来源—成员困难度分层竞争。两条方法线均为待发展假设，未定稿、未启动训练。
+
 
 **主要入口**
 - [B方向论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research)
