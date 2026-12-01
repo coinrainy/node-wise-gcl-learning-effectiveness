@@ -4501,3 +4501,15 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **下一项：** 对照GraphCBV全局alpha与CurGL、ASPECT/AlignGate等节点级任务/表示门控，核实是否已有不依赖真实类别数且保留所有节点身份负样本的逐节点目标参与方式。
 - **仓库更新：** 新建W005第十一轮报告；更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP及本LOG。
 - **边界：** 未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 2026-12-01 — 节点级任务分配、表示门控与负样本加权的边界比较（第十二轮）
+
+- **成果：** [w005-node-wise-task-allocation-and-adaptive-contrast-boundary-round12-2026-12-01.md](w005-node-wise-task-allocation-and-adaptive-contrast-boundary-round12-2026-12-01.md)。
+- **比较方法：** GraphCBV、MUSE、ASPECT v2、AlignGate v3、DPCAC、NHGMI、CurGL及AutoSSL/ControlG。
+- **明确区分的机制：** GraphCBV全局对比目标权重；MUSE/ASPECT/AlignGate节点级表示门控；DPCAC/NHGMI节点级负样本加权或候选选择；CurGL节点级任务路由。
+- **关键判断：** 这些机制改变的对象不同，不能把表示门控、负样本重权、候选选择和任务分配统一称为node-wise adaptive learning。
+- **当前待核观察：** 在所有节点始终保留身份对比和真实节点负样本的前提下，是否有必要按节点调整额外融合身份对比或其他辅助比较任务的参与程度。逐节点损失权重可能只是样本重要性调整，尚无依据认定它是独立学习任务。
+- **下一项：** 在202篇论文资产中定向查找是否已有“全节点身份InfoNCE持续保留，同时按节点调整第二个对比/关系任务权重”的完整方法；重点复核CurGL、DPCAC、NHGMI、MUSE、ASPECT/AlignGate和其他多任务方法。
+- **仓库更新：** 新建W005第十二轮报告；更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP及本LOG。
+- **边界：** 未确定正式选题、未修改Suitable、未启动训练。
