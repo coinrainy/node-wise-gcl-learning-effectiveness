@@ -228,7 +228,7 @@ FOSSIL通过属性和结构编码形成节点表示，再使用节点门控融�
 
 ### 3.4 G-Zoom：节点、邻域和子图分别承担不同比较任务
 
-[G-Zoom单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/G_Zoom.md)
+[G-Zoom单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/G_Zoom.md)
 
 G-Zoom将三个不同对象层次放入共享节点编码器：
 
