@@ -5,7 +5,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**已完成第十三至第二十一轮历史研究、B×E资产交叉映射R01、完整方法谱系比较R02及独立反向审查R03。R03补入DKGCCL、CL-GCL、LS-GCL、GL-GCL、G-Zoom、HPoolGCL、MHGC、MSCH、HBSAN、CGEN、CGWD、HALO等遗漏或近期近邻。当前尚未确认研究空白或方法候选；下一步对最接近的负样本集合组织方法开展同题多解比较R04。尚不修改Suitable、不启动训练。**
+- 当前状态：**已完成第十三至第二十一轮历史研究、B×E资产交叉映射R01、完整方法谱系比较R02、独立反向审查R03及负样本集合组织同题多解比较R04。R04确认不同方法分别改变负候选资格、pair权重、群体采样预算、集合多样性或独立群体任务；尚未确认新的独立研究问题。下一步R05回到完整节点级GCL框架，判断具体学习要求是否真实存在。尚不修改Suitable、不启动训练。**
 
 ## 1. 项目目标
 
@@ -15,7 +15,7 @@
 
 ## 2. 当前研究组织与工作状态
 
-**当前生效方向覆盖此前的MD-04接续建议及零优化步梯度分解安排。** R01已完成B/E资产第一轮交叉映射及反向补漏，形成六类不互斥交叉观察，详见[R01报告](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。R02已完成第一轮完整方法谱系和学习过程比较，详见[R02报告](paperwise_problem_collection/be-cross-method-lineage-and-learning-process-comparison-r02-2026-12-01.md)。R03已完成第一轮反向审查，详见[R03报告](paperwise_problem_collection/be-cross-independent-reverse-audit-r03-2026-12-01.md)。反向审查补入多粒度方法和2025–2026年近期近邻，修正了R02的覆盖范围。下一步R04对负样本集合组织的最接近方法进行同题多解比较，不预设研究空白或新方法。重点核查不同群体/成员关系怎样进入正负样本、比较对象、负候选、成员集合、节点表示和最终冻结读出。不先写公式，不把群体当类别，不以添加群体辅助损失作为默认方案。
+**当前生效方向覆盖此前的MD-04接续建议及零优化步梯度分解安排。** R01已完成B/E资产第一轮交叉映射及反向补漏，形成六类不互斥交叉观察，详见[R01报告](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。R02已完成第一轮完整方法谱系和学习过程比较，详见[R02报告](paperwise_problem_collection/be-cross-method-lineage-and-learning-process-comparison-r02-2026-12-01.md)。R03已完成第一轮反向审查，详见[R03报告](paperwise_problem_collection/be-cross-independent-reverse-audit-r03-2026-12-01.md)。反向审查补入多粒度方法和2025–2026年近期近邻，修正了R02的覆盖范围。R04已完成负样本集合组织的同题多解比较，详见[R04报告](paperwise_problem_collection/be-negative-set-organization-same-problem-multiple-solutions-r04-2026-12-01.md)。当前不能将群体负候选、pair权重、群体分组采样、DPP集合选择和独立群体任务合并成一个研究问题。下一步R05回到完整节点级GCL框架，判断具体学习要求是否真实存在。重点核查不同群体/成员关系怎样进入正负样本、比较对象、负候选、成员集合、节点表示和最终冻结读出。不先写公式，不把群体当类别，不以添加群体辅助损失作为默认方案。
 
 
 阶段0（研究边界与资料约定）已完成；阶段1（总体GCL研究认识）已于2026-11-30通过验收并正式关闭。
@@ -1171,3 +1171,12 @@
 - **质量判断：** “群体关系调整负样本”“节点与群体共同训练”“多粒度节点/子图学习”均不是宽泛研究空白。仍可继续核查的具体观察是：在保留节点实例对比任务的前提下，群体/成员关系怎样影响同一节点多个真实负样本在共同分母中的联合参与；尚未证明这一观察未被前作解决。
 - 下一项R04：对Probing Negative Sampling、PNS、GRAIL、GDCL、S3-CL、GraphTP、DPCAC、DCMSL、HSAN、MHGC、MSCH、CGEN、CGWD等最接近方法进行同题多解比较，明确它们改变的是负候选资格、pair权重、集合选择、分组采样、合成负对象还是独立群体任务。之后再判断是否存在具体学习要求。
 - 本轮未形成正式研究问题或新方法，未修改Suitable、未启动训练。
+
+## 95. 负样本集合组织的同题多解比较 R04（2026-12-01）
+
+- 已围绕一个当前节点的多个真实负样本，区分六种作用位置：候选资格、实际抽样、单项pair作用、集合内部关系、独立群体比较任务、多粒度共同训练。
+- 已比较Probing Negative Sampling/PNS、GRAIL、GDCL、S3-CL、GraphTP、DPCAC、DCMSL、HSAN、MHGC、MSCH、HBSAN、CGEN、CGWD及相关群体/子图任务。
+- **关键认识：** DPP集合多样性、伪群体分组采样、pair-level权重、候选过滤和独立群体对比是不同机制。GRAIL明确提出等量困难负采样及balanced loss，但公开代码中的Sel_Pos/Sel_Neg为空，loss.py调用未定义bal_loss，实际实现无法复原。Probing Negative Sampling的DPP在选择阶段考虑负集合内部关系，最终节点InfoNCE没有负—负直接损失项。MHGC/MSCH已将群体关系与多粒度pair/任务结合，不能忽略。
+- **当前判断：** “群体关系影响多个真实负样本的共同作用”仍只是待核查观察，不是已确认研究空白。尚未证明其超出pair权重、伪群体均衡采样、DPP集合选择或多粒度群体任务。
+- **下一项R05：** 回到完整节点级GCL框架，判断不同真实负样本是否承担可说明且未被前作覆盖的判别要求；逐项核对最接近方法，不扩大文献名单、不先写公式。若无独立学习要求，允许撤回该入口并转向其他B×E交叉方式。
+- 未形成正式研究问题或方法，未修改Suitable、未启动训练。
