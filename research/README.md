@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：已完成候选完整学习过程审查、方法谱系研究、A/B/C直接前作对照，以及MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate v3、FB-GCL等多来源方法的训练职责比较。原候选一A/B/C已降级为训练组织草图，pairwise rank的独立价值未证；候选二继续暂停。当前更值得发展的路线是：保留MUSE式属性/上下文双来源及分支节点身份InfoNCE，研究AlignGate式通道独立训练与alignment-only融合能否形成适合真实同配属性图的完整方法。该路线有明确前作依据，但向属性/上下文来源迁移的价值、新颖性及冻结分类收益均未确认。下一步严格审查MUSE→AlignGate式发展路线，不启动训练。**
+**当前状态（2026-12-01）：已完成候选审查、方法谱系研究、A/B/C直接前作对照，以及多来源表示与融合任务比较。第八轮进一步逐式审查MUSE与AlignGate v3的训练机制、梯度路径和同配图适配性。原候选一A/B/C已降级为训练组织草图，pairwise rank独立价值未证；候选二继续暂停。上一轮MUSE→AlignGate直接迁移路线已降级：MUSE控制器由独立相似度/全图约束目标训练，AlignGate的uniformity偏差不能直接套用；MUSE融合InfoNCE在Cora有作者消融支持，直接删除存在风险。当前重点是分支节点身份对比与最终融合节点身份对比如何共同组织、梯度如何影响来源表示及最终冻结读出。尚未形成已确认方法或研究空白，不启动Suitable训练。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -120,7 +120,7 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 
 ## 当前工作：开放式方法发展第一轮
 
-本轮已完成A/B/C与NeRS、MUSE、AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F等完整方法的直接对照。A/B/C降级为训练组织草图，pairwise rank的独立价值未证；共享GNN输出后的两个投影不能直接称为独立属性/结构来源。AlignGate v3提供了多通道身份对比与alignment-only门控的完整发展案例。下一步转向多来源节点表示与融合任务的训练职责分配，比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL；候选二继续暂停，不启动Suitable训练。
+第八轮对MUSE与AlignGate v3进行逐式训练机制及梯度路径审查，发现上一轮MUSE→AlignGate直接迁移路线过早：MUSE的控制器目标与AlignGate的alignment-only门控不同，且MUSE融合InfoNCE在Cora有作者消融支持，不能直接删除。该路线降级为待验证假设。当前研究重点调整为分支身份对比与最终融合身份对比如何共同组织，以及它们对来源分支和最终冻结表示的梯度作用。下一步统一比较ASP 2023、ASP-adaptive、MUSE、NeRS、AlignGate、AMPGCL和FB-GCL的完整目标、梯度路径、负样本池及最终读出；不启动Suitable训练。
 
 - [逐篇论文问题收集总索引](paperwise_problem_collection/README.md)
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
@@ -197,3 +197,5 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [候选一A/B/C与成熟多来源GCL方法的完整对照（第六轮）](w005-candidate-one-direct-predecessor-comparison-round6-2026-12-01.md)：对照NeRS、MUSE、AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F等，修正候选一的来源表示与pairwise rank含义，并调整后续研究入口。
 
 - [多来源节点表示与融合任务的完整方法发展比较（第七轮）](w005-multisource-representation-and-fusion-task-development-round7-2026-12-01.md)：比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate v3和FB-GCL，形成MUSE式属性/上下文视图与AlignGate式alignment-only融合的待发展路线。
+
+- [MUSE与AlignGate的完整训练机制审查及发展路线修订（第八轮）](w005-muse-aligngate-transfer-audit-and-route-revision-round8-2026-12-01.md)：修正MUSE控制器梯度路径与AlignGate偏差诊断的适用范围；结合MUSE的融合目标消融和同配图作者结果，将直接迁移路线降级，转向分支身份与融合身份目标的共同组织问题。
