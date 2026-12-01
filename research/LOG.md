@@ -4436,3 +4436,15 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **下一项：** 围绕MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL，比较输入来源、分支编码、身份负样本、关系目标、融合目标、参数更新和最终读出；判断alignment-only门控能否自然用于属性/结构来源，并检查pairwise rank是否应撤回。
 - **仓库更新：** 新建W005第六轮报告；新增F分支AlignGate_v3.md，标记ASPECT.md为v2；更新F方法目录、F LOG、main SHARED_METHOD_DEVELOPMENT、W005 STATE、README、RESEARCH_GUIDE、ROADMAP。
 - **边界：** 未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 2026-12-01 — 多来源节点表示与融合任务的完整方法发展比较（第七轮）
+
+- **成果：** [w005-multisource-representation-and-fusion-task-development-round7-2026-12-01.md](w005-multisource-representation-and-fusion-task-development-round7-2026-12-01.md)。
+- **研究范围：** 完整比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate v3和FB-GCL的输入来源、分支目标、融合目标、控制器更新和最终读出。
+- **核心认识：** 多来源GCL中的分支身份对比、融合身份对比、分支关系目标、融合关系目标、alignment-only门控和交替控制器是不同训练组织，不能统一称为多视图融合。
+- **更有依据的发展路线：** 保留MUSE式属性/上下文双来源及分支身份InfoNCE，研究AlignGate式通道独立训练与alignment-only融合能否形成适合真实同配属性图的完整方法。相对MUSE，潜在改变是去掉融合InfoNCE对分支的门控加权梯度，并将控制器目标改为融合表示跨观察alignment；相对AlignGate，输入来源由低/高频谱通道改为属性/上下文图视图。
+- **风险：** alignment稳定性不等于分类价值；分支InfoNCE可能重复；融合表示没有直接负向比较；共享GNN仍会受两路分支损失共同更新；该迁移可能只是直接应用AlignGate的未来工作建议。
+- **当前判断：** 这条路线比pairwise rank更有成熟方法依据，但新颖性和分类价值尚未确认。候选一A/B/C不再作为同层级候选；候选二继续暂停。
+- **下一项：** 严格审查MUSE的门控加权梯度、AlignGate的alignment-only门控在属性/上下文视图中的适用性，以及相对ASP-adaptive、AMPGCL、NeRS、FB-GCL的实质差异。先形成完整方法发展方案，不启动训练。
+- **边界：** 未确定正式选题、未修改Suitable、未启动训练。
