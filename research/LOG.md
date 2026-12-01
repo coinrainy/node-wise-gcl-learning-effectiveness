@@ -4205,3 +4205,14 @@ F方向补漏完成。没有扩大论文池或重新阅读全部资产，没有�
 另外将LS-GCL、MHGC、RCLG、HALO、CGWD、RGC、MLGCL、MSCH、h-GCL、M3SGCL作为边界方法纳入，避免只看熟悉的少数论文。
 
 本轮未使用Suitable或W001–W004历史实验，没有新增大规模外部搜索、没有设计方法、没有宣布研究空白或启动训练。保留DKGCCL、IGCL-CS、HPoolGCL、HCL、MTGCL、ROSEN、FOSSIL、STAR等具体公式、实现、负池及冻结读出缺口。下一项进入R2-03，比较RQ5多表示来源与最终节点表示。
+
+
+---
+
+## 2026-12-01 — W005 R2-03：不同表示来源的学习职责与最终节点表示形成
+
+新增[R2-03不同表示来源与最终节点表示比较](paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)。本轮围绕RQ5比较ASP 2023/ASP-adaptive、LCN、MUX-GCL、Sp2GCL、MERIT、MUSE、FB-GCL、ASPECT、GTCA、Str-GCL、GraphECL、CDLG/SMDGCL等完整方法，复用F方向已有原文/代码核查，不重新阅读全部202篇论文。
+
+**主要认识：** 表示来源、比较任务、参数更新和最终读出是不同层次。多个表示不自动意味着多个独立语义任务；同节点身份比较跨层/跨编码器执行仍可能是同一学习要求。分支分别训练后组合与对融合表示直接施加目标不同。MERIT EMA target、Str-GCL辅助分支和GraphECL的GNN分支承担训练参照，但不进入最终读出；MUSE/ASPECT对融合表示直接施加节点身份目标；GTCA两套编码器共同判断关系并接受多正节点比较。ASP-adaptive的分支求和向量没有独立对比目标，不能仅凭分支loss断言最终融合表示直接受训练。逐节点通道权重不等于群体成员贡献，通道分解也不自动证明语义解耦。
+
+本轮未使用W001–W004/Suitable历史实验，没有扩大外部搜索，没有设计方法或损失，没有宣布研究空白或启动训练。保留MUSE正式版/源码、FB-GCL实现、ASPECT源码、GTCA分块索引、MERIT论文—代码损失差异、GraphECL负分母及部分通道方法实现缺口。下一项先对R2三份报告进行整体校准，再进入R3研究机会判断。
