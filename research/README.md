@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：已完成第十三至第十八轮连续研究。第十三至十七轮审查节点级辅助任务权重、额外任务独立目的、中心—成员关系依据、成员任务组织方式及其独立价值；当前暂停节点级成员任务权重和简单成员任务组合。第十八轮重新回到R1负向学习问题，比较负样本筛选、连续权重、困难度采样、有限间隔/hinge、相对排序和signed target。当前保留一个待核问题：在所有真实节点仍参与负向比较的前提下，不同负样本是否需要不同的最低身份分离要求；但InfoNCE自身已有自适应梯度，SUGRL/GraphRank/RELGCL/C2F/NeRS/Node Similarity等已覆盖大量近邻机制，不能直接把InfoNCE+margin当方法。下一步判断显式有限分离是否提供已有InfoNCE及关系目标无法替代的学习行为，不启动Suitable训练。**
+**当前状态（2026-12-01）：已完成第十三至第十九轮连续研究。第十三至十七轮审查节点级辅助任务、成员关系任务及其独立价值；当前暂停节点级成员任务权重和简单成员任务组合。第十八轮提出待核问题：所有真实节点继续作为负样本时，不同负样本是否需要不同的最低身份分离要求。第十九轮进一步推导InfoNCE与hinge的梯度：简单InfoNCE+hinge不能实现有限负向推动，因为hinge满足后，InfoNCE对该负样本的梯度仍然存在。main要求保留真实节点负样本，不限定具体对比损失，因此可研究保留全部真实负样本但改变负向目标形式；但InfoNCE是否存在值得修正的过度负向推动、有限分离是否优于已有关系目标仍未证明。当前不形成方法候选，不构造新公式。下一步核查已有方法是否实现相同的有限分离行为，不启动Suitable训练。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -120,7 +120,7 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 
 ## 当前工作：节点级辅助任务参与方式的前作核查与研究判断
 
-第十八轮重新回到R1负向学习问题，区分负样本候选参与、连续权重、困难度采样、有限间隔/hinge和相对排序。SUGRL、GraphRank、RELGCL、C2F已覆盖多种有限比较要求；ProGCL/AUGCL/AdaS/PHASES覆盖可靠性、连续权重、采样和屏蔽；NeRS/Node Similarity覆盖关系依据进入负向作用。当前仅保留一个待核问题：所有真实节点继续作为负样本时，不同节点是否需要不同的最低身份分离要求。不能直接组合InfoNCE与固定margin，下一步先判断有限分离是否提供已有InfoNCE和关系目标不能替代的学习行为。
+第十九轮明确了项目约束：保留真实节点负样本，不等于必须原样保留InfoNCE公式。InfoNCE对真实负样本的梯度通常持续存在；简单增加hinge后，hinge满足但InfoNCE仍继续推动，因此不能实现整体有限负向压力。若要研究有限分离，需要改变原有负向项的作用方式，同时保留所有真实节点作为负向比较对象。下一步核查SUGRL、GraphRank、RELGCL、C2F、NeRS、Node Similarity是否已经实现相同的有限分离行为，并判断InfoNCE自身是否存在值得修正的负向推动。
 
 - [逐篇论文问题收集总索引](paperwise_problem_collection/README.md)
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
@@ -219,3 +219,5 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [独立成员关系任务的价值与现有对照审查（第十七轮）](w005-independent-member-task-value-and-existing-controls-round17-2026-12-01.md)：对照FOSSIL、gCooL、S3-CL与N2N/NCLA/ML²-GCL，并结合作者消融及W001/W004历史证据，判断独立成员任务是否提供了无法替代的分类价值。
 
 - [负样本比较要求与有限分离机制的定向审查（第十八轮）](w005-negative-comparison-requirement-and-finite-separation-audit-round18-2026-12-01.md)：比较ProGCL、AUGCL、AdaS、PHASES、SUGRL、GraphRank、RELGCL、C2F、NeRS及Node Similarity，区分候选参与、连续权重、有限分离与相对排序。
+
+- [有限分离要求的梯度含义与项目负样本约束审查（第十九轮）](w005-negative-margin-gradient-semantics-and-project-boundary-round19-2026-12-01.md)：推导InfoNCE与hinge组合的梯度，区分保留真实节点负样本与保留原样InfoNCE公式，并明确有限分离需要改变的目标位置。
