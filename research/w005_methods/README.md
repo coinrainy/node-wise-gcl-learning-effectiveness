@@ -33,7 +33,7 @@
 | [CaliGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/536857ffd0f152ad8ef8990d2000e8c54d177c30/research/w005_methods/CaliGCL.md) | B5/F；复用F主文档，原文核心已核，公式/实现边界，B比较见R5 |
 | [E2Neg](E2Neg.md) | B6；复用历史、原文与059c5baa主代码；训练图/中心身份、谱和增强alias边界 |
 | [GraphTP](GraphTP.md) | B6；v1完整核心机制/作者实验，正式全文与源码/读出待核 |
-| [GRAIL](GRAIL.md) | B6；部分已核：出版社预览及迁移仓库a1e1f24d外围框架，核心选择及balanced loss缺失 |
+| [GRAIL](GRAIL.md) | B6；论文明确伪簇等量困难负样本与balanced loss；固定作者主分支sel_pos/sel_neg为空、bal_loss未定义，核心实现不可复原；冻结LogReg评价代码已核 |
 | [B2-Sampling](B2_Sampling.md) | B6/H2；部分已核：正式摘要、作者主页/报告文字；新定位作者PDF但超时，全文/实现未得 |
 | [ImGCL](ImGCL.md) | B6；正式原文核心机制/实验，真实类别数及不均衡协议限制 |
 | [DPCAC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/a88479277577710f6cd88dcbeee70b484ee4df63/research/w005_methods/DPCAC.md) | B6/E；共享E主文档，双同组降权与节点—社区目标、任务边界 |
