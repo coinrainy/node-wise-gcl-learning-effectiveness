@@ -486,3 +486,56 @@ W004实验复盘记录了179组训练/续训条件，但其中存在共享前缀
 - 未确定最终研究方向，未修改Suitable，未启动训练。
 
 本轮成果是两个候选的完整学习过程审查和实质修订，不是最终方法或新颖性证明。
+
+## 十、主要研究资料与证据边界
+
+### 10.1 W005共同研究基础
+
+- [R1共同GCL研究问题地图](paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)
+- [R2-01节点关系角色与负样本集合组织](paperwise_problem_collection/R2-01-node-relation-roles-and-negative-set-organization-2026-12-01.md)
+- [R2-02群体成员共同学习与多粒度对象](paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)
+- [R2-03不同表示来源与最终节点表示](paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)
+- [R3-04剩余共同问题与跨问题维度复核](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)
+- [W005第一轮开放式方法发展](W005_OPEN_METHOD_DEVELOPMENT_ROUND1_2026-12-01.md)
+
+### 10.2 候选一近邻方法资产
+
+- [Node Similarity](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/Node_Similarity.md)
+- [FD4GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/FD4GCL.md)
+- [WLGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/WLGCL.md)
+- [CAMEL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/CAMEL.md)
+- [AMPGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/AMPGCL.md)
+- [GTCA](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/GTCA.md)
+- [RELGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/RELGCL.md)
+- [SUGRL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SUGRL.md)
+- [C2F](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/C2F.md)
+- [GraphECL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/GraphECL.md)
+- [MUSE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MUSE.md)
+- [FB-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/FB_GCL.md)
+- [CDLG](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/CDLG.md)
+- [SMDGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/SMDGCL.md)
+
+### 10.3 候选二近邻方法资产
+
+- [N2N](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/N2N.md)
+- [NCLA](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/NCLA.md)
+- [gCooL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/gCooL.md)
+- [DCMSL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DCMSL.md)
+- [G-Zoom](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/G_Zoom.md)
+- [CurGL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/CurGL.md)
+- [FOSSIL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/FOSSIL.md)
+- [H²CL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/H2CL.md)
+
+### 10.4 W001—W004与Suitable历史资产
+
+- [W001成员支持节点对比](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/W001_MEMBER_SUPPORTED_NODE_CONTRAST_2026-11-27.md)
+- [W001群体竞争学习发展](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/W001_GROUP_COMPETITION_LEARNING_DEVELOPMENT_2026-11-27.md)
+- [W001负样本重复竞争](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/W001_NEGATIVE_REDUNDANCY_COMPETITION_2026-11-28.md)
+- [W001代表负样本集合学习](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/W001_REPRESENTATIVE_NEGATIVE_SET_LEARNING_2026-11-28.md)
+- [W003 R8证据与比较](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w003-open-gcl/research/W003_R8_EVIDENCE_AND_COMPARISON_2026-11-27.md)
+- [W004 R7共同特征共享与实际节点竞争](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/W004_SHARED_MEMBER_CONTRAST_DEVELOPMENT_R7_2026-11-28.md)
+- [W004 R8共同判别驱动的成员学习](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/W004_COMPETITION_SHARED_FEATURE_DEVELOPMENT_R8_2026-11-28.md)
+- [W004实验阶段复盘](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/W004_EXPERIMENT_PHASE_REVIEW_2026-11-28.md)
+- [Suitable已有GCL实验现象梳理](https://github.com/coinrainy/Suitable/blob/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8/reports/experiment_phenomena/README.md)
+
+上述W001—W004和Suitable资料用于恢复历史方法、实现与实验线索；其中作者代码的静态检查不等于运行复现，Suitable历史结果也不等于严格匹配的统一对照。所有未核实的实现和评价细节均保留证据边界。
