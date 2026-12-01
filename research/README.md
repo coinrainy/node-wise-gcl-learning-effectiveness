@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：R1/R2已完成；R3-01至R3-03机会初筛与定向核查已完成，机会A和机会B的宽泛表述均已撤回，尚未形成已确认研究机会。下一项R3-04重新检查R1六个问题及C1–C3跨问题维度。尚未确定正式选题或方法。**
+**当前状态（2026-12-01）：R1/R2已完成；R3-01至R3-04首轮研究机会筛查已完成，尚未形成已确认研究机会。机会A/B宽泛表述均已撤回。下一项转向成熟GCL问题下不同完整解决方式的发展比较，不再以寻找未被研究的空白为前提。尚未确定正式选题或方法。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -120,7 +120,7 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 
 ## 当前工作：R3研究机会判断
 
-R1已形成六个有论文依据的共同研究问题；R2-01、R2-02、R2-03已分别比较RQ1/RQ2、RQ3/RQ4、RQ5的不同完整解决方式，R2整体校准也已完成。R3-01至R3-03已完成首轮机会筛查。机会A宽泛表述被B/F已有方法大幅覆盖；机会B宽泛表述被E/F已有群体、成员和多粒度方法大幅覆盖，历史项目也未证明成员特异性增益。两者均已撤回为正式研究机会，窄问题只作为未验证观察保留。下一项R3-04重新检查R1六个共同研究问题及C1–C3跨问题维度，识别此前B/E/F兴趣可能遮蔽的其他具体学习要求；不强迫从已有两个兴趣中选方向。
+R1已形成六个有论文依据的共同研究问题；R2三组完整方法比较和整体校准已完成。R3-01至R3-04完成了首轮机会筛查：机会A/B宽泛表述均已撤回，RQ1-B/RQ4/RQ5已有丰富方法，RQ6保留为按需问题，C1–C3作为跨问题维度。当前没有已确认研究机会。下一项不再要求寻找未被研究的问题，而是从已有成熟GCL问题出发，比较不同完整解决方式是否仍有值得发展的空间；研究贡献可以来自有依据且有实质差异的解决方式。B与项目的直接关联较强，但不是正式选题；E/F可独立或自然交叉。
 
 - [逐篇论文问题收集总索引](paperwise_problem_collection/README.md)
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
@@ -170,4 +170,5 @@ R1已形成六个有论文依据的共同研究问题；R2-01、R2-02、R2-03已
 - [W005 R2整体校准](paperwise_problem_collection/R2-cross-problem-calibration-2026-12-01.md)：已完成RQ1–RQ5边界、跨报告论文身份与自然交叉校准。
 - [W005 R3-01研究机会初筛与历史证据校准](paperwise_problem_collection/R3-01-paper-grounded-opportunity-screening-and-history-calibration-2026-12-01.md)：已完成初筛与历史证据校准。
 - [W005 R3-02逐节点负样本参与与比较任务组织](paperwise_problem_collection/R3-02-node-wise-negative-task-and-candidate-role-coverage-audit-2026-12-01.md)：机会A宽泛表述已撤回。
-- [W005 R3-03群体成员关系独立学习价值](paperwise_problem_collection/R3-03-group-member-independent-learning-value-audit-2026-12-01.md)：机会B宽泛表述已撤回；下一项为R3-04重新检查R1其他问题。
+- [W005 R3-03群体成员关系独立学习价值](paperwise_problem_collection/R3-03-group-member-independent-learning-value-audit-2026-12-01.md)：机会B宽泛表述已撤回。
+- [W005 R3-04 R1剩余共同问题与跨问题维度复核](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)：R3首轮筛查完成，下一项转向成熟GCL问题下不同完整解决方式的发展比较。
