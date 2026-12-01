@@ -153,7 +153,7 @@ W005当前方法研究只使用W005-B、W005-E论文资产及W005自身已经形
 - [B方向STATE与方法索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research)
 - [E方向STATE与方法索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning/research)
 - [阶段1总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)
-- [B×E交叉研究与方法比较R01–R11](README.md#当前方法研究资产)
+- [B×E交叉研究与方法比较R01–R11](README.md#当前工作开放式gcl方法构思与发展)
 
 当前不预设具体研究问题、方法框架、默认底座或候选数量。可以从B或E单独发展，也可以在实际学习机制之间发现联系后自然交叉。方法构思可以先于完整文献审查；当某个思路需要进一步理解时，再定向调用论文资产并修订。
 
