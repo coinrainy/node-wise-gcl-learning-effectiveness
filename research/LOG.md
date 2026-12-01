@@ -4488,3 +4488,16 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **下一项：** 比较最终融合身份损失更新所有来源、与分支损失分开更新、跨来源身份对比替代最终融合身份对比、alignment-only门控与分支身份损失等不同完整训练组织。先核实成熟先例和作者证据，再发展少量完整方案。
 - **仓库更新：** 新建W005第十轮报告；更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP和本LOG。
 - **边界：** 未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 2026-12-01 — GraphCBV直接近邻与作者代码核查（第十一轮）
+
+- **成果：** [w005-graphcbv-near-predecessor-audit-round11-2026-12-01.md](w005-graphcbv-near-predecessor-audit-round11-2026-12-01.md)。
+- **论文身份：** Tao et al., *Convolution-aware Multi-view Graph Contrastive Learning*, Pattern Recognition 180 (2026), 113986, DOI 10.1016/j.patcog.2026.113986。出版社全文访问受限；核摘要、方法概述和作者公开代码固定提交f40b36f32cd8f759279ad63dc6fd7788bea1eca8。
+- **直接近邻机制：** Anchor Contrast逐项比较原始视图与滤波视图；Feature Fusion Contrast对拼接后的多视图节点表示进行节点间比较；两项通过可学习全局标量alpha融合。另有高置信度聚类引导的多视图对齐。
+- **项目边界：** 代码从真实标签计算cluster_num，作为分类头输出维度和KMeans簇数，违反不使用真实类别数要求；任务为聚类而非冻结线性分类。代码用全体标签ACC选择训练轮次。
+- **代码问题：** train.py缺少optimizer.zero_grad()，梯度跨轮次累积；high_confidence通过argwhere(...)[0]只返回第一个索引；alpha未约束到[0,1]；训练入口只循环EAT/BAT，尽管setup.py包含其他数据集配置。
+- **研究判断：** “Anchor Contrast与Feature Fusion Contrast自适应融合”已有直接先例，不能作为宽泛创新主张。GraphCBV整体不符合项目边界，不纳入候选或合规基线，但其对比目标组织是重要机制参照。
+- **下一项：** 对照GraphCBV全局alpha与CurGL、ASPECT/AlignGate等节点级任务/表示门控，核实是否已有不依赖真实类别数且保留所有节点身份负样本的逐节点目标参与方式。
+- **仓库更新：** 新建W005第十一轮报告；更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP及本LOG。
+- **边界：** 未确定正式选题、未修改Suitable、未启动训练。
