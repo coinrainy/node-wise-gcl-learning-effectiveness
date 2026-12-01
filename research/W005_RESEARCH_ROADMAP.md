@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**P001–P202收集、全量问题重组及三组深入比较首轮已完成；覆盖复盘和B方向遗漏补充已完成，下一项转入E方向补漏，再处理F，之后修订并整体校准；尚未确定正式选题或完整方法。**
+- 当前状态：**P001–P202收集、全量问题重组及三组深入比较首轮已完成；覆盖复盘和B、E方向遗漏补充已完成，下一项转入F方向补漏，之后修订三份报告并整体校准；尚未确定正式选题或完整方法。**
 
 本路线说明W005后续研究如何组织。阶段历史、论文机制和证据保留在对应报告及[LOG](LOG.md)中；当前工作以[STATE](STATE.md)为准。
 
@@ -256,7 +256,8 @@ R04随后补核了[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023
 - 已完成：[学习任务组织与最终节点表示形成的深入比较](paperwise_problem_collection/task-organization-and-final-node-representation-comparative-development-2026-12-01.md)。
 - 已完成：[B/E/F三组深入比较覆盖范围与片面性复盘](paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)。
 - 已完成：B方向遗漏补充与反向核查，并修订B深入比较原报告。
-- 下一项：E方向遗漏补充；之后处理F并修订三份比较报告，再开展B/E/F整体研究机会整合。
+- 已完成：E方向遗漏补充与反向核查，并修订E深入比较原报告。
+- 下一项：F方向遗漏补充；完成后修订F报告，再开展B/E/F整体研究机会整合。
 - P001–P202首轮收集、全量问题重组及三组完整方法深入比较均已完成。后续工作转向B/E/F三组整体校准，按实际问题和完整学习方式判断联系与发展空间；不重新收集论文，不把任何暂定观察直接升级为研究空白或正式选题。
 
 
@@ -268,3 +269,8 @@ R04随后补核了[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023
 ## 10. B方向遗漏补充完成后的接续（2026-12-01）
 
 B方向补漏报告：[B方向遗漏补充与反向核查](paperwise_problem_collection/B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)。原B深入比较已追加修订说明。后续不再重复B分支主题地图或重新阅读B方向全部论文。下一项转入E方向，按复盘中列出的个体—群体联合关系、群体训练单位、层次成员参与和多来源关系定向补漏；之后处理F。完成三组补漏和原报告修订后，再开展整体校准。
+
+
+## 11. E方向遗漏补充完成后的接续（2026-12-01）
+
+E方向补漏报告：[E方向遗漏补充与反向核查](paperwise_problem_collection/E-group-member-omission-supplement-and-reverse-check-2026-12-01.md)。原E深入比较已追加修订说明。下一项转入F方向，复用已有资产补齐逐节点任务路由、任务时间安排、共享编码器梯度协调、全局任务权重以及通道/辅助任务组织；不重读全部F资产，不重复E的群体对象分类。完成F补漏和原报告修订后，再开展B/E/F整体校准。
