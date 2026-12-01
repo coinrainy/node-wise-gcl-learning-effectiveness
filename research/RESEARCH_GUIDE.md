@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态：已完成第十三至第十七轮对节点级辅助任务参与、额外任务独立目的、中心—成员关系依据、成员任务组织方式及独立价值的连续审查。N2N/NCLA/ML²-GCL主要改变节点身份对比内部的邻域/正样本对象；FOSSIL、gCooL、S3-CL已覆盖在身份对比之外增加子图/群体任务的完整组织。作者消融和Suitable W001/W004历史证据尚未建立成员任务相对身份对比/自身属性辅助的稳定独立分类价值；FOSSIL等仍是重要完整方法先例，但不能把增加成员任务本身当作新贡献。当前暂停发展节点级成员任务权重和简单成员任务组合。下一步回到R1六项共同GCL研究问题地图，重新检查其他尚未充分发展的学习困难，不启动Suitable训练。**
+**当前状态：已完成第十三至第十八轮连续研究。第十三至十七轮审查节点级辅助任务权重、额外任务独立目的、中心—成员关系依据、成员任务组织方式及其独立价值；当前暂停节点级成员任务权重和简单成员任务组合。第十八轮重新回到R1负向学习问题，比较负样本筛选、连续权重、困难度采样、有限间隔/hinge、相对排序和signed target。当前保留一个待核问题：在所有真实节点仍参与负向比较的前提下，不同负样本是否需要不同的最低身份分离要求；但InfoNCE自身已有自适应梯度，SUGRL/GraphRank/RELGCL/C2F/NeRS/Node Similarity等已覆盖大量近邻机制，不能直接把InfoNCE+margin当方法。下一步判断显式有限分离是否提供已有InfoNCE及关系目标无法替代的学习行为，不启动Suitable训练。**
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -171,7 +171,7 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：R3-04 R1剩余共同问题与跨问题维度复核，详见[报告](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)。
 - 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
 - 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。A/B/C的比较是历史研究记录，不构成当前研究路线。
-- 当前工作：已完成[第十三轮节点级辅助任务参与方式排重](w005-node-wise-auxiliary-task-participation-audit-round13-2026-12-01.md)至[第十七轮独立成员任务价值审查](w005-independent-member-task-value-and-existing-controls-round17-2026-12-01.md)。成员任务本身已有成熟GCL先例，作者消融与W001/W004历史证据尚未建立其相对身份对比/自身属性辅助的稳定独立分类价值。当前暂停节点级成员任务权重及简单成员任务组合，下一步回到R1六项共同GCL研究问题地图和B/E/F整体重组，重新检查其他尚未充分发展的学习困难。未启动实验。
+- 当前工作：已完成[第十八轮负样本比较要求与有限分离机制审查](w005-negative-comparison-requirement-and-finite-separation-audit-round18-2026-12-01.md)。当前只保留一个待核问题：在所有真实节点仍参与负向比较的前提下，不同负样本是否需要不同的最低身份分离要求。下一步对照SUGRL、GraphRank、RELGCL、C2F、NeRS和Node Similarity，判断有限分离是否提供已有InfoNCE及关系目标无法替代的学习行为；不构造InfoNCE+固定margin的表面组合。未启动实验。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
 P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉。候选及近邻方法核查以W005 STATE和开放式方法发展报告为准。
