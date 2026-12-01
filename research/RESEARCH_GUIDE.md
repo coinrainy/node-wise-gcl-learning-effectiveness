@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态（2026-12-01）：当前工作已转向B×E交叉方法研究。先比较群体/成员关系改变单个负样本角色、群体/成员作为比较对象、群体/成员关系组织多个真实负样本共同参与这三种实际交叉位置；第三类优先核查但未确认研究机会。原候选一、候选二及MD-03/MD-04有限比较路线暂停，零优化步梯度分解暂停。下一步复用B/E完整方法资产完成定向比较，不重新精读全部论文、不先写公式、不启动训练。详见[当前STATE](STATE.md)和[B×E纠偏报告](paperwise_problem_collection/BE-cross-negative-set-organization-reorientation-2026-12-01.md)。
+**当前状态（2026-12-01）：B/E资产系统交叉映射R01已完成，识别六类不互斥的实际交叉位置；未选定优先方向或研究问题。原候选一、候选二及MD-03/MD-04有限比较路线暂停，零优化步梯度分解暂停。下一步R02按交叉方式比较完整GCL方法和前序发展，随后进行独立反向审查；不重新精读全部论文、不先写公式、不启动训练。详见[当前STATE](STATE.md)和[R01资产交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -171,7 +171,7 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：R3-04 R1剩余共同问题与跨问题维度复核，详见[报告](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)。
 - 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
 - 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。A/B/C的比较是历史研究记录，不构成当前研究路线。
-- **当前工作：** 按用户最新要求开展B×E交叉方法研究。先比较三种实际交叉位置：群体关系改变当前节点与单个真实负样本的角色；群体/成员本身成为比较对象；群体/成员关系组织同一节点的多个真实负样本共同参与。第三类为优先核查入口，不预设为研究空白。复用B/E完整方法资产及W001 R19/R21/R24/R25历史证据，不重新逐篇精读202篇论文、不先写公式、不修改Suitable或启动训练。详见[B×E纠偏报告](paperwise_problem_collection/BE-cross-negative-set-organization-reorientation-2026-12-01.md)。
+- **当前工作：** R01已完成B/E资产第一轮系统交叉映射，识别六类不互斥交叉位置。下一步R02比较各类方法的完整学习过程、前序关系、负样本实际作用、成员/群体比较对象、共享参数更新和最终冻结读出；不预设第三类或其他类别优先，不形成方法候选。复用B/E资产及W001/W004历史证据，不重新逐篇精读202篇论文、不先写公式、不修改Suitable或启动训练。详见[R01报告](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
 P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉。候选及近邻方法核查以W005 STATE和开放式方法发展报告为准。
