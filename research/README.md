@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：已完成两个候选审查、候选一近邻对照、A/B/C训练组织推演，以及完整GCL方法谱系与前作发展研究。已深入复用GSC/FOSSIL、ProGCL、ASP/ASP-adaptive、N2N/NCLA等完整方法，纠正AAAI 2023 ASP与TNNLS 2025同名ASP框架的谱系误读。候选一仍保留A/B/C比较，核心差异是属性与结构关系是否应分别保留相对节点顺序；候选二仍为待澄清的成员集合比较问题。新颖性和分类价值均未确认。下一步继续候选一与NeRS、MUSE、ASPECT、CDLG/SMDGCL的逐式对照，不启动训练。**
+**当前状态（2026-12-01）：已完成两个候选审查、方法谱系研究，以及候选一A/B/C与NeRS、MUSE、AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F等的直接对照。A/B/C已降级为训练组织草图：主要组成已有成熟前作，pairwise rank的独立价值未证；原方案两个投影头共享同一GNN输入，不能直接称为独立属性/结构表示。候选二继续暂停。新发现的重点入口是多来源表示与融合任务的训练职责分配，AlignGate v3提供完整方法证据，但向属性/结构来源迁移尚未验证。下一步比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL的完整训练组织，不启动训练。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -120,7 +120,7 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 
 ## 当前工作：开放式方法发展第一轮
 
-本轮从两个初步候选出发，已完成完整训练过程审查、候选一近邻前作核查、A/B/C节点级推演，以及完整GCL方法谱系与前作发展研究。通过GSC→FOSSIL、ProGCL、N2N/NCLA及ASP/ASP-adaptive等案例，进一步明确了完整方法如何在前作基础上改变学习过程，并修正了AAAI 2023 ASP与TNNLS 2025同名框架的谱系关系。当前候选一仍保留A/B/C三种组织；候选二暂不继续增加温度或门控。下一步继续对照NeRS、MUSE、ASPECT、CDLG/SMDGCL，判断来源特定相对排序是否有独立学习价值，以及共享GNN/独立来源编码器的必要性。历史实验只作线索，不启动Suitable训练。
+本轮已完成A/B/C与NeRS、MUSE、AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F等完整方法的直接对照。A/B/C降级为训练组织草图，pairwise rank的独立价值未证；共享GNN输出后的两个投影不能直接称为独立属性/结构来源。AlignGate v3提供了多通道身份对比与alignment-only门控的完整发展案例。下一步转向多来源节点表示与融合任务的训练职责分配，比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL；候选二继续暂停，不启动Suitable训练。
 
 - [逐篇论文问题收集总索引](paperwise_problem_collection/README.md)
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
@@ -192,3 +192,6 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [候选一不同训练组织的节点级推演与冲突审查（第四轮）](w005-candidate-one-training-organization-stress-test-round4-2026-12-01.md)：以具体节点分析身份负样本与来源排序的共同作用，比较A/B/C三种完整训练组织。
 
 - [完整GCL方法谱系与前作发展方式研究（第五轮）](w005-method-lineage-and-predecessor-development-round5-2026-12-01.md)：研究GSC→FOSSIL、2025 ASP→ASP-adaptive、ProGCL及N2N/NCLA等完整方法的发展方式，并据此评估两个候选。
+
+
+- [候选一A/B/C与成熟多来源GCL方法的完整对照（第六轮）](w005-candidate-one-direct-predecessor-comparison-round6-2026-12-01.md)：对照NeRS、MUSE、AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F等，修正候选一的来源表示与pairwise rank含义，并调整后续研究入口。
