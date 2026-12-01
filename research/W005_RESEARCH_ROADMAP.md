@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**已完成候选完整学习过程审查、方法谱系研究、A/B/C直接前作对照，以及MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate v3、FB-GCL等多来源方法的训练职责比较。原候选一A/B/C已降级为训练组织草图，pairwise rank的独立价值未证；候选二继续暂停。当前更值得发展的路线是：保留MUSE式属性/上下文双来源及分支节点身份InfoNCE，研究AlignGate式通道独立训练与alignment-only融合能否形成适合真实同配属性图的完整方法。该路线有明确前作依据，但向属性/上下文来源迁移的价值、新颖性及冻结分类收益均未确认。下一步严格审查MUSE→AlignGate式发展路线，不启动训练。**
+- 当前状态：**已完成候选审查、方法谱系研究、A/B/C直接前作对照及多来源表示与融合任务比较。第八轮逐式审查MUSE与AlignGate v3后，将MUSE→AlignGate直接迁移路线降级：MUSE控制器由独立相似度/全图约束目标训练，AlignGate的uniformity偏差不能直接套用；MUSE融合InfoNCE在Cora有作者消融支持，直接删除存在风险。原候选一A/B/C为训练组织草图，pairwise rank独立价值未证；候选二继续暂停。当前重点是分支节点身份对比与最终融合节点身份对比如何共同组织、梯度如何影响来源表示及最终冻结读出。下一步统一比较ASP 2023、ASP-adaptive、MUSE、NeRS、AlignGate、AMPGCL和FB-GCL的完整目标、梯度路径、负样本池及最终读出，不启动Suitable训练。**
 
 本路线说明W005后续研究如何组织。阶段历史、论文机制和证据保留在对应报告及[LOG](LOG.md)中；当前工作以[STATE](STATE.md)为准。
 
@@ -604,3 +604,21 @@ MD-02报告：[负样本学习三种解决路线的完整方法比较](paperwise
 **边界：** AlignGate作者提出多视图融合是可拓展方向，但谱通道上的作者结果不能直接证明属性/上下文适用；alignment稳定性不等于分类价值；分支InfoNCE可能重复；最终融合表示不直接接收负向比较，仍需与MUSE及其他完整方法比较。该路线是待发展方案，不是已确认创新。pairwise rank不作为默认机制，候选二暂停。
 
 **下一项：** 严格检查MUSE的门控加权梯度是否存在值得改变的训练问题、AlignGate的alignment-only门控在属性/上下文视图中是否自然，以及该组织相对ASP-adaptive、AMPGCL、NeRS、FB-GCL的实质差异。先形成完整方法发展方案，不启动Suitable训练。
+
+
+## 33. MUSE与AlignGate迁移适配性审查及路线修订（2026-12-01）
+
+报告：[MUSE与AlignGate的完整训练机制审查及发展路线修订（第八轮）](w005-muse-aligngate-transfer-audit-and-route-revision-round8-2026-12-01.md)。
+
+本轮确认MUSE与AlignGate不是同一种门控训练组织：
+- MUSE的控制器由独立的节点来源相似度与全图权重约束目标 (L_\phi) 更新；编码器/投影更新使用分支身份InfoNCE和融合身份InfoNCE。
+- AlignGate的uniformity偏差针对融合InfoNCE直接训练门控的朴素方案；不能直接认定MUSE控制器存在相同偏差。
+- MUSE固定控制器参数不等于其输出对输入表示停止梯度；论文未明确 (L_f) 是否经 (lambda_i) 的控制器输入路径回传，作者代码未核。融合表示的上下文分量直接梯度受 (lambda_i) 影响，但实际反馈强度未知。
+- MUSE作者Fig.3文字报告删除融合对比后包括Cora在内的四图性能下降；将融合InfoNCE直接替换为alignment-only存在损失最终节点身份区分的风险。
+- MUSE主要针对异配图，在Cora/CiteSeer/PubMed的作者结果未超过同表DSSL，不作为本项目默认底座。
+
+**路线修订：** MUSE→AlignGate直接迁移降级为待验证假设，不再作为当前优先方法路线。AlignGate仍是多来源训练职责分配的重要完整案例，但其谱通道机制不能直接外推为属性/上下文视图。
+
+**当前重点研究问题：** 分支节点身份对比与最终融合节点身份对比如何共同组织；融合目标如何影响各来源分支、门控和最终冻结表示。已有ASP 2023、ASP-adaptive、MUSE、NeRS、AlignGate、AMPGCL、FB-GCL等不同完整解法，尚未确认新的研究空白。
+
+**下一项：** 统一比较上述方法的分支身份目标、融合身份/关系目标、真实负样本池、参数梯度路径和最终读出；结合Suitable历史H/Z与W004读出证据只作线索，不据此一次性肯定或否定方法。未确定正式选题、未修改Suitable、未启动训练。
