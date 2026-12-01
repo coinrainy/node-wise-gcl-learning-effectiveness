@@ -175,7 +175,7 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 
 - [W005 MD-01成熟GCL问题的发展入口比较](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)：历史工作入口比较，负样本学习曾暂列优先深入的问题家族；不构成当前正式方向。
 
-- [W005 MD-02负样本学习三种解决路线的完整方法比较](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)：已区分关系角色调整、候选参与组织和多种比较要求；MD-03已完成，详见下项。
+- [W005 MD-02负样本学习三种解决路线的完整方法比较](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)：历史比较记录，区分关系角色调整、候选参与组织和多种比较要求；不构成当前研究路线。
 
 
 - [W005 MD-03负样本关系作用与比较要求](paperwise_problem_collection/MD-03-negative-comparison-requirements-and-mature-method-development-2026-12-01.md)：历史定向比较已完成；MD-04只是当时的接续建议，已被用户最新要求覆盖，不再作为当前路线。
