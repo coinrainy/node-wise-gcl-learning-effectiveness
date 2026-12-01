@@ -4462,3 +4462,17 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **下一项：** 统一比较上述方法的分支身份目标、融合身份/关系目标、真实负样本池、参数梯度路径和最终读出；结合Suitable历史H/Z与W004读出证据只作线索，不据此一次性肯定或否定方法。
 - **仓库更新：** 新建W005第八轮报告；修订E分支MUSE单篇文档；更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP及本LOG。后续同步main共同研究基础中的方法发展认识。
 - **边界：** 未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 2026-12-01 — 多来源GCL中节点身份监督位置与融合读出的完整比较（第九轮）
+
+- **成果：** [w005-identity-supervision-placement-and-fused-readout-comparison-round9-2026-12-01.md](w005-identity-supervision-placement-and-fused-readout-comparison-round9-2026-12-01.md)。
+- **比较方法：** AAAI 2023 ASP、TNNLS 2025 ASP-adaptive、MUSE、NeRS、AlignGate v3、AMPGCL和FB-GCL。
+- **统一区分的四种学习要求：** 来源分支身份对比、跨来源身份对比、最终融合身份对比、alignment-only融合。它们的正样本关系、负样本对象、损失作用位置和参数梯度路径不同。
+- **关键认识：** 分支身份对比不保证最终融合向量仍区分节点；跨来源身份对比不等于最终融合身份对比；alignment-only门控也不直接保证融合表示与其他节点保持区分。不能把这些目标互相替代。
+- **具体机制例子：** 两个来源分支可以各自很好地区分节点，但相加后发生抵消；这是说明分支可分不保证融合可分的机制反例，不是论文或项目实验中已观察到的实际坍塌。
+- **作者证据边界：** MUSE的融合身份对比有Cora组件消融支持；AlignGate的alignment-only有谱通道配方证据；ASP-adaptive的分支训练后组合、ASP 2023的跨模块身份对比和NeRS的signed relation+跨视图身份对比是不同完整解决方式。作者结果不能横向直接排名。
+- **当前判断：** 这是已有GCL持续采用不同解决方式的成熟问题，但没有确认新研究空白。当前不确定最终融合身份InfoNCE必须保留，也不确定alignment-only可以替代。MUSE→AlignGate直接迁移不作为默认路线。
+- **下一项：** 进一步检查分支身份、跨来源身份和融合身份目标在不同编码器共享方式下的实际梯度路径、负样本池及作者消融；重点判断最终融合身份区分是否需要独立训练，以及如何避免融合目标不合理地改变来源分支训练。
+- **仓库更新：** 新建W005第九轮报告；更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP和本LOG。
+- **边界：** 未确定正式选题、未修改Suitable、未启动训练。
