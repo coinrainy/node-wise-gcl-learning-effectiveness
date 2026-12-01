@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**阶段0、阶段1、P001–P202逐篇问题收集、全量问题重组及负样本学习、群体与成员共同学习、学习任务组织与最终节点表示三组深入比较均已完成；下一项为B/E/F三组整体校准与研究机会整合；尚未确定正式选题或完整方法。**
+- 当前状态：**P001–P202逐篇问题收集、全量问题重组及B/E/F三组深入比较首轮已完成；覆盖质量复盘发现报告存在选择性遗漏，下一项先定向补漏并修订，再做整体研究机会整合；尚未确定正式选题或完整方法。**
 
 本路线说明W005后续研究如何组织。阶段历史、论文机制和证据保留在对应报告及[LOG](LOG.md)中；当前工作以[STATE](STATE.md)为准。
 
@@ -254,5 +254,11 @@ R04随后补核了[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023
 - 已完成：[负样本学习完整方法与研究发展空间](paperwise_problem_collection/negative-learning-comparative-development-2026-12-01.md)。
 - 已完成：[群体与成员共同学习完整方法与发展空间](paperwise_problem_collection/group-member-colearning-comparative-development-2026-12-01.md)。
 - 已完成：[学习任务组织与最终节点表示形成的深入比较](paperwise_problem_collection/task-organization-and-final-node-representation-comparative-development-2026-12-01.md)。
-- 下一项：B/E/F三组研究成果的整体校准与研究机会整合；不机械拼接三类机制，不预设研究方向或实验。
+- 已完成：[B/E/F三组深入比较覆盖范围与片面性复盘](paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)。
+- 下一项：建立遗漏补充与反向核查矩阵，定向补漏并修订三份报告；完成后再做B/E/F整体研究机会整合。
 - P001–P202首轮收集、全量问题重组及三组完整方法深入比较均已完成。后续工作转向B/E/F三组整体校准，按实际问题和完整学习方式判断联系与发展空间；不重新收集论文，不把任何暂定观察直接升级为研究空白或正式选题。
+
+
+## 9. 三组深入比较覆盖复盘后的接续要求（2026-12-01）
+
+[三组比较覆盖复盘](paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)确认：整体资产积累广，但三份12月1日深入比较为选择性综合。后续不得直接将各报告的发展内容当作已完成筛选的候选。先复用现有单篇方法、B/E/F S3.4和覆盖审查报告，建立遗漏补充矩阵；明确直接方法、邻近参考、部分证据和项目不合规边界。无需重读全部202篇论文或开展无边界搜索。修订三份比较后，再开展B/E/F整体校准。
