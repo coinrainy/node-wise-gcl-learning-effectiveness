@@ -5,7 +5,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**已完成第十三至第二十一轮历史研究、B×E资产交叉映射R01、完整方法谱系比较R02、独立反向审查R03、负样本集合组织同题多解比较R04及方法发展脉络比较R05。当前未确认独立研究问题或方法候选；下一步R06比较其他B×E交叉方式是否存在更具体的学习要求。尚不修改Suitable、不启动训练。**
+- 当前状态：**已完成第十三至第二十一轮历史研究、B×E资产交叉映射R01、完整方法谱系比较R02、独立反向审查R03、负样本集合组织同题多解比较R04、方法发展脉络比较R05及其他交叉方式比较R06。当前未确认独立研究问题或方法候选；下一步R07对两个尚值得核查的观察进行更严格的前作和学习过程审查。尚不修改Suitable、不启动训练。**
 
 ## 1. 项目目标
 
@@ -15,7 +15,7 @@
 
 ## 2. 当前研究组织与工作状态
 
-**当前生效方向覆盖此前的MD-04接续建议及零优化步梯度分解安排。** R01已完成B/E资产第一轮交叉映射及反向补漏，形成六类不互斥交叉观察，详见[R01报告](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。R02已完成第一轮完整方法谱系和学习过程比较，详见[R02报告](paperwise_problem_collection/be-cross-method-lineage-and-learning-process-comparison-r02-2026-12-01.md)。R03已完成第一轮反向审查，详见[R03报告](paperwise_problem_collection/be-cross-independent-reverse-audit-r03-2026-12-01.md)。反向审查补入多粒度方法和2025–2026年近期近邻，修正了R02的覆盖范围。R04已完成负样本集合组织的同题多解比较，详见[R04报告](paperwise_problem_collection/be-negative-set-organization-same-problem-multiple-solutions-r04-2026-12-01.md)。当前不能将群体负候选、pair权重、群体分组采样、DPP集合选择和独立群体任务合并成一个研究问题。R05已完成方法发展脉络和贡献边界比较，详见[R05报告](paperwise_problem_collection/be-method-development-lineages-and-contribution-boundaries-r05-2026-12-01.md)。目前没有选定方法底座或正式问题。下一步R06比较其他B×E交叉方式是否存在更具体的学习要求。重点核查不同群体/成员关系怎样进入正负样本、比较对象、负候选、成员集合、节点表示和最终冻结读出。不先写公式，不把群体当类别，不以添加群体辅助损失作为默认方案。
+**当前生效方向覆盖此前的MD-04接续建议及零优化步梯度分解安排。** R01已完成B/E资产第一轮交叉映射及反向补漏，形成六类不互斥交叉观察，详见[R01报告](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。R02已完成第一轮完整方法谱系和学习过程比较，详见[R02报告](paperwise_problem_collection/be-cross-method-lineage-and-learning-process-comparison-r02-2026-12-01.md)。R03已完成第一轮反向审查，详见[R03报告](paperwise_problem_collection/be-cross-independent-reverse-audit-r03-2026-12-01.md)。反向审查补入多粒度方法和2025–2026年近期近邻，修正了R02的覆盖范围。R04已完成负样本集合组织的同题多解比较，详见[R04报告](paperwise_problem_collection/be-negative-set-organization-same-problem-multiple-solutions-r04-2026-12-01.md)。当前不能将群体负候选、pair权重、群体分组采样、DPP集合选择和独立群体任务合并成一个研究问题。R05已完成方法发展脉络和贡献边界比较，详见[R05报告](paperwise_problem_collection/be-method-development-lineages-and-contribution-boundaries-r05-2026-12-01.md)。目前没有选定方法底座或正式问题。R06已完成对节点实例竞争与群体比较、成员贡献与群体表示、多来源/重叠群体关系的第一轮比较，详见[R06报告](paperwise_problem_collection/be-alternative-crossings-learning-requirements-r06-2026-12-01.md)。尚未确认独立研究问题。下一步R07对两个待核观察进行更严格的前作和学习过程审查。重点核查不同群体/成员关系怎样进入正负样本、比较对象、负候选、成员集合、节点表示和最终冻结读出。不先写公式，不把群体当类别，不以添加群体辅助损失作为默认方案。
 
 
 阶段0（研究边界与资料约定）已完成；阶段1（总体GCL研究认识）已于2026-11-30通过验收并正式关闭。
@@ -1189,3 +1189,12 @@
 - **项目适配：** 当前没有一个方法可未经核查直接成为默认底座；GRAIL、DCMSL、S3-CL、gCooL、FOSSIL、TriCL、MHGC、CAP等各有不同的任务/代码/评价边界。
 - **当前判断：** 负样本集合内部群体关系的宽泛入口尚未显示独立贡献，不继续通过模块组合维持。需要回到R01其他交叉位置，判断是否存在更具体的学习要求。
 - **下一项R06：** 比较节点实例竞争与群体比较、成员贡献与群体表示、群体关系对正负学习的分工、不同群体来源/层次的任务职责。允许撤回任一交叉入口；不先写公式，不选择默认底座，不修改Suitable、不启动训练。
+
+## 97. 其他B×E交叉方式的学习要求比较 R06（2026-12-01）
+
+- 已比较三类替代交叉方式：节点实例竞争与群体比较共同训练；成员贡献如何影响群体及节点表示；多来源/重叠群体关系如何影响节点正负学习。
+- **主要方法资产：** gCooL、S3-CL、DPCAC、DCMSL、TriCL/H²CL、FOSSIL、ICAR、N2N、NCLA、CAP、MGDRL、FCGL、MCGRL、AUAR、HomoGCL、ROSEN等。
+- **独立判断：** 节点—群体中心、群体池化、群体成员分配、子图集合比较、逐成员比较、成员加权和多来源关系已存在多种先例；不能仅增加中心损失、成员权重、第二种聚类或重叠关系作为贡献。
+- **仍待核查的两个观察：** ①群体任务怎样帮助节点区分而不削弱群体内部个体差异；②不同群体关系来源的分歧怎样影响节点正负样本角色。二者均不是已确认研究空白。
+- **下一项R07：** 对上述两个观察进行更严格的前作、完整学习过程和作者消融审查；若没有具体学习要求，撤回观察并重新评估B/E资产。
+- 未形成正式研究问题、未选择方法底座、未形成新方法，未修改Suitable、未启动训练。

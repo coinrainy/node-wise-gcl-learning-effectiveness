@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：已完成B/E资产交叉映射R01、完整方法谱系比较R02、独立反向审查R03、负样本集合组织同题多解比较R04及方法发展脉络比较R05。当前尚未确认研究问题、方法底座或优先方向。原候选一（B/F）、候选二（E）、MD-03/MD-04有限比较路线和零优化步梯度分解均暂停。下一步R02比较各类交叉方式的完整GCL方法、前序发展、负样本作用、任务更新和最终冻结读出；不重新逐篇精读202篇论文、不先写公式、不启动训练。当前任务以STATE为准。
+**当前状态（2026-12-01）：已完成B/E资产交叉映射R01、完整方法谱系比较R02、独立反向审查R03、负样本集合组织同题多解比较R04、方法发展脉络比较R05及其他交叉方式比较R06。当前尚未确认研究问题、方法底座或优先方向。原候选一（B/F）、候选二（E）、MD-03/MD-04有限比较路线和零优化步梯度分解均暂停。下一步R02比较各类交叉方式的完整GCL方法、前序发展、负样本作用、任务更新和最终冻结读出；不重新逐篇精读202篇论文、不先写公式、不启动训练。当前任务以STATE为准。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -18,7 +18,7 @@
 [研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
 ## 当前工作：B×E交叉方法研究
 
-当前不是把B和E各取一个机制拼成方法。R01完成资产交叉映射和反向补漏，R02完成完整方法谱系比较。六类交叉观察已沿四个分析轴展开：群体/成员关系来源、关系进入学习的位置、实际比较对象、任务共同更新与最终节点表示。R03进一步补入DKGCCL、CL-GCL、LS-GCL、GL-GCL、G-Zoom、HPoolGCL、MHGC、MSCH、CGEN等近邻；R04已比较负候选资格、pair权重、群体分组采样、集合多样性和独立群体任务等不同解决方式；R05进一步比较CSGCL→DCMSL、GSC→FOSSIL、TriCL→H²CL、MHGC→MSCH等方法发展关系。它们不互斥、不排序，也不预设其中某一类是主线。
+当前不是把B和E各取一个机制拼成方法。R01完成资产交叉映射和反向补漏，R02完成完整方法谱系比较。六类交叉观察已沿四个分析轴展开：群体/成员关系来源、关系进入学习的位置、实际比较对象、任务共同更新与最终节点表示。R03进一步补入DKGCCL、CL-GCL、LS-GCL、GL-GCL、G-Zoom、HPoolGCL、MHGC、MSCH、CGEN等近邻；R04已比较负候选资格、pair权重、群体分组采样、集合多样性和独立群体任务等不同解决方式；R05进一步比较CSGCL→DCMSL、GSC→FOSSIL、TriCL→H²CL、MHGC→MSCH等方法发展关系；R06比较了节点—群体任务、成员贡献和多来源群体关系等其他交叉方式。它们不互斥、不排序，也不预设其中某一类是主线。
 
 - 初始方向纠偏：[B×E交叉方向纠偏报告](paperwise_problem_collection/BE-cross-negative-set-organization-reorientation-2026-12-01.md)
 - **R01：** [B/E资产系统交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)
@@ -26,6 +26,7 @@
 - **R03：** [独立反向审查与遗漏方法补充](paperwise_problem_collection/be-cross-independent-reverse-audit-r03-2026-12-01.md)
 - **R04：** [负样本集合组织的同题多解比较](paperwise_problem_collection/be-negative-set-organization-same-problem-multiple-solutions-r04-2026-12-01.md)
 - **R05：** [方法发展脉络与贡献边界比较](paperwise_problem_collection/be-method-development-lineages-and-contribution-boundaries-r05-2026-12-01.md)
+- **R06：** [其他B×E交叉方式的学习要求比较](paperwise_problem_collection/be-alternative-crossings-learning-requirements-r06-2026-12-01.md)
 - 当前状态与下一项任务：[STATE](STATE.md)
 - 下一步R02：比较各类完整方法及前序发展，之后独立反向检查；不从公式或模块组合起步。
  
