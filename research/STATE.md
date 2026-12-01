@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**已完成候选完整学习过程审查、方法谱系研究、候选一近邻对照、A/B/C节点推演，以及与NeRS、MUSE、AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F等的直接方法对照，详见第二至第六轮报告。当前候选一的A/B/C已降级为训练组织草图：其主要组成均有成熟前作，pairwise rank的独立学习价值未证；原方案两个投影头读取同一共享GNN表示，不能直接称为独立属性/结构表示来源。候选二仍暂停。新发现的重点发展入口是多来源表示与融合任务的训练职责分配，AlignGate v3提供了完整方法证据，但其迁移到属性/结构来源尚未验证。未确定正式方法，不启动Suitable训练。**
+- 当前状态：**已完成候选完整学习过程审查、方法谱系研究、A/B/C直接前作对照，以及MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate v3、FB-GCL等多来源方法的训练职责比较，详见第二至第七轮报告。原候选一A/B/C已降级为训练组织草图，pairwise rank的独立价值未证；候选二继续暂停。当前更值得发展的路线是：保留MUSE式属性/上下文双来源及分支节点身份InfoNCE，研究AlignGate式通道独立训练与alignment-only融合能否形成适合真实同配属性图的完整方法。该路线有明确前作依据，但向属性/上下文来源迁移的价值、新颖性及冻结分类收益均未确认。未确定正式方法，不启动Suitable训练。**
 
 ## 1. 项目目标
 
@@ -901,3 +901,15 @@
 - **新增方法资产：** [AlignGate v3](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/AlignGate_v3.md)。v3诊断朴素节点门控的uniformity偏差与门控—通道正反馈，提出通道各自InfoNCE、门控alignment-only且输入stop-gradient的完整训练组织。它是多来源训练职责分配的重要发展参照，但谱通道结果不能直接外推到属性/结构来源。
 - **当前独立判断：** 不再把A/B/C作为三个同层级方法候选；来源特定负样本相对顺序仅保留为待验证假设。新的重点研究入口转向多来源节点表示与融合任务如何分配训练职责，尤其比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL的完整输入、目标、参数更新及最终读出。
 - **下一项：** 围绕多来源节点表示与融合任务组织开展一轮完整方法发展比较。判断AlignGate的alignment-only门控原则能否自然迁移到属性/结构来源，以及其相对MUSE、ASP/ASP-adaptive、AMPGCL、NeRS和FB-GCL是否存在实质发展空间；同时检查pairwise rank是否应撤回。候选二继续暂停。未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 75. 多来源节点表示与融合任务的完整方法发展比较（2026-12-01）
+
+- **成果：** [多来源节点表示与融合任务的完整方法发展比较（第七轮）](w005-multisource-representation-and-fusion-task-development-round7-2026-12-01.md)。
+- **研究范围：** 比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate v3和FB-GCL的输入来源、分支身份/关系目标、融合目标、控制器训练、参数更新及最终冻结读出。
+- **关键认识：** 多来源GCL存在不同训练组织：分支各自身份对比后融合；分支与融合表示都执行身份对比；分支关系目标与融合关系目标共同训练；分支身份对比与alignment-only门控分开训练。它们不能统一称为多视图融合。
+- **当前更有依据的发展路线：** MUSE提供属性/上下文两种真实输入来源、分支身份InfoNCE和节点级融合；AlignGate v3提供通道独立InfoNCE、alignment-only门控、stop-gradient和共享门控的完整训练组织。保留MUSE式属性/上下文视图，研究AlignGate式分支独立训练与alignment-only融合，是一条有作者方法依据的待发展路线。
+- **相对MUSE的实质改动假设：** 去掉融合InfoNCE对分支的门控加权梯度；将控制器从分支相似度/全图权重约束改为融合表示跨观察alignment；门控输入的分支表示stop-gradient，使门控只学习融合选择。
+- **重要风险：** alignment稳定性不等于分类价值；两路InfoNCE可能重复；融合表示没有直接负向比较；共享GNN仍受两个分支InfoNCE共同更新；AlignGate在谱通道上的作者结果不能直接外推到属性/上下文来源。
+- **当前判断：** 这条路线比pairwise rank更有成熟方法依据，但仍可能只是将AlignGate迁移到MUSE式视图，不能直接宣称创新。当前不加入来源特定rank，不启动训练。
+- **下一项：** 对MUSE→AlignGate式发展路线进行更严格的前作边界与完整训练机制审查：检查MUSE的门控加权梯度是否确有需要改变的地方、AlignGate的alignment-only门控在属性/上下文视图中是否自然，以及相对ASP-adaptive、AMPGCL、NeRS、FB-GCL的实质差异。先形成完整方法发展方案，不启动Suitable训练。
