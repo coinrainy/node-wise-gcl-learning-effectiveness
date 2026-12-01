@@ -361,6 +361,17 @@ negative_gradient_replication的结果元数据还显示：
 - diagonal_context_gradient中的部分梯度检查使用随机表示，并非训练后GNN参数梯度；
 - 这些诊断能说明梯度方向、大小和实现路径值得检查，但不能直接说明真实同配属性图中哪些负样本持续影响最终冻结节点表示。
 
+### 6.4 仓库中现有冻结产物的可用性
+
+本轮进一步检查了Suitable固定提交中的两个Cora候选产物：
+
+- runs/meta_positive/Cora_identity/model/complete.json记录了epoch-150 encoder checkpoint及raw/projected embeddings的哈希；identity配置的selector_steps为0，但其训练目标是GRACE Z identity contrast加H identity contrast，整体不是纯GRACE单目标模型。H分支使用GRACE式身份对比，因此可作为一个辅助快照，但不能直接代表纯GRACE基线。
+- runs/clean_negative/Cora_global_seed0/complete.json记录了epoch-150 checkpoint及embedding哈希，但其训练配置包含negative context prior，不能作为未修改的标准InfoNCE模型。
+
+这两个目录的二进制产物在GitHub树中有文件记录，但当前可用的GitHub文件读取接口没有返回.npy/.pt字节；对应的data/cora_relations/graph.npz也未纳入该提交的可读取文件树，只保留graph hash。因而本轮无法对这些向量实际重建softmax概率和梯度。不能用identity.json、complete.json或文件哈希替代真实向量数据。
+
+因此，当前并非完全没有历史检查点线索，而是**尚未取得一套训练目标明确、图数据与投影表示可复核的完整快照**。即使恢复meta_positive的Cora identity快照，也只有一个seed和最终阶段，最多用于诊断流程试跑，不能据此判断关系来源分布是否具有普遍性。
+
 因此，当前没有足够的Suitable实测证据支持“关系较强的负样本长期承担了过大的负向作用”这一判断。
 
 ## 七、本轮形成的研究修正
@@ -399,13 +410,13 @@ negative_gradient_replication的结果元数据还显示：
 
 下一步优先完成**冻结检查点上的零优化步梯度分解**，不启动新训练：
 
-1. 选取已有、可复核的节点级GCL冻结检查点，先确认其真实训练目标、投影表示和最终读出；
+1. 先恢复Suitable中候选冻结产物的实际字节和对应图数据，并验证哈希；优先检查meta_positive/Cora_identity的H identity分支，但明确其不是纯GRACE整体目标、只有一个seed；若无法恢复或缺少合适的纯InfoNCE快照，则记录缺口，不把clean_negative的自定义context-prior模型当作标准基线；
 2. 在Cora和CiteSeer上重建GRACE标准分母，分别记录每个节点的正样本概率、每个负样本概率、总负样本质量和有效负样本数量；
 3. 使用无标签属性关系和结构关系，对负样本概率质量分组；
 4. 分解查询侧、负样本表示侧和共享编码器参数梯度，检查不同关系来源的向量贡献是否加强或抵消；
 5. 对不同训练阶段、不同seed重复同样的零优化步诊断，避免用单一快照作方向级判断；
 6. 只有当关系来源分布和梯度方向呈现可重复的具体现象，再决定是否发展有限间隔、关系条件负样本组织或其他完整学习方式。
 
-如果现有仓库没有可读取的冻结检查点及对应图数据，本轮先记录这一证据缺口；不为得到结果而重新训练，也不把历史自定义目标实验替代标准InfoNCE诊断。
+目前已发现候选checkpoint元数据，但二进制向量和对应图数据尚不能从当前可用读取路径恢复；下一步先解决原有Suitable产物的可访问性和哈希核验。若恢复失败，再讨论是否需要用户授权一个专门的基线训练；在此之前不为得到结果而重新训练，也不把历史自定义目标实验替代标准InfoNCE诊断。
 
 **本轮结论：** 已经澄清InfoNCE单项负样本梯度、总标量梯度质量和实际节点表示梯度之间的区别；但真实同配属性图中的关系来源梯度分布尚未测得。当前不形成新方法候选、不修改Suitable、不启动训练。
