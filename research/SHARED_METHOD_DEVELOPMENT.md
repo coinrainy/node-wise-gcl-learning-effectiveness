@@ -1528,3 +1528,39 @@ AlignGate据此改变损失与参数的对应关系：
 作者v3在Cora、CiteSeer、PubMed、Amazon-Photo、Coauthor-CS等同配图报告了AlignGate相对全局融合的结果；其机制消融分别支持通道独立训练和alignment-only门控。作者使用标签构造的oracle门控仅作训练后诊断，不进入无标签预训练或模型选择。实验为作者协议，非Suitable复现。
 
 **使用边界：** 该方法作为“多表示来源与最终融合的训练职责分配”完整案例，不作为默认底座，也不意味着所有多分支GCL都需要门控、stop-gradient或alignment-only损失。后续方法发展必须先确认具体融合问题及其对应的梯度/参数路径。
+
+
+---
+
+## 2026-12-01 — MUSE与AlignGate v3的训练职责不可直接等同
+
+来源：[W005第八轮完整机制审查](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/w005-muse-aligngate-transfer-audit-and-route-revision-round8-2026-12-01.md)、[MUSE方法资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MUSE.md)、[AlignGate v3方法资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/AlignGate_v3.md)。
+
+### 1. 两种完整训练组织的实际区别
+
+- **MUSE：** 属性/自身视图和邻域上下文视图分别执行节点身份InfoNCE，其他真实节点参与负向比较；融合表示再执行完整节点身份对比；控制器另有节点来源相似度与全图权重约束目标，并与编码器/投影网络交替更新。两视图共享GNN参数。
+- **AlignGate v3：** 低频/高频通道分别执行节点身份InfoNCE；融合门控只执行跨观察alignment，门控输入表示stop-gradient，门控只更新自身参数；同一个门控在原图与增强图间共享。融合表示没有单独的负样本InfoNCE。
+
+### 2. 不能把AlignGate的门控偏差直接套到MUSE
+
+AlignGate诊断的uniformity偏差来自朴素门控直接由融合InfoNCE训练；MUSE控制器参数由独立的Lφ更新，目标是两路表示余弦相似度与全图权重约束，不是InfoNCE。因此这项偏差不是MUSE已确认的问题。
+
+MUSE在编码器更新阶段固定控制器参数，但 λ_i仍由控制器以两路表示为输入计算。若没有输入detach，融合损失仍可能经λ_i的输入路径回传；论文没有明确说明这一点，作者匿名代码当前不可访问。不能把“固定控制器”当成“停止输入梯度”。
+
+MUSE的融合表示 (H_f=H_s+λ H_c) 另执行完整身份InfoNCE，直接上下文梯度受λ影响；但MUSE已有分支身份损失L_s、L_c，所以它不等同于AlignGate朴素方案中通道主要依赖门控加权融合损失训练的情况。
+
+### 3. MUSE作者证据对直接迁移的约束
+
+MUSE Fig.3文字报告删除融合对比后，包括Cora在内的四个数据集表现下降；不能只凭AlignGate在谱通道上的结果，就将MUSE融合InfoNCE直接替换为无负样本的alignment-only门控。
+
+MUSE的同配图Table2结果（Cora/CiteSeer/PubMed：82.24/71.14/82.90）未超过同表DSSL（83.06/73.51/82.98）。MUSE主要针对异配图，不作为本项目默认同配GCL底座。作者预印本机制已核，正式版差异及作者代码仍有边界。
+
+### 4. 可复用的研究认识
+
+- 分支身份对比与融合身份对比是两个不同的节点学习要求；一个分支各自有InfoNCE，不保证其加权融合后仍保留节点身份区分。
+- 融合控制器的训练依据（来源相似度、全图权重约束、跨观察alignment或其他信号）与融合表示的节点对比目标是不同机制，必须分开分析。
+- 固定控制器参数不自动切断对控制器输入的梯度；需要区分参数梯度和输入梯度。
+- alignment稳定性不能直接等同分类价值；分支身份InfoNCE也不能数学上保证最终融合向量不发生抵消。
+- MUSE的融合对比消融是保留最终融合身份目标的正面作者证据；AlignGate的谱通道结果是alignment-only门控的另一种配方证据。二者不能互相覆盖。
+
+**使用边界：** MUSE→AlignGate直接迁移不是已确认方法路线。后续若研究多来源节点表示，应统一比较ASP 2023、ASP-adaptive、MUSE、NeRS、AlignGate、AMPGCL和FB-GCL的分支身份目标、跨来源/融合目标、真实负样本池、参数梯度路径及最终冻结读出；不以简单替换门控目标作为贡献。
