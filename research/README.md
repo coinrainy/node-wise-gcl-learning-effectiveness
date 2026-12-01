@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：已完成候选审查、方法谱系、多来源身份目标位置与梯度路径比较、GraphCBV近邻及代码审计，并完成第十二轮节点级任务分配与表示门控/负样本加权边界比较。GraphCBV已覆盖全局Anchor Contrast与Feature Fusion Contrast自适应融合，但其聚类对齐使用真实类别数、任务为聚类且代码存在实现问题，不是本项目合规方法。原候选一A/B/C为训练组织草图，候选二暂停，MUSE→AlignGate直接迁移降级。当前仅保留待核观察：在所有节点始终保留身份对比及真实负样本的前提下，是否有必要按节点调整额外融合/关系任务的参与程度。CurGL任务替换、MUSE/ASPECT/AlignGate表示门控、DPCAC/NHGMI负样本权重或候选选择均与此不同。尚未确认研究空白，不启动Suitable训练。**
+**当前状态（2026-12-01）：已完成第十三轮对202篇论文资产的节点级辅助任务参与方式定向排重。未找到可确认的完全相同方法：所有节点持续保留身份InfoNCE及真实节点负样本，同时按节点调整第二项独立对比/关系任务权重。最接近的先例包括S3-CL（身份+原型任务、全局系数）、POT（身份InfoNCE+逐节点compactness辅助判别、全局系数）、HCHSM（全体基础任务+子集辅助任务但使用corruption负对象）和CurGL（逐节点路由但替换身份任务）。MUSE/ASPECT/AlignGate是表示门控，DPCAC/HALO/NHGMI/ML²-GCL是节点对/样本加权或选择，AutoSSL/ParetoGNN/ControlG是全局任务权重或调度。尚未确认研究空白；单纯逐节点辅助loss重加权可能只是样本重要性调整。下一步判断辅助任务的独立学习目的与可信无标签节点信号，不启动Suitable训练。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -118,9 +118,9 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - R03首轮地图、三组深入比较、R04—R10及单篇论文文档均作为证据来源保留；它们形成时的“下一步”不自动构成当前待办。
 
 
-## 当前工作：开放式方法发展第一轮
+## 当前工作：节点级辅助任务参与方式的前作核查与研究判断
 
-第八轮对MUSE与AlignGate v3进行逐式训练机制及梯度路径审查，发现上一轮MUSE→AlignGate直接迁移路线过早：MUSE的控制器目标与AlignGate的alignment-only门控不同，且MUSE融合InfoNCE在Cora有作者消融支持，不能直接删除。该路线降级为待验证假设。当前研究重点调整为分支身份对比与最终融合身份对比如何共同组织，以及它们对来源分支和最终冻结表示的梯度作用。下一步统一比较ASP 2023、ASP-adaptive、MUSE、NeRS、AlignGate、AMPGCL和FB-GCL的完整目标、梯度路径、负样本池及最终读出；不启动Suitable训练。
+第十三轮已完成对202篇论文资产的定向排重，详见[报告](w005-node-wise-auxiliary-task-participation-audit-round13-2026-12-01.md)。没有找到完全相同的已核方法，但S3-CL、POT、HCHSM、CurGL等分别覆盖基础身份任务与额外任务、节点级辅助分数、子集参与和节点级任务路由。现阶段不将“逐节点辅助任务权重”视为研究空白；下一步先判断额外任务是否有独立学习目的，以及是否存在可靠的无标签节点级信号。
 
 - [逐篇论文问题收集总索引](paperwise_problem_collection/README.md)
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
@@ -207,3 +207,5 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [GraphCBV近邻方法与作者代码核查（第十一轮）](w005-graphcbv-near-predecessor-audit-round11-2026-12-01.md)：确认Anchor Contrast与Feature Fusion Contrast自适应融合已有直接先例，并审计其真实类别数依赖、聚类任务边界和公开代码问题。
 
 - [节点级任务分配、表示门控与负样本加权的边界比较（第十二轮）](w005-node-wise-task-allocation-and-adaptive-contrast-boundary-round12-2026-12-01.md)：区分GraphCBV全局目标权重、MUSE/ASPECT/AlignGate节点级表示门控、DPCAC/NHGMI节点级负样本调整和CurGL节点级任务路由。
+
+- [节点级辅助任务参与方式的定向前作核查（第十三轮）](w005-node-wise-auxiliary-task-participation-audit-round13-2026-12-01.md)：复核S3-CL、POT、HCHSM、CurGL、MUSE、AlignGate、DPCAC、HALO、NHGMI、ML²-GCL及全局多任务方法，区分任务权重、样本重加权、表示门控和任务替换。
