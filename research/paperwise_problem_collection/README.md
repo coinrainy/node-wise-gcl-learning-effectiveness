@@ -1,10 +1,11 @@
 # W005 逐篇论文研究问题收集
 
 - 启动日期：2026-11-30
-- 当前状态：首轮逐篇收集、全量问题重组、三组深入比较及B/E/F遗漏补充均已完成，下一项修订三份比较报告并开展整体校准（2026-12-01）
+- 当前状态：P001–P202首轮收集、全量问题重组及B/E/F补漏已完成；R1共同研究问题凝练已完成首轮，下一项进入R2完整方法比较（2026-12-01）
 - 当前范围：W005阶段1论文身份台账中的202篇去重论文（P001–P202）；H/Z内部资产不作为论文计数。
 - 当前进度：P001–P202全部完成首轮问题提取，26个批次文件均已核对，202个论文编号与台账连续对应，无遗漏、无重复编号。各篇证据完整程度不同；这不是全部全文/代码核验或复现完成的声明。
 - 当前综合成果：[全量研究问题与解决方式比较第一轮](research-problems-and-comparative-solutions-2026-12-01.md)。
+- 最新问题地图：[R1共同GCL研究问题地图](common-gcl-research-problem-map-r1-2026-12-01.md)，形成六个共同问题及C1–C3跨问题维度。
 - 已完成深入比较：[负样本学习完整方法与研究发展空间](negative-learning-comparative-development-2026-12-01.md)。
 - 已完成：[B方向遗漏补充与反向核查](B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)，并修订B深入比较原报告。
 - 已完成深入比较：[群体与成员共同学习完整方法与发展空间](group-member-colearning-comparative-development-2026-12-01.md)。
@@ -12,7 +13,7 @@
 - 已完成深入比较：[学习任务组织与最终节点表示形成](task-organization-and-final-node-representation-comparative-development-2026-12-01.md)。
 - 已完成：[F方向遗漏补充与反向核查](F-task-organization-omission-supplement-and-reverse-check-2026-12-01.md)，并修订F深入比较原报告。
 - 已完成覆盖复盘：[B/E/F三组深入比较覆盖范围与片面性复盘](three-comparisons-coverage-retrospective-2026-12-01.md)。
-- 下一项工作：B、E、F补漏均已完成；先整体修订三份比较报告，再开展B/E/F跨方向校准，不重读全部论文。
+- 下一项工作：进入R2，围绕R1形成的共同研究问题比较不同完整GCL解决方式；先分别比较RQ1节点对关系角色与RQ2负样本集合/实际参与，再比较RQ3群体成员与RQ4多粒度对象，随后比较RQ5多表示来源。RQ6按需调用，C1–C3作为跨问题维度；不重读全部论文。
 
 ## 目的
 
