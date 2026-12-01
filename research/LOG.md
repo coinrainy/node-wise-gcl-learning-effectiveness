@@ -784,3 +784,12 @@ W005总协调R3-6 R10对P140 DCLN与DGI/MVGRL、GGD的关系进行代码级复�
 补充校准F方法目录中的历史R19交接说明和任务角色术语，将通用anchor/key/context表述改为损失计算节点、候选比较对象和上下文表示的参与方式。
 
 本次仅修订表达与历史状态说明，不改变单篇论文事实、作者实验或方向研究结论。
+
+
+## 2026-12-01 — ASPECT v3 / AlignGate最新版本补核
+
+- 发现arXiv:2604.01878在2026-11-26更新至v3，题名改为*Why Node-wise Gates Fail Without Labels: A Bias–Variance Analysis of Spectral Graph Contrastive Learning*，提出AlignGate。此前ASPECT.md仅记录v2，不能继续作为该arXiv编号的最新版本描述。
+- 已核v3完整方法、关键公式、梯度路径、Cora/CiteSeer/PubMed/Amazon-Photo/Coauthor-CS等作者结果及组件消融。v3把门控偏差归因于InfoNCE uniformity对高频通道的偏好，把方差归因于门控权重缩放通道梯度形成的正反馈。
+- AlignGate保留两路通道各自的节点InfoNCE（真实其他节点仍作负样本），门控只接受跨观察alignment目标，且门控输入通道表示stop-gradient、同一门控用于两个观察。总目标为通道对比与门控对齐两项，各自更新不同参数组。
+- v3把detach通道InfoNCE代价形成门控软目标的heuristic作为对照，报告它降低方差但仍保留偏差；这与v2的policy-target路线相关，不能把两版公式和实验混为一谈。
+- 新增[AlignGate_v3.md](w005_methods/AlignGate_v3.md)完整方法资产；将原ASPECT.md明确标记为v2并链接v3；更新方法目录。v3为预印本，作者代码未核、未运行；没有新增Suitable实验或选题。
