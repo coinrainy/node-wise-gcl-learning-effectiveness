@@ -2,7 +2,7 @@
 
 > 2026-11-28：W001—W004 整体研究整合与研究方式调整完成。main 从旧候选一方向发现状态转为共同知识与研究导航，不承担具体 W 的工作状态。
 
-> 2026-12-01：W005的P001–P202逐篇问题收集、全量问题重组及三组深入比较首轮已完成。随后覆盖复盘发现三份深入比较存在选择性遗漏，尤其B的部分负样本关系/混合/参与方式、E的个体—群体联合及层次成员方法、F的逐节点任务路由和任务协调尚未充分纳入。下一项先复用已有资产定向补漏并修订三份报告，再做B/E/F整体校准；详见[覆盖复盘报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)。
+> 2026-12-01：W005已完成三组深入比较覆盖复盘，并完成B方向遗漏补充与B报告修订。B补漏补入关系判断/PU/原型筛选、混合与生成负表示、直接训练节点参与及替代比较目标；原A/B发展观察降级为待深化观察。下一项转入E方向遗漏补充，再处理F，完成三组补漏后整体校准；详见[覆盖复盘](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)和[B方向补漏报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)。
 
 > 2026-11-30：W005阶段1总体GCL研究认识已通过最终验收并正式关闭；B/E/F首轮地图、深入比较及整体问题重组首轮已完成。根据用户最新要求，当前先按阶段1论文台账P001–P202逐篇收集作者实际研究问题、规范化问题表述、解决方式和证据边界，再进行跨论文整理。P001–P202现已完成首轮提取，各批次保留资料完整度及任务边界；早期记录相对简略，后续按需恢复单篇文档和原文证据。详见[逐篇论文问题收集索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/README.md)。此前两个待深化观察继续保留为历史研究资产，不预设为当前选题；尚无已确认研究空白、正式选题或完整方法。各W当前任务仍以对应分支STATE和用户最新要求为准。
 
@@ -21,7 +21,7 @@
 | W004 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md)：8轮，179组训练/续训条件及Diag20已记录，逐对负作用有有限线索，成员独立价值与跨图收益未证；V20仅计划于已提交记录。 |
 | W005 | [研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md) · [W005 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [三组比较覆盖复盘](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)：P001–P202收集及三组深入比较首轮已完成；覆盖复盘发现选择性遗漏，下一项先定向补漏并修订报告，再做B/E/F整体校准。 |
 
-当前W005状态：P001–P202逐篇收集、全量问题重组及B/E/F三组深入比较首轮均已完成。覆盖质量复盘发现选择性遗漏，下一项先定向补漏、反向核查并修订三份比较报告，再开展B/E/F整体研究机会整合。尚未确定正式研究方向或方法；详见[覆盖复盘报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)。
+当前W005状态：P001–P202收集、全量问题重组及三组深入比较首轮已完成；覆盖复盘和B方向遗漏补充已完成，下一项转入E方向补漏，再处理F，之后修订并整体校准。尚未确定正式研究方向或方法；详见[B方向补漏报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)。
 
 ## 历史连续性
 旧 main STATE 保留在[调整前快照 abef63d4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/abef63d4ce199420ef46039612fb35fe77ad8133/research/STATE.md)，其中阶段、候选优先级与待办仅作历史。各 W 的完整报告、索引、日志、正式决定、实验及旧专题分支保留不删。本轮未改 Suitable、未审计所有原始产物或重新训练。
