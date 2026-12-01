@@ -4410,3 +4410,16 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **前作对照：** A邻近MUSE/ASPECT融合目标；B邻近ASP/ASP-adaptive分支身份任务；C邻近NeRS/CDLG等多空间多任务。需要进一步确认实际学习行为是否已被前作覆盖。
 - **当前状态：** 候选一仍是待发展候选，身份任务与来源关系任务的组织尚未定；候选二保持待澄清，不继续堆叠机制。未确定选题、未修改Suitable、未启动训练。
 - **下一项：** 对照ASP/ASP-adaptive、NeRS、MUSE/ASPECT、CDLG/SMDGCL，比较A/B/C及共享GNN/独立来源编码器的必要性；保持总表示维度可比，避免容量增益混淆。
+
+
+## 2026-12-01 — 完整GCL方法谱系与前作发展方式研究（第五轮）
+
+- **成果：** [w005-method-lineage-and-predecessor-development-round5-2026-12-01.md](w005-method-lineage-and-predecessor-development-round5-2026-12-01.md)。
+- **研究重点：** 从方法相似性比较转向完整方法发展过程，分析前作保留机制、具体改动、训练对象/正负关系、参数更新及最终冻结读出。
+- **方法案例：** GSC→FOSSIL直接发展；TNNLS 2025 ASP→ASP-adaptive同论文内部版本发展；ProGCL在成熟节点级GCL中的负样本机制扩展；N2N/NCLA对成员学习的不同完整解决方式。
+- **重要谱系修正：** AAAI 2023 ASP与TNNLS 2025论文中的ASP/ASP-adaptive是两篇不同论文，简称相同且作者重合，但当前没有证据确认直接继承。2025论文内部ASP→ASP-adaptive才是明确的版本发展。AMPGCL对ASP 2023的“独立学习”概括不完整，因为ASP 2023包含跨模块对比目标。
+- **候选一判断：** 继续保留属性与结构来源各自形成相对节点顺序的研究假设，但不能把多来源、相对排序或多任务本身作为贡献。A/B/C组织尚未选定；需进一步与NeRS、MUSE、ASPECT、CDLG/SMDGCL作完整目标、梯度和最终读出对照。
+- **候选二判断：** 自适应log-mean-exp目前主要是成员平均与最大相似度之间的连续插值，尚未形成相对N2N/NCLA/FOSSIL的独立贡献；暂不继续堆叠。
+- **历史研究复用：** 结合W001—W004及Suitable方法/实验复盘，继续区分方法设计、实现正确性、实验设置和结果解释；不据历史结果否定宽泛方向。
+- **仓库修订：** 更新E分支ASP_2023.md、ASP_adaptive.md；修订W005第二轮报告的ASP谱系表述；更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP和本LOG。
+- **边界：** 未确定最终选题、未修改Suitable、未启动训练。
