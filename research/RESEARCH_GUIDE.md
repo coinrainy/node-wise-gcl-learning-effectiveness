@@ -157,7 +157,7 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
 - 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。A/B/C的比较是历史研究记录，不构成当前研究路线。
 - 已完成：[MD-03负样本关系作用与比较要求](paperwise_problem_collection/MD-03-negative-comparison-requirements-and-mature-method-development-2026-12-01.md)。MD-04只是当时的接续建议，已被用户最新要求覆盖，不再作为当前路线。
-- 当前工作：开放式方法发展R1已形成两个候选，并完成首轮近邻机制核查。候选一需重点比较CAMEL、AMPGCL、Node Similarity、WLGCL、RELGCL等；候选二需重点比较CurGL、FOSSIL、NCLA、N2N等。当前必须核对原文公式、作者代码、负样本池、共享参数和最终读出，不以表面模块差异确认新颖性。详见[W005第一轮完整方法报告](W005_OPEN_METHOD_DEVELOPMENT_ROUND1_2026-12-01.md)。未启动实验。
+- 当前工作：开放式方法发展第一轮已形成两个候选，并完成首轮近邻机制核查。候选一需重点比较CAMEL、AMPGCL、Node Similarity、WLGCL、RELGCL等；候选二需重点比较CurGL、FOSSIL、NCLA、N2N等。当前必须核对原文公式、作者代码、负样本池、共享参数和最终读出，不以表面模块差异确认新颖性。详见[W005第一轮完整方法报告](W005_OPEN_METHOD_DEVELOPMENT_ROUND1_2026-12-01.md)。未启动实验。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
 P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉。候选及近邻方法核查以W005 STATE和开放式方法发展报告为准。
