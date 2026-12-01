@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：已完成第十三至第十七轮对节点级辅助任务参与、额外任务独立目的、中心—成员关系依据、成员任务组织方式及独立价值的连续审查。N2N/NCLA/ML²-GCL主要改变节点身份对比内部的邻域/正样本对象；FOSSIL、gCooL、S3-CL已覆盖在身份对比之外增加子图/群体任务的完整组织。作者消融和Suitable W001/W004历史证据尚未建立成员任务相对身份对比/自身属性辅助的稳定独立分类价值；FOSSIL等仍是重要完整方法先例，但不能把增加成员任务本身当作新贡献。当前暂停发展节点级成员任务权重和简单成员任务组合。下一步回到R1六项共同GCL研究问题地图，重新检查其他尚未充分发展的学习困难，不启动Suitable训练。**
+**当前状态（2026-12-01）：已完成第十三至第十八轮连续研究。第十三至十七轮审查节点级辅助任务权重、额外任务独立目的、中心—成员关系依据、成员任务组织方式及其独立价值；当前暂停节点级成员任务权重和简单成员任务组合。第十八轮重新回到R1负向学习问题，比较负样本筛选、连续权重、困难度采样、有限间隔/hinge、相对排序和signed target。当前保留一个待核问题：在所有真实节点仍参与负向比较的前提下，不同负样本是否需要不同的最低身份分离要求；但InfoNCE自身已有自适应梯度，SUGRL/GraphRank/RELGCL/C2F/NeRS/Node Similarity等已覆盖大量近邻机制，不能直接把InfoNCE+margin当方法。下一步判断显式有限分离是否提供已有InfoNCE及关系目标无法替代的学习行为，不启动Suitable训练。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -120,7 +120,7 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 
 ## 当前工作：节点级辅助任务参与方式的前作核查与研究判断
 
-第十七轮将成员任务的独立学习价值与现有强对照放在一起：FOSSIL、gCooL、S3-CL等已经覆盖身份对比之外增加子图/群体/原型任务；但FOSSIL缺少同架构node-only对照，简单pooling+node在部分图可竞争，gCooL/S3-CL不能证明群体任务普遍优于自身属性辅助。W004 V12成员任务相对自身属性辅助平均差很小且跨seed不稳定。当前暂停发展节点级成员任务权重和简单成员任务组合，回到R1六项共同问题地图寻找其他更值得发展的完整GCL学习困难。
+第十八轮重新回到R1负向学习问题，区分负样本候选参与、连续权重、困难度采样、有限间隔/hinge和相对排序。SUGRL、GraphRank、RELGCL、C2F已覆盖多种有限比较要求；ProGCL/AUGCL/AdaS/PHASES覆盖可靠性、连续权重、采样和屏蔽；NeRS/Node Similarity覆盖关系依据进入负向作用。当前仅保留一个待核问题：所有真实节点继续作为负样本时，不同节点是否需要不同的最低身份分离要求。不能直接组合InfoNCE与固定margin，下一步先判断有限分离是否提供已有InfoNCE和关系目标不能替代的学习行为。
 
 - [逐篇论文问题收集总索引](paperwise_problem_collection/README.md)
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
@@ -217,3 +217,5 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [成员关系任务的独立作用与节点身份对比内部正样本组织比较（第十六轮）](w005-member-task-independent-role-and-adaptive-participation-round16-2026-12-01.md)：比较N2N/NCLA/ML²-GCL与FOSSIL/gCooL/S3-CL，区分成员关系作为节点身份正样本组织与独立子图/群体任务两种学习位置。
 
 - [独立成员关系任务的价值与现有对照审查（第十七轮）](w005-independent-member-task-value-and-existing-controls-round17-2026-12-01.md)：对照FOSSIL、gCooL、S3-CL与N2N/NCLA/ML²-GCL，并结合作者消融及W001/W004历史证据，判断独立成员任务是否提供了无法替代的分类价值。
+
+- [负样本比较要求与有限分离机制的定向审查（第十八轮）](w005-negative-comparison-requirement-and-finite-separation-audit-round18-2026-12-01.md)：比较ProGCL、AUGCL、AdaS、PHASES、SUGRL、GraphRank、RELGCL、C2F、NeRS及Node Similarity，区分候选参与、连续权重、有限分离与相对排序。
