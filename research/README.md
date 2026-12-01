@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：R01–R08已完成B×E交叉资产映射、完整方法比较、反向补漏、负样本集合组织和关系来源分歧审查；R09已完成整体研究收束与项目适配判断。负样本集合内部群体关系和关系来源分歧不再作为独立候选问题，B×E宽泛兴趣保留。当前未确认正式研究问题或方法底座。R10已完成项目适配方法比较，R11已完成FOSSIL、DCMSL、GRAIL完整学习过程和发展关系审查。当前未确认独立研究问题或默认底座。下一步R12转向B×F，审查逐节点比较参与与任务分配，不扩大论文库、不先写公式、不启动训练。当前任务以STATE为准。
+**当前状态（2026-12-01）：** W005已完成B、E方向基础研究及B×E R01–R11第一轮比较，当前开展开放式GCL方法构思与发展。主要使用B/E论文资产及W005已有报告；方法构思与定向文献核查交替推进。不接续旧R12（B×F）待办，不调用W001–W004历史研究、Suitable历史实验或main的SHARED_METHOD_DEVELOPMENT，不启动实验。当前状态以[STATE](STATE.md)为准。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -16,24 +16,32 @@
 6. [阶段1总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)及[最终验收意见](stage1/final-acceptance-review-2026-11-30.md)——恢复阶段1最终成果与完成边界。
 
 [研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
-## 当前工作：B×E整体收束与项目适配
+## 当前工作：开放式GCL方法构思与发展
 
-R01–R08已经完成B×E资产交叉映射、完整方法谱系比较、反向补漏、负样本集合组织、方法发展脉络、其他交叉方式、群体—节点区分及关系来源分歧审查。R09进一步将这些结果与项目目标整体收束：负样本集合内部群体关系和关系来源分歧不再作为独立候选问题；群体/成员比较、节点负样本组织和多任务共同训练等宽泛机制均已有多种先例。B×E仍是开放兴趣，但不再以寻找新的机制组合为目标。下一步转向项目适配的完整方法发展机会审查。
+B、E方向的论文资产和方向综合已完成；W005 B×E R01–R11已完成第一轮交叉资产映射、完整方法比较、前序发展和项目适配审查。当前工作重心由整理与排查转向主动方法构思。
 
-- 初始方向纠偏：[B×E交叉方向纠偏报告](paperwise_problem_collection/BE-cross-negative-set-organization-reorientation-2026-12-01.md)
-- **R01：** [B/E资产系统交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)
-- **R02：** [完整方法谱系与学习过程比较](paperwise_problem_collection/be-cross-method-lineage-and-learning-process-comparison-r02-2026-12-01.md)
-- **R03：** [独立反向审查与遗漏方法补充](paperwise_problem_collection/be-cross-independent-reverse-audit-r03-2026-12-01.md)
-- **R04：** [负样本集合组织的同题多解比较](paperwise_problem_collection/be-negative-set-organization-same-problem-multiple-solutions-r04-2026-12-01.md)
-- **R05：** [方法发展脉络与贡献边界比较](paperwise_problem_collection/be-method-development-lineages-and-contribution-boundaries-r05-2026-12-01.md)
-- **R06：** [其他B×E交叉方式的学习要求比较](paperwise_problem_collection/be-alternative-crossings-learning-requirements-r06-2026-12-01.md)
-- **R07：** [群体—节点区分与关系来源分歧审查](paperwise_problem_collection/be-group-node-distinction-and-relation-disagreement-r07-2026-12-01.md)
-- **R08：** [群体关系来源分歧定向审查](paperwise_problem_collection/be-group-relation-source-disagreement-audit-r08-2026-12-01.md)
-- **R09：** [B×E阶段性收束与项目适配判断](paperwise_problem_collection/be-cross-overall-synthesis-and-project-fit-r09-2026-12-01.md)
-- 当前状态与下一项任务：[STATE](STATE.md)
-- 下一步R12：比较NHGMI、AdNGCL v2、E2Neg、CurGL和S3-CL等方法的逐节点比较参与与任务分配方式，判断是否存在比B×E更具体的学习要求；不预设方法或实验。
- 
+论文资产用于积累方法认识、启发构思和支持定向核查，不作为必须逐项审查的清单。构思与文献研究交替推进；不要求先证明研究空白，不预设B、E必须组合，不恢复旧候选或旧R12任务。
 
+**主要入口**
+- [B方向论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research)
+- [E方向论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning/research)
+- [阶段1总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)
+
+**B×E已完成的研究报告**
+- [方向纠偏报告](paperwise_problem_collection/BE-cross-negative-set-organization-reorientation-2026-12-01.md)
+- [R01：资产交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)
+- [R02：完整方法谱系与学习过程比较](paperwise_problem_collection/be-cross-method-lineage-and-learning-process-comparison-r02-2026-12-01.md)
+- [R03：独立反向审查](paperwise_problem_collection/be-cross-independent-reverse-audit-r03-2026-12-01.md)
+- [R04：负样本集合组织的同题多解比较](paperwise_problem_collection/be-negative-set-organization-same-problem-multiple-solutions-r04-2026-12-01.md)
+- [R05：方法发展脉络与贡献边界](paperwise_problem_collection/be-method-development-lineages-and-contribution-boundaries-r05-2026-12-01.md)
+- [R06：其他B×E交叉方式](paperwise_problem_collection/be-alternative-crossings-learning-requirements-r06-2026-12-01.md)
+- [R07：群体—节点区分与关系来源分歧](paperwise_problem_collection/be-group-node-distinction-and-relation-disagreement-r07-2026-12-01.md)
+- [R08：群体关系来源分歧审查](paperwise_problem_collection/be-group-relation-source-disagreement-audit-r08-2026-12-01.md)
+- [R09：B×E整体收束与项目适配](paperwise_problem_collection/be-cross-overall-synthesis-and-project-fit-r09-2026-12-01.md)
+- [R10：项目适配方法发展审查](paperwise_problem_collection/be-project-fit-method-development-review-r10-2026-12-01.md)
+- [R11：FOSSIL、DCMSL与GRAIL完整方法比较](paperwise_problem_collection/be-comparison-of-fossil-dcmsl-grail-development-opportunities-r11-2026-12-01.md)
+
+当前不调用W001–W004历史研究、Suitable历史实验或main的SHARED_METHOD_DEVELOPMENT；未经授权不启动训练。
 ## 二、阶段1的核心成果
 
 ### 1. 总体研究认识
@@ -111,29 +119,28 @@ R01–R08已经完成B×E资产交叉映射、完整方法谱系比较、反向�
 - 作者代码静态检查不等于运行或复现；作者实验不能自动证明某个组件的独立因果作用。
 - 当前总体认识不是GCL领域穷尽性综述，也没有确定项目具体研究问题、方法底座或实验协议。
 
-## 四、后续研究与资料使用
+## 四、论文资产的当前使用方式
 
-B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们已在[整体研究问题重组与方法发展机会地图](w005-bef-research-problem-reorganization-and-method-opportunity-map-2026-11-30.md)中重新放回完整GCL学习过程。
+- B、E两个分支的论文索引、单篇方法文档和方向综合是主要方法知识来源。
+- 阶段1总体GCL研究认识、论文台账及B×E R01–R11报告按当前构思需要调用，不要求重新逐篇阅读或按既有分类寻找候选。
+- 先利用已有知识开展联想和方法构思；当某个设计需要进一步理解或确认时，再定向回到论文、补充材料和作者代码。
+- 不要求先确认研究空白，不强制B×E组合，不把旧候选、旧问题清单或报告中的历史“下一步”作为当前任务。
+- W005当前不调用W001–W004历史研究、Suitable项目历史实验、main的SHARED_METHOD_DEVELOPMENT及其他间接汇总这些内容的材料。
 
-原首轮重组形成的四类观察已由R1重新审视，不再作为当前问题地图。当前权威问题组织见[W005 R1共同GCL研究问题地图](paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)：六个共同研究问题及C1–C3跨问题维度。原四类观察和两个待深化内容仅保留为历史研究记录。
-
-此前两个待深化方法观察仍作为历史资料保留，不再预设为当前问题框架或优先入口。当前以R1形成的六个共同研究问题及C1–C3跨问题维度为准；是否继续、合并或拆分某个问题，由后续完整方法比较和研究证据决定。
- 
 ## 五、其他历史研究资产与归档
 
-- [研究方式调整与Suitable历史实验校准](W005_RESEARCH_WORKFLOW_AND_EVIDENCE_CALIBRATION_2026-11-29.md)：2026-11-29形成的并行历史记录，整理了实验解释边界；它不是阶段1总体认识的证据来源，也不是当前待执行任务。是否在后续研究中使用，按用户指定的问题决定。
-- [LOG](LOG.md)：按时间追加的研究记录。
+- [研究方式调整与Suitable历史实验校准](W005_RESEARCH_WORKFLOW_AND_EVIDENCE_CALIBRATION_2026-11-29.md)：仅作为历史文件保留，不属于当前W005方法研究资料来源。
+- [LOG](LOG.md)：按时间追加研究记录。
 - [archive](archive/README.md)：阶段0前材料、被替代草稿、旧的共同研究基础快照及已完成交接文件的归档说明。
 
-当前状态以[STATE.md](STATE.md)为准；阶段过程报告中的“下一步/待办”只表示报告形成时的计划，是否执行以当前STATE和用户最新要求为准。历史LOG不代替当前状态。
-
+当前状态以[STATE.md](STATE.md)为准；历史报告中的“下一步/待办”只代表形成报告时的计划，不自动成为当前任务。
 
 ## 当前研究报告
 
-- [B/E/F整体研究问题重组与方法发展机会地图](w005-bef-research-problem-reorganization-and-method-opportunity-map-2026-11-30.md)：已完成的首轮整体重组报告，作为逐篇问题收集和后续归纳的参考，不作为预设问题清单。
-- [W005 STATE](STATE.md)：当前工作状态、逐篇收集进度、证据边界和下一批任务。
-- R03首轮地图、三组深入比较、R04—R10及单篇论文文档均作为证据来源保留；它们形成时的“下一步”不自动构成当前待办。
-
+- [W005 STATE](STATE.md)：当前工作状态、研究边界和连续性入口。
+- [W005研究指南](RESEARCH_GUIDE.md)：当前论文资产使用方式、方法构思原则和资料边界。
+- [B×E R01–R11报告](#当前工作开放式gcl方法构思与发展)：已完成的交叉方法研究资产。
+- 其他研究报告、论文台账和单篇方法文档均保留为知识资产，按当前思考需要调用；形成时的“下一步”不自动构成当前待办。
 
 ## 历史研究：节点级辅助任务参与方式的前作核查与研究判断（第十三至第二十一轮）
 
