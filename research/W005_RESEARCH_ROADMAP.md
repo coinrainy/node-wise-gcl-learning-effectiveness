@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**已完成两个候选审查、方法谱系研究，以及A/B/C与NeRS、MUSE、AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F等的直接对照。A/B/C已降级为训练组织草图，pairwise rank的独立价值未证；原方案两个投影头共享同一GNN输入，不能直接称为独立属性/结构表示。候选二继续暂停。新的重点入口是多来源表示与融合任务的训练职责分配，AlignGate v3提供完整方法证据，但向属性/结构来源迁移尚未验证。下一步比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL的完整训练组织，不启动训练。**
+- 当前状态：**已完成候选完整学习过程审查、方法谱系研究、A/B/C直接前作对照，以及MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate v3、FB-GCL等多来源方法的训练职责比较。原候选一A/B/C已降级为训练组织草图，pairwise rank的独立价值未证；候选二继续暂停。当前更值得发展的路线是：保留MUSE式属性/上下文双来源及分支节点身份InfoNCE，研究AlignGate式通道独立训练与alignment-only融合能否形成适合真实同配属性图的完整方法。该路线有明确前作依据，但向属性/上下文来源迁移的价值、新颖性及冻结分类收益均未确认。下一步严格审查MUSE→AlignGate式发展路线，不启动训练。**
 
 本路线说明W005后续研究如何组织。阶段历史、论文机制和证据保留在对应报告及[LOG](LOG.md)中；当前工作以[STATE](STATE.md)为准。
 
@@ -585,3 +585,22 @@ MD-02报告：[负样本学习三种解决路线的完整方法比较](paperwise
 **新发展入口：** 多来源节点表示与融合任务的训练职责分配。AlignGate v3通过通道各自InfoNCE、alignment-only门控及stop-gradient，给出了从门控偏差/正反馈诊断发展完整GCL方法的清晰案例。该方法的通道是低/高频谱表示，不能直接外推为属性/结构来源方案。
 
 **下一项：** 围绕MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL，比较输入来源、分支编码、身份负样本、关系目标、融合目标、参数更新及最终读出；判断alignment-only门控原则能否自然用于属性/结构来源，并检查pairwise rank是否应撤回。未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 32. 多来源节点表示与融合任务的完整方法发展比较（2026-12-01）
+
+报告：[多来源节点表示与融合任务的完整方法发展比较（第七轮）](w005-multisource-representation-and-fusion-task-development-round7-2026-12-01.md)。
+
+本轮比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate v3和FB-GCL，区分分支身份对比、融合身份对比、分支关系目标、融合关系目标、alignment-only门控及交替控制器等不同完整组织。
+
+**当前更值得继续的发展路线：**
+- 保留MUSE式属性/上下文两种真实输入来源；
+- 两个分支各自执行节点身份InfoNCE，保留真实节点负样本；
+- 研究AlignGate式alignment-only门控：融合表示的跨观察alignment只更新门控，通道表示stop-gradient；分支身份InfoNCE独立更新编码器；
+- 最终读取门控融合节点表示。
+
+相对MUSE，潜在实质改动是去掉融合InfoNCE对分支的门控加权梯度，并将控制器从分支相似度/全图权重约束改为融合表示跨观察alignment。相对AlignGate，潜在改动是将谱通道换为属性/上下文两种图输入来源。
+
+**边界：** AlignGate作者提出多视图融合是可拓展方向，但谱通道上的作者结果不能直接证明属性/上下文适用；alignment稳定性不等于分类价值；分支InfoNCE可能重复；最终融合表示不直接接收负向比较，仍需与MUSE及其他完整方法比较。该路线是待发展方案，不是已确认创新。pairwise rank不作为默认机制，候选二暂停。
+
+**下一项：** 严格检查MUSE的门控加权梯度是否存在值得改变的训练问题、AlignGate的alignment-only门控在属性/上下文视图中是否自然，以及该组织相对ASP-adaptive、AMPGCL、NeRS、FB-GCL的实质差异。先形成完整方法发展方案，不启动Suitable训练。
