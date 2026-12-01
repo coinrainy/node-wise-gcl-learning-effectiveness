@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：已完成候选审查、方法谱系研究、多来源表示与融合任务比较，并完成第八轮MUSE/AlignGate迁移审查及第九轮身份监督位置统一比较。原候选一A/B/C为训练组织草图，pairwise rank独立价值未证；候选二继续暂停。MUSE→AlignGate直接迁移已降级；当前已明确分支身份对比、跨来源身份对比、最终融合身份对比和alignment-only融合是四种不同学习要求。当前重点研究问题是：分支节点身份对比与最终融合节点身份对比如何共同组织，以及跨来源对应是否能替代或补充最终融合身份约束。尚未形成已确认方法或研究空白，不启动Suitable训练。**
+**当前状态（2026-12-01）：已完成候选审查、方法谱系研究、多来源表示与融合任务比较，并完成第八轮MUSE/AlignGate迁移审查、第九轮身份监督位置比较和第十轮编码器共享/梯度路径比较。原候选一A/B/C为训练组织草图，pairwise rank独立价值未证；候选二继续暂停。MUSE→AlignGate直接迁移已降级。当前已明确来源分支身份对比、跨来源身份对比、最终融合身份对比和alignment-only融合的区别，并进一步核对各方法如何更新共享或独立编码器。当前重点是：当各来源分支已有节点身份区分时，最终融合表示是否仍需要独立身份负样本比较；若需要，怎样避免融合目标不合理地改变来源分支训练。尚未形成已确认方法或研究空白，不启动Suitable训练。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -201,3 +201,5 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [MUSE与AlignGate的完整训练机制审查及发展路线修订（第八轮）](w005-muse-aligngate-transfer-audit-and-route-revision-round8-2026-12-01.md)：修正MUSE控制器梯度路径与AlignGate偏差诊断的适用范围；结合MUSE的融合目标消融和同配图作者结果，将直接迁移路线降级，转向分支身份与融合身份目标的共同组织问题。
 
 - [多来源GCL中节点身份监督位置与融合读出的完整比较（第九轮）](w005-identity-supervision-placement-and-fused-readout-comparison-round9-2026-12-01.md)：统一比较ASP 2023、ASP-adaptive、MUSE、NeRS、AlignGate、AMPGCL和FB-GCL，区分分支身份、跨来源身份、最终融合身份及alignment-only四种不同训练要求。
+
+- [多来源身份目标的梯度路径与编码器共享方式比较（第十轮）](w005-multisource-identity-objectives-gradient-paths-round10-2026-12-01.md)：比较ASP 2023、ASP-adaptive、MUSE、NeRS、AlignGate、AMPGCL和FB-GCL的损失梯度、参数共享及最终读出。
