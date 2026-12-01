@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：已完成两个候选审查、成熟GCL方法发展脉络、候选一近邻前作对照及三种训练组织推演。候选一保留A/B/C三种组织，发现最终联合身份InfoNCE与来源排序可能在同一表示空间产生方向相反的梯度，尚未选定；NeRS、SUGRL、C2F等已显著收窄其潜在贡献。候选二仍为待澄清的成员集合比较问题。新颖性和分类收益均未确认。下一步直接比较A/B/C与ASP、NeRS、MUSE、CDLG等完整前作，不启动训练。**
+**当前状态（2026-12-01）：已完成两个候选审查、候选一近邻对照、A/B/C训练组织推演，以及完整GCL方法谱系与前作发展研究。已深入复用GSC/FOSSIL、ProGCL、ASP/ASP-adaptive、N2N/NCLA等完整方法，纠正AAAI 2023 ASP与TNNLS 2025同名ASP框架的谱系误读。候选一仍保留A/B/C比较，核心差异是属性与结构关系是否应分别保留相对节点顺序；候选二仍为待澄清的成员集合比较问题。新颖性和分类价值均未确认。下一步继续候选一与NeRS、MUSE、ASPECT、CDLG/SMDGCL的逐式对照，不启动训练。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -190,3 +190,5 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [候选一的相对比较前作直接对照与完整方法边界（第三轮）](w005-candidate-one-relative-comparison-predecessor-audit-round3-2026-12-01.md)：补充SUGRL、GraphRank、SimGRL、NeRS、GALE等近邻方法，进一步收窄候选一的潜在贡献边界。
 
 - [候选一不同训练组织的节点级推演与冲突审查（第四轮）](w005-candidate-one-training-organization-stress-test-round4-2026-12-01.md)：以具体节点分析身份负样本与来源排序的共同作用，比较A/B/C三种完整训练组织。
+
+- [完整GCL方法谱系与前作发展方式研究（第五轮）](w005-method-lineage-and-predecessor-development-round5-2026-12-01.md)：研究GSC→FOSSIL、2025 ASP→ASP-adaptive、ProGCL及N2N/NCLA等完整方法的发展方式，并据此评估两个候选。
