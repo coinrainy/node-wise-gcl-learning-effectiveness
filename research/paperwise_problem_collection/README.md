@@ -1,7 +1,7 @@
 # W005 逐篇论文研究问题收集
 
 - 启动日期：2026-11-30
-- 当前状态：P001–P202首轮收集、全量问题重组、B/E/F深入比较与补漏、R1问题凝练、R2三组完整方法比较及R2整体校准均已完成首轮；下一项进入R3研究机会判断（2026-12-01）
+- 当前状态：P001–P202首轮收集、全量问题重组、B/E/F深入比较与补漏、R1问题凝练、R2三组完整方法比较及整体校准均已完成；R3-01研究机会初筛与历史证据校准已完成，下一项进入R3-02定向核查机会A（2026-12-01）
 - 当前范围：W005阶段1论文身份台账中的202篇去重论文（P001–P202）；H/Z内部资产不作为论文计数。
 - 当前进度：P001–P202全部完成首轮问题提取，26个批次文件均已核对，202个论文编号与台账连续对应，无遗漏、无重复编号。各篇证据完整程度不同；这不是全部全文/代码核验或复现完成的声明。
 - 当前综合成果：[全量研究问题与解决方式比较第一轮](research-problems-and-comparative-solutions-2026-12-01.md)。
@@ -10,6 +10,7 @@
 - 已完成R2第二组比较：[R2-02群体成员共同学习与多粒度对象学习](R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)，比较RQ3/RQ4的对象差异、成员参与及最终节点表示路径。
 - 已完成R2第三组比较：[R2-03不同表示来源与最终节点表示](R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)，比较RQ5的表示来源、任务职责、参数更新和最终读出。
 - 已完成R2整体校准：[R2跨问题校准报告](R2-cross-problem-calibration-2026-12-01.md)，核对RQ1–RQ5边界、共享论文不同作用及自然交叉关系。
+- 已完成R3-01：[研究机会初筛与历史证据校准](R3-01-paper-grounded-opportunity-screening-and-history-calibration-2026-12-01.md)，保留机会A（B×F）作定向核查及机会B（B×E/E×F）作高风险备选。
 - 已完成深入比较：[负样本学习完整方法与研究发展空间](negative-learning-comparative-development-2026-12-01.md)。
 - 已完成：[B方向遗漏补充与反向核查](B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)，并修订B深入比较原报告。
 - 已完成深入比较：[群体与成员共同学习完整方法与发展空间](group-member-colearning-comparative-development-2026-12-01.md)。
@@ -17,7 +18,7 @@
 - 已完成深入比较：[学习任务组织与最终节点表示形成](task-organization-and-final-node-representation-comparative-development-2026-12-01.md)。
 - 已完成：[F方向遗漏补充与反向核查](F-task-organization-omission-supplement-and-reverse-check-2026-12-01.md)，并修订F深入比较原报告。
 - 已完成覆盖复盘：[B/E/F三组深入比较覆盖范围与片面性复盘](three-comparisons-coverage-retrospective-2026-12-01.md)。
-- 下一项工作：进入R3研究机会判断，识别已有完整方法尚未充分处理、且符合项目任务的具体学习要求。先以论文/作者实验为依据，再选择性调用W001–W004/Suitable历史证据检查重复、正面线索和反例；不从未使用模块倒推研究空白，不重读全部论文。
+- 下一项工作：进入R3-02定向核查机会A：比较B方向逐节点候选参与/负向作用方法与F方向逐节点任务路由/训练组织，确认是否已有完整方法联合决定每个节点的候选参与和负向比较职责。排除简单负权、动态q、难度分箱、密度和代表集合变体；不设计方法、不训练。
 
 ## 目的
 
