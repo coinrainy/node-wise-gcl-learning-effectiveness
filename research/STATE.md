@@ -2,7 +2,7 @@
 
 > 2026-11-28：W001—W004 整体研究整合与研究方式调整完成。main 从旧候选一方向发现状态转为共同知识与研究导航，不承担具体 W 的工作状态。
 
-> 2026-12-01：W005 R3-02机会A定向覆盖核查已完成，详见[R3-02报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/R3-02-node-wise-negative-task-and-candidate-role-coverage-audit-2026-12-01.md)。核查显示PNS/AdNGCL v2等已联合管理候选参与和负向作用，SUGRL/NCLA/GraphECL/RelGCL/C2F等已覆盖多种负比较要求，CurGL已有逐节点任务路由但不保留聚类任务中的真实节点负样本。机会A宽泛表述已撤回；严格交集版本暂不确认为研究机会。下一项R3-03中性复核群体成员信息的独立学习价值。
+> 2026-12-01：W005 R3-03群体成员独立学习价值定向核查已完成，详见[R3-03报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/R3-03-group-member-independent-learning-value-audit-2026-12-01.md)。核查确认群体关系影响节点正负角色、节点—群体/群体—群体目标、成员聚合、逐成员比较及子图匹配均有直接先例；作者和历史实验未证明成员信息普遍优于自身属性或简单聚合。机会B宽泛表述已撤回；下一项R3-04重新检查R1其他共同问题和跨问题维度。
 
 > 2026-11-30：W005阶段1总体GCL研究认识已通过最终验收并正式关闭；B/E/F首轮地图、深入比较及整体问题重组首轮已完成。根据用户最新要求，当前先按阶段1论文台账P001–P202逐篇收集作者实际研究问题、规范化问题表述、解决方式和证据边界，再进行跨论文整理。P001–P202现已完成首轮提取，各批次保留资料完整度及任务边界；早期记录相对简略，后续按需恢复单篇文档和原文证据。详见[逐篇论文问题收集索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/README.md)。此前两个待深化观察继续保留为历史研究资产，不预设为当前选题；尚无已确认研究空白、正式选题或完整方法。各W当前任务仍以对应分支STATE和用户最新要求为准。
 
@@ -21,7 +21,7 @@
 | W004 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md)：8轮，179组训练/续训条件及Diag20已记录，逐对负作用有有限线索，成员独立价值与跨图收益未证；V20仅计划于已提交记录。 |
 | W005 | [研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md) · [W005 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [R1共同GCL研究问题地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)：R1已从P001–P202及B/E/F补漏成果凝练六个共同问题，并将C1–C3作为跨问题维度；下一项进入R2完整方法比较。 |
 
-当前W005状态：R1/R2已完成；R3-01机会初筛与R3-02机会A定向覆盖核查已完成。机会A宽泛表述已撤回，严格交集版本暂不确认为研究机会。下一项R3-03中性复核机会B（群体成员信息的独立学习价值），若证据不足允许撤回。尚未确定正式研究方向或方法；详见[R3-02报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/R3-02-node-wise-negative-task-and-candidate-role-coverage-audit-2026-12-01.md)。
+当前W005状态：R1/R2已完成；R3-01至R3-03机会初筛与定向核查已完成，机会A和机会B宽泛表述均已撤回，尚未形成已确认研究机会。下一项R3-04重新检查R1六个共同研究问题及C1–C3跨问题维度，避免B/E/F兴趣遮蔽其他有依据的研究要求。尚未确定正式研究方向或方法；详见[R3-03报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/R3-03-group-member-independent-learning-value-audit-2026-12-01.md)。
 
 ## 历史连续性
 旧 main STATE 保留在[调整前快照 abef63d4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/abef63d4ce199420ef46039612fb35fe77ad8133/research/STATE.md)，其中阶段、候选优先级与待办仅作历史。各 W 的完整报告、索引、日志、正式决定、实验及旧专题分支保留不删。本轮未改 Suitable、未审计所有原始产物或重新训练。
