@@ -4151,3 +4151,16 @@ P113–P128共16篇完成首轮逐篇整理。对P116跨领域、P119异常检�
 **修订结论：** “群体共同学习与节点个体区分”已有DCMSL/gCooL/DPCAC/S3-CL/DKGCCL等不同先例，另有IGCL-CS/StructComp以群体替代节点训练单位；“成员贡献”已有DKGCCL、FOSSIL、STAR、H²CL、FCGL、NCLA等不同组织方式。原E两个发展内容均保留为待深化研究兴趣，不作为已充分筛选的成熟候选，也不偏向其中任一方向。通道贡献、成员贡献、群体归属和节点正负质量严格区分。
 
 E方向补漏完成。仍保留部分论文的作者代码、公式、梯度和冻结读出缺口；没有扩大论文搜索、没有修改Suitable、没有训练或确定选题。下一项转入F方向遗漏补充。
+
+
+---
+
+## 2026-12-01 — F方向遗漏补充与反向核查
+
+新增[F方向遗漏补充与反向核查报告](paperwise_problem_collection/F-task-organization-omission-supplement-and-reverse-check-2026-12-01.md)，并在[学习任务组织与最终节点表示形成深入比较原报告](paperwise_problem_collection/task-organization-and-final-node-representation-comparative-development-2026-12-01.md)追加修订说明。本轮复用F-S3.1全量任务映射、F-S3.2 R1–R3完整学习组织综合、F-S3.3质量审查及单篇资产，补足12月1日深入比较遗漏的任务组织方式。
+
+补充比较CurGL逐节点任务路由、ControlG block时间分配、DiGCL同一身份目标的扰动课程、AutoSSL全局任务权重、PARETOGNN共享encoder梯度协调；并纳入GTCA、Str-GCL、GradGCL、CDLG、SMDGCL、HAGCL、MASS、COIN、E²GCL，以及M3P-GCL、SAGCL、h-GCL、MHGC、MSCH、RCLG、HALO、CGWD、RGC等多层次/聚类边界方法。
+
+**修订结论：** 逐节点任务类型、逐节点表示来源权重、逐节点样本集合、逐节点直接训练参与和逐pair贡献是不同控制对象；全局任务权重、任务时间份额、共享encoder梯度协调和梯度向量对比也不是同一机制。F四个发展入口继续作为研究观察，不形成优先级或成熟候选。CurGL等邻近方法说明逐节点任务路由已有直接先例；ControlG/PARETOGNN/AutoSSL说明任务时间、梯度和权重已有成熟组织方式，但其任务池不满足项目全部约束。
+
+F方向补漏完成。没有扩大论文池或重新阅读全部资产，没有修改Suitable、没有训练或确定选题。下一项修订三份原报告并开展B/E/F整体校准。
