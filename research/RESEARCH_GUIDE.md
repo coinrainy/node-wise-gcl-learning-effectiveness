@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态（2026-12-01）：B/E资产交叉映射R01及完整方法谱系比较R02已完成；六类交叉观察已沿四个分析轴比较，补入HSAN、CL-OND、CAGCL、H²CL、ICAR、MSCH、HALO等近邻。未选定优先方向或研究问题。原候选一、候选二及MD-03/MD-04有限比较路线暂停，零优化步梯度分解暂停。下一步R02按交叉方式比较完整GCL方法和前序发展，随后进行独立反向审查；不重新精读全部论文、不先写公式、不启动训练。详见[当前STATE](STATE.md)和[R01资产交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。
+**当前状态（2026-12-01）：B/E资产交叉映射R01、完整方法谱系比较R02及独立反向审查R03已完成；补入DKGCCL、CL-GCL、LS-GCL、GL-GCL、G-Zoom、HPoolGCL、MHGC、MSCH、HBSAN、CGEN、CGWD、HALO等近邻，并区分真实节点负样本保留状态。未选定优先方向或研究问题。原候选一、候选二及MD-03/MD-04有限比较路线暂停，零优化步梯度分解暂停。下一步R02按交叉方式比较完整GCL方法和前序发展，随后进行独立反向审查；不重新精读全部论文、不先写公式、不启动训练。详见[当前STATE](STATE.md)和[R01资产交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -171,7 +171,7 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：R3-04 R1剩余共同问题与跨问题维度复核，详见[报告](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)。
 - 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
 - 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。A/B/C的比较是历史研究记录，不构成当前研究路线。
-- **当前工作：** R01已完成资产交叉映射和反向补漏，R02已完成第一轮完整方法谱系比较。下一步R03进行独立反向审查，检查方法遗漏、前序关系、节点负样本保留和学习过程分类；不预设任何类别优先，不形成方法候选。复用B/E资产及W001/W004历史证据，不重新逐篇精读202篇论文、不先写公式、不修改Suitable或启动训练。详见[R01报告](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)和[R02报告](paperwise_problem_collection/be-cross-method-lineage-and-learning-process-comparison-r02-2026-12-01.md)。
+- **当前工作：** R01/R02/R03已完成第一轮资产交叉映射、完整方法比较和反向补漏。下一步R04对负样本集合组织的最接近方法开展同题多解比较，重点区分负候选资格、pair权重、集合选择、分组采样、合成负对象和独立群体任务；不预设研究空白或形成方法候选。复用B/E资产及W001/W004历史证据，不重新逐篇精读202篇论文、不先写公式、不修改Suitable或启动训练。详见[R01报告](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)、[R02报告](paperwise_problem_collection/be-cross-method-lineage-and-learning-process-comparison-r02-2026-12-01.md)和[R03报告](paperwise_problem_collection/be-cross-independent-reverse-audit-r03-2026-12-01.md)。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
 P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉。候选及近邻方法核查以W005 STATE和开放式方法发展报告为准。

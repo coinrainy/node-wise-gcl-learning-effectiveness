@@ -1,8 +1,8 @@
 # W005研究路线
 
-- 当前状态：**2026-12-01起转入B×E交叉方法研究；R01已完成B/E资产交叉映射及反向补漏，R02已完成完整方法谱系比较。** 六类交叉观察已沿四个分析轴展开，不预设哪一类优先；尚未形成研究问题或方法候选。原候选一、候选二及MD-03/MD-04有限比较路线暂停，零优化步梯度分解暂停。
+- 当前状态：**2026-12-01起转入B×E交叉方法研究；R01已完成B/E资产交叉映射及反向补漏，R02已完成完整方法谱系比较，R03已完成独立反向审查。** 六类交叉观察已沿四个分析轴展开，并补入多粒度方法和2025–2026年近邻；尚未形成研究问题或方法候选。原候选一、候选二及MD-03/MD-04有限比较路线暂停，零优化步梯度分解暂停。
 - 分支：`phase2/w005-open-gcl`
-- 当前接续：**R03进行独立反向审查。** 以完整GCL方法发展为中心，检查R01/R02是否遗漏直接相关方法、是否误判前序关系、是否混淆传统节点负样本与群体/子图负对象，以及是否把不同学习行为合并。允许修订分类或撤回具体入口；不预设研究空白，不形成方法候选，不修改Suitable、不启动训练。具体以[STATE](STATE.md)、[R01报告](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)和[R02报告](paperwise_problem_collection/be-cross-method-lineage-and-learning-process-comparison-r02-2026-12-01.md)为准。
+- 当前接续：**R04开展负样本集合组织的同题多解比较。** 重点比较Probing Negative Sampling、PNS、GRAIL、GDCL、S3-CL、GraphTP、DPCAC、DCMSL、HSAN、MHGC、MSCH、CGEN、CGWD等方法，明确实际改变的是候选资格、pair权重、集合选择、分组采样、合成负对象还是独立群体任务；检查其与传统节点实例分母的关系。之后再判断是否存在具体学习要求，不预设研究空白，不修改Suitable、不启动训练。具体以[STATE](STATE.md)、[R03报告](paperwise_problem_collection/be-cross-independent-reverse-audit-r03-2026-12-01.md)为准。
 
 本路线说明W005后续研究如何组织。阶段历史、论文机制和证据保留在对应报告及[LOG](LOG.md)中；当前工作以[STATE](STATE.md)为准。
 > **当前接续说明（2026-12-01）：** 本路线后续各轮中出现的“下一步”均是当时形成的历史计划；当前唯一有效的具体任务以STATE和R01资产交叉映射报告为准。当前不继续原候选或负样本有限比较路线。
