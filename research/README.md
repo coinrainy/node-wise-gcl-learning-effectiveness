@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：P001–P202首轮问题收集、全量问题重组及B/E/F三组深入比较首轮已完成；覆盖质量复盘发现三份比较存在不同程度的选择性遗漏，下一项先定向补漏并修订报告，再做整体研究机会整合；尚未确定正式选题或完整方法。**
+**当前状态（2026-12-01）：P001–P202收集、全量问题重组及三组深入比较首轮已完成；覆盖复盘和B方向遗漏补充已完成，下一项转入E方向补漏，再处理F，之后修订并整体校准；尚未确定正式选题或完整方法。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -162,7 +162,8 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [批次25：P193–P200](paperwise_problem_collection/batch-25-p193-p200.md)
 - [批次26：P201–P202](paperwise_problem_collection/batch-26-p201-p202.md)
 - [全量研究问题与不同解决方式比较（第一轮）](paperwise_problem_collection/research-problems-and-comparative-solutions-2026-12-01.md)：全部202个论文ID已纳入工作性组织，正文比较同题实际解决方式。
-- [负样本学习完整方法与研究发展空间](paperwise_problem_collection/negative-learning-comparative-development-2026-12-01.md)：已完成。
+- [负样本学习完整方法与研究发展空间](paperwise_problem_collection/negative-learning-comparative-development-2026-12-01.md)：第一轮比较及补漏修订已完成。
+- [B方向遗漏补充与反向核查](paperwise_problem_collection/B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)：已完成；下一项转入E方向补漏。
 - [群体与成员共同学习完整方法与研究发展空间](paperwise_problem_collection/group-member-colearning-comparative-development-2026-12-01.md)：已完成。
 - [学习任务组织与最终节点表示形成的深入比较](paperwise_problem_collection/task-organization-and-final-node-representation-comparative-development-2026-12-01.md)：已完成第三组比较。
-- [B/E/F三组深入比较覆盖范围与片面性复盘](paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)：已完成；下一项先定向补漏、反向核查并修订三份报告，再做整体研究机会整合。
+- [B/E/F三组深入比较覆盖范围与片面性复盘](paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)：已完成；B补漏已完成，下一项为E方向补漏，然后处理F并整体修订。
