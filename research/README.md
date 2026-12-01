@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：P001–P202收集、全量问题重组、三组深入比较及B/E/F遗漏补充均已完成；下一项修订三份比较报告并开展整体校准；尚未确定正式选题或完整方法。**
+**当前状态（2026-12-01）：R1共同研究问题凝练已完成首轮，形成六个有论文依据的共同问题及三类跨问题维度；下一项进入R2，按问题比较不同完整GCL解决方式；尚未确定正式选题或方法。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -98,21 +98,9 @@
 
 B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们已在[整体研究问题重组与方法发展机会地图](w005-bef-research-problem-reorganization-and-method-opportunity-map-2026-11-30.md)中重新放回完整GCL学习过程。
 
-首轮重组形成四类实际研究问题：
-1. 节点之间的关系信息如何改变正负比较角色；
-2. 负样本候选、实际参与和负对象构造如何组织；
-3. 节点以外的群体、成员、邻域和子图对象能否提供独立学习要求；
-4. 多种比较要求与表示来源如何共同形成最终节点表示。
+原首轮重组形成的四类观察已由R1重新审视，不再作为当前问题地图。当前权威问题组织见[W005 R1共同GCL研究问题地图](paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)：六个共同研究问题及C1–C3跨问题维度。原四类观察和两个待深化内容仅保留为历史研究记录。
 
-关系更新、训练日程、参数更新和最终读出是贯穿以上问题的分析维度，不自动构成新的独立研究方向。
-
-当前保留两个待深化的方法发展观察：
-- **逐节点辅助比较任务的分配与节点身份比较如何共同组织（B×F，可与E交叉）**：已有论文分别研究逐节点候选选择、active负样本组织、anchor选择和逐节点任务分配。需要判断这些控制层次是否存在真实的共同学习问题，以及如何保留节点级实例区分和传统真实节点负样本。
-- **成员关系信息相对简单聚合/自身属性辅助的独立价值（E×F，可与B交叉）**：已有论文采用节点—原型、成员集合、成员分配向量和子图内部结构等不同对象。需要判断其中哪些信息不能被简单聚合或自身属性辅助替代，并能影响最终节点表示。
-
-两项观察都不是已确认研究空白或正式方法候选。宽泛的假负识别、负集合优化、群体置信度角色协调、关系反馈、增加群体损失、融合表示直接训练和集合级相对比较均已有多种先例或缺乏项目独立价值证据，不再作为当前优先入口。
-
-后续研究应围绕其中一个具体观察深化完整论文解决方式，结合W001—W004历史证据，发展自然完整的GCL方法。无需重读全部202篇论文，也不为凑研究问题扩大搜索。正式选题和新增实验投入仍由用户决定。
+此前两个待深化方法观察仍作为历史资料保留，不再预设为当前问题框架或优先入口。当前以R1形成的六个共同研究问题及C1–C3跨问题维度为准；是否继续、合并或拆分某个问题，由后续完整方法比较和研究证据决定。
  
 ## 五、其他历史研究资产与归档
 
@@ -130,9 +118,9 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - R03首轮地图、三组深入比较、R04—R10及单篇论文文档均作为证据来源保留；它们形成时的“下一步”不自动构成当前待办。
 
 
-## 当前工作：逐篇论文研究问题收集
+## 当前工作：R1共同研究问题凝练已完成
 
-按照用户最新要求，先从每篇论文实际提出的研究问题出发，再在全量收集后整理共同问题和不同解决方式，不预设B/E/F分类，也不把此前两个待深化观察当作固定选题。
+R1已从P001–P202及B/E/F补漏成果中形成六个有论文依据的共同研究问题，并将多任务训练组织、目标/表示评价和计算效率作为跨问题维度或次级目标。下一项进入R2：按共同问题比较不同完整GCL解决方式；不重新收集论文，不预设B/E/F为最终分类，不提前构思方法或宣布研究空白。
 
 - [逐篇论文问题收集总索引](paperwise_problem_collection/README.md)
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
@@ -161,11 +149,13 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [批次24：P185–P192](paperwise_problem_collection/batch-24-p185-p192.md)
 - [批次25：P193–P200](paperwise_problem_collection/batch-25-p193-p200.md)
 - [批次26：P201–P202](paperwise_problem_collection/batch-26-p201-p202.md)
-- [全量研究问题与不同解决方式比较（第一轮）](paperwise_problem_collection/research-problems-and-comparative-solutions-2026-12-01.md)：全部202个论文ID已纳入工作性组织，正文比较同题实际解决方式。
+- [全量研究问题与不同解决方式比较（第一轮）](paperwise_problem_collection/research-problems-and-comparative-solutions-2026-12-01.md)：全部202个论文ID已纳入工作性组织，作为R1来源资产。
+- [R1共同GCL研究问题地图](paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)：重新审视原10个主阅读位置，形成六个共同研究问题及三类跨问题维度，P001–P202主阅读位置追溯完整。
 - [负样本学习完整方法与研究发展空间](paperwise_problem_collection/negative-learning-comparative-development-2026-12-01.md)：第一轮比较及补漏修订已完成。
 - [B方向遗漏补充与反向核查](paperwise_problem_collection/B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)：已完成；下一项转入E方向补漏。
 - [群体与成员共同学习完整方法与研究发展空间](paperwise_problem_collection/group-member-colearning-comparative-development-2026-12-01.md)：第一轮比较及补漏修订已完成。
 - [E方向遗漏补充与反向核查](paperwise_problem_collection/E-group-member-omission-supplement-and-reverse-check-2026-12-01.md)：已完成；下一项转入F方向补漏。
 - [学习任务组织与最终节点表示形成的深入比较](paperwise_problem_collection/task-organization-and-final-node-representation-comparative-development-2026-12-01.md)：第一轮比较及补漏修订已完成。
 - [F方向遗漏补充与反向核查](paperwise_problem_collection/F-task-organization-omission-supplement-and-reverse-check-2026-12-01.md)：已完成；下一项修订三份比较报告并开展B/E/F整体校准。
-- [B/E/F三组深入比较覆盖范围与片面性复盘](paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)：已完成；B、E、F补漏均已完成，下一项为三份原报告整体修订与跨方向校准。
+- [B/E/F三组深入比较覆盖范围与片面性复盘](paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)：已完成；B、E、F补漏均已完成。
+- [W005 R1：共同GCL研究问题地图](paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)：已完成首轮问题凝练；下一项进入R2，按共同问题比较不同完整GCL解决方式。
