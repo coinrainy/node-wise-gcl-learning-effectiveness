@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态：已完成候选审查、方法谱系、多来源身份目标位置与梯度路径比较、GraphCBV近邻及代码审计，并完成第十二轮节点级任务分配与表示门控/负样本加权边界比较。GraphCBV已覆盖全局Anchor Contrast与Feature Fusion Contrast自适应融合，但其聚类对齐使用真实类别数、任务为聚类且代码存在实现问题，不是本项目合规方法。原候选一A/B/C为训练组织草图，候选二暂停，MUSE→AlignGate直接迁移降级。当前仅保留待核观察：在所有节点始终保留身份对比及真实负样本的前提下，是否有必要按节点调整额外融合/关系任务的参与程度。下一步在202篇论文资产中定向排查是否已有同样完整组织，不启动训练。**
+**当前状态：已完成第十三轮对202篇论文资产的节点级辅助任务参与方式定向排重。未找到可确认的完全相同方法：所有节点持续保留身份InfoNCE及真实节点负样本，同时按节点调整第二项独立对比/关系任务权重。最接近的先例包括S3-CL（身份+原型任务、全局系数）、POT（身份InfoNCE+逐节点compactness辅助判别、全局系数）、HCHSM（全体基础任务+子集辅助任务但使用corruption负对象）和CurGL（逐节点路由但替换身份任务）。MUSE/ASPECT/AlignGate是表示门控，DPCAC/HALO/NHGMI/ML²-GCL是节点对/样本加权或选择，AutoSSL/ParetoGNN/ControlG是全局任务权重或调度。尚未确认研究空白；单纯逐节点辅助loss重加权可能只是样本重要性调整。下一步判断辅助任务的独立学习目的与可信无标签节点信号，不启动Suitable训练。**
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -171,8 +171,7 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：R3-04 R1剩余共同问题与跨问题维度复核，详见[报告](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)。
 - 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
 - 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。A/B/C的比较是历史研究记录，不构成当前研究路线。
-- 当前工作：已完成[候选完整学习过程审查](W005_OPEN_METHOD_CANDIDATE_AUDIT_ROUND1_2026-12-01.md)、[成熟方法发展脉络研究](w005-complete-method-lineage-and-candidate-development-round2-2026-12-01.md)、[候选一前作直接对照](w005-candidate-one-relative-comparison-predecessor-audit-round3-2026-12-01.md)、[候选一训练组织推演](w005-candidate-one-training-organization-stress-test-round4-2026-12-01.md)、[完整GCL方法谱系研究](w005-method-lineage-and-predecessor-development-round5-2026-12-01.md)、[候选一直接前作对照](w005-candidate-one-direct-predecessor-comparison-round6-2026-12-01.md)、[多来源表示与融合任务发展比较](w005-multisource-representation-and-fusion-task-development-round7-2026-12-01.md)、[MUSE/AlignGate迁移审查](w005-muse-aligngate-transfer-audit-and-route-revision-round8-2026-12-01.md)、[身份监督位置与融合读出比较](w005-identity-supervision-placement-and-fused-readout-comparison-round9-2026-12-01.md)、[梯度路径与编码器共享方式比较](w005-multisource-identity-objectives-gradient-paths-round10-2026-12-01.md)、[GraphCBV近邻方法核查](w005-graphcbv-near-predecessor-audit-round11-2026-12-01.md)及[节点级任务分配边界比较](w005-node-wise-task-allocation-and-adaptive-contrast-boundary-round12-2026-12-01.md)。下一步在202篇论文资产中定向排查“全节点身份InfoNCE持续保留，同时按节点调整第二个对比/关系任务权重”的完整方法，区分任务权重、表示门控、负样本加权与任务替换。未启动实验。
-- 当前工作：已完成[候选完整学习过程审查](W005_OPEN_METHOD_CANDIDATE_AUDIT_ROUND1_2026-12-01.md)、[成熟方法发展脉络研究](w005-complete-method-lineage-and-candidate-development-round2-2026-12-01.md)、[候选一前作直接对照](w005-candidate-one-relative-comparison-predecessor-audit-round3-2026-12-01.md)、[候选一训练组织推演](w005-candidate-one-training-organization-stress-test-round4-2026-12-01.md)及[完整GCL方法谱系研究](w005-method-lineage-and-predecessor-development-round5-2026-12-01.md)。下一步继续候选一与NeRS、MUSE、ASPECT、CDLG/SMDGCL的逐式对照，检查A/B/C的正负样本池、共享/独立编码器、梯度路径和最终读出；候选二不扩展。历史实验只作线索，按第4.1节分别核查方法设计、实现正确性和实验协议。未启动实验。
+- 当前工作：已完成[节点级辅助任务参与方式的定向前作核查（第十三轮）](w005-node-wise-auxiliary-task-participation-audit-round13-2026-12-01.md)。定向排重未找到完全相同的完整方法，但S3-CL、POT、HCHSM、CurGL等分别覆盖基础身份任务与额外任务、节点级辅助分数、子集参与和任务路由。当前不把逐节点辅助loss重加权视为已确认研究空白；下一步先判断额外任务的独立学习目的，以及是否存在可信的无标签节点级信号。未启动实验。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
 P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉。候选及近邻方法核查以W005 STATE和开放式方法发展报告为准。
