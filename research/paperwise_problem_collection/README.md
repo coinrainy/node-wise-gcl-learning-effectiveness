@@ -1,16 +1,17 @@
 # W005 逐篇论文研究问题收集
 
 - 启动日期：2026-11-30
-- 当前状态：首轮逐篇收集、全量问题重组及三组深入比较首轮已完成；覆盖复盘和B方向遗漏补充已完成，下一项转入E方向补漏（2026-12-01）
+- 当前状态：首轮逐篇收集、全量问题重组及三组深入比较首轮已完成；覆盖复盘和B、E方向遗漏补充已完成，下一项转入F方向补漏（2026-12-01）
 - 当前范围：W005阶段1论文身份台账中的202篇去重论文（P001–P202）；H/Z内部资产不作为论文计数。
 - 当前进度：P001–P202全部完成首轮问题提取，26个批次文件均已核对，202个论文编号与台账连续对应，无遗漏、无重复编号。各篇证据完整程度不同；这不是全部全文/代码核验或复现完成的声明。
 - 当前综合成果：[全量研究问题与解决方式比较第一轮](research-problems-and-comparative-solutions-2026-12-01.md)。
 - 已完成深入比较：[负样本学习完整方法与研究发展空间](negative-learning-comparative-development-2026-12-01.md)。
 - 已完成：[B方向遗漏补充与反向核查](B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)，并修订B深入比较原报告。
 - 已完成深入比较：[群体与成员共同学习完整方法与发展空间](group-member-colearning-comparative-development-2026-12-01.md)。
+- 已完成：[E方向遗漏补充与反向核查](E-group-member-omission-supplement-and-reverse-check-2026-12-01.md)，并修订E深入比较原报告。
 - 已完成深入比较：[学习任务组织与最终节点表示形成](task-organization-and-final-node-representation-comparative-development-2026-12-01.md)。
 - 已完成覆盖复盘：[B/E/F三组深入比较覆盖范围与片面性复盘](three-comparisons-coverage-retrospective-2026-12-01.md)。
-- 下一项工作：B补漏已完成；转入E方向补漏，再处理F。完成三组补漏和原报告修订后开展B/E/F整体校准，不重读全部论文。
+- 下一项工作：B、E补漏已完成；转入F方向补漏。完成三组补漏和原报告修订后开展B/E/F整体校准，不重读全部论文。
 
 ## 目的
 
