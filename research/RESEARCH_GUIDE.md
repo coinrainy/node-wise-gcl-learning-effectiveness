@@ -179,3 +179,5 @@ P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首
 
 - 当前方法发展报告：[W005第一轮：基于已有GCL完整方法的开放式方法发展与交叉探索](W005_OPEN_METHOD_DEVELOPMENT_ROUND1_2026-12-01.md)。
 - 已完成：[成熟完整GCL方法的发展脉络与两个候选的再发展（第二轮）](w005-complete-method-lineage-and-candidate-development-round2-2026-12-01.md)。
+
+- 已完成：[候选一的相对比较前作直接对照与完整方法边界（第三轮）](w005-candidate-one-relative-comparison-predecessor-audit-round3-2026-12-01.md)。
