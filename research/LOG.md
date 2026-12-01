@@ -4768,4 +4768,4 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **方法构思边界：** 不要求先证明研究空白；不预设研究问题、方法底座、候选数量或创新位置；B、E可以分别发展或自然交叉，不强制模块拼接。具体节点例子、公式、简单替代检查和完整近邻审查不作为每轮固定要求。
 - **资料边界：** 当前W005不调用W001–W004历史研究、Suitable项目历史实验、main的SHARED_METHOD_DEVELOPMENT或其他间接汇总材料。不修改Suitable、不启动训练。
 - **旧任务处置：** 撤销STATE、README和ROADMAP中旧R12（B×F）接续安排；此前候选、交叉分类和各轮报告保留为历史研究资产，不作为当前默认主线。
-- **仓库更新：** 同步修订W005 STATE、RESEARCH_GUIDE、README、W005_RESEARCH_ROADMAP；后续同步main AGENTS、STATE和README。未修改RESEARCH_TOPIC、DECISIONS、B/E/F源分支或Suitable。
+- **仓库更新：** 已同步修订W005 STATE、RESEARCH_GUIDE、README、W005_RESEARCH_ROADMAP，以及main AGENTS、STATE和README。未修改RESEARCH_TOPIC、DECISIONS、B/E/F源分支或Suitable。
