@@ -302,7 +302,7 @@ E2Neg选择少量代表中心作为直接对比学习节点，其他节点主要
 
 ### 5.5 HCHSM
 
-HCHSM根据当前正负互信息分数差逐级选择困难节点，再组织节点—图、节点—子图和节点—节点判别任务。它说明困难样本选择可以与后续更细粒度学习过程形成动态反馈；但其负向对象主要来自打乱特征形成的corrupted views，采用BCE判别目标，不是传统真实节点InfoNCE负样本。
+HCHSM根据当前正负互信息分数差逐级选择困难节点，再组织节点—图、节点—子图和节点—节点判别任务（[原文](https://lab-ant.github.io/Papers/2024/Hierarchically_Contrastive_Hard_Sample_Mining_for_Graph_Self-Supervised_Pretraining.pdf)）。它说明困难样本选择可以与后续更细粒度学习过程形成动态反馈；但其负向对象主要来自打乱特征形成的corrupted views，采用BCE判别目标，不是传统真实节点InfoNCE负样本。
 
 本方法只借鉴其依据当前学习状态动态调整参与对象的思路，不引入其多层BCE任务或corrupted negatives。
 
