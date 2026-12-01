@@ -1,12 +1,13 @@
 # W005 逐篇论文研究问题收集
 
 - 启动日期：2026-11-30
-- 当前状态：P001–P202首轮收集、全量问题重组、B/E/F深入比较与补漏、R1共同问题凝练已完成；R2-01（RQ1/RQ2）第一组完整方法比较已完成，下一项进入R2-02（RQ3/RQ4）（2026-12-01）
+- 当前状态：P001–P202首轮收集、全量问题重组、B/E/F深入比较与补漏、R1问题凝练已完成；R2-01（RQ1/RQ2）和R2-02（RQ3/RQ4）两组完整方法比较已完成首轮，下一项进入R2-03（RQ5）（2026-12-01）
 - 当前范围：W005阶段1论文身份台账中的202篇去重论文（P001–P202）；H/Z内部资产不作为论文计数。
 - 当前进度：P001–P202全部完成首轮问题提取，26个批次文件均已核对，202个论文编号与台账连续对应，无遗漏、无重复编号。各篇证据完整程度不同；这不是全部全文/代码核验或复现完成的声明。
 - 当前综合成果：[全量研究问题与解决方式比较第一轮](research-problems-and-comparative-solutions-2026-12-01.md)。
 - 最新问题地图：[R1共同GCL研究问题地图](common-gcl-research-problem-map-r1-2026-12-01.md)，形成六个共同问题及C1–C3跨问题维度。
 - 已完成R2第一组比较：[R2-01节点关系角色与负样本集合组织](R2-01-node-relation-roles-and-negative-set-organization-2026-12-01.md)，比较RQ1/RQ2的不同完整解决方式及其联系。
+- 已完成R2第二组比较：[R2-02群体成员共同学习与多粒度对象学习](R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)，比较RQ3/RQ4的对象差异、成员参与及最终节点表示路径。
 - 已完成深入比较：[负样本学习完整方法与研究发展空间](negative-learning-comparative-development-2026-12-01.md)。
 - 已完成：[B方向遗漏补充与反向核查](B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)，并修订B深入比较原报告。
 - 已完成深入比较：[群体与成员共同学习完整方法与发展空间](group-member-colearning-comparative-development-2026-12-01.md)。
@@ -14,7 +15,7 @@
 - 已完成深入比较：[学习任务组织与最终节点表示形成](task-organization-and-final-node-representation-comparative-development-2026-12-01.md)。
 - 已完成：[F方向遗漏补充与反向核查](F-task-organization-omission-supplement-and-reverse-check-2026-12-01.md)，并修订F深入比较原报告。
 - 已完成覆盖复盘：[B/E/F三组深入比较覆盖范围与片面性复盘](three-comparisons-coverage-retrospective-2026-12-01.md)。
-- 下一项工作：进入R2-02，比较RQ3节点个体与群体/成员共同学习，以及RQ4节点—邻域—子图—全局多粒度对象学习；重点区分群体成员关系与局部/子图/全局对象粒度，不强行合并。随后比较RQ5多表示来源。RQ6按需调用，C1–C3作为跨问题维度；不重读全部论文。
+- 下一项工作：进入R2-03，比较RQ5同一节点不同表示来源如何承担学习职责并形成最终节点表示；重点区分同节点跨层/跨视图身份比较、不同表示的独立目标、辅助表示参照与最终读出。RQ6按需调用，C1–C3作为跨问题维度；不重读全部论文。
 
 ## 目的
 
