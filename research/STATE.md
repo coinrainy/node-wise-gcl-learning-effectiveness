@@ -2,7 +2,7 @@
 
 > 2026-11-28：W001—W004 整体研究整合与研究方式调整完成。main 从旧候选一方向发现状态转为共同知识与研究导航，不承担具体 W 的工作状态。
 
-> 2026-12-01：W005 R2-02第二组完整方法比较已完成，详见[R2-02报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)。本轮比较RQ3群体/成员共同学习与RQ4多粒度对象学习，区分社区、邻域、子图、集合、超边和层次池化节点子集；区分群体关系依据、节点—群体/群体—群体比较、群体训练单位，以及成员聚合、逐成员比较、成员匹配和最终读出。下一项进入R2-03比较RQ5多表示来源与最终节点表示。
+> 2026-12-01：W005 R2-03第三组完整方法比较已完成，详见[R2-03报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)。本轮比较RQ5不同表示来源的学习职责与最终节点表示，区分同节点跨层/跨来源身份比较、分支训练后组合、融合表示直接训练、辅助参照、多编码器共同关系判断和通道任务。R2三组首轮比较均已完成；下一项整体校准三份报告，再进入R3研究机会判断。
 
 > 2026-11-30：W005阶段1总体GCL研究认识已通过最终验收并正式关闭；B/E/F首轮地图、深入比较及整体问题重组首轮已完成。根据用户最新要求，当前先按阶段1论文台账P001–P202逐篇收集作者实际研究问题、规范化问题表述、解决方式和证据边界，再进行跨论文整理。P001–P202现已完成首轮提取，各批次保留资料完整度及任务边界；早期记录相对简略，后续按需恢复单篇文档和原文证据。详见[逐篇论文问题收集索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/README.md)。此前两个待深化观察继续保留为历史研究资产，不预设为当前选题；尚无已确认研究空白、正式选题或完整方法。各W当前任务仍以对应分支STATE和用户最新要求为准。
 
@@ -21,7 +21,7 @@
 | W004 | [STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w004-open-gcl/research/STATE.md)：8轮，179组训练/续训条件及Diag20已记录，逐对负作用有有限线索，成员独立价值与跨图收益未证；V20仅计划于已提交记录。 |
 | W005 | [研究资料导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md) · [W005 STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md) · [R1共同GCL研究问题地图](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)：R1已从P001–P202及B/E/F补漏成果凝练六个共同问题，并将C1–C3作为跨问题维度；下一项进入R2完整方法比较。 |
 
-当前W005状态：R1问题凝练已完成；R2-01（RQ1/RQ2）与R2-02（RQ3/RQ4）两组完整方法比较已完成首轮。下一项进入R2-03，比较RQ5同一节点不同表示来源如何承担学习职责并形成最终节点表示。尚未确定正式研究方向或方法；详见[R2-02报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)。
+当前W005状态：R1问题凝练已完成；R2-01（RQ1/RQ2）、R2-02（RQ3/RQ4）、R2-03（RQ5）三组完整方法比较均已完成首轮。下一项整体校准三份R2报告，检查共享论文的不同作用、RQ1–RQ5边界、真实交叉关系和证据缺口，再进入R3研究机会判断。尚未确定正式研究方向或方法；详见[R2-03报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)。
 
 ## 历史连续性
 旧 main STATE 保留在[调整前快照 abef63d4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/abef63d4ce199420ef46039612fb35fe77ad8133/research/STATE.md)，其中阶段、候选优先级与待办仅作历史。各 W 的完整报告、索引、日志、正式决定、实验及旧专题分支保留不删。本轮未改 Suitable、未审计所有原始产物或重新训练。
