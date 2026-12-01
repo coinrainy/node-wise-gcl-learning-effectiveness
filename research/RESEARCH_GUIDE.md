@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态：已完成第十三至第二十一轮连续研究。第二十一轮推导InfoNCE单项/总负样本梯度，明确总负样本标量梯度质量为1-p+，与正样本logit梯度绝对值严格耦合；该质量不等于节点表示或编码器实际梯度范数。Suitable历史负梯度实验不是标准InfoNCE逐负样本诊断。已找到Cora候选检查点元数据，但目标并非纯GRACE，且二进制向量/图数据当前不可读取。下一步先恢复并验证现有产物，开展零优化步梯度分解；无可复核产物则记录缺口，不以未经授权训练补足。**
+**当前状态（2026-12-01）：当前工作已转向B×E交叉方法研究。先比较群体/成员关系改变单个负样本角色、群体/成员作为比较对象、群体/成员关系组织多个真实负样本共同参与这三种实际交叉位置；第三类优先核查但未确认研究机会。原候选一、候选二及MD-03/MD-04有限比较路线暂停，零优化步梯度分解暂停。下一步复用B/E完整方法资产完成定向比较，不重新精读全部论文、不先写公式、不启动训练。详见[当前STATE](STATE.md)和[B×E纠偏报告](paperwise_problem_collection/BE-cross-negative-set-organization-reorientation-2026-12-01.md)。
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -171,12 +171,12 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：R3-04 R1剩余共同问题与跨问题维度复核，详见[报告](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)。
 - 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
 - 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。A/B/C的比较是历史研究记录，不构成当前研究路线。
-- 当前工作：已完成[第十八轮负样本比较要求审查](w005-negative-comparison-requirement-and-finite-separation-audit-round18-2026-12-01.md)、[第十九轮有限分离梯度含义审查](w005-negative-margin-gradient-semantics-and-project-boundary-round19-2026-12-01.md)、[第二十轮前作边界与InfoNCE梯度再审](w005-finite-separation-predecessor-boundary-and-infonce-gradient-audit-round20-2026-12-01.md)及[第二十一轮InfoNCE负样本梯度质量与关系来源分析](w005-infonce-negative-gradient-mass-and-relation-source-analysis-round21-2026-12-01.md)。下一步检查现有可复核冻结检查点和图数据，优先开展零优化步梯度分解：正样本概率、单个负样本概率、总负样本质量、有效候选数、属性/结构关系组分布、query/key向量梯度和编码器参数梯度。现有Suitable历史负梯度实验不等同标准GRACE逐负样本诊断；未授权训练不启动。
+- **当前工作：** 按用户最新要求开展B×E交叉方法研究。先比较三种实际交叉位置：群体关系改变当前节点与单个真实负样本的角色；群体/成员本身成为比较对象；群体/成员关系组织同一节点的多个真实负样本共同参与。第三类为优先核查入口，不预设为研究空白。复用B/E完整方法资产及W001 R19/R21/R24/R25历史证据，不重新逐篇精读202篇论文、不先写公式、不修改Suitable或启动训练。详见[B×E纠偏报告](paperwise_problem_collection/BE-cross-negative-set-organization-reorientation-2026-12-01.md)。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
 P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉。候选及近邻方法核查以W005 STATE和开放式方法发展报告为准。
 
-- 当前方法发展报告：[W005第一轮：基于已有GCL完整方法的开放式方法发展与交叉探索](W005_OPEN_METHOD_DEVELOPMENT_ROUND1_2026-12-01.md)。
+- 历史方法发展报告（其中候选已暂停）：[W005第一轮：基于已有GCL完整方法的开放式方法发展与交叉探索](W005_OPEN_METHOD_DEVELOPMENT_ROUND1_2026-12-01.md)。
 - 已完成：[成熟完整GCL方法的发展脉络与两个候选的再发展（第二轮）](w005-complete-method-lineage-and-candidate-development-round2-2026-12-01.md)。
 
 - 已完成：[候选一的相对比较前作直接对照与完整方法边界（第三轮）](w005-candidate-one-relative-comparison-predecessor-audit-round3-2026-12-01.md)。
