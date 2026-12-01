@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态（2026-12-01）：B/E资产交叉映射R01、完整方法谱系比较R02、独立反向审查R03、负样本集合同题多解R04、方法发展脉络R05、其他交叉方式R06、群体—节点区分审查R07、关系来源分歧审查R08及整体收束R09已完成。当前未确认研究问题或方法底座。原候选一、候选二及MD-03/MD-04有限比较路线暂停，零优化步梯度分解暂停。R09已完成整体研究收束，R10已完成项目适配方法审查，R11已完成FOSSIL、DCMSL、GRAIL三种完整方法比较。下一步R12审查B×F中逐节点比较参与与任务分配的完整方法；不重新精读全部论文、不先写公式、不启动训练。详见[当前STATE](STATE.md)和[R01资产交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。
+**当前状态（2026-12-01）：** W005已完成B、E方向基础研究及B×E R01–R11第一轮比较，当前转入开放式GCL方法构思与发展。主要调用B/E论文资产和W005已有研究成果；不接续旧R12（B×F）待办，不恢复旧候选为默认方案。当前不调用W001–W004历史研究、Suitable历史实验或main的SHARED_METHOD_DEVELOPMENT。方法构思与定向文献核查交替推进，不以研究空白审查作为前置门槛。以[STATE](STATE.md)为当前状态权威入口。
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -24,6 +24,19 @@
 - archive：已退出当前工作入口的历史材料。
 
 发生状态冲突时，以main最新共同指导、用户最新决定和W005 STATE为准。
+
+## 当前方法研究方式与资料边界
+
+本阶段的任务是利用已有知识主动构思和发展GCL方法，而不是继续扩展文献综述、研究问题清单或候选排查。
+
+- 主要知识来源为W005-B、W005-E的论文资产、单篇方法文档、方向综合，以及W005已完成的B×E研究报告；阶段1总体GCL研究认识可按需作为一般知识参照。
+- 论文资产是研究知识库，不是必须逐项完成的检查清单。根据当前构思需要调用相关论文，理解其设计动机、完整学习过程、前序关系、保留机制和实质改动；必要时回到原文、补充材料或作者代码。
+- 方法构思与文献研究交替推进。允许从成熟方法出发发展、迁移、重新组织或改变学习环节；不要求先证明研究空白，也不要求先穷尽文献。
+- B、E可以分别发展，也可以自然交叉；不把二者当作必须拼接的模块，不把此前六类交叉观察或已撤回候选作为构思边界。
+- 不将具体节点例子、公式、候选数量、简单替代检查或完整近邻审查设为每轮固定要求；根据实际思考需要选择表达和核查深度。
+- 当前W005不调用W001–W004历史研究、Suitable项目历史实验，也不通过main的SHARED_METHOD_DEVELOPMENT或其他汇总材料间接引入这些内容。
+- 不修改Suitable、不启动训练；新实验须经用户明确授权。
+
 
 ## 2. 阶段1的最终成果
 
@@ -108,20 +121,16 @@ RQ1阶段的初步问题地图不等于研究机会清单。中性复核时应�
 
 术语应跟随论文和实际机制。不要把anchor、query、key等词当作所有GCL方法的通用字段；优先使用节点、正负样本、比较对象、邻域、群体、子图、损失、参数更新和最终读出等清楚表述。
 
-## 4.1 W001—W004与Suitable历史实验的使用边界
+## 4.1 W005当前资料使用边界
 
-历史实验用于提供研究线索和待核查的正反例，不直接作为方向级结论。实验表现不理想，可能来自方法设计、代码实现、训练配置或评价协议；实验表现较好，也可能受到其他组件、超参数或评价选择影响。
+W005当前方法研究只使用W005-B、W005-E论文资产及W005自身已经形成的相关研究报告；阶段1总体GCL研究认识和论文台账可按需参考。
 
-后续引用历史实验时，按以下顺序核查：
+**当前不调用：**
+- W001–W004历史研究、方法报告和实验复盘；
+- Suitable项目历史实验、训练结果和诊断材料；
+- main的SHARED_METHOD_DEVELOPMENT及其他间接汇总上述历史内容的文件。
 
-1. **方法设计：** 原本希望改变什么节点关系、比较对象或学习行为？学习目标是否合理，多个任务是否可能冲突？
-2. **实现正确性：** 代码是否按设计形成候选集合和正负样本？损失、分母、归一化、停止梯度、参数更新及最终读出是否一致？
-3. **实验设置：** 基线、模型容量、训练配置、随机种子、数据划分、超参数选择和测试隔离是否足以支持比较？
-4. **结果解释：** 消融是否隔离核心机制？结果是否稳定？是否存在更简单的替代方式？
-
-不能把“历史结果不理想”直接解释为“方法思想无效”，也不能把“历史结果提升”直接解释为“核心机制有效”。若代码、配置或评价协议没有核实，必须标记证据不足；不推断问题一定来自方法或实现。正面与负面历史证据采用相同标准。
-
-历史结果可以影响后续核查优先级，但不能单独决定宽泛方向或新候选的去留。只有在具体机制和实现可比时，才将历史结果作为对应机制的证据。
+这项边界只适用于W005当前方法研究，不改变其他W分支的资料规则，也不删除或修改相关历史资产。若用户以后明确调整资料范围，再按新要求更新。
 
 ## 5. 阶段1资料边界的适用范围
 
@@ -135,50 +144,17 @@ RQ1阶段的初步问题地图不等于研究机会清单。中性复核时应�
 
 不能未经判断就把历史研究全部当作证据，也不能因阶段1曾隔离它们而永久排除。
 
-## 6. 当前接续与待决定事项
+## 6. 当前工作与成果入口
 
-W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全量问题重组、B/E/F三组深入比较及遗漏补充。R1已重新凝练六个共同研究问题，并将多任务训练组织、目标/表示评价和计算效率区分为跨问题维度或次级目标。此前四类问题结构和两个待深化观察保留为历史资料，不再预设为当前问题框架。
+**当前工作：开放式GCL方法构思与发展。** 目标是把已有论文积累转化为方法理解、研究直觉和完整学习方式，而不是再次建立问题地图或不断排除候选。
 
-**此前按用户要求开展的逐篇论文研究问题收集已完成。** 以阶段1《全部论文身份台账》P001–P202为去重顺序，复用B/E/F已有单篇方法文档和原文核查记录。每篇分别记录：
-- 作者实际提出的问题及其具体背景；
-- 用准确、自然的GCL术语归纳后的研究问题；
-- 完整学习过程：图观察、编码与表示形成、节点/邻居/群体/子图对象、正负关系、损失及任务之间的联系、参数更新和最终读出；
-- 论文保留和改变的机制，以及与前序方法的实质关系；
-- 任务范围、作者实现差异和证据边界。
+主要资产入口：
 
-不得为了批量处理而将方法压缩成模块清单或数句摘要；资料不完整时应明确写出未知内容，而不是以概括句掩盖缺口。
+- [B方向STATE与方法索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research)
+- [E方向STATE与方法索引](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning/research)
+- [阶段1总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)
+- [B×E交叉研究与方法比较R01–R11](README.md#当前方法研究资产)
 
-作者陈述、我们的归纳和研究者判断必须分开。一个论文可以涉及多个问题；相似关键词不意味着问题相同。图级GCL、邻近图表示学习、跨领域参考及部分核查论文均保留其知识价值，但须明确任务范围，不能全部称为节点级GCL。材料不足时不补写未知机制。
+当前不预设具体研究问题、方法框架、默认底座或候选数量。可以从B或E单独发展，也可以在实际学习机制之间发现联系后自然交叉。方法构思可以先于完整文献审查；当某个思路需要进一步理解时，再定向调用论文资产并修订。
 
-- 总索引：[逐篇论文研究问题收集](paperwise_problem_collection/README.md)；
-- 已完成：P001–P202首轮提取（26个批次），详见[逐篇论文问题收集总索引](paperwise_problem_collection/README.md)；
-- 当前综合：[全量研究问题与不同解决方式比较（第一轮）](paperwise_problem_collection/research-problems-and-comparative-solutions-2026-12-01.md)。
-- 已完成：[负样本学习完整方法与研究发展空间](paperwise_problem_collection/negative-learning-comparative-development-2026-12-01.md)。
-- 已完成：[群体与成员共同学习完整方法与研究发展空间](paperwise_problem_collection/group-member-colearning-comparative-development-2026-12-01.md)。
-- 已完成：[学习任务组织与最终节点表示形成的深入比较](paperwise_problem_collection/task-organization-and-final-node-representation-comparative-development-2026-12-01.md)。
-- 已完成：[B/E/F三组深入比较覆盖范围与片面性复盘](paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)。
-- 已完成：[B方向遗漏补充与反向核查](paperwise_problem_collection/B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)，并修订B深入比较原报告。
-- 已完成：[E方向遗漏补充与反向核查](paperwise_problem_collection/E-group-member-omission-supplement-and-reverse-check-2026-12-01.md)，并修订E深入比较原报告。
-- 已完成：[F方向遗漏补充与反向核查](paperwise_problem_collection/F-task-organization-omission-supplement-and-reverse-check-2026-12-01.md)，并修订F深入比较原报告。
-- 已完成：R1共同研究问题凝练，详见[共同GCL研究问题地图](paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)。
-- 已完成：R2-01节点关系角色与负样本集合比较，详见[报告](paperwise_problem_collection/R2-01-node-relation-roles-and-negative-set-organization-2026-12-01.md)。
-- 已完成：R2-02群体成员共同学习与多粒度对象比较，详见[报告](paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)。
-- 已完成：R2-03不同表示来源与最终节点表示比较，详见[报告](paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)。
-- 已完成：R2整体校准，详见[R2跨问题校准报告](paperwise_problem_collection/R2-cross-problem-calibration-2026-12-01.md)。
-- 已完成：R3-01研究机会初筛与历史证据校准，详见[报告](paperwise_problem_collection/R3-01-paper-grounded-opportunity-screening-and-history-calibration-2026-12-01.md)。
-- 已完成：R3-02机会A定向覆盖核查，详见[报告](paperwise_problem_collection/R3-02-node-wise-negative-task-and-candidate-role-coverage-audit-2026-12-01.md)。机会A宽泛表述已撤回。
-- 已完成：R3-03群体成员独立学习价值定向核查，详见[报告](paperwise_problem_collection/R3-03-group-member-independent-learning-value-audit-2026-12-01.md)。机会B宽泛表述已撤回。
-- 已完成：R3-04 R1剩余共同问题与跨问题维度复核，详见[报告](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)。
-- 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
-- 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。A/B/C的比较是历史研究记录，不构成当前研究路线。
-- **当前工作：** R01–R06已完成资产映射、完整方法比较、反向补漏、负样本集合同题多解、方法发展脉络和其他交叉方式比较。下一步R07对两个待核观察进行更严格的前作和学习过程审查：群体任务如何帮助节点区分而不削弱群体内部个体差异；不同群体关系来源的分歧如何影响节点正负样本角色。允许撤回具体入口，不先写公式，不预设研究空白或方法底座，不修改Suitable或启动训练。详见[R05报告](paperwise_problem_collection/be-method-development-lineages-and-contribution-boundaries-r05-2026-12-01.md)和[R06报告](paperwise_problem_collection/be-alternative-crossings-learning-requirements-r06-2026-12-01.md)。
-- 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
-
-P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉。候选及近邻方法核查以W005 STATE和开放式方法发展报告为准。
-
-- 历史方法发展报告（其中候选已暂停）：[W005第一轮：基于已有GCL完整方法的开放式方法发展与交叉探索](W005_OPEN_METHOD_DEVELOPMENT_ROUND1_2026-12-01.md)。
-- 已完成：[成熟完整GCL方法的发展脉络与两个候选的再发展（第二轮）](w005-complete-method-lineage-and-candidate-development-round2-2026-12-01.md)。
-
-- 已完成：[候选一的相对比较前作直接对照与完整方法边界（第三轮）](w005-candidate-one-relative-comparison-predecessor-audit-round3-2026-12-01.md)。
-
-- 已完成：[候选一不同训练组织的节点级推演与冲突审查（第四轮）](w005-candidate-one-training-organization-stress-test-round4-2026-12-01.md)。
+研究记录继续区分论文事实、作者实现、作者实验、研究者分析和待验证假设。未授权前不修改Suitable、不启动训练。
