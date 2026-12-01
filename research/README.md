@@ -11,7 +11,7 @@
 1. [本文件：W005研究资料导航](README.md)——了解资料结构和权威入口；
 2. [当前研究状态](STATE.md)——确认已经完成什么、当前是否有待办；
 3. main [AGENTS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)和[RESEARCH_TOPIC.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)——恢复共同研究规则和项目任务；
-4. 根据具体任务查看main [DECISIONS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/DECISIONS.md)和[SHARED_METHOD_DEVELOPMENT.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)——恢复正式决定和跨W可复用研究知识；
+4. 仅在涉及项目级正式决定时查看main [DECISIONS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/DECISIONS.md)；W005当前方法研究不读取main SHARED_METHOD_DEVELOPMENT或其他汇总W001–W004历史研究的材料；
 5. [W005研究指南](RESEARCH_GUIDE.md)——了解资料使用、术语和连续性要求；
 6. [阶段1总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)及[最终验收意见](stage1/final-acceptance-review-2026-11-30.md)——恢复阶段1最终成果与完成边界。
 
