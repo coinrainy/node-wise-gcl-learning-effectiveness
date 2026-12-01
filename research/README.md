@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：R1问题凝练已完成；R2-01（RQ1/RQ2）和R2-02（RQ3/RQ4）两组完整方法比较已完成首轮；下一项进入R2-03比较RQ5多表示来源与最终节点表示。尚未确定正式选题或方法。**
+**当前状态（2026-12-01）：R1问题凝练已完成；R2-01（RQ1/RQ2）、R2-02（RQ3/RQ4）、R2-03（RQ5）三组完整方法比较均已完成首轮；下一项整体校准R2报告，再进入R3研究机会判断。尚未确定正式选题或方法。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -118,9 +118,9 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - R03首轮地图、三组深入比较、R04—R10及单篇论文文档均作为证据来源保留；它们形成时的“下一步”不自动构成当前待办。
 
 
-## 当前工作：R2完整方法比较进行中
+## 当前工作：R2整体校准
 
-R1已从P001–P202及B/E/F补漏成果中形成六个有论文依据的共同研究问题，并将多任务训练组织、目标/表示评价和计算效率作为跨问题维度或次级目标。R2-01已比较RQ1节点对关系角色与RQ2负样本集合/实际参与；R2-02已比较RQ3群体/成员共同学习与RQ4多粒度对象学习。下一项比较RQ5多表示来源与最终节点表示。RQ6按需调用，C1–C3作为跨问题维度。不重新收集论文、不预设B/E/F为最终分类、不提前构思方法或宣布研究空白。
+R1已形成六个有论文依据的共同研究问题。R2-01比较RQ1节点对关系角色与RQ2负样本集合/实际参与；R2-02比较RQ3群体/成员共同学习与RQ4多粒度对象学习；R2-03比较RQ5多表示来源与最终节点表示。下一项对三份R2报告进行整体校准，检查跨报告重复论文的不同作用、RQ1–RQ5边界、真实交叉关系、证据缺口和项目约束；完成后进入R3研究机会判断。RQ6按需调用，C1–C3作为跨问题维度。不重新收集论文、不预设B/E/F为最终分类、不提前构思方法或宣布研究空白。
 
 - [逐篇论文问题收集总索引](paperwise_problem_collection/README.md)
 - [批次01：P001–P008](paperwise_problem_collection/batch-01-p001-p008.md)
@@ -153,6 +153,7 @@ R1已从P001–P202及B/E/F补漏成果中形成六个有论文依据的共同�
 - [R1共同GCL研究问题地图](paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)：重新审视原10个主阅读位置，形成六个共同研究问题及三类跨问题维度，P001–P202主阅读位置追溯完整。
 - [R2-01节点关系角色与负样本集合组织](paperwise_problem_collection/R2-01-node-relation-roles-and-negative-set-organization-2026-12-01.md)：已完成RQ1/RQ2第一组完整方法比较，区分关系依据、学习角色、候选集合、active集合与直接训练节点。
 - [R2-02群体成员共同学习与多粒度对象学习](paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)：已完成RQ3/RQ4第二组比较，区分群体关系、成员贡献、邻域/子图/集合/全局对象及层次训练。
+- [R2-03不同表示来源与最终节点表示](paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)：已完成RQ5第三组比较，区分表示来源、比较任务、参数更新及最终读出。
 - [负样本学习完整方法与研究发展空间](paperwise_problem_collection/negative-learning-comparative-development-2026-12-01.md)：第一轮比较及补漏修订已完成。
 - [B方向遗漏补充与反向核查](paperwise_problem_collection/B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)：已完成。
 - [群体与成员共同学习完整方法与研究发展空间](paperwise_problem_collection/group-member-colearning-comparative-development-2026-12-01.md)：第一轮比较及补漏修订已完成。
@@ -162,4 +163,5 @@ R1已从P001–P202及B/E/F补漏成果中形成六个有论文依据的共同�
 - [B/E/F三组深入比较覆盖范围与片面性复盘](paperwise_problem_collection/three-comparisons-coverage-retrospective-2026-12-01.md)：已完成；B、E、F补漏均已完成。
 - [W005 R1：共同GCL研究问题地图](paperwise_problem_collection/common-gcl-research-problem-map-r1-2026-12-01.md)：已完成首轮问题凝练。
 - [W005 R2-01：节点关系角色与负样本集合组织](paperwise_problem_collection/R2-01-node-relation-roles-and-negative-set-organization-2026-12-01.md)：RQ1/RQ2第一组比较已完成。
-- [W005 R2-02：群体成员共同学习与多粒度对象学习](paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)：RQ3/RQ4第二组比较已完成；下一项为RQ5多表示来源与最终节点表示。
+- [W005 R2-02：群体成员共同学习与多粒度对象学习](paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)：RQ3/RQ4第二组比较已完成。
+- [W005 R2-03：不同表示来源与最终节点表示](paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)：RQ5第三组比较已完成；下一项为R2三组报告整体校准。
