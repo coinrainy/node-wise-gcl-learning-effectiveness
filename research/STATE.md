@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**已完成候选完整学习过程审查、成熟GCL方法发展脉络研究、候选一近邻方法对照、A/B/C训练组织推演，以及一轮完整方法谱系与前作发展研究，详见第二至第五轮报告。已复核GSC→FOSSIL、2025 ASP→ASP-adaptive、ProGCL和N2N/NCLA等完整学习过程；同时纠正AAAI 2023 ASP与TNNLS 2025 ASP/ASP-adaptive的谱系误读。候选一仍保留A/B/C供比较，核心差异收窄为属性与结构关系是否应分别保留相对节点顺序；新颖性和分类收益均未确认。候选二仍为待澄清的成员集合比较问题。不启动Suitable训练。**
+- 当前状态：**已完成候选完整学习过程审查、方法谱系研究、候选一近邻对照、A/B/C节点推演，以及与NeRS、MUSE、AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F等的直接方法对照，详见第二至第六轮报告。当前候选一的A/B/C已降级为训练组织草图：其主要组成均有成熟前作，pairwise rank的独立学习价值未证；原方案两个投影头读取同一共享GNN表示，不能直接称为独立属性/结构表示来源。候选二仍暂停。新发现的重点发展入口是多来源表示与融合任务的训练职责分配，AlignGate v3提供了完整方法证据，但其迁移到属性/结构来源尚未验证。未确定正式方法，不启动Suitable训练。**
 
 ## 1. 项目目标
 
@@ -889,3 +889,15 @@
 - **对候选二的判断：** 自适应log-mean-exp目前只是成员平均与最大相似度之间的连续插值，尚未形成相对N2N/NCLA/FOSSIL的独立学习贡献；暂不继续堆叠机制。
 - **方法发展认识：** 可沿已有GCL完整方法发展，不要求创造全新研究问题。关键是准确找到前作的真实局限，保留有效机制，只改变与该局限直接相关的学习行为，并验证改变确实作用于最终冻结节点表示。
 - **下一项：** 继续候选一，逐项对照A/B/C与NeRS、MUSE、ASPECT、CDLG/SMDGCL的完整目标、负样本池、共享/独立编码器、梯度路径和最终读出；特别判断属性/结构来源特定排序是否已被现有方法实质覆盖，以及共享GNN是否足以形成合理的来源特定表示。保持总表示维度可比。候选二暂不扩展。未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 74. 候选一A/B/C与成熟多来源GCL方法直接对照（2026-12-01）
+
+- **成果：** [候选一A/B/C与成熟多来源GCL方法的完整对照（第六轮）](w005-candidate-one-direct-predecessor-comparison-round6-2026-12-01.md)。
+- **对照范围：** NeRS、MUSE、ASPECT v2/AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F及FD4GCL；复用单篇方法资产并补核SMDGCL正式论文与AlignGate v3最新版本。
+- **关键修正1：** 候选一当前的两个投影头都读取同一个共享GNN输出，只是两个关系任务专用投影空间，不是真正独立属性/结构输入来源。若后续需要真正不同来源，必须重新确定输入路径、编码器共享和最终融合。
+- **关键修正2：** pairwise rank并未把关系较强节点变成正样本，也不保证提高其绝对相似度；它只规定同一节点的不同真实负样本之间的相对相似顺序，可能通过进一步降低另一个负样本满足。此前“保留属性/结构关系”的说法过宽。
+- **A/B/C判断：** A与MUSE融合身份目标、NeRS多关系身份学习相邻；B与ASP/ASP-adaptive、SMDGCL、AlignGate的分支身份对比相邻；C增加独立身份头和关系头，容量更大但关系头缺少身份区分目标。三者唯一尚未充分核实的差异是来源特定负样本相对排序，但其独立学习价值尚无证据。
+- **新增方法资产：** [AlignGate v3](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/AlignGate_v3.md)。v3诊断朴素节点门控的uniformity偏差与门控—通道正反馈，提出通道各自InfoNCE、门控alignment-only且输入stop-gradient的完整训练组织。它是多来源训练职责分配的重要发展参照，但谱通道结果不能直接外推到属性/结构来源。
+- **当前独立判断：** 不再把A/B/C作为三个同层级方法候选；来源特定负样本相对顺序仅保留为待验证假设。新的重点研究入口转向多来源节点表示与融合任务如何分配训练职责，尤其比较MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL的完整输入、目标、参数更新及最终读出。
+- **下一项：** 围绕多来源节点表示与融合任务组织开展一轮完整方法发展比较。判断AlignGate的alignment-only门控原则能否自然迁移到属性/结构来源，以及其相对MUSE、ASP/ASP-adaptive、AMPGCL、NeRS和FB-GCL是否存在实质发展空间；同时检查pairwise rank是否应撤回。候选二继续暂停。未确定正式选题、未修改Suitable、未启动训练。
