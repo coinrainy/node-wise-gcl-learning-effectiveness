@@ -1,7 +1,7 @@
 # W005 逐篇论文研究问题收集
 
 - 启动日期：2026-11-30
-- 当前状态：P001–P202首轮收集、全量问题重组、B/E/F深入比较与补漏、R1/R2及整体校准均已完成；R3-01至R3-03机会初筛与定向核查已完成，机会A/B宽泛表述均已撤回，下一项R3-04重新检查R1其他问题及C1–C3（2026-12-01）
+- 当前状态：P001–P202首轮收集、全量问题重组、B/E/F深入比较与补漏、R1/R2及整体校准均已完成；R3-01至R3-04首轮研究机会筛查已完成，尚未形成已确认研究机会，下一项转向成熟GCL问题下不同完整解决方式的发展比较（2026-12-01）
 - 当前范围：W005阶段1论文身份台账中的202篇去重论文（P001–P202）；H/Z内部资产不作为论文计数。
 - 当前进度：P001–P202全部完成首轮问题提取，26个批次文件均已核对，202个论文编号与台账连续对应，无遗漏、无重复编号。各篇证据完整程度不同；这不是全部全文/代码核验或复现完成的声明。
 - 当前综合成果：[全量研究问题与解决方式比较第一轮](research-problems-and-comparative-solutions-2026-12-01.md)。
@@ -13,6 +13,7 @@
 - 已完成R3-01：[研究机会初筛与历史证据校准](R3-01-paper-grounded-opportunity-screening-and-history-calibration-2026-12-01.md)。
 - 已完成R3-02：[逐节点负样本参与与比较任务组织定向覆盖核查](R3-02-node-wise-negative-task-and-candidate-role-coverage-audit-2026-12-01.md)，机会A宽泛表述已撤回。
 - 已完成R3-03：[群体成员关系独立学习价值定向核查](R3-03-group-member-independent-learning-value-audit-2026-12-01.md)，机会B宽泛表述已撤回。
+- 已完成R3-04：[R1剩余共同问题与跨问题维度复核](R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)，确认R3首轮筛查完成，尚无已确认研究机会。
 - 已完成深入比较：[负样本学习完整方法与研究发展空间](negative-learning-comparative-development-2026-12-01.md)。
 - 已完成：[B方向遗漏补充与反向核查](B-negative-learning-omission-supplement-and-reverse-check-2026-12-01.md)，并修订B深入比较原报告。
 - 已完成深入比较：[群体与成员共同学习完整方法与发展空间](group-member-colearning-comparative-development-2026-12-01.md)。
@@ -20,7 +21,7 @@
 - 已完成深入比较：[学习任务组织与最终节点表示形成](task-organization-and-final-node-representation-comparative-development-2026-12-01.md)。
 - 已完成：[F方向遗漏补充与反向核查](F-task-organization-omission-supplement-and-reverse-check-2026-12-01.md)，并修订F深入比较原报告。
 - 已完成覆盖复盘：[B/E/F三组深入比较覆盖范围与片面性复盘](three-comparisons-coverage-retrospective-2026-12-01.md)。
-- 下一项工作：进入R3-04重新检查R1六个共同研究问题及C1–C3跨问题维度，识别此前B/E/F兴趣可能遮蔽、但有更直接论文依据和项目价值的具体学习要求。只恢复相关论文，不重读全部202篇论文；允许没有确认机会的结论，不强迫从B/E/F中选方向。
+- 下一项工作：转向成熟GCL问题下不同完整解决方式的发展比较。项目不要求创造从未被研究的问题；应从已有论文反复处理的真实学习问题出发，比较不同完整方法是否仍有值得发展的实质差异。B负样本学习与项目约束的直接关联较强，可优先深入但不是正式选题；E/F可独立发展或按实际学习过程自然交叉。
 
 ## 目的
 
