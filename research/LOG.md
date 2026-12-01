@@ -4328,7 +4328,7 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - 形成候选二：节点自适应的群体与成员比较粒度。所有节点保留身份对比，根据局部成员关系一致程度，在群体整体比较与成员逐项比较之间选择额外任务。候选关联E×F，并保留B中的节点身份负样本。
 - 经过已有方法和历史研究校准，未重新提出W001群体竞争、负样本重复竞争、代表集合选择或W004成员均值辅助变体；单独负权/困难度/候选筛选、宽泛群体损失及通用任务权重不作为当前候选。
 - 当前判断：候选一更值得优先深化；候选二作为较高风险的第二候选保留。两者暂不合并，均未确认新颖性或最终研究价值。
-- 完成报告：[W005_OPEN_METHOD_DEVELOPMENT_R1_2026-12-01.md](W005_OPEN_METHOD_DEVELOPMENT_R1_2026-12-01.md)；同步更新STATE、README、RESEARCH_GUIDE和W005_RESEARCH_ROADMAP。
+- 完成报告：[W005_OPEN_METHOD_DEVELOPMENT_ROUND1_2026-12-01.md](W005_OPEN_METHOD_DEVELOPMENT_ROUND1_2026-12-01.md)；同步更新STATE、README、RESEARCH_GUIDE和W005_RESEARCH_ROADMAP。
 - 未确定最终选题、底座或实验方案；未修改Suitable；未启动训练。
 - 下一项：对两个候选分别开展最接近完整方法的定向反向核查，根据实际训练过程、负样本池、任务关系、共享参数及最终冻结读出决定继续、修改或撤回。
 
