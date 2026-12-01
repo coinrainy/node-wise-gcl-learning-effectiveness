@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**R1共同研究问题凝练已完成；R2-01（RQ1/RQ2）和R2-02（RQ3/RQ4）两组完整方法比较均已完成首轮。下一项比较RQ5不同表示来源与最终节点表示。尚未确定正式选题或方法。**
+- 当前状态：**R1问题凝练已完成；R2-01（RQ1/RQ2）、R2-02（RQ3/RQ4）和R2-03（RQ5）三组完整方法比较均已完成首轮。下一项对三份R2报告进行整体校准，再进入研究机会判断。尚未确定正式选题或方法。**
 
 ## 1. 项目目标
 
@@ -24,7 +24,7 @@
 | 机制与实验取证 | 核查核心学习行为、实现、梯度路径、简单替代和最终读出 | 根据不确定性决定；新训练仍需用户授权 |
 | 研究判断 | 继续、修订、返回问题分析或暂停具体方案 | 不把具体实现失败扩大为方向失败 |
 
-**当前工作：R2-01与R2-02已完成首轮，成果分别见[节点关系角色与负样本集合组织比较](paperwise_problem_collection/R2-01-node-relation-roles-and-negative-set-organization-2026-12-01.md)和[群体成员与多粒度对象学习比较](paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)。下一项进入R2-03：比较RQ5同一节点不同表示来源如何承担学习职责并形成最终冻结节点表示。C1作为跨问题训练组织维度按需纳入；RQ6按具体问题需要调用。**
+**当前工作：R2三组比较已完成首轮，成果见[R2-01](paperwise_problem_collection/R2-01-node-relation-roles-and-negative-set-organization-2026-12-01.md)、[R2-02](paperwise_problem_collection/R2-02-group-member-and-multigranular-learning-comparison-2026-12-01.md)、[R2-03](paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)。下一项先做R2整体校准：检查跨报告重复论文的不同作用、RQ1–RQ5边界、真实交叉关系、证据缺口和项目约束；再进入R3研究机会判断。**
 
 用户已明确将B、E、F作为三个开放的研究兴趣入口：
 - **B：负样本学习**——假负样本识别与利用、有效困难负样本、多个负对象共同竞争；
@@ -681,4 +681,17 @@
 - **重要修正：** H²CL的HAVG改变成员进入视图的机会，HAHE改变成员进入超边表示的双向聚合；两者不等于直接给成员对比损失乘一个权重。IGCL-CS/StructComp以群体替代节点训练单位，与gCooL/DCMSL保留节点实例任务并增加群体任务不同。FOSSIL保留节点InfoNCE并进行子图成员匹配；G-Zoom不同粒度任务使用不同负对象。
 - **证据边界：** 复用E/F既有论文和代码核查，不重读全部202篇论文。保留DKGCCL核/读出、IGCL-CS论文—代码、HPoolGCL池化梯度、HCL参数共享、MTGCL局部树定义、ROSEN负分母、FOSSIL实现和STAR冻结评价等缺口；作者结果不跨论文排名，不使用Suitable或W001–W004实验。
 - **下一项：** 进入R2-03，比较RQ5不同表示来源与最终节点表示；重点区分同一节点跨层/跨视图身份比较、属性/结构/谱/扩散表示分工、辅助表示是否直接进入最终读出、融合表示是否直接接受学习目标，以及共享参数、detach/EMA和最终读出的实际路径。
+- **范围边界：** 未形成研究空白声明、方法候选、正式选题或实验任务；未修改Suitable、未启动训练。
+
+
+## 57. W005 R2-03：不同表示来源的学习职责与最终节点表示形成（2026-12-01）
+
+- **成果：** [R2-03不同表示来源与最终节点表示比较](paperwise_problem_collection/R2-03-representation-sources-and-final-node-readout-comparison-2026-12-01.md)。
+- **对应R1问题：** RQ5同一节点不同表示来源的学习职责及最终节点表示形成；跨C1训练组织维度。
+- **恢复依据：** R1共同问题地图、F方向深入比较及遗漏补充，ASP 2023/ASP-adaptive、LCN、MUX-GCL、Sp2GCL、MERIT、MUSE、FB-GCL、ASPECT、GTCA、Str-GCL、GraphECL、CDLG/SMDGCL等单篇资产。
+- **核心比较：** 同一节点身份任务跨层/跨来源执行；分支分别训练后组合；融合表示直接接受学习目标；辅助表示只提供训练参照；多编码器共同判断关系；多通道分别或共享节点关系目标；独立任务训练后再融合。
+- **关键区别：** 表示来源、比较任务、参数更新和最终读出是四个不同层次。ASP/ASP-adaptive的分支求和向量没有独立对比目标；MUSE/ASPECT直接训练融合表示；MERIT的EMA target和Str-GCL辅助分支不进入最终读出；GraphECL最终只读MLP；GTCA两编码器共同接受多正节点比较；CDLG与SMDGCL的通道任务不同。
+- **重要修正：** 逐节点表示通道权重不等于群体成员贡献；同节点跨层身份比较不等于节点—邻域/子图任务；辅助分支受到梯度不等于它进入最终读出；共享编码器不意味着所有目标直接更新同一个最终表示张量。
+- **证据边界：** 复用已有原文和代码静态核查，不重读全部论文、不运行代码。保留MUSE正式版/源码、FB-GCL实现、ASPECT源码、GTCA分块索引、MERIT论文—代码损失差异、GraphECL负分母和若干通道方法的实现边界。作者实验不跨论文排名，不使用Suitable或W001–W004历史实验。
+- **下一项：** 对R2-01/R2-02/R2-03做整体校准，检查共享论文的唯一身份及不同研究作用、RQ1–RQ5的上下游/交叉关系、相同术语下不同完整机制、项目适配边界和证据等级；随后进入R3研究机会判断。
 - **范围边界：** 未形成研究空白声明、方法候选、正式选题或实验任务；未修改Suitable、未启动训练。
