@@ -175,4 +175,7 @@ R1/R2及R3首轮筛查已完成。MD-01暂将负样本学习作为优先深入�
 
 - [W005 MD-01成熟GCL问题的发展入口比较](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)：负样本学习暂作为优先深入的问题家族，尚未选择关系角色、候选参与或多种比较要求路线；下一项为MD-02三条路线的完整方法发展比较。
 
-- [W005 MD-02负样本学习三种解决路线的完整方法比较](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)：已区分关系角色调整、候选参与组织和多种比较要求；下一项MD-03核查路线A/C之间的真实联系。
+- [W005 MD-02负样本学习三种解决路线的完整方法比较](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)：已区分关系角色调整、候选参与组织和多种比较要求；MD-03已完成，详见下项。
+
+
+- [W005 MD-03负样本关系作用与比较要求](paperwise_problem_collection/MD-03-negative-comparison-requirements-and-mature-method-development-2026-12-01.md)：R1/R2及R3首轮筛查、MD-01至MD-03已完成。负样本学习暂为优先工作入口；MD-03不再将A/C交叉作为目标，区分负权/加性logit间隔、同候选矩阵目标质量及实际有限比较要求。下一项MD-04转入成熟方法的实质性完整发展比较（不强行组合、不再默认寻找空白），尚未确定正式选题或方法。
