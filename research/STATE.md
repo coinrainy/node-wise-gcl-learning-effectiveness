@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**已完成候选完整学习过程审查、方法谱系研究、A/B/C直接前作对照，以及MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate v3、FB-GCL等多来源方法的训练职责比较，详见第二至第七轮报告。原候选一A/B/C已降级为训练组织草图，pairwise rank的独立价值未证；候选二继续暂停。当前更值得发展的路线是：保留MUSE式属性/上下文双来源及分支节点身份InfoNCE，研究AlignGate式通道独立训练与alignment-only融合能否形成适合真实同配属性图的完整方法。该路线有明确前作依据，但向属性/上下文来源迁移的价值、新颖性及冻结分类收益均未确认。未确定正式方法，不启动Suitable训练。**
+- 当前状态：**已完成候选审查、方法谱系研究、A/B/C直接前作对照，以及多来源表示与融合任务比较；第八轮进一步逐式审查MUSE与AlignGate v3的训练机制、梯度路径和同配图适配性。原候选一A/B/C已降级为训练组织草图，pairwise rank独立价值未证；候选二继续暂停。上一轮提出的MUSE→AlignGate直接迁移路线已降级：MUSE的门控由独立相似度/全图约束目标训练，AlignGate的uniformity偏差不能直接套用；MUSE融合InfoNCE在Cora有作者消融支持，直接删除存在风险。当前重点研究问题调整为：分支节点身份对比与最终融合节点身份对比如何共同组织、梯度如何影响各来源及最终冻结表示。尚未形成已确认方法或研究空白，不启动Suitable训练。**
 
 ## 1. 项目目标
 
@@ -913,3 +913,15 @@
 - **重要风险：** alignment稳定性不等于分类价值；两路InfoNCE可能重复；融合表示没有直接负向比较；共享GNN仍受两个分支InfoNCE共同更新；AlignGate在谱通道上的作者结果不能直接外推到属性/上下文来源。
 - **当前判断：** 这条路线比pairwise rank更有成熟方法依据，但仍可能只是将AlignGate迁移到MUSE式视图，不能直接宣称创新。当前不加入来源特定rank，不启动训练。
 - **下一项：** 对MUSE→AlignGate式发展路线进行更严格的前作边界与完整训练机制审查：检查MUSE的门控加权梯度是否确有需要改变的地方、AlignGate的alignment-only门控在属性/上下文视图中是否自然，以及相对ASP-adaptive、AMPGCL、NeRS、FB-GCL的实质差异。先形成完整方法发展方案，不启动Suitable训练。
+
+
+## 76. MUSE与AlignGate迁移适配性审查及研究路线修订（2026-12-01）
+
+- **成果：** [MUSE与AlignGate的完整训练机制审查及发展路线修订（第八轮）](w005-muse-aligngate-transfer-audit-and-route-revision-round8-2026-12-01.md)。
+- **补充单篇资产：** 已在E分支[MUSE方法文档](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MUSE.md)新增R8补核，明确MUSE控制器交替更新与输入梯度路径的证据边界。
+- **MUSE机制校正：** MUSE控制器由独立的相似度/全图权重目标Lφ更新，不是由融合InfoNCE直接训练；但固定控制器参数不等于自动detach其输入，融合损失是否经λ回传到原始分支表示仍未由论文/代码确认。MUSE还保留分支身份InfoNCE及融合表示身份InfoNCE。
+- **AlignGate适配边界：** AlignGate的uniformity偏差针对融合InfoNCE直接训练门控；不能直接认定MUSE的独立Lφ控制器有同样偏差。AlignGate的门控加权通道训练反馈与MUSE有部分相似，但MUSE已有分支InfoNCE，反馈强度不同且未验证。
+- **重要反证/风险：** MUSE作者Fig.3文字报告删除融合对比后包括Cora在内的四图表现下降，故直接将融合InfoNCE换为alignment-only存在失去最终融合身份区分的风险。MUSE在同配Cora/CiteSeer/PubMed上也未超过其表中的DSSL；它主要面向异配图，不作为项目默认底座。
+- **研究判断修订：** MUSE→AlignGate直接迁移降级为待验证假设，不再列为优先方法路线。AlignGate仍是有价值的训练职责分配案例，但谱通道机制不能直接外推到属性/上下文来源。
+- **当前重点问题：** 多来源分支节点身份对比与最终融合节点身份对比如何共同组织；融合目标怎样影响各来源的梯度、融合控制器和最终冻结表示。该问题有ASP 2023、ASP-adaptive、MUSE、NeRS、AlignGate、AMPGCL、FB-GCL等多种完整解决方式，不是已确认研究空白。
+- **下一项：** 对上述方法进行统一的完整目标—梯度—读出比较，特别检查融合身份对比是否必要、何时与分支身份任务互补/重复，以及是否存在更适合真实同配属性图的训练组织。结合Suitable历史H/Z及W004读出证据只作线索，不据此一次性肯定或否定方向。未确定正式选题、未修改Suitable、未启动训练。
