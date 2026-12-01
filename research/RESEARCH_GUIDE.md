@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态：已完成第十三至第二十轮连续研究。第十三至十七轮审查节点级辅助任务与成员关系任务的独立价值；当前暂停节点级成员任务权重和简单成员任务组合。第十八至二十轮回到负样本比较要求，区分候选参与、连续权重、困难度采样、有限间隔/hinge、相对排序和signed target。已确认简单InfoNCE+hinge不能实现整体有限负向推动：hinge满足后，InfoNCE梯度仍存在。main要求保留真实节点负样本，不限定具体损失，因此可研究保留全部真实负样本但改变负向目标形式；但尚未证明InfoNCE的持续负向梯度对同配图冻结表示造成问题，也未证明有限分离有独立价值。当前不形成方法候选，不构造新公式。下一步分析InfoNCE单个负样本梯度与总负样本梯度质量，并检查关系较强的真实负样本是否承担值得修正的持续负向作用，不启动Suitable训练。**
+**当前状态：已完成第十三至第二十一轮连续研究。第二十一轮核对GRACE实际分母并推导InfoNCE单项/总负样本梯度，明确总负样本标量梯度质量为1-p+，与正样本logit梯度绝对值严格耦合；它不等于节点表示或编码器实际梯度范数。关系来源梯度分布尚未在真实同配图上测得，Suitable已有负梯度实验不是标准InfoNCE逐负样本诊断。当前不形成方法候选、不启动训练。下一步检查可读取冻结检查点和图数据，开展零优化步梯度分解；无可复核产物则记录证据缺口，不以未经授权训练补足。**
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -171,7 +171,7 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：R3-04 R1剩余共同问题与跨问题维度复核，详见[报告](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)。
 - 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
 - 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。A/B/C的比较是历史研究记录，不构成当前研究路线。
-- 当前工作：已完成[第十八轮负样本比较要求审查](w005-negative-comparison-requirement-and-finite-separation-audit-round18-2026-12-01.md)、[第十九轮有限分离梯度含义审查](w005-negative-margin-gradient-semantics-and-project-boundary-round19-2026-12-01.md)及[第二十轮前作边界与InfoNCE梯度再审](w005-finite-separation-predecessor-boundary-and-infonce-gradient-audit-round20-2026-12-01.md)。下一步分析真实同配属性图中InfoNCE单个负样本梯度与总负向梯度质量，检查关系较强的真实负样本是否承担值得修正的持续负向作用；不构造InfoNCE+固定hinge的表面组合。未启动实验。
+- 当前工作：已完成[第十八轮负样本比较要求审查](w005-negative-comparison-requirement-and-finite-separation-audit-round18-2026-12-01.md)、[第十九轮有限分离梯度含义审查](w005-negative-margin-gradient-semantics-and-project-boundary-round19-2026-12-01.md)、[第二十轮前作边界与InfoNCE梯度再审](w005-finite-separation-predecessor-boundary-and-infonce-gradient-audit-round20-2026-12-01.md)及[第二十一轮InfoNCE负样本梯度质量与关系来源分析](w005-infonce-negative-gradient-mass-and-relation-source-analysis-round21-2026-12-01.md)。下一步检查现有可复核冻结检查点和图数据，优先开展零优化步梯度分解：正样本概率、单个负样本概率、总负样本质量、有效候选数、属性/结构关系组分布、query/key向量梯度和编码器参数梯度。现有Suitable历史负梯度实验不等同标准GRACE逐负样本诊断；未授权训练不启动。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
 P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉。候选及近邻方法核查以W005 STATE和开放式方法发展报告为准。
