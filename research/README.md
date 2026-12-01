@@ -186,3 +186,5 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [W005两个开放式方法候选的完整学习过程审查](W005_OPEN_METHOD_CANDIDATE_AUDIT_ROUND1_2026-12-01.md)：已完成候选一和候选二的训练对象、关系依据、正负样本、任务作用、参数更新及最终读出审查，并修订两种学习方式。
 
 - [成熟完整GCL方法的发展脉络与两个候选的再发展（第二轮）](w005-complete-method-lineage-and-candidate-development-round2-2026-12-01.md)：整理ASP/ASP-adaptive、GSC/FOSSIL、N2N/NCLA、gCooL/DCMSL等前作发展关系，并进一步修订候选一和候选二。
+
+- [候选一的相对比较前作直接对照与完整方法边界（第三轮）](w005-candidate-one-relative-comparison-predecessor-audit-round3-2026-12-01.md)：补充SUGRL、GraphRank、SimGRL、NeRS、GALE等近邻方法，进一步收窄候选一的潜在贡献边界。
