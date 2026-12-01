@@ -346,12 +346,16 @@ G_{i,b}
 
 negative_gradient_replication的结果元数据还显示：
 
-- 只新增2次GCN训练，均为CiteSeer；
-- 两个条件使用不同seed（4和0），不是严格同seed配对；
+- 只新增2次GCN训练，均为CiteSeer；其中own_node使用seed4，scaled_full使用seed0；
+- 两个条件各自与相同seed的context_roles基准匹配初始化：seed4初始模型哈希一致，seed0初始模型哈希也一致。因此每个控制都有对应的同seed参照，但这不是同一种干预的多seed重复；
+- own_node seed4为73.8866，对应both_context seed4为74.1382，差−0.2516个百分点；
+- scaled_full seed0为73.8753，对应both_context seed0为73.6725，差+0.2028个百分点；
+- 两个控制方向相反，且控制方式不同，不能把两项差异平均后当成某个机制的总体效应；
 - 没有超参数搜索，但test_guided_development=true，且没有独立验证筛选；
 - 范数控制只匹配同一当前状态下的负向key侧编码器参数梯度分量；
-- 没有匹配完整梯度、Adam状态或不同训练轨迹的整体更新量；
-- 两个条件的平均差约为−0.0019个百分点，但只有两个不同seed条件，不能据此判断机制方向。
+- 没有匹配完整梯度、Adam状态或不同训练轨迹的整体更新量；元数据明确标记full_gradient_of_displayed_loss=false。
+
+negative_context_gradient另有一个CiteSeer seed0训练结果73.9204，对应both_context seed0为73.6725，差+0.2478个百分点；diagonal_context_gradient为73.8678，对应seed0基准差+0.1953个百分点。它们同样是不同的自定义梯度干预、单seed和test-guided development，不应合并为标准InfoNCE的证据。
 
 这些记录可以帮助理解负向梯度路径和历史实现风险，不能证明标准InfoNCE存在或不存在过度负向作用。
 
