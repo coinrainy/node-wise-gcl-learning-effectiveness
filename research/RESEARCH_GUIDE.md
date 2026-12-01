@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态：已完成两个候选审查、成熟GCL方法发展脉络、候选一近邻前作对照及三种训练组织推演。候选一保留A/B/C三种组织，发现最终联合身份InfoNCE与来源排序可能在同一表示空间产生方向相反的梯度，尚未选定；NeRS、SUGRL、C2F等已显著收窄其潜在贡献。候选二仍为待澄清的成员集合比较问题。新颖性和分类收益均未确认。下一步直接比较A/B/C与ASP、NeRS、MUSE、CDLG等完整前作，不启动训练。**
+**当前状态：已完成两个候选审查、候选一近邻对照、A/B/C训练组织推演，以及完整GCL方法谱系与前作发展研究。已深入复用GSC/FOSSIL、ProGCL、ASP/ASP-adaptive、N2N/NCLA等完整方法，纠正AAAI 2023 ASP与TNNLS 2025同名ASP框架的谱系误读。候选一仍保留A/B/C比较，核心差异是属性与结构关系是否应分别保留相对节点顺序；候选二仍为待澄清的成员集合比较问题。新颖性和分类价值均未确认。下一步继续候选一与NeRS、MUSE、ASPECT、CDLG/SMDGCL的逐式对照，不启动训练。**
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -172,7 +172,7 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
 - 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。A/B/C的比较是历史研究记录，不构成当前研究路线。
 - 已完成：[MD-03负样本关系作用与比较要求](paperwise_problem_collection/MD-03-negative-comparison-requirements-and-mature-method-development-2026-12-01.md)。MD-04只是当时的接续建议，已被用户最新要求覆盖，不再作为当前路线。
-- 当前工作：已完成[候选完整学习过程审查](W005_OPEN_METHOD_CANDIDATE_AUDIT_ROUND1_2026-12-01.md)、[成熟方法发展脉络研究](w005-complete-method-lineage-and-candidate-development-round2-2026-12-01.md)、[候选一前作直接对照](w005-candidate-one-relative-comparison-predecessor-audit-round3-2026-12-01.md)及[候选一训练组织推演](w005-candidate-one-training-organization-stress-test-round4-2026-12-01.md)。下一步根据STATE第72节，对照ASP/ASP-adaptive、NeRS、MUSE/ASPECT、CDLG/SMDGCL，判断A/B/C三种训练组织是否已有直接前作，以及共享GNN/独立来源编码器是否有必要；候选二不扩展，仅保留成员集合正向对象、真实负样本角色、梯度关系和最终读出的必要澄清。历史实验只作线索，按第4.1节分别核查方法设计、实现正确性和实验协议。未启动实验。
+- 当前工作：已完成[候选完整学习过程审查](W005_OPEN_METHOD_CANDIDATE_AUDIT_ROUND1_2026-12-01.md)、[成熟方法发展脉络研究](w005-complete-method-lineage-and-candidate-development-round2-2026-12-01.md)、[候选一前作直接对照](w005-candidate-one-relative-comparison-predecessor-audit-round3-2026-12-01.md)、[候选一训练组织推演](w005-candidate-one-training-organization-stress-test-round4-2026-12-01.md)及[完整GCL方法谱系研究](w005-method-lineage-and-predecessor-development-round5-2026-12-01.md)。下一步继续候选一与NeRS、MUSE、ASPECT、CDLG/SMDGCL的逐式对照，检查A/B/C的正负样本池、共享/独立编码器、梯度路径和最终读出；候选二不扩展。历史实验只作线索，按第4.1节分别核查方法设计、实现正确性和实验协议。未启动实验。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
 P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉。候选及近邻方法核查以W005 STATE和开放式方法发展报告为准。
