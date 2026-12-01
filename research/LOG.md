@@ -4660,3 +4660,13 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **B侧控制补充：** ProGCL、AUGCL、PHASES、FD4GCL、Node Similarity、NML-GCL、GRAPE、IFL-GCL等是节点对关系控制，不显式构建E方向群体/成员关系；PNS、Probing Negative Sampling、B²-Sampling、GRAIL、GraphTP、NegAmplify、AdNGCL等负集合控制需分别比较。
 - **反向检查判断：** 六类交叉映射较初始三类更完整，但仍不是穷尽性分类；当前没有依据选定单一交叉方式或宣布研究空白。
 - **下一项：** R02比较六类交叉方式的完整GCL方法与前序发展；随后进行更严格的独立反向审查。未形成候选、未修改Suitable、未启动训练。
+
+## 2026-12-01 — B×E完整方法谱系与学习过程比较R02
+
+- **目标：** 复用R01交叉资产地图，比较完整方法的实际学习过程和前序发展，避免仅凭模块相似或论文名称判断。
+- **方法：** 将六类交叉观察沿四个分析轴展开：群体/成员关系来源、关系进入学习的位置、实际比较对象、任务共同更新与最终节点表示。
+- **重点方法：** CAP、GDCL、S3-CL、HomoGCL、DPCAC、DCMSL、CSGCL、GraphTP、HSAN、ICAR、MSCH、HALO；gCooL、Community-CL、MCGRL、TriCL/H²CL；N2N、NCLA、GSC/FOSSIL、MGDRL、PASCAL、CL-OND；以及CSGCL、AUAR、ROSEN、CAGCL、IGCL-CS、StructComp等间接影响或边界方法。
+- **有证据的前序/发展关系：** CSGCL→DCMSL（同作者研究发展）；GSC→FOSSIL（作者明确直接前身）；TriCL→H²CL（固定公开核心模型/损失代码复用）；Graph InfoClust为ICAR的相关前序。CAP/CAG为同团队研究但未确认逐项继承；gCooL/DPCAC为明确比较而非直接作者后续；其余近邻不臆造直接引用链。
+- **核心判断：** 群体/成员关系可改变节点正负资格、pair权重、候选集合、群体比较对象、成员集合比较或节点表示形成；这些学习行为不能统一称为“群体负样本”。同时区分完整节点实例任务、经筛选/加权的真实节点负样本、群体/子图负对象和证据未知。
+- **项目适配：** 明确指出真实节点负样本机制是否保留、是否依赖真实类别数、是否有监督任务、最终读出和代码/论文差异。作者结果不跨协议排名。
+- **下一项：** R03独立反向审查，检查遗漏方法、方法前序、分类边界及项目适配。未形成新方法、未修改Suitable、未启动训练。
