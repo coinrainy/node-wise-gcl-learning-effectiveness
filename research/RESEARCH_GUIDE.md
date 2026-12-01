@@ -1,6 +1,6 @@
 # W005研究指南
 
-**当前状态：R1/R2及R3首轮筛查、MD-01至MD-03已完成。负样本学习暂为优先工作入口；MD-03不再将A/C交叉作为目标，区分负权/加性logit间隔、同候选矩阵目标质量及实际有限比较要求。下一项MD-04转入成熟方法的实质性完整发展比较（不强行组合、不再默认寻找空白），尚未确定正式选题或方法。**
+**当前状态：R1/R2及R3首轮筛查、MD-01至MD-03已完成。用户最新要求已将研究推进调整为开放式方法发展与交叉探索；MD-04仅为历史接续建议，不再作为当前路线。W005 R1已形成两个待深化候选：分来源的相对关系学习与节点身份对比共同训练；节点自适应的群体/成员比较粒度。尚未确定正式选题或最终方法，未启动训练。**
 
 本指南用于恢复W005当前研究状态、查找阶段1成果并保持后续研究连续性。它不替代main的共同研究规则和项目任务定义，也不自动启动下一阶段。
 
@@ -154,10 +154,12 @@ W005已完成阶段1总体GCL研究认识、P001–P202首轮问题收集、全�
 - 已完成：R3-02机会A定向覆盖核查，详见[报告](paperwise_problem_collection/R3-02-node-wise-negative-task-and-candidate-role-coverage-audit-2026-12-01.md)。机会A宽泛表述已撤回。
 - 已完成：R3-03群体成员独立学习价值定向核查，详见[报告](paperwise_problem_collection/R3-03-group-member-independent-learning-value-audit-2026-12-01.md)。机会B宽泛表述已撤回。
 - 已完成：R3-04 R1剩余共同问题与跨问题维度复核，详见[报告](paperwise_problem_collection/R3-04-review-of-remaining-common-problems-and-next-research-mode-2026-12-01.md)。
-- 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。
+- 已完成：MD-01成熟GCL问题发展入口比较，详见[报告](paperwise_problem_collection/MD-01-mature-gcl-problem-development-entry-comparison-2026-12-01.md)。这是历史工作入口比较，不构成当前正式方向。
 - 已完成：MD-02负样本学习三种解决路线比较，详见[报告](paperwise_problem_collection/MD-02-negative-learning-solution-route-comparison-2026-12-01.md)。当前A与C的学习关系最值得继续核查，B作为必要候选组织环节但不宜单独承担主贡献。
-- 已完成：[MD-03负样本关系作用与比较要求](paperwise_problem_collection/MD-03-negative-comparison-requirements-and-mature-method-development-2026-12-01.md)。
-- 下一项：MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较少量具体学习方式。围绕已有假负和有效困难负问题，考察真实节点的区别程度与实际学习作用；不预设自适应间隔、群体目标或InfoNCE组合。说明完整机制、节点例、既有方法实质区别及风险；按实际价值调整路线，暂不启动实验。
+- 已完成：[MD-03负样本关系作用与比较要求](paperwise_problem_collection/MD-03-negative-comparison-requirements-and-mature-method-development-2026-12-01.md)。MD-04只是当时的接续建议，已被用户最新要求覆盖，不再作为当前路线。
+- 当前工作：开展开放式方法发展与交叉探索，见[W005 R1完整方法报告](W005_OPEN_METHOD_DEVELOPMENT_R1_2026-12-01.md)。候选一研究不同关系来源各自形成相对比较任务，并与节点身份对比共同训练；候选二研究不同节点依据局部成员关系选择群体整体或成员逐项比较，同时保留节点身份对比。两者暂不合并，需继续核查最接近方法并根据证据发展、修改或撤回。未启动实验。
 - 早期批次01–08、10–13记录相对简略；涉及实质方法比较时按需恢复单篇文档与原文证据，不重新逐篇精读全部论文。保留未知负池、公式和评价边界；项目要求保留传统节点级负样本，不限定具体对比损失。
 
-P001–P202首轮收集、全量问题重组及三组比较、整体校准均已完成；R3首轮筛查完成。MD-01暂将负样本学习作为优先深入的问题家族，下一项MD-02比较三条不同解决路线；不要求问题从未被研究，也不因已有相似机制就否定整个方向。
+P001–P202首轮收集、全量问题重组、R1/R2比较、B/E/F补漏及R3首轮筛查均已完成。当前以R1六项共同研究问题和C1为开放地图，B/E/F可独立或自然交叉；不要求提出全新问题，也不因已有相似机制就否定整个方向。当前工作以W005 STATE及开放式方法发展报告为准。
+
+- 当前方法发展报告：[W005 R1：基于已有GCL完整方法的开放式方法发展与交叉探索](W005_OPEN_METHOD_DEVELOPMENT_R1_2026-12-01.md)。
