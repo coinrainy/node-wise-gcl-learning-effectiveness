@@ -4577,3 +4577,16 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **下一项：** 回到R1六项共同GCL研究问题地图及B/E/F整体重组，重新检查其他尚未充分发展的学习困难，开放寻找更有价值的完整方法发展入口。
 - **仓库更新：** 新建第十七轮报告，更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP和本LOG。
 - **边界：** 未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 2026-12-01 — 负样本比较要求与有限分离机制的定向审查（第十八轮）
+
+- **成果：** [w005-negative-comparison-requirement-and-finite-separation-audit-round18-2026-12-01.md](w005-negative-comparison-requirement-and-finite-separation-audit-round18-2026-12-01.md)。
+- **研究入口：** 从R1负向学习问题出发，区分负样本是否参与、参与多少、何时采样，以及不同真实负样本需要达到什么最低分离程度。
+- **完整方法对照：** ProGCL/AUGCL连续可靠性权重，AdaS非单调采样，PHASES渐进屏蔽，SUGRL多参照有限距离，GraphRank有限hinge，RELGCL结构集合Pair/List，C2F粗细分布目标，NeRS signed target，Node Similarity属性/结构关系权重。
+- **潜在问题：** 在所有真实节点仍参与负向比较的前提下，不同真实负样本是否需要不同的最低身份分离要求，而不只是连续权重、候选筛选或正负角色转换。
+- **风险：** InfoNCE本身已有相似度自适应梯度；新增margin可能重复已有作用。SUGRL、GraphRank、RELGCL、C2F、NeRS和Node Similarity已覆盖大量近邻机制。简单InfoNCE+固定Triplet/hinge不足以形成贡献。
+- **当前判断：** 保留为待核研究问题，不形成方法候选、不构造新公式。需要证明有限分离带来已有InfoNCE、连续负权、采样和关系目标无法替代的学习行为。
+- **下一项：** 进一步对照SUGRL、GraphRank、RELGCL、C2F、NeRS、Node Similarity的实际目标与梯度，判断有限分离是否具有独立学习作用，以及关系依据能否自然决定不同真实负样本的最低分离要求。
+- **仓库更新：** 新建第十八轮报告，更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP和本LOG。
+- **边界：** 未确定正式选题、未修改Suitable、未启动训练。
