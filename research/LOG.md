@@ -4513,3 +4513,15 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **下一项：** 在202篇论文资产中定向查找是否已有“全节点身份InfoNCE持续保留，同时按节点调整第二个对比/关系任务权重”的完整方法；重点复核CurGL、DPCAC、NHGMI、MUSE、ASPECT/AlignGate和其他多任务方法。
 - **仓库更新：** 新建W005第十二轮报告；更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP及本LOG。
 - **边界：** 未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 2026-12-01 — 节点级辅助任务参与方式的202篇论文资产定向排重（第十三轮）
+
+- **成果：** [w005-node-wise-auxiliary-task-participation-audit-round13-2026-12-01.md](w005-node-wise-auxiliary-task-participation-audit-round13-2026-12-01.md)。
+- **核查范围：** 复用P001–P202的26个批次记录，进一步复核S3-CL、POT、HCHSM、CurGL、MUSE、ASPECT v2、AlignGate v3、DPCAC、HALO、NHGMI、ML²-GCL、MHGC、AutoSSL、ParetoGNN、ControlG、GraphCBV、C-AFGCL、MSCH等相关完整方法。没有重新精读全部202篇论文；全文/代码不可得的论文仍保留证据边界。
+- **直接先例判断：** 未找到可确认的完整方法同时满足：所有节点持续执行节点身份InfoNCE及真实节点负样本、另有独立辅助对比/关系任务、且按节点调整该辅助任务的损失权重。该判断只针对当前论文资产和已核方法，不宣称领域穷尽。
+- **最接近先例：** S3-CL是身份对比+节点—原型任务，但任务系数全局；POT是身份InfoNCE+逐节点compactness辅助BCE，但辅助系数全局；HCHSM是全体节点基础任务+困难子集辅助任务，但负对象为corruption；CurGL是逐节点任务路由，但聚类任务替换原身份负样本。
+- **机制排重：** MUSE/ASPECT/AlignGate/SAGCL是表示来源门控；DPCAC/HALO/NHGMI/ML²-GCL/MHGC/HSAN是节点对或样本加权/候选选择；AutoSSL/ParetoGNN/ControlG/GraphCBV是全局任务权重或时间调度；C-AFGCL/MSCH证据不完整，不能推断其有无逐节点辅助权重。
+- **关键分析：** 若 (a_i) 只乘到每个anchor的辅助损失，它可能只是逐anchor样本重加权；对称节点对损失还需明确权重作用于anchor行还是节点对。关系可靠性、任务难度、任务必要性、梯度兼容性是不同信号，现有无标签代理不能直接互换。
+- **当前判断：** 尚未确认研究空白或方法候选；不为保留“node-wise”概念而增加门控/权重公式。下一步先判断融合身份任务和节点—上下文/成员关系任务各自的独立学习目的及无标签信号。
+- **仓库更新：** 新建第十三轮报告，更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP和本LOG；未修改main共同研究结论、未修改Suitable、未启动训练。
