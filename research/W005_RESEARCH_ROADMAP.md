@@ -2,7 +2,7 @@
 
 - 更新日期：2026-12-01
 - 分支：`phase2/w005-open-gcl`
-- 当前状态：**阶段0、阶段1、B/E/F首轮地图及整体问题重组首轮已完成；根据用户最新要求开展的P001–P202首轮逐篇论文研究问题收集已完成，26个批次通过编号覆盖检查；全量研究问题重组第一轮、负样本学习及群体/成员共同学习深入比较已完成；未确定正式选题或完整方法。**
+- 当前状态：**阶段0、阶段1、P001–P202逐篇问题收集、全量问题重组及负样本学习、群体与成员共同学习、学习任务组织与最终节点表示三组深入比较均已完成；下一项为B/E/F三组整体校准与研究机会整合；尚未确定正式选题或完整方法。**
 
 本路线说明W005后续研究如何组织。阶段历史、论文机制和证据保留在对应报告及[LOG](LOG.md)中；当前工作以[STATE](STATE.md)为准。
 
@@ -253,5 +253,6 @@ R04随后补核了[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023
 - 已完成：[全量研究问题与不同解决方式比较第一轮](paperwise_problem_collection/research-problems-and-comparative-solutions-2026-12-01.md)。
 - 已完成：[负样本学习完整方法与研究发展空间](paperwise_problem_collection/negative-learning-comparative-development-2026-12-01.md)。
 - 已完成：[群体与成员共同学习完整方法与发展空间](paperwise_problem_collection/group-member-colearning-comparative-development-2026-12-01.md)。
-- 下一项：学习任务组织与最终节点表示形成的深入比较；用户可提前选择具体发展入口。
-- 全量收集完成后再整理共同问题、问题之间的区别和联系，以及同一问题下不同完整方法的解决方式。批次中的暂定观察不提前作为研究空白或正式选题。
+- 已完成：[学习任务组织与最终节点表示形成的深入比较](paperwise_problem_collection/task-organization-and-final-node-representation-comparative-development-2026-12-01.md)。
+- 下一项：B/E/F三组研究成果的整体校准与研究机会整合；不机械拼接三类机制，不预设研究方向或实验。
+- P001–P202首轮收集、全量问题重组及三组完整方法深入比较均已完成。后续工作转向B/E/F三组整体校准，按实际问题和完整学习方式判断联系与发展空间；不重新收集论文，不把任何暂定观察直接升级为研究空白或正式选题。
