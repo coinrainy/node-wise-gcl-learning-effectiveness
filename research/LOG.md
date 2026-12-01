@@ -4590,3 +4590,15 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **下一项：** 进一步对照SUGRL、GraphRank、RELGCL、C2F、NeRS、Node Similarity的实际目标与梯度，判断有限分离是否具有独立学习作用，以及关系依据能否自然决定不同真实负样本的最低分离要求。
 - **仓库更新：** 新建第十八轮报告，更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP和本LOG。
 - **边界：** 未确定正式选题、未修改Suitable、未启动训练。
+
+
+## 2026-12-01 — 有限分离要求的梯度含义与项目负样本约束审查（第十九轮）
+
+- **成果：** [w005-negative-margin-gradient-semantics-and-project-boundary-round19-2026-12-01.md](w005-negative-margin-gradient-semantics-and-project-boundary-round19-2026-12-01.md)。
+- **项目约束澄清：** main要求保留真实节点级负样本，不限定必须原样使用InfoNCE。保留所有其他真实节点作为负向比较对象，与保留原样InfoNCE公式是两回事。
+- **梯度推导：** InfoNCE对负样本logit的梯度为 (p_{ij}/\tau)，有限相似度下通常非零。简单增加hinge后，hinge满足margin时该项梯度为零，但InfoNCE梯度仍持续存在，故InfoNCE+hinge不能实现整体有限负向推动。
+- **研究问题修订：** 若希望真实负样本达到所需身份分离后不再受到额外负向推动，必须改变原有负向项的作用方式，而非简单追加Triplet/hinge；但InfoNCE是否存在值得修正的过度负向推动尚未证明。
+- **当前判断：** 保留真实节点负样本与具体损失公式可区分；有限分离仍为待核问题，不形成方法候选、不构造新公式。
+- **下一项：** 对照SUGRL、GraphRank、RELGCL、C2F、NeRS、Node Similarity的真实目标和梯度，判断是否已有方法实现相同有限分离行为，以及InfoNCE本身是否存在值得修正的负向推动。
+- **仓库更新：** 新建第十九轮报告，更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP和本LOG。
+- **边界：** 未确定正式选题、未修改Suitable、未启动训练。
