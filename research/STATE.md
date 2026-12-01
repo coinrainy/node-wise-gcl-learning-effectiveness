@@ -1,6 +1,6 @@
 # Current Research State — W005
 
-> **2026-12-01方向纠偏（当前生效）：** 用户明确要求将方法研究转向B（负样本学习）与E（群体/成员学习）的自然交叉，不把二者当作两个模块拼接。R01已对B/E已有资产完成第一轮交叉映射，识别出六类实际联系：节点正负关系改变、群体直接比较、成员集合比较、群体组织负样本候选/参与、群体关系间接影响表示，以及重叠/动态成员与多任务共同更新。六类是观察维度，不互斥、不排序；此前第三类“负样本集合内部群体关系”不再预设为优先主线。原候选一（B/F附近）、候选二（E方向）、MD-03/MD-04有限比较路线均保留为历史资产，不再作为当前主线；原定零优化步梯度分解暂停。详见[B×E纠偏报告](paperwise_problem_collection/BE-cross-negative-set-organization-reorientation-2026-12-01.md)及[R01资产交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。
+> **2026-12-01方向纠偏（当前生效）：** 用户明确要求将方法研究转向B（负样本学习）与E（群体/成员学习）的自然交叉，不把二者当作两个模块拼接。R01已对B/E已有资产完成第一轮交叉映射及反向补漏，识别出六类实际联系：节点正负关系改变、群体直接比较、成员集合比较、群体组织负样本候选/参与、群体关系间接影响表示，以及重叠/动态成员与多任务共同更新。补漏纳入HSAN、CL-OND、CAGCL、H²CL、GCL-CCSE等直接或邻近资产，并区分不保留传统节点负样本、监督任务或证据不完整的方法。六类是观察维度，不互斥、不排序；此前第三类“负样本集合内部群体关系”不再预设为优先主线。原候选一（B/F附近）、候选二（E方向）、MD-03/MD-04有限比较路线均保留为历史资产，不再作为当前主线；原定零优化步梯度分解暂停。详见[B×E纠偏报告](paperwise_problem_collection/BE-cross-negative-set-organization-reorientation-2026-12-01.md)及[R01资产交叉映射](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。
 
 
 - 更新日期：2026-12-01
@@ -15,7 +15,7 @@
 
 ## 2. 当前研究组织与工作状态
 
-**当前生效方向覆盖此前的MD-04接续建议及零优化步梯度分解安排。** R01已完成B/E资产第一轮交叉映射，形成六类交叉观察，详见[R01报告](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。下一步R02按交叉方式比较完整方法、前序工作和实际训练组织，不预设第三类优先，不把六类强行收敛为一个研究问题。重点核查不同群体/成员关系怎样进入正负样本、比较对象、负候选、成员集合、节点表示和最终冻结读出。不先写公式，不把群体当类别，不以添加群体辅助损失作为默认方案。
+**当前生效方向覆盖此前的MD-04接续建议及零优化步梯度分解安排。** R01已完成B/E资产第一轮交叉映射及反向补漏，形成六类不互斥交叉观察，详见[R01报告](paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)。下一步R02按交叉方式比较完整方法、前序工作和实际训练组织，不预设任何类别优先，不把六类强行收敛为一个研究问题。重点核查不同群体/成员关系怎样进入正负样本、比较对象、负候选、成员集合、节点表示和最终冻结读出。不先写公式，不把群体当类别，不以添加群体辅助损失作为默认方案。
 
 
 阶段0（研究边界与资料约定）已完成；阶段1（总体GCL研究认识）已于2026-11-30通过验收并正式关闭。
@@ -1144,3 +1144,11 @@
 - 重要资产包括CAP、S3-CL、DPCAC、GDCL、HomoGCL、DCMSL、gCooL、CSGCL、GraphTP、GRAIL、N2N、NCLA、FOSSIL、MGDRL、TriCL、PASCAL、ROSEN、Community-CL、MCGRL等；负集合侧同时调用PNS、Probing Negative Sampling、B²-Sampling、NegAmplify、AdNGCL、E2Neg等，避免把难度分组、集合选择、群体成员关系混为一谈。
 - 定向补充发现《Input-aware and Cluster-aware Regularization》、MHGC、MSCH和HALO等近邻。证据层级不同：ICAR完整论文但作者代码/读出待核；MHGC公开代码显示真实类别数和测试指标选择边界；MSCH/HALO目前主要为摘要或预览级，不作完整机制结论。
 - 下一步R02：按上述交叉方式比较完整GCL方法及前序发展，核查保留机制、实际改变、负样本资格/贡献、损失之间关系、共享编码器更新和最终冻结读出；不预设优先方向、不形成方法候选。
+
+## 92. B×E R01反向补漏（2026-12-01）
+
+- 重新检查B/E方法目录后补入此前未单列的近邻：HSAN（伪簇关系与pair-level正负权重）、CL-OND（邻居多正/非邻居真实负及社区结构目标）、CAGCL（社区引导节点正负关系，但监督分类）、CAG（CAP同团队但机制证据不完整）、H²CL（超边成员贡献调整且保留节点真实负样本）、GCL-CCSE（社区+子图联合候选，负池未知）。
+- 明确边界资产：IGCL-CS、StructComp以群体作为训练单位替代传统节点级负样本；GSC/HCHSM使用子图或corrupted negatives；CCCL等跨层社区方法的负样本池未核；不能将这些方法统称为项目合规节点级GCL。
+- B侧非群体关系控制仍需保留：ProGCL、AUGCL、PHASES、FD4GCL、Node Similarity、NML-GCL、GRAPE、IFL-GCL等；负集合控制另包括Probing Negative Sampling、PNS、B²-Sampling、GRAIL、GraphTP、NegAmplify、AdNGCL等。
+- **质量判断：** R01六类交叉映射经过第一轮补漏后更完整，但仍不是穷尽性分类，也没有完成论文前序谱系和所有作者实现核查；不形成研究问题或方法候选。
+- **下一项：** R02比较六类交叉位置下的完整方法与前序发展，之后进行更严格的独立反向审查。
