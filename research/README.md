@@ -179,6 +179,7 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 
 
 - [W005 MD-03负样本关系作用与比较要求](paperwise_problem_collection/MD-03-negative-comparison-requirements-and-mature-method-development-2026-12-01.md)：历史定向比较已完成；MD-04只是当时的接续建议，已被用户最新要求覆盖，不再作为当前路线。
+- [W005 B×E交叉方向纠偏：以群体/成员关系组织负样本集合](paperwise_problem_collection/BE-cross-negative-set-organization-reorientation-2026-12-01.md)：根据用户最新要求暂停B单线与E单线候选，转向研究负样本集合内部的群体/成员关系及共同竞争；尚未确认研究空白或形成方法。
 
 
 - [W005第一轮：基于已有GCL完整方法的开放式方法发展与交叉探索](W005_OPEN_METHOD_DEVELOPMENT_ROUND1_2026-12-01.md)：形成两个待深化的完整学习方式，说明训练过程、具体节点例、最接近方法、历史证据和风险；未确定最终方法或启动实验。
