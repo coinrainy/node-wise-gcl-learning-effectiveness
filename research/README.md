@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-01）：阶段0、阶段1、B/E/F首轮地图、深入比较及整体问题重组首轮已完成；按用户最新要求开展的P001–P202首轮逐篇研究问题收集已全部完成，26个批次通过编号覆盖检查；各批次已分别标注资料完整程度、任务范围和未核实机制；全量研究问题重组第一轮、负样本学习及群体/成员共同学习深入比较已完成；下一项为学习任务组织与最终节点表示形成的深入比较；未确定正式选题或完整方法。**
+**当前状态（2026-12-01）：阶段0、阶段1、P001–P202逐篇问题收集、全量问题重组及负样本学习、群体与成员共同学习、学习任务组织与最终节点表示三组深入比较均已完成；下一项为B/E/F三组研究成果的整体校准与研究机会整合；尚未确定正式选题或完整方法。**
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -163,4 +163,5 @@ B、E、F仍是三个开放研究兴趣，而不是三个固定选题。它们�
 - [批次26：P201–P202](paperwise_problem_collection/batch-26-p201-p202.md)
 - [全量研究问题与不同解决方式比较（第一轮）](paperwise_problem_collection/research-problems-and-comparative-solutions-2026-12-01.md)：全部202个论文ID已纳入工作性组织，正文比较同题实际解决方式。
 - [负样本学习完整方法与研究发展空间](paperwise_problem_collection/negative-learning-comparative-development-2026-12-01.md)：已完成。
-- [群体与成员共同学习完整方法与研究发展空间](paperwise_problem_collection/group-member-colearning-comparative-development-2026-12-01.md)：已完成；下一项比较学习任务组织与最终节点表示形成。
+- [群体与成员共同学习完整方法与研究发展空间](paperwise_problem_collection/group-member-colearning-comparative-development-2026-12-01.md)：已完成。
+- [学习任务组织与最终节点表示形成的深入比较](paperwise_problem_collection/task-organization-and-final-node-representation-comparative-development-2026-12-01.md)：已完成第三组比较；下一项为B/E/F三组整体校准与研究机会整合。
