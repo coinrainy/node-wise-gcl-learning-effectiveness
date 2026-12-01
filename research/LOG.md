@@ -4138,3 +4138,16 @@ P113–P128共16篇完成首轮逐篇整理。对P116跨领域、P119异常检�
 补充比较FD4GCL、IFL-GCL、DGCL-PU、GDCL、GraphTP、WLGCL；M-Mix、ID-MixGCL、HNGCL、HiTCo-GCL；ImGCL、B²-Sampling、HSAN、HCHSM；SUGRL、C2F、LCN。明确区分软负权、额外逐项匹配、伪簇硬筛选、原型概率筛选；额外负表示、混合当前节点、混合身份目标和扰动输入重新编码；直接训练节点选择与负候选预算；同一负集合多距离约束、同一候选矩阵粗细关系目标和多层表示共同分母。
 
 **修订结论：** 原A“不同表示来源中的节点关系与负样本利用”和原B“节点区分与负群体/成员共同学习”保留为待深化观察，不再视为已经充分比较后的两个成熟候选。B方向补漏完成，但仍保留公式、实现和项目协议缺口；没有宣称研究空白、没有确定方法、没有修改Suitable或训练。下一项转入E方向遗漏补充。
+
+
+---
+
+## 2026-12-01 — E方向遗漏补充与反向核查
+
+新增[E方向遗漏补充与反向核查报告](paperwise_problem_collection/E-group-member-omission-supplement-and-reverse-check-2026-12-01.md)，并在[群体与成员共同学习深入比较原报告](paperwise_problem_collection/group-member-colearning-comparative-development-2026-12-01.md)追加修订说明。本轮复用E分支单篇方法、S3.2四主题、S3.3作者证据与S3.4综合，定向补入此前没有充分进入12月1日比较的完整解决方式。
+
+补充比较DKGCCL的个体核/群体核联合比较，StructComp和IGCL-CS的群体训练单位，HPoolGCL/HCL/MTGCL的层次节点参与及局部结构任务，ROSEN的ego成员关系估计，以及AMPGCL、CAMEL、SMDGCL、CDLG的多来源关系/通道组织；同时把GSC、SUBG-CON、MLGCL、MSSGCL、Injective Multi-Scale GCL和M3SGCL按子图/图级对象及证据等级纳入边界对照。
+
+**修订结论：** “群体共同学习与节点个体区分”已有DCMSL/gCooL/DPCAC/S3-CL/DKGCCL等不同先例，另有IGCL-CS/StructComp以群体替代节点训练单位；“成员贡献”已有DKGCCL、FOSSIL、STAR、H²CL、FCGL、NCLA等不同组织方式。原E两个发展内容均保留为待深化研究兴趣，不作为已充分筛选的成熟候选，也不偏向其中任一方向。通道贡献、成员贡献、群体归属和节点正负质量严格区分。
+
+E方向补漏完成。仍保留部分论文的作者代码、公式、梯度和冻结读出缺口；没有扩大论文搜索、没有修改Suitable、没有训练或确定选题。下一项转入F方向遗漏补充。
