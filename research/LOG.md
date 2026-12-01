@@ -4331,3 +4331,14 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - 完成报告：[W005_OPEN_METHOD_DEVELOPMENT_R1_2026-12-01.md](W005_OPEN_METHOD_DEVELOPMENT_R1_2026-12-01.md)；同步更新STATE、README、RESEARCH_GUIDE和W005_RESEARCH_ROADMAP。
 - 未确定最终选题、底座或实验方案；未修改Suitable；未启动训练。
 - 下一项：对两个候选分别开展最接近完整方法的定向反向核查，根据实际训练过程、负样本池、任务关系、共享参数及最终冻结读出决定继续、修改或撤回。
+
+
+## 2026-12-01 — W005开放式方法候选的首轮近邻方法核查
+
+- 对候选一补充核查Node Similarity、FD4GCL、WLGCL、GTCA、AMPGCL、CAMEL、GraphECL、MUSE、FB-GCL、SMDGCL、CDLG、RELGCL、GraphRank、SUGRL和C2F。
+- 核查结果：多来源关系、跨视图邻域比较、分支任务、融合表示和相对比较均已有成熟先例。候选一不能以这些机制的简单组合作为贡献；潜在差异严格限定为属性与结构各自形成相对节点排序任务，并与保留全部真实节点负样本的身份任务共同更新同一编码器。是否已有直接先例仍需逐项原文/代码核对。
+- 对候选二补充核查CurGL、N2N、NCLA、gCooL、DCMSL、G-Zoom、FOSSIL、H²CL、MUSE、FB-GCL和GraphECL。
+- 核查结果：固定邻域聚合、成员逐项比较、节点/群体多任务、逐节点任务分配、成员贡献调整和节点条件表示融合均已有先例。候选二的潜在差异是按节点成员关系选择群体整体或成员逐项比较，同时所有节点保留身份负样本任务。FOSSIL作者消融显示复杂成员匹配并非在所有数据集上优于简单池化，W001/W004历史证据同样要求谨慎。
+- 修订开放式方法发展报告，补充相邻方法的实质机制边界、共享编码器/投影头/最终读出及候选风险。
+- 同步更新W005 STATE、README、RESEARCH_GUIDE和W005_RESEARCH_ROADMAP，明确首轮近邻核查已完成，但新颖性尚未确认。
+- 下一项：对候选一与最接近的CAMEL、AMPGCL、Node Similarity、WLGCL、RELGCL等开展原文公式、作者代码和消融的定向对照；同时核查候选二与CurGL、FOSSIL、NCLA等的任务分配及负样本池差异。未启动实验。
