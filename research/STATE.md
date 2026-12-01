@@ -140,7 +140,7 @@
 - 当前结论：尚无问题达到研究机会候选或论文方向候选层次；R02继续中性复核并查漏。
 
 
-## 10. 当前研究记录：R03首轮B/E/F跨方向问题地图（质量修订版）
+## 10. 历史研究记录：R03首轮B/E/F跨方向问题地图（质量修订版）
 
 - 状态：**首轮地图质量修订已完成；下一轮深度比较尚未启动。** 当前固定报告为[R03首轮地图（质量修订版）](w005-bef-cross-direction-problem-solution-map-2026-11-30.md)。
 - 修订后保留四个相互重叠的问题族：关系信息如何转化为节点比较角色；候选集合与实际参与如何组织；节点与哪些对象比较；多个比较要求如何共同训练。
@@ -150,7 +150,7 @@
 - 是否进入下一轮深度比较及具体切入顺序，待用户决定。未启动新实验。
 
 
-## 11. 当前研究记录：R03第一组深入比较——关系证据与节点学习角色（2026-11-30）
+## 11. 历史研究记录：R03第一组深入比较——关系证据与节点学习角色（2026-11-30）
 
 - 状态：**第一组比较已完成；尚未确认研究机会。** 固定报告：[R03第一组深入比较](w005-bef-comparison-01-relation-evidence-and-node-learning-roles-2026-11-30.md)。
 - 比较方法：ProGCL、AUGCL、PHASES、GRAPE、HomoGCL、DPCAC、S3-CL；gCooL作为群体任务保留原节点负样本角色的边界案例。
@@ -161,7 +161,7 @@
 - 下一步：暂不自动开始第二组比较；结合本轮报告和用户最新决定确定是否继续及其具体对象。
 
 
-## 12. 当前研究记录：R03第二组深入比较——群体、成员与局部上下文对象（2026-11-30）
+## 12. 历史研究记录：R03第二组深入比较——群体、成员与局部上下文对象（2026-11-30）
 
 - 状态：**第二组比较已完成。** 固定报告：[R03第二组深入比较](w005-bef-comparison-02-group-member-objects-and-node-representation-2026-11-30.md)。
 - 比较对象与方法：
@@ -178,7 +178,7 @@
 - 下一步：整体评估前两组比较的研究价值与证据充分性，再决定是否需要其他比较或进入少量研究机会候选评估。
 
 
-## 13. 当前研究记录：R03第三组深入比较——负集合组织与多种比较要求（2026-11-30）
+## 13. 历史研究记录：R03第三组深入比较——负集合组织与多种比较要求（2026-11-30）
 
 - 状态：**第三组比较已完成。** 固定报告：[R03第三组深入比较](w005-bef-comparison-03-negative-set-and-multiple-comparison-organization-2026-11-30.md)。
 - 比较对象：
@@ -194,7 +194,7 @@
 - 下一步：整体评估三组深入比较，决定是否进入少量研究机会候选评估，或针对关键证据缺口补核。
 
 
-## 14. 当前研究记录：三组比较整体评估与研究机会初筛（2026-11-30）
+## 14. 历史研究记录：三组比较整体评估与研究机会初筛（2026-11-30）
 
 - 状态：**整体评估已完成，研究机会核验待开展。** 固定报告：[三组比较整体评估与研究机会初筛](w005-bef-three-comparisons-integrated-assessment-and-opportunity-screening-2026-11-30.md)。
 - 三组比较的共同认识：关系依据、学习角色、实际参与、比较目标、参数更新和最终节点表示是相互关联但不能混淆的环节；它们是分析完整GCL方法的过程框架，不是新模型模块。
@@ -206,7 +206,7 @@
 - 未修改项目正式目标/决策，未修改Suitable，未启动新实验。
 
 
-## 15. 当前研究记录：NML-GCL补充核查与A方向重新评估（2026-11-30）
+## 15. 历史研究记录：NML-GCL补充核查与A方向重新评估（2026-11-30）
 
 - 新增报告：[A方向补充核查：NML-GCL与可学习负度量](w005-a-negative-role-followup-nml-gcl-and-learned-metric-2026-11-30.md)。
 - 发现并纠正：NML-GCL（IJCAI 2025）此前虽已登记在B分支，但未进入第一组深入比较核心方法；作者官方代码此前被误记为未核实。随后将Node Similarity的外部属性/PPR关系与正负双向权重机制补入第一组比较。
@@ -216,7 +216,7 @@
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
 
 
-## 16. 当前研究记录：群体比较任务的节点参与方式（2026-11-30）
+## 16. 历史研究记录：群体比较任务的节点参与方式（2026-11-30）
 
 - 新增报告：[群体比较任务的节点参与方式与节点身份对比](w005-group-task-participation-and-node-identity-contrast-2026-11-30.md)。
 - 本轮聚焦B/E/F交叉问题：群体/原型比较是否应对所有节点采用相同参与方式；不同节点的群体关系状态是否会影响其对额外群体任务的适合程度。
@@ -227,7 +227,7 @@
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
 
 
-## 17. 当前研究记录：Input-aware and Cluster-aware Regularization补充核查（2026-11-30）
+## 17. 历史研究记录：Input-aware and Cluster-aware Regularization补充核查（2026-11-30）
 
 - 新增方法核查：[Input-aware and Cluster-aware Regularization（ECML-PKDD 2023）](W005_METHOD_INPUT_AWARE_CLUSTER_AWARE_REGULARIZATION_2023.md)，补充至R04。
 - 该论文的Cluster-GLMIMax以群体中心为比较中心，群体成员为正向对象、其他真实节点为负向对象；每个成员的正向对比项由自身Normalized Silhouette Coefficient加权。
@@ -238,7 +238,7 @@
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
 
 
-## 19. 当前研究记录：群体置信度在正向成员与负向候选中的作用（2026-11-30）
+## 19. 历史研究记录：群体置信度在正向成员与负向候选中的作用（2026-11-30）
 
 - 新增报告：[群体置信度在正向成员与负向候选中的作用](w005-group-confidence-positive-negative-role-comparison-2026-11-30.md)。
 - 对照Input-aware and Cluster-aware Regularization、HomoGCL、S3-CL、DPCAC、HALO、Node Similarity、GRAPE、ProGCL、NML-GCL、CurGL及2025/2026邻近方法，分别检查群体正向成员、其他群体负向候选、节点身份负向对象和任务参与范围。
@@ -249,7 +249,7 @@
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
 
 
-## 20. 当前研究记录：群体关系的产生、更新与反馈路径（2026-11-30）
+## 20. 历史研究记录：群体关系的产生、更新与反馈路径（2026-11-30）
 
 - 新增报告：[群体关系的产生、更新与反馈路径](w005-group-relation-generation-update-and-feedback-2026-11-30.md)。
 - 对照Node Similarity、GRAPE、ProGCL、NML-GCL、gCooL、HomoGCL、S3-CL、DPCAC、HALO、ICAR、CurGL、RGRL、CaliGCL及SR-SPG部分证据。
@@ -260,7 +260,7 @@
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
 
 
-## 20. 当前研究记录：关系更新路径的作者证据与项目实验核查（2026-11-30）
+## 20. 历史研究记录：关系更新路径的作者证据与项目实验核查（2026-11-30）
 
 - 新增报告：[关系更新路径的作者证据与项目实验核查](w005-group-relation-feedback-evidence-review-2026-11-30.md)。
 - 对照gCooL、GRAPE、DPCAC、Input-aware and Cluster-aware Regularization、HomoGCL、HALO、S3-CL、NML-GCL、CaliGCL、RGRL、ProGCL和SR-SPG，区分完整目标消融、关系估计器消融、更新路径消融和最终冻结分类证据。
@@ -271,7 +271,7 @@
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
 
 
-## 21. 当前研究记录：群体/成员任务的独立价值与最终表示组织（2026-11-30）
+## 21. 历史研究记录：群体/成员任务的独立价值与最终表示组织（2026-11-30）
 
 - 新增报告：[群体/成员任务的独立价值与最终表示组织](w005-group-member-task-value-and-final-representation-organization-2026-11-30.md)。
 - 比较gCooL、S3-CL、DPCAC、DCMSL、N2N、NCLA、G-Zoom、GSC、FOSSIL、MUSE、FB-GCL、ASP-adaptive、ASPECT、MUL、GraphTCM、AutoSSL、PARETOGNN及W004 R6–R8。
@@ -282,7 +282,7 @@
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
 
 
-## 23. 当前研究记录：融合表示直接训练与分支训练后组合（2026-11-30）
+## 23. 历史研究记录：融合表示直接训练与分支训练后组合（2026-11-30）
 
 - 新增报告：[融合表示直接训练与分支训练后组合](w005-fused-representation-direct-contrast-vs-branch-training-2026-11-30.md)。
 - 比较MUSE、FB-GCL、FOSSIL、ASPECT、ASP-adaptive、GraphTCM和W004 R8，检查分支任务、融合目标、梯度路径和最终冻结读出。
@@ -293,7 +293,7 @@
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
 
 
-## 24. 当前研究记录：负样本集合选择与集合级比较目标（2026-11-30）
+## 24. 历史研究记录：负样本集合选择与集合级比较目标（2026-11-30）
 
 - 新增报告：[负样本集合选择与集合级比较目标](w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md)。
 - 对照PNS、ProGCL、AdNGCL、NegAmplify、NML-GCL、InfoNCE、GraphRank、SUGRL、RELGCL、NeRS和C2F，区分集合选择、负项权重/参与、共同分母、间隔/Triplet/Pair/List目标及signed关系分布。
@@ -304,7 +304,7 @@
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
 
 
-## 25. 当前研究记录：集合级相对比较与传统节点级InfoNCE的直接先例核查（2026-11-30）
+## 25. 历史研究记录：集合级相对比较与传统节点级InfoNCE的直接先例核查（2026-11-30）
 
 - 更新报告：[负样本集合选择与集合级比较目标](w005-negative-set-selection-and-relative-comparison-objectives-2026-11-30.md)，新增RELGCL、GraphRank、SUGRL、NeRS、C2F、POT与传统节点级InfoNCE的直接比较。
 - 主要结论：在本轮重点核查的六种方法中，未发现一个清楚保留标准节点身份InfoNCE，同时对同一anchor的多个真实负样本子集施加显式集合级相对比较的直接先例。
@@ -313,21 +313,21 @@
 - 未修改RESEARCH_TOPIC或DECISIONS，未修改Suitable，未启动实验。
 
 
-## 26. 当前研究判断补充：集合关系问题以项目真实负样本要求为准（2026-11-30）
+## 26. 历史研究判断补充：集合关系问题以项目真实负样本要求为准（2026-11-30）
 
 - 项目要求保留传统节点级真实负样本机制，但不要求固定使用标准InfoNCE。R10对InfoNCE直接组合先例的核查只是一个窄问题，不应将其当成项目硬边界。
 - 当前真正需要判断的是：不同真实负样本集合之间的相对关系是否提供逐负权重、集合选择和已有关系目标没有表达的独立学习要求。
 - 值得保留的仅是问题线索，不是“InfoNCE+Pair/List”的预设方法。若集合关系只是相似度分组或负项重新加权，则不构成独立研究问题。
 
 
-## 28. 当前研究判断补充：集合级相对关系是否具有独立学习价值（2026-11-30）
+## 28. 历史研究判断补充：集合级相对关系是否具有独立学习价值（2026-11-30）
 
 - 更新R10报告，明确InfoNCE共同分母已经提供候选间相对竞争；逐负权重和集合选择也已有成熟方法。
 - RELGCL比较anchor与不同结构距离集合的总相似度质量，不直接建立负样本之间的关系，不能将其夸大为negative-negative直接比较。
 - 当前值得继续理解的仅是：在保留真实节点负向比较时，不同负样本集合之间是否存在由拓扑、属性等关系依据提供、且不能被逐负权重或集合选择替代的相对结构。
 - 下一步比较RELGCL、NeRS、C2F、POT、Node Similarity、NML-GCL、ProGCL等方法的关系依据来源和学习含义。若无法说明独立价值，撤回该线索。
 
-## 29. 当前研究记录：B/E/F整体研究问题重组与方法发展机会地图（2026-11-30）
+## 29. 历史研究记录：B/E/F整体研究问题重组与方法发展机会地图（2026-11-30）
 
 - 已完成[整体重组报告](w005-bef-research-problem-reorganization-and-method-opportunity-map-2026-11-30.md)。本轮利用阶段1总体认识、R03首轮地图和三组深入比较、B/E/F方向内综合、代表单篇方法文档及W001—W004历史证据，未重新逐篇阅读全部论文，也未进行大规模外部搜索。
 - 将B/E/F研究资产重组为四类实际GCL问题：①关系信息如何改变节点比较角色；②负样本候选、实际参与和负对象构造如何组织；③节点以外的群体/成员/邻域/子图对象能否提供独立学习要求；④多种比较要求和表示来源如何共同形成最终节点表示。关系更新、训练日程、参数更新和最终读出作为贯穿维度，不作为自动新增的独立研究方向。
@@ -337,7 +337,7 @@
 - 本轮未提出可直接训练的新方法、未修改Suitable、未启动训练或改变项目正式约束。
 
 
-## 30. 当前研究记录：逐篇论文研究问题收集启动（2026-11-30）
+## 30. 历史研究记录：逐篇论文研究问题收集启动（2026-11-30）
 
 - **用户最新要求：** 按照每篇论文收集其实际研究问题，过程中同步思考，待全量收集后再统一整理；描述须准确、恰当。
 - **执行范围：** 以阶段1论文台账P001–P202为去重顺序，复用B/E/F单篇方法文档和原文核查记录；不重新精读全部论文，不按B/E/F预先分类，不将邻近/图级/跨领域资产误称为节点级GCL。
@@ -372,7 +372,7 @@
 - **记录：** [批次03](paperwise_problem_collection/batch-03-p017-p024.md)。
 
 
-## 33. 当前研究记录：逐篇论文研究问题收集批次04–13（P025–P104，2026-11-30）
+## 33. 历史研究记录：逐篇论文研究问题收集批次04–13（P025–P104，2026-11-30）
 
 - **覆盖范围：** 批次04至批次13，共80篇；加上此前批次01–03，当前已按论文台账顺序完成P001–P104首轮提取。
 - **新增批次：** [P025–P032](paperwise_problem_collection/batch-04-p025-p032.md)、[P033–P040](paperwise_problem_collection/batch-05-p033-p040.md)、[P041–P048](paperwise_problem_collection/batch-06-p041-p048.md)、[P049–P056](paperwise_problem_collection/batch-07-p049-p056.md)、[P057–P064](paperwise_problem_collection/batch-08-p057-p064.md)、[P065–P072](paperwise_problem_collection/batch-09-p065-p072.md)、[P073–P080](paperwise_problem_collection/batch-10-p073-p080.md)、[P081–P088](paperwise_problem_collection/batch-11-p081-p088.md)、[P089–P096](paperwise_problem_collection/batch-12-p089-p096.md)、[P097–P104](paperwise_problem_collection/batch-13-p097-p104.md)。
@@ -384,7 +384,7 @@
 - **总索引：** [逐篇论文研究问题收集](paperwise_problem_collection/README.md)。
 
 
-## 34. 当前研究记录：逐篇论文研究问题收集批次14（P105–P112，2026-11-30）
+## 34. 历史研究记录：逐篇论文研究问题收集批次14（P105–P112，2026-11-30）
 
 - **覆盖论文：** P105 MCGRL、P106 MEDC、P107 MGDRL、P108 MLGCL、P109 MSSGCL、P110 MTGCL、P111 MUSE、P112 Mazi。
 - **主要工作：** 复用E分支单篇方法文档，按论文实际学习过程记录研究动机、图观察和表示来源、群体/子图成员关系、正负比较对象、不同目标之间的联系、训练更新及最终读出。新建[批次14](paperwise_problem_collection/batch-14-p105-p112.md)。
@@ -396,7 +396,7 @@
 - **实验与决策：** 未修改Suitable，未启动训练，未确定正式选题或新方法。
 
 
-## 35. 当前研究记录：逐篇论文研究问题收集批次15–16（P113–P128，2026-11-30）
+## 35. 历史研究记录：逐篇论文研究问题收集批次15–16（P113–P128，2026-11-30）
 
 - **覆盖论文：** P113 N2N、P114 NCLA、P115 PASCAL、P116 QARe、P117 ROSEN、P118 S3-CL、P119 SAMCL、P120 SLGGCL；P121 SMDGCL、P122 SPGCL、P123 SR-SPG、P124 SUBG-CON、P125 Str-GCL、P126 StructComp、P127 TriCL、P128 ASPECT。
 - **主要工作：** 复用E/F分支单篇方法文档，新增[批次15](paperwise_problem_collection/batch-15-p113-p120.md)和[批次16](paperwise_problem_collection/batch-16-p121-p128.md)。根据用户要求，保留完整学习过程、成员关系、正负对象、损失作用、任务联系和最终读出，不将论文压缩成模块清单。
@@ -407,7 +407,7 @@
 - **实验与决策：** 未修改Suitable，未启动训练，未确定正式选题。
 
 
-## 36. 当前研究记录：逐篇论文研究问题收集批次17（P129–P136，2026-11-30）
+## 36. 历史研究记录：逐篇论文研究问题收集批次17（P129–P136，2026-11-30）
 
 - **覆盖论文：** P129 AdaGCL+、P130 Architecture Matters、P131 AutoSSL、P132 C2F、P133 CGWD、P134 COIN、P135 C-AFGCL、P136 CaliGCL。
 - **主要工作：** 复用F分支单篇文档，新增[批次17](paperwise_problem_collection/batch-17-p129-p136.md)，分别记录研究问题、完整任务组织、正负对象、参数更新、最终表示及作者实现差异。
@@ -417,7 +417,7 @@
 - **实验与决策：** 未修改Suitable，未启动训练，未确定正式选题。
 
 
-## 37. 当前研究记录：逐篇论文研究问题收集批次18（P137–P144，2026-12-01）
+## 37. 历史研究记录：逐篇论文研究问题收集批次18（P137–P144，2026-12-01）
 
 - **覆盖论文：** P137 Contrast-Reg、P138 ControlG、P139 CurGL、P140 DCLN、P141 DGI、P142 DGSI、P143 DIMP、P144 DiGCL。
 - **主要工作：** 复用F分支单篇方法文档，完成[批次18](paperwise_problem_collection/batch-18-p137-p144.md)。逐篇说明作者研究问题、表示来源、比较对象、正负关系、训练任务之间的联系、参数更新、最终读出和证据边界。
@@ -428,7 +428,7 @@
 - **实验与决策：** 未修改Suitable，未启动训练，未确定正式选题。
 
 
-## 38. 当前研究记录：逐篇论文研究问题收集批次19（P145–P152，2026-12-01）
+## 38. 历史研究记录：逐篇论文研究问题收集批次19（P145–P152，2026-12-01）
 
 - **覆盖论文：** P145 E²GCL、P146 FB-GCL、P147 GCL-GATH、P148 GCL-LRR/GCL-LR-Attention、P149 GMI/GMI++、P150 GRASS、P151 GTCA、P152 G-Zoom。
 - **主要工作：** 复用F分支单篇方法文档，完成[批次19](paperwise_problem_collection/batch-19-p145-p152.md)。对P145 E²GCL、P151 GTCA、P152 G-Zoom进一步结合正式原文交叉核对；P148补充确认UAI 2026正式题录及摘要，并在单篇文档中明确区分正式摘要与旧预印本v2公式/数值证据。
@@ -439,7 +439,7 @@
 - **实验与决策：** 未修改Suitable，未启动训练，未确定正式选题。
 
 
-## 39. 当前研究记录：逐篇论文研究问题收集批次20（P153–P160，2026-12-01）
+## 39. 历史研究记录：逐篇论文研究问题收集批次20（P153–P160，2026-12-01）
 
 - **覆盖论文：** P153 GradGCL、P154 GraphECL、P155 GraphLoG、P156 GraphTCM、P157 HAGCL、P158 HALO、P159 HDMI、P160 HeGCL。
 - **主要工作：** 复用F分支单篇方法文档，完成[批次20](paperwise_problem_collection/batch-20-p153-p160.md)。对GradGCL结合ICDE正式全文核对梯度定义、正负分母和节点分类结果；对GraphECL、GraphTCM结合ICML正式论文页面；对GraphLoG结合ICML 2021正式论文；对HAGCL和HALO核对出版方摘要/Highlights并将代码证据与论文主张分开；对HDMI和HeGCL核对正式题录/摘要与作者代码。
@@ -450,7 +450,7 @@
 - **实验与决策：** 未修改Suitable，未启动训练，未确定正式选题。
 
 
-## 40. 当前研究记录：逐篇论文研究问题收集批次21（P161–P168，2026-12-01）
+## 40. 历史研究记录：逐篇论文研究问题收集批次21（P161–P168，2026-12-01）
 
 - **覆盖论文：** P161 HyperGCL、P162 IDEAL、P163 IFM、P164 InfoGraph、P165 Local-GCL、P166 M3P-GCL、P167 MASS、P168 MDGCL（Multiple Graph Diffusion Methods）。
 - **主要工作：** 复用F分支单篇文档，完成[批次21](paperwise_problem_collection/batch-21-p161-p168.md)。对HyperGCL核对arXiv完整预印本中的三种超图视图、三项跨视图节点对比及监督交叉熵；对IDEAL结合正式题录/摘要和固定作者主转导代码，明确共同保留边关系BCE与传统InfoNCE的区别；对IFM核对NeurIPS全文及MoCo核心实现，保留其跨领域特征学习边界；对InfoGraph核对ICLR论文及作者实现；对Local-GCL核对arXiv v1全文中的局部邻居目标与核近似；对M3P-GCL核对AAAI正式论文和作者代码中的标签派生视图角色；对MASS核对IJCAI 2026正式全文及固定代码；对MDGCL核对Springer正式全文和作者报告的local-local任务组织。
@@ -461,7 +461,7 @@
 - **实验与决策：** 未修改Suitable，未启动训练，未确定正式选题。
 
 
-## 41. 当前研究记录：逐篇论文研究问题收集批次22（P169–P176，2026-12-01）
+## 41. 历史研究记录：逐篇论文研究问题收集批次22（P169–P176，2026-12-01）
 
 - **覆盖论文：** P169 MERIT、P170 MHGCL-HA、P171 MHGC、P172 MHVGCL、P173 ML²-GCL、P174 MLG-CPC、P175 MSCH、P176 MUL。
 - **主要工作：** 复用F分支单篇方法文档，完成[批次22](paperwise_problem_collection/batch-22-p169-p176.md)。对MERIT结合IJCAI正式全文及作者固定代码，核对跨网络/跨视图两类目标、EMA目标网络、真实节点负样本和代码分母差异；对MHGCL-HA结合Pattern Recognition出版方页面及作者固定代码，核对MV/2V多跳表示、默认2V输出和节点身份对比；对MHGC结合出版方摘要与作者代码，核对节点/子图多对象损失、聚类置信度权重和类别数依赖；对MHVGCL保留出版方摘要/后续论文引用的部分证据；对ML²-GCL结合ICML 2025正式论文和作者代码，核对局部线性重构正样本权重、真实节点负样本及冻结线性评价；对MLG-CPC结合IJCAI 2023正式全文核对特征/原型/簇分配三个表示空间；对MSCH保留出版方摘要、Highlights和Introduction确认的图—节点/节点—节点任务及分阶段加入；对MUL结合IJCAI 2022正式论文和已有单篇核查，记录拓扑图与特征图的图内/跨图对比及公式/读出缺口。
@@ -472,7 +472,7 @@
 - **实验与决策：** 未修改Suitable，未启动训练，未确定正式选题。
 
 
-## 42. 当前研究记录：逐篇论文研究问题收集批次23（P177–P184，2026-12-01）
+## 42. 历史研究记录：逐篇论文研究问题收集批次23（P177–P184，2026-12-01）
 
 - **覆盖论文：** P177 MUX-GCL、P178 MVGRL、P179 MVMI-FT、P180 NHGMI、P181 ParetoGNN、P182 POT、P183 RCLG、P184 RelGCL。
 - **主要工作：** 复用F分支单篇方法文档和既有专题/前序核查，完成[批次23](paperwise_problem_collection/batch-23-p177-p184.md)。P177复用Electronics正式全文、Related Work、实验消融及作者代码静态核查；P178复用ICML 2020正式全文与作者节点训练代码；P179复用arXiv v3完整预印本和作者代码；P180复用正式摘要/方法片段及作者模型、样本掩码、训练和评价路径；P181复用ICLR正式全文和MGDA任务梯度代码；P182复用NeurIPS正式全文、GRACE作者代码路径及此前独立理论/实现诊断；P183复用IJCAI 2026正式全文和早期代码快照核查；P184复用IJCAI 2025正式全文、Pair/List公式和作者实验核查。
@@ -483,7 +483,7 @@
 - **实验与决策：** 未修改Suitable，未启动训练，未确定正式选题。
 
 
-## 43. 当前研究记录：逐篇论文研究问题收集批次24（P185–P192，2026-12-01）
+## 43. 历史研究记录：逐篇论文研究问题收集批次24（P185–P192，2026-12-01）
 
 - **覆盖论文：** P185 RGC、P186 RGRL、P187 SAGCL（AAAI 2026文本属性图方法）、P188 SCGAT、P189 SMHCL、P190 SPAN、P191 SSD、P192 STAR。
 - **主要工作：** 复用F分支单篇方法文档和既有专题核查，完成[批次24](paperwise_problem_collection/batch-24-p185-p192.md)。P185复用ACM MM 2023正式论文和作者固定代码，核对节点InfoNCE、聚类指导、强化学习K控制及标签参与模型选择；P186复用CIKM 2022作者稿和同配图作者代码，核对在线/EMA目标网络、全局/局部参考分布及KL方向差异；P187复用AAAI 2026正式全文和可见作者代码，核对NodeMoE节点级专家混合、三项阶段对齐及projection实现问题；P188依据出版方摘要、Highlights、Introduction和框架描述，保留部分证据；P189复用ECAI 2025正式全文，核对特征方向处理、多跳视图、中心视图对比及完整目标中的标签分类项；P190复用ICLR 2023正式全文和作者node task代码，区分谱增强、local-global互信息和corruption负样本；P191复用TKDE正式摘要和固定公开主代码，区分摘要中的TIB/FIB意图与代码实际共享在线/EMA结构；P192复用KDD 2025作者稿、集合函数及少样本评价代码，核对节点InfoNCE、集合—集合对比、最终读出和support/query最优传输。
@@ -494,7 +494,7 @@
 - **实验与决策：** 未修改Suitable，未启动训练，未确定正式选题。
 
 
-## 44. 当前研究记录：逐篇论文研究问题收集批次25（P193–P200，2026-12-01）
+## 44. 历史研究记录：逐篇论文研究问题收集批次25（P193–P200，2026-12-01）
 
 - **覆盖论文：** P193 SUGAR、P194 SimGRL、P195 Sp2GCL、P196 Temperature Schedules、P197 UniGCL、P198 UGCL（ICDM 2022）、P199 UGT-GCL、P200 USAF-GCL。
 - **主要工作：** 复用F分支单篇文档及既有专题综合，完成[批次25](paperwise_problem_collection/batch-25-p193-p200.md)。P193复用WWW 2021正式全文和作者主模型、互信息判别、强化学习池化及训练代码；P194复用Complex & Intelligent Systems正式全文核心公式、算法和实验，未取得可确认作者源码；P195复用NeurIPS 2023正式论文、固定作者节点代码及W002/F前序核查；P196复用ICLR 2023正式全文和SimCLR主代码，作为跨领域对比学习参考；P197核对Springer正式出版方页面的摘要、附录A及附录C/D，主文和完整训练实现仍受限；P198复用ICDM 2022作者稿及固定引用图代码；P199核对IEEE TKDE正式题录与摘要，全文和作者代码未取得；P200核对Pattern Recognition正式出版方摘要、引言和可检索方法片段，完整公式和作者代码未取得。
