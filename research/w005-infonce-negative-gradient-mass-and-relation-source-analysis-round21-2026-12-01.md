@@ -232,16 +232,16 @@ g_{q_i}^{-}
 最终共享GNN参数收到的梯度还会经过每个节点的编码Jacobian叠加：
 
 \[
-\nabla_\theta\mathcal L
+\nabla_\theta\mathcal L\big|_-
 =
 \sum_i
-J_{i,\mathrm{query}}^\top g_i^{\mathrm{query}}
+J_{i,\mathrm{query}}^\top g_{i,-}^{\mathrm{query}}
 +
 \sum_j
-J_{j,\mathrm{key}}^\top g_j^{\mathrm{key}}
+J_{j,\mathrm{key}}^\top g_{j,-}^{\mathrm{key}}
 \]
 
-这意味着：
+这里的公式只表示负样本相关的参数梯度分量；完整梯度还包括正样本项及对称反向方向。这意味着：
 
 - 单个负样本的softmax权重不是它对编码器参数的完整贡献；
 - 一个节点的负向作用不能只从它自己的那一行计算；
