@@ -4423,3 +4423,16 @@ MD-04：从ProGCL/AdaS/PHASES及SUGRL/RELGCL等成熟完整方法出发，比较
 - **历史研究复用：** 结合W001—W004及Suitable方法/实验复盘，继续区分方法设计、实现正确性、实验设置和结果解释；不据历史结果否定宽泛方向。
 - **仓库修订：** 更新E分支ASP_2023.md、ASP_adaptive.md；修订W005第二轮报告的ASP谱系表述；更新W005 STATE、README、RESEARCH_GUIDE、ROADMAP和本LOG。
 - **边界：** 未确定最终选题、未修改Suitable、未启动训练。
+
+
+## 2026-12-01 — 候选一A/B/C与成熟多来源GCL方法的完整对照（第六轮）
+
+- **成果：** [w005-candidate-one-direct-predecessor-comparison-round6-2026-12-01.md](w005-candidate-one-direct-predecessor-comparison-round6-2026-12-01.md)。
+- **对照方法：** NeRS、MUSE、ASPECT v2/AlignGate v3、CDLG、SMDGCL、GTCA、Node Similarity、C2F及FD4GCL。
+- **关键修正：** 候选一的两个投影头都读取同一个共享GNN输出，只是两个关系任务专用投影空间，不是两个独立属性/结构输入来源；pairwise rank并未将关系较强节点变为正样本，只规定不同真实负样本之间的相对相似顺序，且可以通过进一步降低另一个负样本满足。
+- **A/B/C判断：** A与MUSE融合身份目标、NeRS多关系身份学习相邻；B与ASP/ASP-adaptive、SMDGCL、AlignGate的分支身份对比相邻；C增加独立身份头和关系头，容量更大但关系头缺少身份区分目标。三者主要组成已有成熟前作，pairwise rank的独立学习价值未证。
+- **新增关键资产：** [AlignGate v3](https://arxiv.org/html/2604.01878v3)。该预印本从朴素节点门控的uniformity偏差与门控—通道正反馈出发，发展为通道各自InfoNCE、门控alignment-only且输入stop-gradient的完整训练组织。该方法是谱通道，不直接等同属性/结构多来源；但其参数更新职责分配值得进一步研究。
+- **研究判断调整：** A/B/C降级为训练组织草图，不再作为三个同层级方法候选；候选二继续暂停。新的重点入口是多来源节点表示与融合任务如何分配训练职责。
+- **下一项：** 围绕MUSE、ASP/ASP-adaptive、AMPGCL、NeRS、AlignGate和FB-GCL，比较输入来源、分支编码、身份负样本、关系目标、融合目标、参数更新和最终读出；判断alignment-only门控能否自然用于属性/结构来源，并检查pairwise rank是否应撤回。
+- **仓库更新：** 新建W005第六轮报告；新增F分支AlignGate_v3.md，标记ASPECT.md为v2；更新F方法目录、F LOG、main SHARED_METHOD_DEVELOPMENT、W005 STATE、README、RESEARCH_GUIDE、ROADMAP。
+- **边界：** 未确定正式选题、未修改Suitable、未启动训练。
