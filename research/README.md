@@ -6,16 +6,15 @@
 
 ## 一、从哪里开始
 
-新对话或恢复研究时，按以下顺序阅读：
+新对话最小恢复顺序：
+1. main [AGENTS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)；
+2. main [RESEARCH_TOPIC.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)；
+3. main [DECISIONS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/DECISIONS.md)；
+4. 本分支 [STATE.md](STATE.md) 的顶部当前状态及第1、2节。
 
-1. [本文件：W005研究资料导航](README.md)——了解资料结构和权威入口；
-2. [当前研究状态](STATE.md)——确认已经完成什么、当前是否有待办；
-3. main [AGENTS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)和[RESEARCH_TOPIC.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)——恢复共同研究规则和项目任务；
-4. 仅在涉及项目级正式决定时查看main [DECISIONS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/DECISIONS.md)；W005当前方法研究不读取main SHARED_METHOD_DEVELOPMENT或其他汇总W001–W004历史研究的材料；
-5. [W005研究指南](RESEARCH_GUIDE.md)——了解资料使用、术语和连续性要求；
-6. [阶段1总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)及[最终验收意见](stage1/final-acceptance-review-2026-11-30.md)——恢复阶段1最终成果与完成边界。
+不需要通读STATE中的历史记录或本README全文。其余资料按本轮研究问题定向调用；本README主要用于查找论文资产和报告位置。
 
-[研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
+
 ## 当前工作：开放式GCL方法构思与发展
 
 当前重新开展开放式方法构思，不预设方法底座或默认候选。优先利用已有论文研究成果，围绕有价值的学习方式开展实质研究，减少重复综述和不必要的候选审查。
