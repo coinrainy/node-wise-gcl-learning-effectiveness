@@ -1,3 +1,5 @@
+# W005 Research Log
+
 ## 2026-12-02 — 重叠群体的共同外部负向关系
 
 - 重新检查“节点负样本条件分布中的结构关系学习”，确认将不同跳数负样本的条件概率质量相除时，锚点负样本的公共softmax归一化分母完全约去。该形式实质上是把RELGCL-LIST相对集合比较限制在InfoNCE负样本集合中，未形成独立的条件分布学习机制；该方向保留推导记录，但暂缓作为默认方法主线。
@@ -24,8 +26,6 @@
 - 发现RELGCL-LIST原文Eq.13分母只包含更远跳数集合，不包含当前跳数集合；修订上一轮双表征报告中的公式与梯度，并追加MTGCL近邻及双表征方向暂停说明。
 - 新增研究记录：research/open_method_exploration/CONDITIONAL_NEGATIVE_DISTRIBUTION_STRUCTURE_2026-12-02.md。
 - 更新STATE和研究导航；未修改Suitable、未启动训练，未使用真实标签或类别数。
-
-# W005 Research Log
 
 ## 2026-12-02 — 实例身份与结构关系分工的双表征GCL
 
