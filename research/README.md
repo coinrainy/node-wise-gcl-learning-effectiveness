@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-02）：** 当前开放式方法研究保留三条不同思路：节点特定的比较粒度、节点对的多尺度上下文关系轨迹，以及消息传递来源角色与节点对比角色的协调。本轮新增第三条，重点研究同一节点作为消息来源、群体成员和对比样本时的不同学习职责。当前不设优先级，不强制合并。详见[路线A](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)、[路线B](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)和[路线C](method-conception/independent-conception-04-message-passing-and-contrastive-role-coordination-2026-12-02.md)。
+**当前状态（2026-12-02）：** 当前开放式方法研究保留路线A（节点特定比较粒度）、路线B（节点对多尺度关系轨迹），并将路线C细化为“成员贡献与节点负向角色的联动”。该方向考虑重叠局部群体中的成员贡献如何同时影响群体表示形成和节点级负样本的实际参与程度，同时保留所有真实节点负样本。消息传递与InfoNCE的梯度冲突已有ReGCL/PiGCL/G2CL直接研究，不与群体成员职责混为一谈。详见[路线C细化报告](method-conception/independent-conception-05-member-contribution-conditioned-node-contrast-2026-12-02.md)。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -18,15 +18,15 @@
 [研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
 ## 当前工作：开放式GCL方法构思与发展
 
-当前工作重心是利用已有GCL论文知识，主动发展完整学习方式；不把某一条思路提前确定为最终方法，也不为了每轮形成候选而强行构造方案。
+当前工作重心是利用已有GCL论文知识，主动发展完整学习方式；允许有依据的增量改进，不要求所有机制首次出现，也不把相似论文当作自动否定理由。
 
 **当前开放研究思路**
 
 - [路线A：节点特定的比较粒度选择](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)：不同节点采用不同粒度的上下文对象参与额外比较。
 - [路线B：节点对的多尺度上下文关系轨迹](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)：同一anchor与候选真实节点在不同上下文尺度下的关系可能出现、持续、减弱或冲突。
-- [路线C：消息传递来源角色与节点对比角色的协调](method-conception/independent-conception-04-message-passing-and-contrastive-role-coordination-2026-12-02.md)：研究节点作为消息来源、群体成员和对比样本时的不同学习职责；群体/成员表示是否可以承担共同上下文职责，同时保留节点实例区分。
+- [路线C细化：成员贡献与节点负向角色的联动](method-conception/independent-conception-05-member-contribution-conditioned-node-contrast-2026-12-02.md)：重叠局部群体中的成员贡献，同时影响群体表示形成和节点级真实负样本的实际参与程度，所有真实节点负样本仍保留。
 
-三条路线改变的是不同学习环节，不设当前排名，不强制组合，也不排除新的研究思路。
+路线C中“消息传递与InfoNCE的梯度冲突”是ReGCL、PiGCL、G2CL等已有GCL方法直接研究的问题，不把它与群体/成员学习混为一谈。当前更具体的增量方向是将H²CL式成员特定贡献与DCMSL式节点负向作用联系起来，研究其在普通图重叠局部群体中的作用。
 
 **上一轮探索记录**
 
