@@ -27,5 +27,6 @@ B/E/F和阶段1成果是开放的知识基础，不是封闭资料范围或固�
 - [STATE](STATE.md)：当前研究状态。
 - [RESEARCH_GUIDE](RESEARCH_GUIDE.md)：简要研究方式。
 - [LOG](LOG.md)：必要的项目变更记录。
+- [实例身份与结构关系分工的双表征GCL](open_method_exploration/IDENTITY_RELATION_ROLE_SEPARATION_2026-12-02.md)：本轮新形成的工作性方法方向，尚未确定为正式方法或唯一主线。
 
 未经用户明确授权，不修改Suitable、不启动训练。
