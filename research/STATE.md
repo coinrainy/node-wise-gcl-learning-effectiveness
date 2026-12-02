@@ -142,9 +142,9 @@
 
 本轮继续开放方法入口，没有确定唯一主线。部分重叠群体比较仍保留，但需要正面对照FOSSIL的子图结构/成员匹配以及MGDRL的重叠子图比较，不能只围绕成员交集继续调整。
 
-此前提出的“结构和属性分别支持不同辅助任务”仍保留为探索记录，但本轮已调整优先组织方式：**结构限定每个锚点的局部候选范围，属性决定该范围内候选节点相对于锚点的顺序。** 节点级InfoNCE及全部其他真实节点负样本不变，辅助任务只比较局部候选负样本之间的相对接近程度。
+当前更值得继续的是一种不同的比较组织方式：**结构限定每个锚点的局部候选范围，属性决定这些候选负样本相对于锚点的顺序。** 节点级InfoNCE及全部其他真实节点负样本不变；辅助任务不把邻居改成正样本，而是比较同一局部范围内的真实负样本谁应比谁更接近锚点。
 
-该方向仍需继续与Node Similarity、MUSE、GTCA、SIGNA、HEATS、Graph Positive Sampling、Curriculum-guided dynamic division、RELGCL和GCL-GT等方法比较，尚未形成正式方法。详细依据见[结构关系和属性关系不一致时的节点级GCL学习方式探索](open_method_exploration/STRUCTURE_ATTRIBUTE_RELATION_DISAGREEMENT_2026-12-03.md)。
+前一版“结构和属性分别支持不同辅助任务”的四类关系方案保留为探索记录，但不再作为当前优先组织形式。新方案仍需与Node Similarity、Graph Positive Sampling、Curriculum-guided dynamic division、RELGCL、GCL-GT及负样本权重方法比较，重点判断相对排序是否只是负样本加权的另一种表达，以及它是否能在完整节点级InfoNCE下提供独立学习作用。详细依据见[结构限定局部比较范围、属性决定成员相对顺序](open_method_exploration/STRUCTURE_GUIDED_LOCAL_NEGATIVE_ORDERING_2026-12-03.md)。
 
 没有修改Suitable，没有启动训练，没有使用真实标签或真实类别数。
 
