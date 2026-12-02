@@ -27,7 +27,7 @@ B/E/F和阶段1成果是开放的知识基础，不是封闭资料范围或固�
 - [STATE](STATE.md)：当前研究状态。
 - [RESEARCH_GUIDE](RESEARCH_GUIDE.md)：简要研究方式。
 - [LOG](LOG.md)：必要的项目变更记录。
-- [负向判别贡献驱动的群体成员加权](open_method_exploration/GROUP_MEMBER_CONTRIBUTION_AWARE_CONTRASTIVE_LEARNING_2026-12-02.md)：本轮独立探索；利用群体级正负比较的成员边际贡献决定成员如何参与群体表示，并保留标准节点级InfoNCE及全部真实节点负样本。
+- [判别贡献加权的局部群体对比学习](open_method_exploration/GROUP_MEMBER_CONTRIBUTION_AWARE_CONTRASTIVE_LEARNING_2026-12-02.md)：完整工作性方法设计；根据群体级正负判别贡献动态加权局部群体成员，同时保留完整节点级InfoNCE及全部真实节点负样本。
 - [重叠上下文关系引导的角色族对比学习](open_method_exploration/OVERLAP_AWARE_ROLE_FAMILY_CONTRASTIVE_2026-12-02.md)：前序工作性候选，本轮不延续，保留为历史研究记录。
 - [重叠局部群体中的多上下文节点表示](open_method_exploration/OVERLAPPING_GROUP_MULTI_CONTEXT_REPRESENTATION_2026-12-02.md)：早期方法版本，独立角色级InfoNCE未利用不同群体角色之间的成员重叠关系，保留为历史研究记录。
 - [重叠群体的共同外部负向关系](open_method_exploration/OVERLAPPING_GROUP_EXTERNAL_NEGATIVE_BOUNDARY_2026-12-02.md)：历史工作性探索；其JS目标只要求群体成员的外部负向分布趋同，不规定共同分布形状，存在任意共同分布退化风险，已暂缓。
