@@ -27,7 +27,8 @@ B/E/F和阶段1成果是开放的知识基础，不是封闭资料范围或固�
 - [STATE](STATE.md)：当前研究状态。
 - [RESEARCH_GUIDE](RESEARCH_GUIDE.md)：简要研究方式。
 - [LOG](LOG.md)：必要的项目变更记录。
-- [节点负样本条件分布中的结构关系学习](open_method_exploration/CONDITIONAL_NEGATIVE_DISTRIBUTION_STRUCTURE_2026-12-02.md)：当前工作性方法方向，在保留全部节点级真实负样本的前提下，组织不同跳数负样本的条件概率质量。
+- [重叠群体的共同外部负向关系](open_method_exploration/OVERLAPPING_GROUP_EXTERNAL_NEGATIVE_BOUNDARY_2026-12-02.md)：当前工作性方法方向，研究同一局部群体成员面对外部真实节点时是否具有共同的负向关系分布。
+- [节点负样本条件分布中的结构关系学习](open_method_exploration/CONDITIONAL_NEGATIVE_DISTRIBUTION_STRUCTURE_2026-12-02.md)：历史工作性探索；后续确认其跳数集合比值会约去InfoNCE负样本公共归一化分母，实质上是RELGCL-LIST在负样本池中的限制形式，已暂缓。
 - [实例身份与结构关系分工的双表征GCL](open_method_exploration/IDENTITY_RELATION_ROLE_SEPARATION_2026-12-02.md)：历史工作性探索；经MTGCL定向核查后，双表示头方案暂缓作为默认路线。
 
 未经用户明确授权，不修改Suitable、不启动训练。
