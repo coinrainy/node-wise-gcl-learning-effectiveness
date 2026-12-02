@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-02）：** 本轮重新开展开放式GCL方法构思。旧 `open-method-development` R01–R08具体报告及候选不作为本轮推理依据；本轮重新利用B、E论文资产、阶段1总体GCL认识及B×E R01–R11，形成三条独立思路。当前优先发展“按表示层次分配节点身份与成员关系学习职责”，尚未定稿。见[本轮独立重启构思报告](open-method-development/independent-method-conception-restart-2026-12-02.md)。
+**当前状态（2026-12-02）：** 本轮形成“节点身份与局部上下文对象的共同竞争”这一项新的完整方法构思，重点是让节点和重叠局部上下文候选在同一个归一化目标中共同竞争。该思路尚待进一步发展，不是正式选题或已确认研究空白。此前`open-method-development` R01–R08仅保留为历史记录，不作为本轮研究输入。见[本轮独立方法构思报告](method-conception/independent-conception-01-node-context-joint-contrast-2026-12-02.md)。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -18,29 +18,15 @@
 [研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
 ## 当前工作：开放式GCL方法构思与发展
 
-B、E方向的论文资产和方向综合已完成；W005 B×E R01–R11已完成第一轮交叉资产映射、完整方法比较、前序发展和项目适配审查。当前工作重心由整理与排查转向主动方法构思。
+B、E方向的论文资产和方向综合已完成；W005阶段1总体认识及B×E R01–R11已完成。本轮直接开展新的方法构思，不重新整理资料，也不沿用此前候选。
 
-论文资产用于积累方法认识、启发构思和支持定向核查，不作为必须逐项审查的清单。构思与文献研究交替推进；不要求先证明研究空白，不预设B、E必须组合，不恢复旧候选或旧R12任务。
+**当前构思成果**
 
-**本轮新构思成果（当前入口）**
+- [节点身份与局部上下文对象的共同竞争](method-conception/independent-conception-01-node-context-joint-contrast-2026-12-02.md)：将节点身份候选与重叠局部上下文候选放入同一个归一化分布，保留其他真实节点负样本，并使不同粒度候选直接共同影响节点表示学习。当前为待发展假设，最近的成熟前序为N2N。
 
-- [独立重启后的开放式GCL方法构思（2026-12-02）](open-method-development/independent-method-conception-restart-2026-12-02.md)：重新从基础研究成果出发，形成任务按表示层次分配、不同表示来源承担不同关系职责、重叠成员相对关系结构三条思路；当前优先发展思路A。
+**历史探索边界**
 
-**历史开放式方法探索**
-
-以下R01–R08仅作为历史记录保留，**不属于本轮研究依据，不作为当前方法构思的候选或接续路线**。本轮没有读取其具体报告。
-
-
-
-- [R01：全局负样本参与分配与群体来源分层竞争](open-method-development/r01-global-negative-role-allocation-and-group-conditioned-negative-competition-2026-12-01.md)：首轮构思记录，包含两条初步方法线；其中全局使用次数均衡已在R02中撤回，原群体属性均值加成员相似度方案也已被重新组织。
-- [R02：群体整体相似与成员个体困难的分层负样本学习](open-method-development/r02-group-collective-affinity-and-member-hardness-2026-12-02.md)：初始路线；后续R03/R04已对其定义作出实质修订，不再作为当前默认路线。
-- [R03：群体—成员耦合的节点负样本选择](open-method-development/r03-coupled-group-member-negative-selection-2026-12-02.md)：在R02基础上转向实际负样本集合构造。群体参与机会由当前剩余成员困难供给决定，成员选择后从所有重叠群体移除并更新后续竞争；所有节点仍为锚点，负样本仍为真实节点，最终使用标准节点级InfoNCE。该方法假设依赖固定有限负样本预算，尚未定稿。
-- [R04：群体剩余负向质量与成员梯度覆盖联合选择](open-method-development/r04-group-residual-negative-mass-and-member-gradient-coverage-2026-12-02.md)：撤回R03原有定义后重新构思。群体按未被代表的负向质量获得参与机会；成员根据自身负向作用及其代表群体剩余负向质量的能力选择；选中成员会软性降低与其共享局部群体关系且负向更新方向相似的其他成员的剩余参与质量。仍为待发展假设，依赖固定有限负样本预算。
-- [R05：群体条件下的成员负向角色分布一致性](open-method-development/r05-broadening-group-conditioned-negative-role-consistency-2026-12-02.md)：在完整节点级InfoNCE和全部真实节点负样本不变的前提下，以重叠局部群体定义条件负样本集合，约束同一成员集合中的相对负向作用分布在两个图观察下保持一致。它不筛选负样本、不构造群体表示，是区别于R04采样路线的待发展假设。
-- [R06：群体—成员关系对节点比较与表示形成的两种新组织方式](open-method-development/r06-group-member-node-comparison-and-representation-2026-12-02.md)：提出节点—群体统一比较，以及群体条件成员表示两条独立路线。前者改变节点与群体候选的归一化组织，后者让同一节点在多个重叠群体中形成条件表示并整合为最终节点表示；均保留传统节点级负样本，尚未定稿。
-- [R07：重叠群体中的成员对条件关系学习](open-method-development/r07-overlapping-group-conditioned-member-pair-learning-2026-12-02.md)：初始成员对关系InfoNCE经深入审查后暂不作为强方案接受；新重组路线改为群体条件下的成员对非加性互动消息，将两个成员在群体其余成员背景下产生的互动汇总进节点表示，由完整节点级InfoNCE直接训练。仍为待检验假设，重点近邻为FOSSIL FGWD、H²CL HAHE、标准注意力消息传递及AFECL边级对比。
-- [R08：消息传递引起的节点相似度变化对比学习](open-method-development/r08-propagation-induced-similarity-change-contrastive-learning-2026-12-02.md)：从LCN、SPGCL、DNGCL等方法出发，研究消息传递前后节点对相似度的变化如何进入节点级InfoNCE；并行保留节点消息更新轨迹路线。两条均为待检验假设，重点风险是同配图中的负样本排斥可能被放大。
-
+此前`open-method-development` R01–R08及其候选保留为历史资料，不作为本轮研究依据、当前候选或接续路线。除非用户另行要求，不读取、不引用、不延续这些具体报告。
 
 **主要入口**
 - [B方向论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research)
