@@ -225,6 +225,14 @@ A、B、C仍然都执行节点实例对比，其他真实节点负样本也继�
 - [多视图与表示来源的发展关系](../stage1/multi-view-and-representation-source-lineages-2026-11-30.md)
 - [多任务与训练组织的发展关系](../stage1/multi-task-and-training-organization-lineages-2026-11-30.md)
 
+### 关系依据与节点关系方法资产
+
+- [Node Similarity](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/Node_Similarity.md)
+- [FD4GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/FD4GCL.md)
+- [GCLPS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/GCLPS.md)
+- [HomoGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/HomoGCL.md)
+- [DPCAC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DPCAC.md)
+
 ### 本轮重点使用的单篇方法资产
 - [N2N](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/N2N.md)
 - [NCLA](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/NCLA.md)
