@@ -5140,3 +5140,14 @@ R07改变了学习对象，不再只是节点或群体，而是群体条件下�
 ### 边界
 
 未调用W001–W004历史研究、Suitable历史实验或main的SHARED_METHOD_DEVELOPMENT；未修改Suitable、未启动训练。
+
+
+## 2026-12-02 — W005 R08：消息传递引起的节点相似度变化
+
+- 恢复最新STATE、RESEARCH_GUIDE、R01–R07方法发展成果及B、E论文资产。
+- 核对LCN、SPGCL、DNGCL、N2N、NeRS、MUSE、ASP-adaptive、Str-GCL等方法的完整学习组织。
+- 排除“简单统一多层负样本分母”作为新方向：LCN已将层内与跨层负向比较放入共同InfoNCE分母。
+- 形成R08-A“传播变化感知的节点级对比学习”：将消息传递前后节点对相似度变化纳入最终InfoNCE比较分数。
+- 并行保留R08-B“节点消息更新轨迹对比学习”。
+- 明确同配图中同类别节点可能因负样本排斥而被进一步拉远的核心风险。
+- 创建R08研究报告并更新STATE、RESEARCH_GUIDE和README。未启动训练，未修改Suitable。
