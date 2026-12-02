@@ -34,7 +34,7 @@ S3.2四主题、S3.3两轮、S3.4整体综合及分支内部质量/术语终审�
 | [PASCAL](PASCAL.md) | E5/E2/R8；普通图正式原文和作者实验已核，真实节点负保留，源码及严格评价待核 |
 | [N2N](N2N.md) | E1/E2/R9；会议/期刊含负版与URL/JL区分，原文及旧代码补核，真实类数不合规，预印本消融 |
 | [NCLA](NCLA.md) | E2/R9；普通图多头邻居对比，原文及固定主代码/消融已核，改变实例负关系边界 |
-| [AFECL](AFECL.md) | AAAI2025；单视图边—边对比，边表示由端点节点表示拼接，line graph中共享端点的边作正向比较、其他边作负；论文及作者代码静态核查，未保留独立传统节点级InfoNCE，公开代码测试集checkpoint选择存在隔离问题 |
+| [AFECL](AFECL.md) | AAAI2025；单视图边—边对比，边表示由端点节点表示拼接，line graph中共享端点的边作正向比较、其他边作负；论文及作者代码静态核查，未保留独立传统节点级InfoNCE；代码line-graph分母覆盖全部采样边，较论文Eq.(6)按端点枚举的候选范围更广，且测试集参与checkpoint选择 |
 | [Bayes-MIL](Bayes_MIL.md) | E14-M8；ICLR2023正式全文；概率化实例attention、model/data uncertainty分解、bag标签条件SDPR与空间CRF；跨域弱监督MIL，不是无监督GCL |
 | [QARe](QARe.md) | E2/R9；跨域视觉集合正则，原文/实际SimCLR及线性评价已核，非GCL实证 |
 | [StructComp](StructComp.md) | E3/R10；ICLR2024原文/GRACE固定代码已核；社区替代真实节点实例、原图推理与评价边界 |
