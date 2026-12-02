@@ -1,6 +1,6 @@
-# W005-E 单篇方法研究目录（阶段3已完成；66份本地方法主文档，另有3项跨分支复用入口）
+# W005-E 单篇方法研究目录（阶段3已完成；67份本地方法主文档，另有3项跨分支复用入口）
 
-S3.2四主题、S3.3两轮、S3.4整体综合及分支内部质量/术语终审均已完成。E方向成果已纳入W005阶段1总体认识；W005阶段1于2026-11-30通过验收并正式关闭，见[W005总体研究认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-overall-gcl-understanding-2026-11-29.md)和[W005研究导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md)。当前本分支有66份本地方法主文档（64份图相关、2份跨领域；含邻近任务、图级/超图、半监督和部分核查，不等于66个合规GCL方法）。目录表格另列3项跨分支复用入口（G-Zoom、GL-GCL历史机制报告、MERIT），不计入本地数量。质量复审与整理记录：[E分支质量复审](../W005_E_BRANCH_REVIEW_AND_CLEANUP_2026-11-29.md)；语言与后续研究范围复审：[E分支语言与研究范围复审](../W005_E_LANGUAGE_AND_SCOPE_REVIEW_2026-11-29.md)；当前GCL术语约定：[GCL术语与研究内容全面复审](../W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。E主要研究群体/成员关系、不同粒度对象和跨层/跨来源表示如何参与节点学习；F主要研究多个任务如何分配职责、共享参数、协调梯度、安排训练过程并影响最终读出。E1–E5是前期论文覆盖关联组；E分支内部A–D是S3.4发展观察入口；W005总协调R2中的A–D属于阶段0前的历史跨方向入口，现已归档，不是当前专题或执行入口。三套编号不能互换；E内部入口B（节点—群体代表比较）也不是W005-B负样本学习子工作。
+S3.2四主题、S3.3两轮、S3.4整体综合及分支内部质量/术语终审均已完成。E方向成果已纳入W005阶段1总体认识；W005阶段1于2026-11-30通过验收并正式关闭，见[W005总体研究认识](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/stage1/final-overall-gcl-understanding-2026-11-29.md)和[W005研究导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md)。当前本分支有67份本地方法主文档（65份图相关、2份跨领域；含邻近任务、图级/超图、半监督和部分核查，不等于67个合规GCL方法）。目录表格另列3项跨分支复用入口（G-Zoom、GL-GCL历史机制报告、MERIT），不计入本地数量。质量复审与整理记录：[E分支质量复审](../W005_E_BRANCH_REVIEW_AND_CLEANUP_2026-11-29.md)；语言与后续研究范围复审：[E分支语言与研究范围复审](../W005_E_LANGUAGE_AND_SCOPE_REVIEW_2026-11-29.md)；当前GCL术语约定：[GCL术语与研究内容全面复审](../W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。E主要研究群体/成员关系、不同粒度对象和跨层/跨来源表示如何参与节点学习；F主要研究多个任务如何分配职责、共享参数、协调梯度、安排训练过程并影响最终读出。E1–E5是前期论文覆盖关联组；E分支内部A–D是S3.4发展观察入口；W005总协调R2中的A–D属于阶段0前的历史跨方向入口，现已归档，不是当前专题或执行入口。三套编号不能互换；E内部入口B（节点—群体代表比较）也不是W005-B负样本学习子工作。
 
 **术语说明：** 本目录中的“多成员参与学习”是对逐成员比较、成员聚合、集合比较、成员匹配和成员分配向量比较等机制的统称，不表示所有成员都被设为正样本；“多粒度对象”与“跨层表示”分开；“多尺度”与“层次化”也不互换；每个任务的真实节点负样本、腐化负对象和群体/子图负对象分别记录。具体规则见[GCL术语与研究内容全面复审](../W005_E_GCL_TERMINOLOGY_AND_CONTENT_AUDIT_2026-11-29.md)。
 
@@ -34,6 +34,7 @@ S3.2四主题、S3.3两轮、S3.4整体综合及分支内部质量/术语终审�
 | [PASCAL](PASCAL.md) | E5/E2/R8；普通图正式原文和作者实验已核，真实节点负保留，源码及严格评价待核 |
 | [N2N](N2N.md) | E1/E2/R9；会议/期刊含负版与URL/JL区分，原文及旧代码补核，真实类数不合规，预印本消融 |
 | [NCLA](NCLA.md) | E2/R9；普通图多头邻居对比，原文及固定主代码/消融已核，改变实例负关系边界 |
+| [AFECL](AFECL.md) | AAAI2025；单视图边—边对比，边表示由端点节点表示拼接，line graph中共享端点的边作正向比较、其他边作负；论文及作者代码静态核查，未保留独立传统节点级InfoNCE，公开代码测试集checkpoint选择存在隔离问题 |
 | [Bayes-MIL](Bayes_MIL.md) | E14-M8；ICLR2023正式全文；概率化实例attention、model/data uncertainty分解、bag标签条件SDPR与空间CRF；跨域弱监督MIL，不是无监督GCL |
 | [QARe](QARe.md) | E2/R9；跨域视觉集合正则，原文/实际SimCLR及线性评价已核，非GCL实证 |
 | [StructComp](StructComp.md) | E3/R10；ICLR2024原文/GRACE固定代码已核；社区替代真实节点实例、原图推理与评价边界 |
