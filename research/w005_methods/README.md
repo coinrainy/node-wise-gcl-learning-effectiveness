@@ -10,7 +10,7 @@
 
 ## 单篇论文文档
 
-共 64 份。
+共 63 份。
 
 | 论文/方法 | 内容摘要与证据提示 |
 |---|---|
@@ -68,7 +68,6 @@
 | [PHASES](PHASES.md) | TKDE2023题录及作者预印本核心框架/实验；Eq17–18代数核查，正式全文/源码待核 |
 | [PMGCL](PMGCL.md) | 正式2026题录/算法图及同名匿名稿分层核查，正式全文/作者表/实现待核 |
 | [PNS](PNS.md) | 正式身份、公开稿核心框架/消融已核；合法DPP核、官方代码及推理评价细节待核 |
-| [PNS / Probing Negative Sampling](Probing_Negative_Sampling.md) | 复用main /W001 既有完整核查，正式归档至B；K-hop/Mixup正集合用于分布估计，最终仍为身份正项，DPP筛选剩余负并加权 |
 | [ProGCL](ProGCL.md) | 核心机制/主非分块代码已核，部分实现待补 |
 | [PyGCL困难负统一基准](PyGCL_Negative_Benchmark.md) | NeurIPS D&B2021正文/补充、固定早期/当前代码；基准证据而非新算法，具体论文实验路径未确认 |
 | [Structure-Adaptive GCL（Zhao）](SAGCL_Zhao.md) | TNNLS2024、，原文核心机制已核，截图/代码/真实K与协议仍待核 |
