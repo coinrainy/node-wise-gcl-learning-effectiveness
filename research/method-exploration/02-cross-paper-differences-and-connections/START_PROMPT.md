@@ -32,7 +32,7 @@
 
 `research/method-exploration/02-cross-paper-differences-and-connections/`
 
-有实质进展时更新本目录的STATE和LOG，必要时在本目录创建研究报告。不要修改另外两个入口的记录，也不要覆盖W005共享STATE、LOG或导航文件。若提交时发现分支已有其他入口的新提交，先同步最新内容，保留其他对话的改动。
+有实质进展时更新本目录的STATE和LOG；研究过程中发现尚未解决、值得继续探索的问题时，记录到本目录的DISCOVERED_QUESTIONS.md。无需每轮都更新问题文件。必要时在本目录创建研究报告。不要修改另外两个入口的记录，也不要覆盖W005共享STATE、LOG或导航文件。若提交时发现分支已有其他入口的新提交，先同步最新内容，保留其他对话的改动。
 
 遵守main的RESEARCH_TOPIC和DECISIONS。未经用户明确授权，不修改Suitable、不启动训练。
 
