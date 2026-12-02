@@ -43,6 +43,7 @@
 | [FOSSIL](FOSSIL.md) | 原文/主模型、损失、训练、评估代码已核，实际融合梯度/FGWD及测试评估边界 |
 | [GCL-CCSE](GCL_CCSE.md) | /M4；官方题录/作者页＋二手摘要；community partition与subgraph sampling线索；全文、目标组织和负池未核 |
 | [GCLPS](GCLPS.md) | Applied Soft Computing2026出版社摘要/方法片段；原图一跳邻居与k-hop子图核语义正样本取交集，剩余节点对为负；node-node目标而非subgraph contrast，全文/分母/类数/冻结读出/代码未核 |
+| [Input-aware and Cluster-aware Regularization](Input_aware_Cluster_aware_Regularization_2023.md) | 正式论文主体方法与作者实验已核；包含节点表示—输入信息对比、群体中心—成员节点比较及Graph-Cut局部比较。作者代码/附录未取得，K的无标签确定方式和成员权重的独立作用未核。 |
 | [gCooL](gCooL.md) | 原文/核心代码已核，类数及评估适配边界 |
 | [GGD](GGD.md) | NeurIPS2022正式全文及官方citation代码；原/腐化来源组BCE，不是语义成员集合，无真实节点负 |
 | [GLPACO](GLPACO.md) | 第三轮；ESWA2026出版社摘要；多通道子图扰动、三通道表示、local/global提取、自适应loss calibration、linear-probe节点分类；正文/负池/K/冻结协议/代码未核 |
