@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-02）：** 当前保留两条开放式方法思路：节点特定的比较粒度选择，以及节点对的多尺度上下文关系轨迹。路线B进一步关注同一anchor—候选节点对的关系如何随上下文尺度出现、持续、减弱或冲突，并探索如何组织节点级负向作用，同时保留全部真实节点负样本。当前暂时更倾向深入路线B，但不排除路线A或其他新思路。详见[路线A报告](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)和[路线B报告](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)。
+**当前状态（2026-12-02）：** 当前开放式方法研究保留三条不同思路：节点特定的比较粒度、节点对的多尺度上下文关系轨迹，以及消息传递来源角色与节点对比角色的协调。本轮新增第三条，重点研究同一节点作为消息来源、群体成员和对比样本时的不同学习职责。当前不设优先级，不强制合并。详见[路线A](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)、[路线B](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)和[路线C](method-conception/independent-conception-04-message-passing-and-contrastive-role-coordination-2026-12-02.md)。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -18,20 +18,23 @@
 [研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
 ## 当前工作：开放式GCL方法构思与发展
 
-当前工作重心是利用已有GCL论文知识，主动发展完整学习方式；不重复整理资料，不把某一条思路提前确定为最终方法。
+当前工作重心是利用已有GCL论文知识，主动发展完整学习方式；不把某一条思路提前确定为最终方法，也不为了每轮形成候选而强行构造方案。
 
-**当前并行研究思路**
+**当前开放研究思路**
 
-- [路线A：节点特定的比较粒度选择](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)：所有节点保留节点实例对比，额外上下文比较对象的粒度可因节点而异。
-- [路线B：节点对的多尺度上下文关系轨迹](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)：考察同一anchor与候选真实节点在不同上下文尺度下的关系如何出现、持续、减弱或冲突，并研究利用关系轨迹组织负向作用，同时保留全部真实节点负样本。当前暂时更倾向深入路线B。
+- [路线A：节点特定的比较粒度选择](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)：不同节点采用不同粒度的上下文对象参与额外比较。
+- [路线B：节点对的多尺度上下文关系轨迹](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)：同一anchor与候选真实节点在不同上下文尺度下的关系可能出现、持续、减弱或冲突。
+- [路线C：消息传递来源角色与节点对比角色的协调](method-conception/independent-conception-04-message-passing-and-contrastive-role-coordination-2026-12-02.md)：研究节点作为消息来源、群体成员和对比样本时的不同学习职责；群体/成员表示是否可以承担共同上下文职责，同时保留节点实例区分。
+
+三条路线改变的是不同学习环节，不设当前排名，不强制组合，也不排除新的研究思路。
 
 **上一轮探索记录**
 
-- [节点身份与局部上下文对象的共同竞争](method-conception/independent-conception-01-node-context-joint-contrast-2026-12-02.md)：经用户反馈后不再作为当前研究方向，保留为历史探索，不沿其继续发展。
+- [节点身份与局部上下文对象的共同竞争](method-conception/independent-conception-01-node-context-joint-contrast-2026-12-02.md)：经用户反馈后不再作为当前研究方向，保留为历史探索。
 
 **其他领域方法的使用原则**
 
-其他领域的节点自适应感受野、尺度分配等方法可以提供设计启发，但不能仅因存在相似思想就限制GCL创新。应判断它们是否改变了GCL中的比较对象、正负关系、训练组织和冻结节点读出；不同学习阶段的相似设计不应被简单视为同一方法。
+其他领域相似思想可以提供启发，但不作为GCL创新的排除条件。需要比较完整学习过程和实际训练职责，不能仅因概念或名称相似就认定方法相同。
 
 **历史开放式方法探索**
 
