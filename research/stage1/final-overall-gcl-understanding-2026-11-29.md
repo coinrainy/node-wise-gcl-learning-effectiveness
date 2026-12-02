@@ -365,48 +365,16 @@ R3-1至R3-5完成了主要研究脉络、比较对象、表示来源、训练组
 
 ## 8. 阶段1的独立审查与最终验收
 
-阶段1完成了六项专题第一轮综合、七类问题地图、跨专题关系整合、剩余资产核对、主要前序关系审计、N专题R7-6差异校正和总体独立反向审查。
+阶段1已完成总体认识建立、独立反向审查、差异修订和最终验收。审查确认总体认识能够区分六项专题、七类研究问题入口和六层学习过程，并保留论文身份、方法机制、前序关系及证据边界。
 
-[总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)认为：总体研究认识基本准确，六项专题和七类问题入口合理，六层学习过程能够支持完整方法比较，没有发现需要推翻现有框架的重大问题。审查同时指出总体主文档未整合后续R2/R3-6成果、个别专题摘要存在机制压缩，并强调202篇资产登记不等于同等深度的证据审计。总协调随后完成总体认识和导航修订，相关限制均保留在当前版本与最终验收意见中。
-
-总协调自查与独立审查在核心结论上基本一致。总协调自查另发现了导航状态滞后和论文编号错误；R3-6 R10已纠正P085/P140编号。当前总体主文档已根据两份审查结果完成整合修订，相关导航和状态文件同步更新。
-
-**阶段1最终质量判断：**
-- 已建立可用于后续研究的第一轮总体GCL认识；
-- 六项专题、七类问题入口和六层学习过程的职责已明确；
-- 主要专题交叉、重要前序关系和代表性贡献边界已有证据支持；
-- 202篇资产的覆盖边界及资料受限情况已明确；
-- 尚未完成整个GCL领域的穷尽性审查，也未完成202篇论文同等深度的证据审计。
-
-因此，阶段1已完成总体认识建立、独立审查、差异修订和最终验收。[最终验收意见](final-acceptance-review-2026-11-30.md)记录了验收标准及范围限制；用户于2026-11-30确认通过，阶段1正式关闭。阶段2尚未启动；具体研究问题、项目约束调整、方法发展和实验设置均留待用户另行决定。
+阶段1的验收状态属于历史研究记录，不构成当前方法研究的固定流程、候选范围或执行指令。当前项目目标和正式研究边界以main的RESEARCH_TOPIC与DECISIONS为准。
 
 ## 9. 主要资料入口
 
-### 总体与研究问题
+- [B：负样本学习单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research/w005_methods/README.md)
+- [E：群体、成员与多粒度学习单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning/research/w005_methods/README.md)
+- [F：学习任务与训练组织单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-f-task-organization/research/w005_methods/README.md)
+- [P001–P202逐篇论文研究问题记录](../paperwise_problem_collection/README.md)
+- [项目目标与任务边界](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)
 
-- [全部论文身份台账与专题覆盖进度](all-papers-review-register-2026-11-29.md)
-- [GCL实际研究问题地图](gcl-research-problem-map-2026-11-29.md)
-- [七类问题关系与贡献形成逻辑](gcl-research-problem-relationships-2026-11-29.md)
-- [GCL研究发展脉络与论文关系](gcl-research-development-lineages-2026-11-29.md)
-- [R1跨专题交叉关系](cross-topic-interaction-map-r1-2026-11-30.md)
-- [R2剩余资产核对](r2-remaining-asset-coverage-audit-2026-11-30.md)
-
-### 六项专题
-
-- [N：负样本学习R7-6差异校正版](topic-n-negative-learning-r7-6-blind-review-revised-2026-11-30.md)
-- [R：正向关系与节点关系](positive-relation-and-node-relation-lineages-2026-11-30.md)
-- [G：比较对象与学习粒度相关报告](group-member-and-multigranular-development-lineages-2026-11-30.md)
-- [V：多视图与表示来源](multi-view-and-representation-source-lineages-2026-11-30.md)
-- [T：多任务与训练组织](multi-task-and-training-organization-lineages-2026-11-30.md)
-- [O：对比目标与替代自监督目标](contrastive-and-alternative-objectives-lineages-2026-11-30.md)
-
-### 前序关系、贡献与审查
-
-- [R3-1至R3-5主要发展关系审计](r3-predecessor-and-contribution-audit-r5-2026-11-30.md)
-- [R3-6 R10：DCLN、GGD及DGI/MVGRL关系核查](r3-register-reconciliation-r10-dcln-ggd-dgi-mvgrl-2026-11-30.md)
-- [总协调反向自查（非盲审）](coordinator-reverse-review-2026-11-30.md)
-- [总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)
-
----
-
-本文是阶段1总体认识的权威综合入口。具体论文事实、作者实现和作者实验仍以对应单篇资产、专题报告和原始来源为准。阶段1已正式关闭；阶段2是否启动及其具体任务由用户另行决定。
+本文是阶段1总体GCL研究认识的保留版本。具体论文机制、公式、作者实现和证据边界以B/E/F单篇论文资产及P001–P202记录为准。

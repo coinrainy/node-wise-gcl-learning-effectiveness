@@ -14,9 +14,6 @@
 - [E：群体、成员与多粒度学习单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning/research/w005_methods/README.md)
 - [F：学习任务与训练组织单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-f-task-organization/research/w005_methods/README.md)
 - [阶段1总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)
-- [阶段1最终验收意见](stage1/final-acceptance-review-2026-11-30.md)
-- [202篇论文身份台账](stage1/all-papers-review-register-2026-11-29.md)
-- [六项专题与研究问题地图](stage1/README.md)
 - [P001–P202逐篇论文记录](paperwise_problem_collection/README.md)
 
 ## 使用原则
