@@ -46,7 +46,7 @@ r_{i,n}
 \sum_{j\in\mathcal H_i^{[n]}}
 \exp(s(h_i,h_j)/\tau_r)
 }{
-\sum_{m=n}^{K+1}
+\sum_{m=n+1}^{K+1}
 \sum_{j\in\mathcal H_i^{[m]}}
 \exp(s(h_i,h_j)/\tau_r)
 }
@@ -192,7 +192,7 @@ R_{i,n}^{v}
 \sum_{j\in\mathcal S_i^{[n]}}
 \exp(s(z_i^{\mathrm{rel},v},z_j^{\mathrm{rel},v})/\tau_{\mathrm{rel}})
 }{
-\sum_{m=n}^{K+1}
+\sum_{m=n+1}^{K+1}
 \sum_{j\in\mathcal S_i^{[m]}}
 \exp(s(z_i^{\mathrm{rel},v},z_j^{\mathrm{rel},v})/\tau_{\mathrm{rel}})
 }
@@ -300,10 +300,10 @@ A=\sum_{j\in\mathcal S_i^{[n]}}\exp(l_{ij}^{\mathrm{rel}}),
 B=\sum_{j\in\mathcal S_i^{[>n]}}\exp(l_{ij}^{\mathrm{rel}})
 \]
 
-当 \(A/(A+B)<\alpha\) 时，RELGCL式列表目标处于有效优化区间。对当前跳数成员 \(j\in\mathcal S_i^{[n]}\)：
+当 \(A/B<\alpha\) 时，RELGCL式列表目标处于有效优化区间。对当前跳数成员 \(j\in\mathcal S_i^{[n]}\)：
 
 \[
-\frac{\partial[-\log(A/(A+B))]}
+\frac{\partial[-\log(A/B)]}
 {\partial l_{ij}^{\mathrm{rel}}}
 =
 -\frac{\exp(l_{ij}^{\mathrm{rel}})B}{A(A+B)}
@@ -362,3 +362,17 @@ B=\sum_{j\in\mathcal S_i^{[>n]}}\exp(l_{ij}^{\mathrm{rel}})
 - Community-CL: [W005-E单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/Community_CL.md)
 - SCGAT: [W005-F单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/SCGAT_2026.md)
 - DSGC: [WWW 2022论文](https://doi.org/10.1145/3485447.3512211)
+
+## 后续复核：双表征方案暂缓，RELGCL公式勘误（2026-12-02）
+
+### 1. RELGCL-LIST公式勘误
+
+重新直接核对IJCAI 2025正式论文Eq. (13)–(14)后，确认RELGCL-LIST的相对比值分母只包含更远跳数集合，不包含当前第 \(n\) 跳集合。前文公式现已修正为原文定义。此前使用的 \(A/(A+B)\) 是归一化变体，不是RELGCL原文Eq. (13)；相应梯度也按原文 \(A/B\) 形式修正。
+
+### 2. 双表征方案的研究状态调整
+
+定向核对MTGCL（2026）后，发现它已经在共享编码器和同一投影空间中联合全局节点身份InfoNCE与局部结构对比。其局部目标将一阶邻居作为结构正样本、其他非邻居作为结构负样本，同时全局InfoNCE仍将所有其他真实节点作为负样本。
+
+因此，单纯把身份任务和结构任务分别放在两个表示头中，不能构成充分的研究贡献。双表征方案保留为本轮历史方法探索，不再作为默认主线。
+
+当前进一步发展的方向是[节点负样本条件分布中的结构关系学习](CONDITIONAL_NEGATIVE_DISTRIBUTION_STRUCTURE_2026-12-02.md)：不新增结构正样本，而是直接在标准InfoNCE的条件负样本分布中，按不同跳数集合组织相对概率质量。
