@@ -34,12 +34,12 @@
 
 ## 近期历史构思（仅供参考，不构成当前主线）
 
-### 保留的开放思路
+### 历史构思（不作为当前主线）
 
 - **路线A：节点特定的比较粒度选择。** 不同节点采用不同粒度的上下文对象参与额外比较。报告：[路线A](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)。
 - **路线B：节点对的多尺度上下文关系轨迹。** 考察同一anchor与候选真实节点在不同上下文尺度下的关系如何出现、持续、减弱或冲突。报告：[路线B](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)。
 
-两条路线保留为开放思路，不设强制排名。
+这些路线只作为历史构思保留；只有当新研究自然涉及相关问题时才按需参考，不自动恢复为当前方向。
 
 ### C05的状态：暂停
 
