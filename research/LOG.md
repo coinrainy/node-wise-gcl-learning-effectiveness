@@ -5197,3 +5197,13 @@ R07改变了学习对象，不再只是节点或群体，而是群体条件下�
 ### 下一步
 
 优先比较至少两种不同的中间层成员关系学习方式，重点核对LCN、N2N、NCLA、FOSSIL、DCMSL及RGRL的完整目标、参数更新路径和最终读出；同时保留思路B、C，不预设最终方向。
+
+
+## 2026-12-02：独立重启 R01——中间层成员学习任务比较
+
+- 依据：B/E论文资产、W005阶段1总体GCL认识、B×E R01–R11及当前独立重启报告。
+- 完成：完整发展并比较两种中间层局部成员任务：中心—成员相似度分布一致性；成员移除前后中间表示变化所形成的实际影响分布。
+- 判断：第一种与RGRL、ROSEN等较近，保留为参照；第二种学习对象更直接地对应GNN消息聚合过程，暂列优先发展，但仍需论证独立价值和梯度作用。
+- 训练组织：最终层标准节点级InfoNCE保持不变，保留全部真实节点负样本；中间层成员任务与最终节点身份任务共享编码器、作用层次不同。
+- 边界：未读取旧开放式方法候选文档；未调用W001–W004、Suitable历史研究或实验；未启动训练。
+- 报告：https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/open-method-development/independent-restart-r01-intermediate-layer-member-learning-2026-12-02.md
