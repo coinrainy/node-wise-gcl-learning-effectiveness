@@ -363,5 +363,6 @@ h_g+\sum_{j\in\mathcal N(g)\setminus\{i\}}h_j
 - [MCGCL：A multi-contextual graph contrastive learning-based approach for POI recommendation](https://www.aimspress.com/aimspress-data/era/2024/5/PDF/era-32-05-166.pdf)
 - [Splitter：Is a Single Embedding Enough? Learning Node Representations that Capture Multiple Social Contexts](https://epasto.org/papers/www2019splitter.pdf)
 - [GALE：Equivalence is All, ICML 2025](https://proceedings.mlr.press/v267/wang25ez.html)
+- [PNA：Principal Neighbourhood Aggregation for Graph Nets, NeurIPS 2020](https://proceedings.neurips.cc/paper/2020/hash/99cad265a1768cc2dd013f0e740300ae-Abstract.html)
 
 本轮只做了针对性资产调用与相邻方法比较，不重新开展总体综述、专题分类或全量论文覆盖审查。
