@@ -2,7 +2,7 @@
 
 - 日期：2026-11-30
 - 分支：phase2/w005-open-gcl
-- 验收依据：[阶段0研究边界、资料来源与反路径依赖约定](../W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)第9节
+- 验收依据：阶段1总体研究任务、项目目标及本文件列出的七项完成标准。
 - 验收对象：[阶段1总体GCL研究认识（修订整合版）](final-overall-gcl-understanding-2026-11-29.md)
 - 相关独立审查：[总体独立反向审查报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-stage1-independent-review/research/W005_STAGE1_OVERALL_INDEPENDENT_REVERSE_REVIEW_R1_2026-11-30.md)
 
@@ -16,7 +16,7 @@
 
 **最终决定：用户已于2026-11-30确认通过本验收意见，并正式关闭W005阶段1。阶段2尚未启动；本次关闭不自动启动后续研究任务。**
 
-## 1. 阶段0七项完成标准逐项验收
+## 1. 阶段1七项完成标准逐项验收
 
 | 阶段0标准 | 验收判断 | 依据与边界 |
 |---|---|---|
@@ -64,7 +64,7 @@
 已更新：
 - 总体认识主文档；
 - RESEARCH_GUIDE；
-- W005_RESEARCH_ROADMAP；
+- W005研究导航（README）；
 - FINAL_COVERAGE_MAP；
 - ALL_PAPERS_REVIEW_REGISTER；
 - STATE；

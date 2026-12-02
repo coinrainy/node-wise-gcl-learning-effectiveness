@@ -17,7 +17,7 @@
 
 ## 2. 初始资产范围与数量口径
 
-根据当前B/E/F去重资产索引：
+根据阶段1期间形成的B/E/F去重资产索引（当前导航由各分支单篇论文目录承接）：
 - B：63项本地去重入口；
 - E：66项本地入口；
 - F：84项本地入口；
@@ -35,7 +35,7 @@
 - SUBG-CON：E/F合并，E为主入口；
 - Injective Multi-Scale GCL：E/F合并，E为主入口；
 - IJCAI 2025 UGCL：B/F合并，F为主入口；
-- B/PNS与B/Probing_Negative_Sampling是同论文重复文档，当前B去重索引已以PNS为唯一入口，另在备注中保留历史重复文档。
+- B/PNS与B/Probing_Negative_Sampling是同一篇论文；PNS为唯一主文档，重复的Probing_Negative_Sampling文件已于2026-12-02清理。
 
 **注意：** 当前初始范围包括普通图GCL、图自监督邻近方法、图级/超图/异构图、聚类/异常检测、监督/半监督、预测/重建，以及跨领域对比学习参考。它们都要被如实梳理，但必须标明任务和方法边界，不能把它们全部称为符合项目目标的节点级GCL论文。预印本与正式发表版本如属于同一工作，保留版本关系；实质扩展、独立出版且有新增内容的论文不能仅凭题名相似而合并。
 
@@ -172,7 +172,7 @@
 | P050 | Enhancing Contrastive Learning on Graphs with Node Similarity | [B/Node_Similarity](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/Node_Similarity.md) | — | KDD 2024官方题录/作者出版物页确认正式题名、作者、页456–465及DOI；2022 arXiv预印本和作者官方代码已核；ACM正式全文不可访问，版本差异未逐式核。 | **R**（暂定） | 2022预印本主要前序关系已核：DCL、Supervised Contrastive Learning、GRACE/GCA及Graph-MLP等；KDD 2024正式题名/题录已确认，但ACM全文不可访问，预印本—正式版逐式差异和严格测试隔离仍待核；见R3-6 R6。 |
 | P051 | Progressive Hard Negative Masking: From Global Uniformity to Local Tolerance | [B/PHASES](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/PHASES.md) | — | TKDE 2023作者预印本核心公式、算法和实验已核；正式版全文和作者代码未取得，预印本梯度推导有待保留的代数疑点。 | **N**（暂定） | 多任务与训练组织专题第一轮综合已纳入，见[本轮报告](multi-task-and-training-organization-lineages-2026-11-30.md) |
 | P052 | Positive Mining in Graph Contrastive Learning | [B/PMGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/PMGCL.md) | — | Springer正式IJMLC 2026题录、摘要、参考文献和Algorithm 1图已核；正式全文公式/完整实验/作者代码未取得，匿名稿细节保留版本限制。 | **R**（暂定） | 主要前序关系已核：正式参考文献包含NCLA与ProGCL；PMGCL将BMM由可靠负估计转用于潜在正关系，属估计器角色转用/问题细化，不是直接算法继承。正式Algorithm 1高层warm-up/BMM/多正流程已核；Eq9–12、作者代码、完整实验与readout仍待核；见R3-6 R6。 |
-| P053 | Probing Negative Sampling for Contrastive Learning to Learn Graph Representations | [B/PNS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/PNS.md) | B/Probing_Negative_Sampling（同论文历史重复文档，未计入当前索引本地条目） | ECML PKDD 2021公开会议稿核心算法和实验已核；正式章节全文及作者代码未取得，DPP核的合法构造/实现仍有疑点。B为唯一主入口。 | **N**（暂定） | R2剩余入口核对：N专题主入口表已覆盖，见[R2剩余资产审查](r2-remaining-asset-coverage-audit-2026-11-30.md) |
+| P053 | Probing Negative Sampling for Contrastive Learning to Learn Graph Representations | [B/PNS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/PNS.md) | B/Probing_Negative_Sampling（历史重复文档，已清理；PNS为唯一主入口） | ECML PKDD 2021公开会议稿核心算法和实验已核；正式章节全文及作者代码未取得，DPP核的合法构造/实现仍有疑点。B为唯一主入口。 | **N**（暂定） | R2剩余入口核对：N专题主入口表已覆盖，见[R2剩余资产审查](r2-remaining-asset-coverage-audit-2026-11-30.md) |
 | P054 | ProGCL: Rethinking Hard Negative Mining in Graph Contrastive Learning | [B/ProGCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/ProGCL.md) | — | ICML 2022核心论文和固定作者主代码路径已静态核查；代码未运行，论文mix公式与代码分数混合实现不同。 | **N**（暂定） | 多任务与训练组织专题第一轮综合已纳入，见[本轮报告](multi-task-and-training-organization-lineages-2026-11-30.md) |
 | P055 | An Empirical Study of Graph Contrastive Learning | [B/PyGCL_Negative_Benchmark](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/PyGCL_Negative_Benchmark.md) | — | NeurIPS Datasets and Benchmarks 2021正文、补充材料及相关代码已核；基准证据，不是新GCL算法。 | **O**（暂定） | R2剩余入口核对：作为相邻机制或支撑证据补入总体认识，证据边界见R2报告，见[R2剩余资产审查](r2-remaining-asset-coverage-audit-2026-11-30.md)；R2补充已纳入R1交叉整合报告第10节（[报告](cross-topic-interaction-map-r1-2026-11-30.md)） |
 | P056 | Unsupervised Structure-Adaptive Graph Contrastive Learning | [B/SAGCL_Zhao](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/SAGCL_Zhao.md) | — | TNNLS 2024论文核心公式和算法已核；作者代码未确认，真实类别数独立性及评价协议待核。 | **N**（暂定） | R2剩余入口核对：N专题主入口表已覆盖，见[R2剩余资产审查](r2-remaining-asset-coverage-audit-2026-11-30.md) |

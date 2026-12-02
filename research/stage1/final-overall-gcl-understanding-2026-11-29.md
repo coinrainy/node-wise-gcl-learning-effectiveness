@@ -19,7 +19,7 @@
 
 本文基于B/E/F已经整理的202篇论文身份资产和相关原始来源。它不是GCL领域穷尽性综述，也不表示202篇论文均已完成同等深度的正式全文、补充材料、作者代码和前序关系审计。现有资料包括严格节点级GCL、图级和超图/异构图方法、图自监督邻近方法、监督/半监督方法及跨领域参照；它们均可帮助理解研究发展，但任务边界必须如实保留。
 
-本阶段遵循[阶段0研究边界、资料来源与反路径依赖约定](../W005_STAGE0_SCOPE_SOURCE_AND_ANTI_PATH_DEPENDENCY_PROTOCOL_2026-11-29.md)：不使用W001–W004历史研究和Suitable项目实验作为当前研究证据；不以传统节点级负样本要求筛选或排除文献；不提出项目方法候选、不设计实验、不自动进入阶段2。
+本文记录阶段1形成的总体GCL知识。阶段1当时的资料范围和过程约定属于历史背景，不构成当前研究的使用限制；当前项目目标与正式任务边界以main的[RESEARCH_TOPIC](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)和[DECISIONS](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/DECISIONS.md)为准。
 
 证据表达遵循以下区分：
 
