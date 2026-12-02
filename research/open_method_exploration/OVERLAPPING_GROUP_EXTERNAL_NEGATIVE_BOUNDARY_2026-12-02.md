@@ -143,8 +143,8 @@ q_{i\mid G}^v(j)
 \[
 \mathcal L_{\mathrm{GB}}^v
 =
-\frac{1}{N}
-\sum_i
+\frac{1}{|V^\star|}
+\sum_{i\in V^\star}
 \frac{1}{|\mathcal G_i^\star|}
 \sum_{G\in\mathcal G_i^\star}
 D_{\mathrm{KL}}
@@ -160,7 +160,9 @@ q_{i\mid G}^v
 \[
 \mathcal G_i^\star
 =
-\{G\in\mathcal G^\star:i\in G\}
+\{G\in\mathcal G^\star:i\in G\},
+\qquad
+V^\star=\{i:|\mathcal G_i^\star|>0\}
 \]
 
 若节点 \(i\) 不属于任何有效群体，则不计算其辅助项。这里按节点先对其所属群体求平均，再对节点求平均，避免高度节点仅因参与更多群体就获得更大总辅助权重。
