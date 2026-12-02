@@ -269,3 +269,44 @@ G_G=\{E,G\}
 4. 最终读出的节点表示是否真正接收了两种比较要求的有效训练信号。
 
 在这些问题得到合理解释之前，不急于定稿公式、增加机制或开展实验。其他不同的GCL方法思路仍保持开放，不将本条思路变成后续研究的唯一边界。
+
+## 10. 依据资产与证据边界
+
+### B/E方向综合
+
+- [B方向整体知识综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/W005_B_STAGE3_SYNTHESIS_2026-11-29.md)
+- [E方向整体知识综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/W005_E_STAGE3_SYNTHESIS_2026-11-28.md)
+
+### 本轮直接比较的单篇方法资产
+
+- [N2N](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/N2N.md)
+- [NCLA](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/NCLA.md)
+- [gCooL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/gCooL.md)
+- [FOSSIL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/FOSSIL.md)
+- [DCMSL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DCMSL.md)
+- [TriCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/TriCL.md)
+- [MGDRL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MGDRL.md)
+- [AFECL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/AFECL.md)
+
+### B×E交叉研究
+
+本轮以已完成的B×E R01–R11为比较基础，尤其参考完整方法谱系、负样本集合组织、其他交叉方式、群体—节点关系区分、整体收束及FOSSIL/DCMSL/GRAIL比较：
+
+- [R01：资产交叉映射](../paperwise_problem_collection/be-cross-asset-interaction-map-r01-2026-12-01.md)
+- [R02：完整方法谱系与学习过程比较](../paperwise_problem_collection/be-cross-method-lineage-and-learning-process-comparison-r02-2026-12-01.md)
+- [R03：独立反向审查](../paperwise_problem_collection/be-cross-independent-reverse-audit-r03-2026-12-01.md)
+- [R04：负样本集合组织的同题多解比较](../paperwise_problem_collection/be-negative-set-organization-same-problem-multiple-solutions-r04-2026-12-01.md)
+- [R05：方法发展脉络与贡献边界](../paperwise_problem_collection/be-method-development-lineages-and-contribution-boundaries-r05-2026-12-01.md)
+- [R06：其他B×E交叉方式](../paperwise_problem_collection/be-alternative-crossings-learning-requirements-r06-2026-12-01.md)
+- [R07：群体—节点区分与关系来源分歧](../paperwise_problem_collection/be-group-node-distinction-and-relation-disagreement-r07-2026-12-01.md)
+- [R08：群体关系来源分歧审查](../paperwise_problem_collection/be-group-relation-source-disagreement-audit-r08-2026-12-01.md)
+- [R09：B×E整体收束与项目适配](../paperwise_problem_collection/be-cross-overall-synthesis-and-project-fit-r09-2026-12-01.md)
+- [R10：项目适配方法发展审查](../paperwise_problem_collection/be-project-fit-method-development-review-r10-2026-12-01.md)
+- [R11：FOSSIL、DCMSL与GRAIL完整方法比较](../paperwise_problem_collection/be-comparison-of-fossil-dcmsl-grail-development-opportunities-r11-2026-12-01.md)
+
+### 总体GCL认识
+
+- [W005阶段1总体GCL研究认识](../stage1/final-overall-gcl-understanding-2026-11-29.md)
+
+以上材料的作者机制、作者实现、作者实验及证据限制应分别理解。本报告中的共同候选分布是研究者提出的待发展设计，不是上述论文已经采用的目标，也不是已通过实验验证的结论。
+
