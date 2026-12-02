@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-02）：** 当前开放式方法构思聚焦“节点特定的比较粒度选择”：所有节点保留节点实例对比，额外上下文比较的粒度可因节点而异。该思路来自对N2N、NHGMI、CurGL、G-Zoom、HPoolGCL、MGDRL、FOSSIL和H²CL等成熟方法的比较。当前初步倾向“选择最小的充分上下文”，但关系证据、比较目标和具体算法尚未确定。上一轮共同候选分母构思保留为历史探索，不作为当前接续方向。见[本轮方法构思报告](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)。
+**当前状态（2026-12-02）：** 当前保留两条开放式方法思路：节点特定的比较粒度选择，以及节点对的多尺度上下文关系轨迹。路线B进一步关注同一anchor—候选节点对的关系如何随上下文尺度出现、持续、减弱或冲突，并探索如何组织节点级负向作用，同时保留全部真实节点负样本。当前暂时更倾向深入路线B，但不排除路线A或其他新思路。详见[路线A报告](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)和[路线B报告](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -18,15 +18,20 @@
 [研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
 ## 当前工作：开放式GCL方法构思与发展
 
-当前工作重心是利用已经完成的GCL论文知识，主动发展完整学习方式，不再重复资料整理，也不把上一轮自行构造的共同分母方案作为默认方向。
+当前工作重心是利用已有GCL论文知识，主动发展完整学习方式；不重复整理资料，不把某一条思路提前确定为最终方法。
 
-**当前方法思路**
+**当前并行研究思路**
 
-- [节点特定的比较粒度选择](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)：所有节点保留节点实例对比，额外上下文比较则根据节点自身关系情况，选择邻居、邻域或局部子图等不同粒度。它区别于节点特定样本选择、节点特定任务分配和统一多粒度任务，当前仍是待发展假设。
+- [路线A：节点特定的比较粒度选择](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)：所有节点保留节点实例对比，额外上下文比较对象的粒度可因节点而异。
+- [路线B：节点对的多尺度上下文关系轨迹](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)：考察同一anchor与候选真实节点在不同上下文尺度下的关系如何出现、持续、减弱或冲突，并研究利用关系轨迹组织负向作用，同时保留全部真实节点负样本。当前暂时更倾向深入路线B。
 
 **上一轮探索记录**
 
-- [节点身份与局部上下文对象的共同竞争](method-conception/independent-conception-01-node-context-joint-contrast-2026-12-02.md)：上一轮形成的初步方案。经用户反馈后不再作为当前研究方向，保留为历史探索，不沿其继续发展。
+- [节点身份与局部上下文对象的共同竞争](method-conception/independent-conception-01-node-context-joint-contrast-2026-12-02.md)：经用户反馈后不再作为当前研究方向，保留为历史探索，不沿其继续发展。
+
+**其他领域方法的使用原则**
+
+其他领域的节点自适应感受野、尺度分配等方法可以提供设计启发，但不能仅因存在相似思想就限制GCL创新。应判断它们是否改变了GCL中的比较对象、正负关系、训练组织和冻结节点读出；不同学习阶段的相似设计不应被简单视为同一方法。
 
 **历史开放式方法探索**
 
