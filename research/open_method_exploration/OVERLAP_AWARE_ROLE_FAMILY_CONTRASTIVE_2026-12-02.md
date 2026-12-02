@@ -331,3 +331,16 @@ q_{u\mid S_3}=r_{u\mid S_3}
 - 节点级目标：最终融合表示能否区分同一节点与所有其他真实节点。
 
 这也使角色族目标与N2N的节点—邻域对齐更接近。当前差异仍主要是多重叠局部群体角色族及成员重叠关系，不应将跨粒度对齐本身声称为新范式。
+
+
+## 9. 定向研究资料
+
+- Splitter, WWW 2019: [Is a Single Embedding Enough?](https://doi.org/10.1145/3308558.3313660) · [PDF](https://epasto.org/papers/www2019splitter.pdf)
+- Persona2vec, PeerJ Computer Science 2021: [A flexible multi-role representations learning framework for graphs](https://doi.org/10.7717/peerj-cs.439)
+- mr2vec, Pattern Recognition Letters 2023: [Multiple role-based social network embedding](https://doi.org/10.1016/j.patrec.2023.11.002)
+- MGDRL: [OpenReview投稿稿](https://openreview.net/pdf?id=DL1Tw0RQub)（稿件标记为ICLR 2026 under review，不能按正式发表描述）
+- MUSE, CIKM 2023: [arXiv预印本](https://arxiv.org/abs/2307.16026)
+- MHGCL-HA, Pattern Recognition 2026: [DOI](https://doi.org/10.1016/j.patcog.2025.112055)
+- N2N, TPAMI 2024: [DOI](https://doi.org/10.1109/TPAMI.2024.3358541)
+- FCGL, Chaos, Solitons & Fractals 2026: [DOI](https://doi.org/10.1016/j.chaos.2026.118309)
+
