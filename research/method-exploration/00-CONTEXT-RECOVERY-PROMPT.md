@@ -35,7 +35,7 @@
 - F分支：`research/STATE.md`、`research/w005_methods/README.md`
 - W005：`research/stage1/final-overall-gcl-understanding-2026-11-29.md`
 - W005：`research/paperwise_problem_collection/README.md`
-- 本轮选定入口目录中的`README.md`和`STATE.md`
+- 本轮选定入口目录中的`README.md`、`STATE.md`和`DISCOVERED_QUESTIONS.md`（如果已有研究问题记录）
 
 这些资料已经为项目建立了较充分的GCL知识基础。理解B/E/F各自积累的内容、阶段1总体认识的作用，以及P001–P202记录的组织方式即可。
 
@@ -56,7 +56,7 @@ B、E及其交叉是当前初始研究重点，但不是最终研究边界。F�
 
 ## 四、保持本入口独立
 
-只恢复本轮选定入口的README和STATE。
+只恢复本轮选定入口的README、STATE和已有的DISCOVERED_QUESTIONS记录。
 
 不要默认读取另外两个入口的STATE、LOG或研究报告，也不要依赖其他对话的历史内容。过去的方法候选和旧研究路线不作为当前研究起点。
 
