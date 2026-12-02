@@ -27,7 +27,7 @@
 
 ## 新对话恢复
 
-读取main的`AGENTS.md`、`research/RESEARCH_TOPIC.md`、`research/DECISIONS.md)，以及本分支的`STATE.md`和`RESEARCH_GUIDE.md)。
+读取main的`AGENTS.md`、`research/RESEARCH_TOPIC.md`、`research/DECISIONS.md`，以及本分支的`STATE.md`和`RESEARCH_GUIDE.md`。
 
 不默认恢复旧对话、旧分支、已删除的历史候选或过去的研究路线。不重复已完成的论文综述、问题整理和覆盖审查。
 
