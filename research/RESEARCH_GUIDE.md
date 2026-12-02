@@ -56,7 +56,7 @@
 - 研究关系轨迹如何改变候选负样本的实际作用；
 - 不要求新增群体—群体损失或将上下文表示拼接到最终节点向量。
 
-当前暂时更倾向深入路线B，因为它更直接对应节点级对比中的anchor—negative关系；但AGCL、Node Similarity、DAMR、ASTRA、DPCAC等GCL方法已经覆盖多个相邻机制，不能把多尺度相似度或负权本身作为贡献。真正需要论证的是尺度间关系变化是否提供了新的、可用于负向学习的关系信息。
+当前暂时更倾向深入路线B，因为它更直接对应节点级对比中的anchor—negative关系；但AGCL、Node Similarity、DAMR、ASTRA、DPCAC等GCL方法已经覆盖多个相邻机制，不能把多尺度相似度或负权本身作为贡献。真正需要论证的是尺度间关系变化是否提供了新的、可用于负向学习的关系信息；尤其是关系出现位置、持续程度和变化/冲突是否保留了单一相似度或简单平均无法表达的内容。
 
 报告：[多尺度上下文关系轨迹与节点负向作用组织](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)。
 
