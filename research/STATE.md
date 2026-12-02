@@ -114,6 +114,18 @@
 - 必须避免将MUSE的属性/结构分支与Node Similarity的关系权重直接拼接；只有证明单一来源支持的节点对进入不同任务后产生了区别于关系融合、共识交集和模糊区域处理的学习行为，才值得继续发展。
 - 详细方法比较、节点例子、完整训练组织设想和风险见[结构关系和属性关系不一致时的节点级GCL学习方式探索](open_method_exploration/STRUCTURE_ATTRIBUTE_RELATION_DISAGREEMENT_2026-12-03.md)。
 
+### 新的工作性方法组织：结构限定局部比较范围、属性决定成员相对顺序
+
+- 日期：2026-12-03。
+- 状态：开放式方法构思；比前一轮的四类关系分任务更自然，但尚未形成正式方法。
+- 本轮重新评估结构/属性分歧方向，认为不宜把“双方支持、结构单独支持、属性单独支持、双方均不支持”直接变成四类节点对，再建立多个辅助正样本任务。
+- 当前替代思路：**图结构决定一个锚点的局部候选比较范围，原始属性决定这些候选成员相对于锚点的顺序。** 标准节点级InfoNCE始终保留所有其他真实节点负样本；辅助任务只比较同一局部范围内的真实负样本谁应比谁更接近锚点，不把邻居改成额外正样本。
+- 具体例子：若u的邻居为a、b、c、d，属性证据支持a比c更接近u，则保留“u-a比u-c更相似”的相对关系；a和c在身份InfoNCE中仍然都是负样本。属性证据不足以区分的成员对不强行排序。
+- 相关完整方法边界：Node Similarity将结构/属性合成关系分数；Graph Positive Sampling (GPS)已用四种关系依据选择正样本，但完整三个目标尚未取得；Curriculum-guided dynamic division已有正/负/模糊区域和动态扩展；RELGCL已有结构距离集合的Pair/List相对比较；GCL-GT已有锚点—正/负样本triplet比较。不能把相对排序本身当作创新。
+- 关键待核：局部负样本相对排序是否只是负样本加权的另一种形式；与RELGCL的实质差异；属性排序信号与标准InfoNCE是否冲突；邻居两两比较的计算量。
+- 详细完整训练组织、具体例子、相关论文边界和风险见[研究报告](open_method_exploration/STRUCTURE_GUIDED_LOCAL_NEGATIVE_ORDERING_2026-12-03.md)。
+- 前一版四类来源支持方案保留在[结构关系和属性关系不一致时的节点级GCL学习方式探索](open_method_exploration/STRUCTURE_ATTRIBUTE_RELATION_DISAGREEMENT_2026-12-03.md)，但不再作为当前优先组织形式。
+
 ### 前序探索记录
 
 以下报告保留为历史研究资产，但不构成当前方法必须延续的路线：
@@ -130,9 +142,9 @@
 
 本轮继续开放方法入口，没有确定唯一主线。部分重叠群体比较仍保留，但需要正面对照FOSSIL的子图结构/成员匹配以及MGDRL的重叠子图比较，不能只围绕成员交集继续调整。
 
-当前新增一条更一般的节点级GCL研究入口：**结构关系和属性关系对同一节点对意见不一致时，应该怎样组织比较任务。** 目前的工作性设想是保留节点身份InfoNCE及完整真实节点负样本，同时让只有结构支持和只有属性支持的节点对分别参与对应的辅助比较，而不是把两种来源合成一个分数或只保留双方都支持的节点对。
+此前提出的“结构和属性分别支持不同辅助任务”仍保留为探索记录，但本轮已调整优先组织方式：**结构限定每个锚点的局部候选范围，属性决定该范围内候选节点相对于锚点的顺序。** 节点级InfoNCE及全部其他真实节点负样本不变，辅助任务只比较局部候选负样本之间的相对接近程度。
 
-该方向仍需继续与Node Similarity、MUSE、GTCA、SIGNA、HEATS、GPS和Curriculum-guided dynamic division等完整方法比较，尚未形成正式方法。详细依据见[结构关系和属性关系不一致时的节点级GCL学习方式探索](open_method_exploration/STRUCTURE_ATTRIBUTE_RELATION_DISAGREEMENT_2026-12-03.md)。
+该方向仍需继续与Node Similarity、MUSE、GTCA、SIGNA、HEATS、Graph Positive Sampling、Curriculum-guided dynamic division、RELGCL和GCL-GT等方法比较，尚未形成正式方法。详细依据见[结构关系和属性关系不一致时的节点级GCL学习方式探索](open_method_exploration/STRUCTURE_ATTRIBUTE_RELATION_DISAGREEMENT_2026-12-03.md)。
 
 没有修改Suitable，没有启动训练，没有使用真实标签或真实类别数。
 
