@@ -8,6 +8,11 @@
 
 其他领域存在相似机制，不自动构成排除理由；是否采用以及如何改造，由具体研究内容决定。也不要求每个跨领域思路都必须迁移成功。
 
+## 启动本入口
+
+1. 先使用[共用项目背景恢复提示词](../00-CONTEXT-RECOVERY-PROMPT.md)，本轮入口目录填写为`research/method-exploration/03-cross-domain-mature-methods`。
+2. 背景恢复完成后，发送[入口03研究启动提示词](START_PROMPT.md)。
+
 ## 项目与知识
 
 项目目标和任务边界以main的RESEARCH_TOPIC、DECISIONS为准。B/E/F单篇论文资产、阶段1总体认识及P001–P202记录按需调用；不要求所有跨领域思想都必须映射到B/E。
@@ -16,5 +21,6 @@
 
 - [STATE](STATE.md)
 - [LOG](LOG.md)
+- [研究启动提示词](START_PROMPT.md)
 
 本入口是研究出发点，不是封闭范围；可以根据研究发现自然拓展或与其他入口联系。
