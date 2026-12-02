@@ -64,6 +64,8 @@
 
 当前研究者提出的改动只发生在子图级FGWD的OT边缘分布：局部成员质量决定其在子图匹配中承担的质量。它不改变节点级正样本对应、负样本候选、分母或logit权重。成员质量仍是待定义、待验证的设计，不是FOSSIL/H²CL已有实现。
 
+若以FOSSIL为实现基础，应保留原版FOSSIL的全图节点级InfoNCE；FOSSILv2将节点级负样本候选限制为采样子图节点的并集，会改变节点负样本池，不符合当前保留原始负样本竞争方式的要求。
+
 报告：[成员贡献条件下的子图运输匹配](method-conception/independent-conception-07-member-aware-subgraph-transport-2026-12-02.md)。
 
 ### 实现时需要解决的问题
