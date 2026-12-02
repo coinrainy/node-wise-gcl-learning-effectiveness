@@ -306,7 +306,7 @@ B=\sum_{j\in\mathcal S_i^{[>n]}}\exp(l_{ij}^{\mathrm{rel}})
 \frac{\partial[-\log(A/B)]}
 {\partial l_{ij}^{\mathrm{rel}}}
 =
--\frac{\exp(l_{ij}^{\mathrm{rel}})B}{A(A+B)}
+-\frac{\exp(l_{ij}^{\mathrm{rel}})}{A}
 <0
 \]
 
