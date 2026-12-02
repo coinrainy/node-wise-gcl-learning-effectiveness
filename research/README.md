@@ -27,7 +27,8 @@ B/E/F和阶段1成果是开放的知识基础，不是封闭资料范围或固�
 - [STATE](STATE.md)：当前研究状态。
 - [RESEARCH_GUIDE](RESEARCH_GUIDE.md)：简要研究方式。
 - [LOG](LOG.md)：必要的项目变更记录。
-- [重叠局部群体中的多上下文节点表示](open_method_exploration/OVERLAPPING_GROUP_MULTI_CONTEXT_REPRESENTATION_2026-12-02.md)：当前工作性方法方向，为同一节点在多个重叠局部群体中形成成员角色表示，并通过角色级与节点级InfoNCE共同训练最终节点表示。
+- [重叠上下文关系引导的角色族对比学习](open_method_exploration/OVERLAP_AWARE_ROLE_FAMILY_CONTRASTIVE_2026-12-02.md)：当前工作性方法方向，根据同一节点不同局部群体上下文的成员重叠关系形成角色族，再以角色族到节点身份的对比与标准节点级InfoNCE共同训练。
+- [重叠局部群体中的多上下文节点表示](open_method_exploration/OVERLAPPING_GROUP_MULTI_CONTEXT_REPRESENTATION_2026-12-02.md)：早期方法版本，独立角色级InfoNCE未利用不同群体角色之间的成员重叠关系，保留为历史研究记录。
 - [重叠群体的共同外部负向关系](open_method_exploration/OVERLAPPING_GROUP_EXTERNAL_NEGATIVE_BOUNDARY_2026-12-02.md)：历史工作性探索；其JS目标只要求群体成员的外部负向分布趋同，不规定共同分布形状，存在任意共同分布退化风险，已暂缓。
 - [节点负样本条件分布中的结构关系学习](open_method_exploration/CONDITIONAL_NEGATIVE_DISTRIBUTION_STRUCTURE_2026-12-02.md)：历史工作性探索；后续确认其跳数集合比值会约去InfoNCE负样本公共归一化分母，实质上是RELGCL-LIST在负样本池中的限制形式，已暂缓。
 - [实例身份与结构关系分工的双表征GCL](open_method_exploration/IDENTITY_RELATION_ROLE_SEPARATION_2026-12-02.md)：历史工作性探索；经MTGCL定向核查后，双表示头方案暂缓作为默认路线。
