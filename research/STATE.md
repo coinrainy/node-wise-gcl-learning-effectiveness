@@ -67,7 +67,7 @@
 
 此前的均值—离散度统计汇总版本已被persona-level设计替代。代数复核发现闭一阶邻域群体上下文均值本质上是一种加权二阶邻域聚合；PNA（NeurIPS 2020）也已将mean、standard deviation等作为成熟邻居聚合器。因此不再把均值/方差汇总本身作为核心贡献。
 
-主要风险包括：persona数量随节点度变化导致计算量增大；局部群体重叠造成角色冗余；注意力融合可能只选择单一角色；persona级损失需要与所有真实节点负样本比较，训练开销可能达到 \(O(MN)\)，其中 \(M=\sum_i|\mathcal C_i|\)；以及该方法可能只是Splitter/MHGCL-HA/MUSE的局部GCL化改造。
+主要风险包括：persona数量随节点度变化导致计算量增大；局部群体重叠造成角色冗余；注意力融合可能只选择单一角色；persona级损失需要与所有真实节点负样本比较，训练开销可能达到 \(O(MN)\)，其中 \(M=\sum_i|\mathcal C_i|\)；以及该方法可能只是Splitter/MHGCL-HA/MUSE的局部GCL化改造。角色级损失目前以persona跨视图表示为正key、以其他节点融合表示为负key，正负key粒度不同，可能带来相似度尺度不一致；需要继续核查这一设计是否合理。
 
 详细记录：[重叠局部群体中的多上下文节点表示](open_method_exploration/OVERLAPPING_GROUP_MULTI_CONTEXT_REPRESENTATION_2026-12-02.md)。
 
