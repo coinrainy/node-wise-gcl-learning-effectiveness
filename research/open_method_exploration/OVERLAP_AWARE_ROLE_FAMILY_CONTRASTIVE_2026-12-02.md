@@ -364,6 +364,8 @@ S_h\setminus\{i\}
 - Persona2vec, PeerJ Computer Science 2021: [A flexible multi-role representations learning framework for graphs](https://doi.org/10.7717/peerj-cs.439)
 - mr2vec, Pattern Recognition Letters 2023: [Multiple role-based social network embedding](https://doi.org/10.1016/j.patrec.2023.11.002)
 - MGDRL: [OpenReview投稿稿](https://openreview.net/pdf?id=DL1Tw0RQub)（稿件标记为ICLR 2026 under review，不能按正式发表描述）
+- GPS, TNNLS 2025: [DOI](https://doi.org/10.1109/TNNLS.2024.3388424)
+- HEATS, CVPR 2024: [正式论文](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhuo_Improving_Graph_Contrastive_Learning_via_Adaptive_Positive_Sampling_CVPR_2024_paper.pdf)
 - MUSE, CIKM 2023: [arXiv预印本](https://arxiv.org/abs/2307.16026)
 - MHGCL-HA, Pattern Recognition 2026: [DOI](https://doi.org/10.1016/j.patcog.2025.112055)
 - N2N, TPAMI 2024: [DOI](https://doi.org/10.1109/TPAMI.2024.3358541)
@@ -374,6 +376,9 @@ S_h\setminus\{i\}
 ## 后续反向审查：正样本选择先例及方向暂缓（2026-12-02）
 
 本轮补充发现两个直接相关的正样本组织先例：
+
+- **GPS — Select Your Own Counterparts（TNNLS 2025）**：使用节点中心性、拓扑距离、邻域重叠和语义距离四种相似性为每个节点选择正样本，并提出三种节点级对比目标。邻域重叠已经直接作为正样本关系依据。
+- **HEATS — Improving Graph Contrastive Learning via Adaptive Positive Sampling（CVPR 2024）**：通过自表达学习构造全局正样本亲和矩阵，以块对角结构引导正样本集合，并交替更新亲和矩阵和对比表示。作者实验中块数 (k) 的搜索范围不超过真实类别数，因此它不是本项目可直接照搬的合规方案，但其全局正样本关系构造是重要先例。
 
 - **GPS — Select Your Own Counterparts（TNNLS 2025）**：以节点中心性、拓扑距离、邻域重叠和语义距离四种相似性为每个节点选择正样本，并提出三种节点级对比目标。它已经将邻域重叠作为正样本关系依据之一。
 - **HEATS — Improving Graph Contrastive Learning via Adaptive Positive Sampling（CVPR 2024）**：通过自表达学习构造全局正样本亲和矩阵，以块对角结构引导正样本集合，并交替优化亲和矩阵和对比表示。它比局部Jaccard角色关系更广泛地覆盖了“根据节点关系组织正样本”的研究方向。
