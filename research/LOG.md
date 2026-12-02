@@ -5547,3 +5547,7 @@ R07改变了学习对象，不再只是节点或群体，而是群体条件下�
 
 报告：`research/method-conception/independent-conception-07-member-aware-subgraph-transport-2026-12-02.md`。
 
+### 补充核查：FOSSIL原版与FOSSILv2的节点负样本池差异
+
+FOSSIL论文明确说明，原版节点级InfoNCE使用全图节点相似度矩阵；FOSSILv2为降低内存，将节点级对比限制在当前采样子图节点的并集。这会改变节点级负样本候选集合。若后续以FOSSIL为基础并要求保留原有节点实例负样本机制，应继承原版节点级损失，不直接采用FOSSILv2的受限负样本池。
+
