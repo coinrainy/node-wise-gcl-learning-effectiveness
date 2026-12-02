@@ -27,6 +27,7 @@ B/E/F和阶段1成果是开放的知识基础，不是封闭资料范围或固�
 - [STATE](STATE.md)：当前研究状态。
 - [RESEARCH_GUIDE](RESEARCH_GUIDE.md)：简要研究方式。
 - [LOG](LOG.md)：必要的项目变更记录。
-- [实例身份与结构关系分工的双表征GCL](open_method_exploration/IDENTITY_RELATION_ROLE_SEPARATION_2026-12-02.md)：本轮新形成的工作性方法方向，尚未确定为正式方法或唯一主线。
+- [节点负样本条件分布中的结构关系学习](open_method_exploration/CONDITIONAL_NEGATIVE_DISTRIBUTION_STRUCTURE_2026-12-02.md)：当前工作性方法方向，在保留全部节点级真实负样本的前提下，组织不同跳数负样本的条件概率质量。
+- [实例身份与结构关系分工的双表征GCL](open_method_exploration/IDENTITY_RELATION_ROLE_SEPARATION_2026-12-02.md)：历史工作性探索；经MTGCL定向核查后，双表示头方案暂缓作为默认路线。
 
 未经用户明确授权，不修改Suitable、不启动训练。
