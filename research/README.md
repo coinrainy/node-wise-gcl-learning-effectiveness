@@ -24,6 +24,7 @@ B/E/F和阶段1成果是开放的知识基础，不是封闭资料范围或固�
 
 ## 当前记录
 
+- [跨锚点负向角色与多个局部比较单元](open_method_exploration/CROSS_ANCHOR_NEGATIVE_ROLES_AND_ADAPTIVE_LOCAL_COMPARISON_UNITS_2026-12-03.md)：本轮新探索，分别从候选节点跨锚点的负向角色，以及单个节点邻域内多个局部比较单元的形成方式开展研究。
 - [群体作为关系上下文的节点级GCL方法探索](open_method_exploration/GROUP_AS_RELATIONAL_CONTEXT_METHOD_EXPLORATION_2026-12-02.md)：本轮开放式方法构思，包含负向角色上下文、共享/特有成员分工、逐节点群体任务参与和表示层次职责等不同学习组织方向。
 - [STATE](STATE.md)：当前研究状态。
 - [RESEARCH_GUIDE](RESEARCH_GUIDE.md)：简要研究方式。
