@@ -321,3 +321,17 @@ h_g+\sum_{j\in\mathcal N(g)\setminus\{i\}}h_j
 这条方向尚未证明具有独立创新或性能收益，不是正式选题或唯一主线。后续继续核对相关方法、完善完整学习过程，也允许在发现贡献边界不足时调整或放弃。
 
 没有修改Suitable，没有启动训练，没有使用真实标签或真实类别数。没有将图传播与对比学习协同作为核心研究问题。
+
+
+## 8. 定向研究资料
+
+- [MUSE：Multi-View Contrastive Learning for Heterophilic Graphs](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MUSE.md)
+- [FOSSIL：A Fused Gromov-Wasserstein Approach to Subgraph Contrastive Learning](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/FOSSIL.md)
+- [N2N：Node-to-Neighbourhood Alignment](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/N2N.md)
+- [MGDRL：Multi-view Graph Disentanglement via Joint Contrastive Optimization](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/MGDRL.md)
+- [MHGCL-HA：Multi-head graph contrastive learning with hop augmentation](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MHGCL_HA.md)
+- [MCGCL：A multi-contextual graph contrastive learning-based approach for POI recommendation](https://www.aimspress.com/aimspress-data/era/2024/5/PDF/era-32-05-166.pdf)
+- [Splitter：Is a Single Embedding Enough? Learning Node Representations that Capture Multiple Social Contexts](https://epasto.org/papers/www2019splitter.pdf)
+- [GALE：Equivalence is All, ICML 2025](https://proceedings.mlr.press/v267/wang25ez.html)
+
+本轮只做了针对性资产调用与相邻方法比较，不重新开展总体综述、专题分类或全量论文覆盖审查。
