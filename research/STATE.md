@@ -29,7 +29,6 @@
 - [E单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning/research/w005_methods)
 - [F单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-f-task-organization/research/w005_methods)
 - [阶段1总体认识](stage1/final-overall-gcl-understanding-2026-11-29.md)
-- [阶段1最终验收](stage1/final-acceptance-review-2026-11-30.md)
 - [P001–P202论文记录](paperwise_problem_collection/README.md)
 
 ## 实验边界
