@@ -33,7 +33,7 @@ Node Similarity从原始属性计算属性相似度，从原图计算PPR关系�
 
 还需避免GPS简称混淆：另有一篇 *Graph Contrastive Learning via Multi-Scale Augmented Views from Adversarial Pooling*，它以图池化构造强弱增强图视图，是图级方法，不是这里讨论的Graph Positive Sampling。
 
-来源：[Graph Positive Sampling正式题录与摘要](https://pubmed.ncbi.nlm.nih.gov/38652626/)；[另一篇Graph Pooling Contrast GPS](https://juweipku.github.io/files/25SCIS-GPS.pdf)。
+来源：[Graph Positive Sampling正式题录与摘要](https://pubmed.ncbi.nlm.nih.gov/38652626/)；[另一篇Graph Pooling Contrast GPS](https://arxiv.org/abs/2401.16011)。
 
 ### 2.3 Curriculum-guided dynamic division：已经有正、负和暂不比较的候选
 
