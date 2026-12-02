@@ -6,41 +6,33 @@
 
 新对话恢复W005时，除项目目标和正式决策外，必须执行main [AGENTS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)中的“W005后续方法研究的固定执行约定”。若本指南中的历史候选描述与该约定或用户最新要求冲突，以后者为准；历史报告不自动构成当前任务。
 
-## 1. 权威入口与恢复顺序
+## 1. 新对话最小恢复方式
 
-新对话先阅读：
+每次新对话只需恢复四项权威信息：
+1. main `AGENTS.md`：研究规则及本文件新增的W005固定执行约定；
+2. main `RESEARCH_TOPIC.md`：项目目标和任务边界；
+3. main `DECISIONS.md`：仍有效的正式方向决策；
+4. 本分支 `STATE.md`：只读文件顶部当前状态及第1、2节，了解当前任务和资料范围。
 
-1. main [AGENTS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)：共同研究协作规则；
-2. main [RESEARCH_TOPIC.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)：项目目标和正式约束；
-3. main [STATE.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/STATE.md)：项目级工作状态；
-4. 本分支 [STATE.md](STATE.md)：W005当前状态；
-5. [research/README.md](README.md)：W005成果导航；
-6. 根据具体任务进入相应总体报告、专题报告或单篇方法文档。
+**不要默认通读1400多行的STATE历史记录。** 第8节起及其他按时间保存的旧记录只在当前研究确实需要时定向查阅；其中旧的“当前方向”“下一步”不构成当前任务。
 
-**职责区分：**
-- main AGENTS：共同研究规则；
-- main RESEARCH_TOPIC：项目目标和正式任务约束；
-- W005 STATE：W005当前状态；
-- 本README：研究资料导航；
-- LOG：按时间记录研究过程；
-- archive：已退出当前工作入口的历史材料。
+论文资产、阶段1报告和B×E报告按本轮实际问题调用。README用于查找文件位置，不是每轮必须完整阅读的材料；作者原文和代码也只在关键机制需要核实时定向查阅。
 
-发生状态冲突时，以main最新共同指导、用户最新决定和W005 STATE为准。
 
 ## 当前方法研究方式与资料边界
 
 本阶段的任务是利用已有知识主动构思和发展GCL方法，而不是继续扩展文献综述、研究问题清单或候选排查。
 
-- 主要知识来源为W005-B、W005-E的论文资产、单篇方法文档、方向综合，以及W005已完成的B×E研究报告；阶段1总体GCL研究认识可按需作为一般知识参照。
+- 主要知识来源为W005-B、W005-E、W005-F的论文资产、单篇方法文档、方向综合，以及W005已完成的阶段1和B×E研究成果；阶段1总体GCL研究认识可按需作为一般知识参照。
 - 论文资产是研究知识库，不是必须逐项完成的检查清单。根据当前构思需要调用相关论文，理解其设计动机、完整学习过程、前序关系、保留机制和实质改动；必要时回到原文、补充材料或作者代码。
 - 方法构思与文献研究交替推进。允许从成熟方法出发发展、迁移、重新组织或改变学习环节；不要求先证明研究空白，也不要求先穷尽文献。
-- B、E可以分别发展，也可以自然交叉；不把二者当作必须拼接的模块，不把此前六类交叉观察或已撤回候选作为构思边界。
+- B、E、F可以分别发展，也可以自然交叉；不把二者当作必须拼接的模块，不把此前六类交叉观察或已撤回候选作为构思边界。
 - 不将具体节点例子、公式、候选数量、简单替代检查或完整近邻审查设为每轮固定要求；根据实际思考需要选择表达和核查深度。
 - 当前W005不调用W001–W004历史研究、Suitable项目历史实验，也不通过main的SHARED_METHOD_DEVELOPMENT或其他汇总材料间接引入这些内容。
 - 不修改Suitable、不启动训练；新实验须经用户明确授权。
 
 
-## 当前开放式方法构思与研究判断（2026-12-02）
+## 近期历史构思（仅供参考，不构成当前主线）
 
 ### 保留的开放思路
 
