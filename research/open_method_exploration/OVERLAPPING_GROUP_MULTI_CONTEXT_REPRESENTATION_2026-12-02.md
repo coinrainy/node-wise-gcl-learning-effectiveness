@@ -128,10 +128,10 @@ c_{u\mid S_b}=\operatorname{mean}(h_b,h_d)
 
 ### 3.3 为同一节点形成不同的成员角色表示
 
-不直接对原始上下文向量求均值，而是先为节点 \(i\) 在每个群体 \(S\) 中形成一个成员角色表示：
+对节点 \(i\) 在每个群体 \(S\) 中形成一个成员角色表示：
 
 \[
-r_{i\mid S}^{(v)}
+p_{i\mid S}^{(v)}
 =
 \phi\left(
 h_i^{(v)}
@@ -145,102 +145,106 @@ c_{i\mid S}^{(v)}
 同一节点参与多个重叠群体，因此会形成一组不同的成员角色表示：
 
 \[
-\mathcal R_i^{(v)}
+\mathcal P_i^{(v)}
 =
-\{r_{i\mid S}^{(v)}:S\in\mathcal C_i\}
+\{p_{i\mid S}^{(v)}:S\in\mathcal C_i\}
 \]
 
-这些表示不是不同的节点身份，也不是要单独进行分类的群体原型，而是同一节点在不同局部群体中的上下文表示。
+这些表示不是不同的节点身份，也不是要单独进行分类的群体原型，而是同一节点在不同局部群体中的上下文角色表示。
 
-### 3.4 汇总成员角色表示中的共同信息与差异信息
+### 3.4 将多个成员角色融合为单一节点表示
 
-对同一节点的多个成员角色表示计算均值：
+为适应冻结节点分类任务，需要将节点的多个角色表示汇总为一个节点向量。初步采用以节点自身表示为查询的注意力融合：
 
 \[
-\mu_i^{(v)}
+e_{iS}^{(v)}
 =
-\frac{1}{|\mathcal C_i|}
-\sum_{S\in\mathcal C_i}r_{i\mid S}^{(v)}
+a\left(h_i^{(v)},p_{i\mid S}^{(v)}\right)
 \]
-
-它描述节点在不同局部群体角色中相对稳定的共同信息。
-
-同时计算角色表示之间的离散程度：
 
 \[
-\sigma_i^{(v)}
+\alpha_{iS}^{(v)}
 =
-\sqrt{
-\frac{1}{|\mathcal C_i|}
-\sum_{S\in\mathcal C_i}
-(r_{i\mid S}^{(v)}-\mu_i^{(v)})
-\odot
-(r_{i\mid S}^{(v)}-\mu_i^{(v)})
-+\epsilon
-}
+\frac{\exp(e_{iS}^{(v)})}
+{\sum_{T\in\mathcal C_i}\exp(e_{iT}^{(v)})}
 \]
-
-它描述同一节点在不同局部群体中的角色表示有多大差异。这里不把差异自动当作噪声，也不要求不同角色表示彼此接近。
-
-最终节点表示定义为：
 
 \[
 z_i^{(v)}
 =
-\psi\left(
-h_i^{(v)}
-\Vert
-\mu_i^{(v)}
-\Vert
-\sigma_i^{(v)}
-\right)
+\sum_{S\in\mathcal C_i}
+\alpha_{iS}^{(v)}p_{i\mid S}^{(v)}
 \]
 
-其中 \(\psi\) 是轻量融合网络。三个输入分别保留节点自身信息、多个局部群体角色中的共同信息，以及角色之间的差异信息。
+其中 \(a(\cdot,\cdot)\) 是共享的轻量打分函数。它允许不同节点对自己参与的多个群体角色分配不同权重，而不是强制所有上下文等权或完全一致。
 
-若 \(\mathcal C_i=\varnothing\)，则定义 \(\mu_i=\sigma_i=0\)，节点仍通过自身表示参与训练。
+若 \(\mathcal C_i=\varnothing\)，则定义 \(z_i^{(v)}=h_i^{(v)}\)，节点仍然参与节点级训练。
 
-### 3.4 使用标准节点级GCL直接训练最终表示
+### 3.5 节点级与成员角色级对比共同训练
 
-在最终融合表示 \(z_i^{(1)},z_i^{(2)}\) 上采用标准双向节点级InfoNCE：
-
-\[
-\ell_i^{1\rightarrow2}
-=
--\log
-\frac{
-\exp(s(z_i^{(1)},z_i^{(2)})/\tau)
-}{
-\exp(s(z_i^{(1)},z_i^{(2)})/\tau)
-+
-\sum_{j\ne i}\exp(s(z_i^{(1)},z_j^{(1)})/\tau)
-+
-\sum_{j\ne i}\exp(s(z_i^{(1)},z_j^{(2)})/\tau)
-}
-\]
-
-反方向对称计算：
+**节点级任务**直接训练最终融合表示：
 
 \[
-\mathcal L_{\mathrm{GCL}}
+\mathcal L_{\mathrm{node}}
 =
 \frac{1}{2N}
 \sum_i
 \left(
-\ell_i^{1\rightarrow2}
+\ell_{\mathrm{InfoNCE}}(z_i^{(1)},z_i^{(2)})
 +
-\ell_i^{2\rightarrow1}
+\ell_{\mathrm{InfoNCE}}(z_i^{(2)},z_i^{(1)})
 \right)
 \]
 
-因此：
-- 同一节点跨视图仍是正样本；
-- 所有其他真实节点仍然是负样本；
-- 群体成员没有被改成正样本；
-- 不增加群体级正负样本任务；
-- 最终融合节点表示本身直接接受完整节点级对比学习。
+这里使用标准双视图节点级InfoNCE：同一节点跨视图为正，所有其他真实节点在同视图和跨视图中均为负。
 
-预训练完成后，在原始图上计算 \(z_i\)，冻结编码器和融合模块，使用下游训练集标签训练线性分类器。
+**成员角色级任务**要求同一节点在同一个重叠群体中的角色表示跨视图保持身份一致，同时仍与其他真实节点区分：
+
+\[
+\ell_{i\mid S}^{v\rightarrow\bar v}
+=
+-\log
+\frac{
+\exp(s(p_{i\mid S}^{(v)},p_{i\mid S}^{(\bar v)})/\tau_p)
+}{
+\begin{aligned}
+&\exp(s(p_{i\mid S}^{(v)},p_{i\mid S}^{(\bar v)})/\tau_p)\\
+&+\sum_{j\ne i}\exp(s(p_{i\mid S}^{(v)},z_j^{(v)})/\tau_p)\\
+&+\sum_{j\ne i}\exp(s(p_{i\mid S}^{(v)},z_j^{(\bar v)})/\tau_p)
+\end{aligned}
+}
+\]
+
+对节点 \(i\) 的不同群体角色先取平均，再对节点和两个视图方向取平均：
+
+\[
+\mathcal L_{\mathrm{persona}}
+=
+\frac{1}{2N}
+\sum_{v=1}^{2}\sum_i
+\frac{1}{|\mathcal C_i|}
+\sum_{S\in\mathcal C_i}
+\ell_{i\mid S}^{v\rightarrow\bar v}
+\]
+
+若 \(\mathcal C_i=\varnothing\)，该节点不产生成员角色级辅助项，但仍参与节点级InfoNCE。
+
+完整目标为：
+
+\[
+\mathcal L
+=
+\mathcal L_{\mathrm{node}}
++
+\lambda\mathcal L_{\mathrm{persona}}
+\]
+
+这两个目标的角色不同：
+- \(\mathcal L_{\mathrm{node}}\) 直接训练最终融合节点表示；
+- \(\mathcal L_{\mathrm{persona}}\) 让每个局部群体中的成员角色表示都保留节点身份判别能力；
+- 对每个成员角色查询，所有其他真实节点的融合表示均作为负样本；同一节点的其他角色不被当作不同真实节点负样本。
+
+因此，该设计没有将群体成员改成正样本，也没有删去任何其他真实节点负样本。最终冻结读出为原始图上的融合表示 \(z_i\)。
 
 ### 3.5 关键代数复核：上下文均值并不是全新的多视图机制
 
