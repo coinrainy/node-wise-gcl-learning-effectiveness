@@ -1,12 +1,12 @@
 # Current Research State — W005
 
-> **当前研究方式（2026-12-02更新）：** 本轮继续开放式GCL方法构思，形成两条相关但不强制合并的研究路线：A）节点特定的比较粒度选择；B）节点对的多尺度上下文关系轨迹。路线B进一步从“为每个节点选一个尺度”转向“考察每个anchor—候选节点对在不同上下文尺度下的关系如何出现、持续、减弱或冲突”，并考虑利用该关系轨迹组织真实节点负样本的负向作用，同时保留全部其他真实节点候选。当前暂时更倾向深入路线B，但两条均未定稿，也未确认研究空白。详见[路线A报告](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)和[路线B报告](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)。
+> **当前研究方式（2026-12-02更新）：** 当前开放式GCL方法构思不再围绕单一候选收敛。本轮在节点特定比较粒度、节点对多尺度关系轨迹之外，新增一条更基础的研究线索：**协调节点作为消息来源、群体成员和对比样本时的不同学习职责**。ReGCL、PiGCL、G2CL、SPGCL等GCL方法表明，消息传递可能与节点级正负比较产生不同形式的冲突或冗余；B/E既有方法则说明成员既能提供共同上下文，也能作为节点级对比对象。当前值得研究的是群体/成员信息能否承担共同上下文职责，同时让节点实例对比保留个体区分，而不是简单增加一个群体损失。该方向尚未形成方法，三条思路均不排名、不强制合并。详见[本轮独立研究报告](method-conception/independent-conception-04-message-passing-and-contrastive-role-coordination-2026-12-02.md)。
 
 - 更新日期：2026-12-02
 - 分支：phase2/w005-open-gcl
-- 当前状态：**B、E基础研究及阶段1总体认识已完成；当前继续开展开放式GCL方法构思。** 本轮识别出“节点特定比较粒度”和“节点对跨尺度关系轨迹”两个不同设计位置。前者改变节点采用何种上下文对象进行比较；后者改变不同真实节点作为负样本时的关系判断及负向作用。路线B更直接对应节点级对比中的anchor—negative关系，暂列为优先深入方向，但不排除路线A或其他新思路。
+- 当前状态：**B、E基础研究及阶段1总体认识已完成；当前继续开展开放式方法研究。** 当前保留三条彼此不同的开放思路：A）节点特定的比较粒度；B）节点对多尺度上下文关系轨迹；C）消息传递来源角色与节点对比角色的协调。C是本轮新增的更基础GCL研究线索；暂不将其定为唯一优先方向，也不据此停止A/B或其他新思路。
 
-- 本轮资料边界：使用W005-B、W005-E、阶段1总体GCL认识及相关W005-F方法资产；补充参考公开GCL方法和其他领域设计思想。未调用W001–W004历史研究、Suitable历史实验或main的SHARED_METHOD_DEVELOPMENT；不读取、不引用、不延续此前open-method-development下旧R01–R08具体方法报告及候选。上一轮共同候选分母构思保留为历史探索，不作为当前接续路线。
+- 本轮资料边界：使用W005-B、W005-E论文资产及阶段1总体GCL认识；补充核查ReGCL、PiGCL、G2CL、SPGCL、SpeGCL等公开GCL方法和作者实现。未调用W001–W004历史研究、Suitable历史实验或main的SHARED_METHOD_DEVELOPMENT；不读取、不引用、不延续此前open-method-development下旧R01–R08具体方法报告及候选。
 
 ## 1. 项目目标
 
@@ -16,11 +16,12 @@
 
 ## 2. 当前研究组织与工作状态
 
-**当前任务：开放式GCL方法构思与发展。** 当前并行保留两条路线：
-- 路线A“节点特定的比较粒度选择”：所有节点保留节点实例对比，额外上下文比较的对象粒度可因节点而异。详见[路线A报告](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)。
-- 路线B“节点对的多尺度上下文关系轨迹”：考察每个anchor与候选真实节点在不同上下文尺度下的关系如何形成、持续、减弱或冲突，并研究如何据此组织负向作用，同时保留全部其他真实节点负样本。详见[路线B报告](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)。
+**当前任务：开放式GCL方法构思与发展。** 当前保留三条不同的研究思路，不预设排名或强制交叉：
+- 路线A“节点特定的比较粒度选择”：不同节点采用不同粒度的上下文对象参与额外比较。详见[路线A报告](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)。
+- 路线B“节点对的多尺度上下文关系轨迹”：考察同一anchor与候选真实节点在不同上下文尺度下的关系如何出现、持续、减弱或冲突。详见[路线B报告](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)。
+- 路线C“消息传递来源角色与节点对比角色的协调”：研究同一节点作为消息来源、群体成员和对比样本时的不同学习职责，尤其考虑群体/成员表示能否承载共同上下文，同时让节点实例对比保留个体区分。详见[路线C报告](method-conception/independent-conception-04-message-passing-and-contrastive-role-coordination-2026-12-02.md)。
 
-目前暂时更倾向路线B，因为它更直接对应节点级对比中的anchor—negative关系；但不把路线A排除，也不把其他领域的节点自适应感受野方法当作GCL创新限制。当前关键问题是关系轨迹是否提供了超出已有多来源相似度/关系权重的独立信息；尤其需要保留关系出现位置、持续程度和变化/冲突，不能把不同尺度的分数简单平均。
+本轮没有确定最终方法。路线C来自ReGCL、PiGCL、G2CL、SPGCL等GCL方法对消息传递与对比目标冲突/冗余的研究，以及B/E方法对成员集合和节点实例共同学习的不同组织方式。后续需先判断其学习职责分工是否有实质价值，不能直接构造双分支或增加损失。
 
 ### 当前工作方式
 
