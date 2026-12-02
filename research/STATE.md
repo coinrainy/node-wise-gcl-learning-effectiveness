@@ -76,6 +76,7 @@
   4. **群体学习与表示层次的不同组织**：探索群体关系任务和节点身份任务是否适合由不同表示层次承担，不要求所有训练分支进入最终读出。
 - 本轮同时重新审视[判别贡献加权的局部群体对比学习](open_method_exploration/GROUP_MEMBER_CONTRIBUTION_AWARE_CONTRASTIVE_LEARNING_2026-12-02.md)：保留为并行工作性设计，但不再围绕成员权重公式持续局部修补。
 - 各方向的成熟方法依据、完整学习方式和待研究问题见[群体作为关系上下文的节点级GCL方法探索](open_method_exploration/GROUP_AS_RELATIONAL_CONTEXT_METHOD_EXPLORATION_2026-12-02.md)。
+- 与[节点级辅助比较任务路由](open_method_exploration/NODE_WISE_AUXILIARY_COMPARISON_ROUTING_2026-12-02.md)区分：该报告选择单个节点采用成员级或群体级比较；本轮另行提出节点在多个重叠群体任务之间的参与分配。对前者的进一步审视发现，锚点—邻居相关性分布不能单独说明邻居成员是否适合整体池化，还需考虑成员之间的关系连贯性；可能需要区分成员级、群体级和子群级比较。
 
 ### 前序探索记录
 
