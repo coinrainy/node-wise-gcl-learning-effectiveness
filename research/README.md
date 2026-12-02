@@ -24,6 +24,7 @@ B/E/F和阶段1成果是开放的知识基础，不是封闭资料范围或固�
 
 ## 当前记录
 
+- [结构关系和属性关系不一致时的节点级GCL学习方式探索](open_method_exploration/STRUCTURE_ATTRIBUTE_RELATION_DISAGREEMENT_2026-12-03.md)：本轮新入口，研究同一节点对仅得到结构支持、仅得到属性支持或同时得到两种支持时，如何安排不同的GCL比较任务。
 - [完整GCL方法对照后的群体比较研究](open_method_exploration/FULL_METHOD_REASSESSMENT_AND_PARTIAL_GROUP_COMPARISON_2026-12-03.md)：定向对照B/E/F多篇完整方法，修正跨锚点负向角色判断，并提出部分重叠群体比较及节点—成员集合比较两个新入口。
 - [跨锚点负向角色与多个局部比较单元](open_method_exploration/CROSS_ANCHOR_NEGATIVE_ROLES_AND_ADAPTIVE_LOCAL_COMPARISON_UNITS_2026-12-03.md)：前轮探索记录；完整方法复核后，跨锚点角色本身不作为已确认研究空白。
 - [群体作为关系上下文的节点级GCL方法探索](open_method_exploration/GROUP_AS_RELATIONAL_CONTEXT_METHOD_EXPLORATION_2026-12-02.md)：本轮开放式方法构思，包含负向角色上下文、共享/特有成员分工、逐节点群体任务参与和表示层次职责等不同学习组织方向。
