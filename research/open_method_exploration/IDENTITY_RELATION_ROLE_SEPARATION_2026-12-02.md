@@ -275,47 +275,6 @@ e_i=
 
 **当同一节点对在实例身份比较和结构成员关系比较中承担不同角色时，将它们放在不同表示空间，是否能比在同一空间中简单叠加两种损失更好地形成可用于冻结分类的节点表示？**
 
-## 6. 当前研究判断与风险
-
-这条方向比继续修补单个负样本权重更值得研究，因为它改变了不同学习要求进入节点表示的方式，而不是仅调整某个候选负样本的贡献。
-
-但仍有以下问题：
-
-1. **相对关系目标的适用范围。** RELGCL的标签一致性分析是统计现象，不意味着每个节点的邻居都比远距离节点更相似；本项目不能使用真实标签验证或构造训练成员集合。
-2. **关系空间过度平滑。** 近距离成员集合的整体相似度过高，可能使结构关系表示丢失成员间差异；RELGCL的阈值控制需要保留，但不能直接假设其对本项目最优。
-3. **共享编码器仍有梯度交互。** 两个表示头分开只保证输出相似度空间不同，两个目标仍通过共享编码器影响共同表示。是否真正减少冲突，需要后续研究。
-4. **最终融合不一定有益。** 拼接身份和结构关系表示可能带来冗余，线性分类器也可能只利用其中一个通道。
-5. **跳数范围不固定。** RELGCL报告Cora在较小K时效果更好，较大图则可能受益于更宽的跳数范围。不能机械照搬K=4。
-6. **与简单多任务的差异。** 必须区分同一表示空间联合优化、不同表示头联合优化、以及最终拼接读出这几种方式。否则可能只是增加一个辅助损失。
-7. **结构成员集合计算成本。** 多跳集合规模增长较快，大图需要考虑稀疏计算或候选采样，但不能破坏集合相对比较的统计含义。
-
-当前不确定双表征一定优于单空间，也不确定必须使用RELGCL的LIST目标。PAIR、LIST和更简单的相对集合比较都应保留为待研究设计，不预先选择唯一形式。
-
-## 7. 当前结论
-
-本轮形成一个新的工作性方法方向：
-
-**实例身份—结构关系分工的双表征节点级GCL。**
-
-它保留传统节点级真实负样本，同时让结构成员集合以另一种比较角色参与节点表示学习。关键不是简单增加群体损失，而是让不同的节点关系要求分别作用于不同表示空间，最终共同形成冻结节点表示。
-
-当前还不能认定它已经形成独立创新。下一步需要进一步核实它与已有多头、多任务及多粒度GCL的实际差异，特别是共享编码器下的任务交互和最终表示读出。
-
-其他GCL方法仍然开放，不要求后续研究必须采用这一方向。
-
-本轮没有修改Suitable，没有启动训练，没有使用真实标签或真实类别数，也没有声称获得实验收益。
-
-## 8. 主要参考资料
-
-- RELGCL: [IJCAI 2025正式论文](https://ijcai.org/proceedings/2025/0358.pdf)
-- LCN: [W005-F单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/LCN.md)
-- gCooL: [W005-E单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/gCooL.md)
-- DCMSL: [W005-E单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DCMSL.md)
-- Community-CL: [W005-E单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/Community_CL.md)
-- SCGAT: [W005-F单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/SCGAT_2026.md)
-- DSGC: [WWW 2022论文](https://doi.org/10.1145/3485447.3512211)
-
-
 ## 6. 为什么需要分开表示：一个节点对的两种梯度角色
 
 这一设计的关键不是简单地增加第二个损失，而是同一个节点对在两种学习要求下可能得到相反的相似度更新。
@@ -362,3 +321,42 @@ B=\sum_{j\in\mathcal S_i^{[>n]}}\exp(l_{ij}^{\mathrm{rel}})
 
 **边界：** 这只能避免输出相似度层面的直接抵消。两个表示头仍共享编码器，因此参数梯度仍可能相互影响。是否实际缓解任务冲突，必须通过后续分析和实验判断，不能从公式直接推出分类性能提升。
 
+## 7. 当前研究判断与风险
+
+这条方向比继续修补单个负样本权重更值得研究，因为它改变了不同学习要求进入节点表示的方式，而不是仅调整某个候选负样本的贡献。
+
+但仍有以下问题：
+
+1. **相对关系目标的适用范围。** RELGCL的标签一致性分析是统计现象，不意味着每个节点的邻居都比远距离节点更相似；本项目不能使用真实标签验证或构造训练成员集合。
+2. **关系空间过度平滑。** 近距离成员集合的整体相似度过高，可能使结构关系表示丢失成员间差异；RELGCL的阈值控制需要保留，但不能直接假设其对本项目最优。
+3. **共享编码器仍有梯度交互。** 两个表示头分开只保证输出相似度空间不同，两个目标仍通过共享编码器影响共同表示。是否真正减少冲突，需要后续研究。
+4. **最终融合不一定有益。** 拼接身份和结构关系表示可能带来冗余，线性分类器也可能只利用其中一个通道。
+5. **跳数范围不固定。** RELGCL报告Cora在较小K时效果更好，较大图则可能受益于更宽的跳数范围。不能机械照搬K=4。
+6. **与简单多任务的差异。** 必须区分同一表示空间联合优化、不同表示头联合优化、以及最终拼接读出这几种方式。否则可能只是增加一个辅助损失。
+7. **结构成员集合计算成本。** 多跳集合规模增长较快，大图需要考虑稀疏计算或候选采样，但不能破坏集合相对比较的统计含义。
+
+当前不确定双表征一定优于单空间，也不确定必须使用RELGCL的LIST目标。PAIR、LIST和更简单的相对集合比较都应保留为待研究设计，不预先选择唯一形式。
+
+## 8. 当前结论
+
+本轮形成一个新的工作性方法方向：
+
+**实例身份—结构关系分工的双表征节点级GCL。**
+
+它保留传统节点级真实负样本，同时让结构成员集合以另一种比较角色参与节点表示学习。关键不是简单增加群体损失，而是让不同的节点关系要求分别作用于不同表示空间，最终共同形成冻结节点表示。
+
+当前还不能认定它已经形成独立创新。下一步需要进一步核实它与已有多头、多任务及多粒度GCL的实际差异，特别是共享编码器下的任务交互和最终表示读出。
+
+其他GCL方法仍然开放，不要求后续研究必须采用这一方向。
+
+本轮没有修改Suitable，没有启动训练，没有使用真实标签或真实类别数，也没有声称获得实验收益。
+
+## 9. 主要参考资料
+
+- RELGCL: [IJCAI 2025正式论文](https://ijcai.org/proceedings/2025/0358.pdf)
+- LCN: [W005-F单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/LCN.md)
+- gCooL: [W005-E单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/gCooL.md)
+- DCMSL: [W005-E单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/DCMSL.md)
+- Community-CL: [W005-E单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/Community_CL.md)
+- SCGAT: [W005-F单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/SCGAT_2026.md)
+- DSGC: [WWW 2022论文](https://doi.org/10.1145/3485447.3512211)
