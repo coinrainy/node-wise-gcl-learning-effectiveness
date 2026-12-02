@@ -6,3 +6,4 @@
 - 保留B/E/F单篇论文资产、阶段1总体GCL研究认识及其支撑材料、P001–P202逐篇论文记录。
 - 重建W005研究入口和资料导航；当前没有预设研究问题、方法候选或默认研究主线。
 - 未修改Suitable，未启动训练。
+- 将Input-aware and Cluster-aware Regularization（ECML-PKDD 2023）整理为E分支单篇论文资产，保留论文事实并移除旧候选关联说明。
