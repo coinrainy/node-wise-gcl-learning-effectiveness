@@ -272,3 +272,9 @@ B、E方向的论文资产和方向综合已完成；W005 B×E R01–R11已完�
 - [有限分离前作边界与InfoNCE负向梯度再审（第二十轮）](w005-finite-separation-predecessor-boundary-and-infonce-gradient-audit-round20-2026-12-01.md)：比较SUGRL、GraphRank、RELGCL、C2F、NeRS、Node Similarity，并推导InfoNCE单项负梯度与总负向梯度质量，修正有限分离方向的研究问题。
 
 - [InfoNCE负样本梯度质量、方向与关系来源分布分析（第二十一轮）](w005-infonce-negative-gradient-mass-and-relation-source-analysis-round21-2026-12-01.md)：核对GRACE实际分母，推导单项与总负样本梯度、query/key角色和共享编码器梯度路径，并审查Suitable历史负梯度探针的证据边界。
+
+## 当前开放式方法研究：独立重启 R01
+
+- [独立重启 R01：中间层成员学习任务的两种组织方式比较](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/open-method-development/independent-restart-r01-intermediate-layer-member-learning-2026-12-02.md)
+- 当前比较：中心—成员关系分布一致性；成员对中心中间表示的实际影响分布。
+- 暂定优先：成员实际影响分布。尚未定稿，不启动训练。
