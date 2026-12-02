@@ -147,9 +147,10 @@ q_{i\mid G}^v(j)
 \sum_i
 \frac{1}{|\mathcal G_i^\star|}
 \sum_{G\in\mathcal G_i^\star}
-D_{\mathrm{GJS}}
+D_{\mathrm{KL}}
 \left(
-\{q_{i\mid G}^v\}_{i\in G},
+q_{i\mid G}^v
+\Vert
 \bar q_G^v
 \right)
 \]
@@ -179,7 +180,7 @@ q_{i\mid G}^v
 \right)
 \]
 
-它等价于：在群体 \(G\) 中均匀选取一个成员 \(I\)，再按该成员的外部负向分布抽取候选节点 \(J\)，两者之间的条件互信息 \(I(I;J\mid G)\)。
+对单个群体，未做节点参与次数校正的平均项 \(\frac1{|G|}\sum_{i\in G}D_{KL}(q_{i\mid G}^v\Vert\bar q_G^v)\) 正是广义Jensen–Shannon散度，也等价于在群体 \(G\) 中均匀选取成员 \(I\)、再按其外部负向分布抽取候选节点 \(J\) 时的条件互信息 \(I(I;J\mid G)\)。实际总目标进一步按每个节点参与的有效群体数归一化，避免高度节点仅因属于更多群体而获得更大的辅助权重。
 
 最小化该项意味着：**知道当前由群体中的哪个成员作为锚点，不应过度改变它面对群体外部节点时的负向概率分布。**
 
