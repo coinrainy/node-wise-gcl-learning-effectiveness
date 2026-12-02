@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-02）：** 当前开放式方法构思聚焦“节点特定的比较粒度选择”：所有节点保留节点实例对比，额外上下文比较的粒度可因节点而异。该思路来自对N2N、NHGMI、CurGL、G-Zoom、HPoolGCL、MGDRL、FOSSIL和H²CL等成熟方法的比较，尚未定稿。上一轮共同候选分母构思保留为历史探索，不作为当前接续方向。见[本轮方法构思报告](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)。
+**当前状态（2026-12-02）：** 当前开放式方法构思聚焦“节点特定的比较粒度选择”：所有节点保留节点实例对比，额外上下文比较的粒度可因节点而异。该思路来自对N2N、NHGMI、CurGL、G-Zoom、HPoolGCL、MGDRL、FOSSIL和H²CL等成熟方法的比较。当前初步倾向“选择最小的充分上下文”，但关系证据、比较目标和具体算法尚未确定。上一轮共同候选分母构思保留为历史探索，不作为当前接续方向。见[本轮方法构思报告](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
