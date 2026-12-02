@@ -1,12 +1,12 @@
 # Current Research State — W005
 
-> **当前研究方式（2026-12-02更新）：** 当前开放式GCL方法构思不再围绕单一候选收敛。本轮在节点特定比较粒度、节点对多尺度关系轨迹之外，新增一条更基础的研究线索：**协调节点作为消息来源、群体成员和对比样本时的不同学习职责**。ReGCL、PiGCL、G2CL、SPGCL等GCL方法表明，消息传递可能与节点级正负比较产生不同形式的冲突或冗余；B/E既有方法则说明成员既能提供共同上下文，也能作为节点级对比对象。当前值得研究的是群体/成员信息能否承担共同上下文职责，同时让节点实例对比保留个体区分，而不是简单增加一个群体损失。该方向尚未形成方法，三条思路均不排名、不强制合并。详见[本轮独立研究报告](method-conception/independent-conception-04-message-passing-and-contrastive-role-coordination-2026-12-02.md)。
+> **当前研究方式（2026-12-02更新）：** 当前开放式GCL方法构思保留多条独立思路，不围绕单一候选过早收敛。本轮重新比较路线C相关的完整方法后，发现应把“消息传递与InfoNCE的梯度冲突”和“群体/成员共同信息与节点实例区分”分开：前者已有ReGCL、PiGCL、G2CL等直接研究，群体表示不能被笼统视为其解决方案；后者仍有一条值得发展的增量方向——**让重叠局部群体中的成员贡献，同时影响群体表示形成和节点级负样本的实际参与程度**。该方向承接DCMSL的群体关系调节节点负项、H²CL的成员特定贡献、TriCL/FOSSIL的节点与群体共同学习，但拟将成员贡献进一步联系到节点负向角色。它是待发展假设，不是已确认研究空白或定稿方法。详见[本轮报告](method-conception/independent-conception-05-member-contribution-conditioned-node-contrast-2026-12-02.md)。
 
 - 更新日期：2026-12-02
 - 分支：phase2/w005-open-gcl
-- 当前状态：**B、E基础研究及阶段1总体认识已完成；当前继续开展开放式方法研究。** 当前保留三条彼此不同的开放思路：A）节点特定的比较粒度；B）节点对多尺度上下文关系轨迹；C）消息传递来源角色与节点对比角色的协调。C是本轮新增的更基础GCL研究线索；暂不将其定为唯一优先方向，也不据此停止A/B或其他新思路。
+- 当前状态：**B、E基础研究及阶段1总体认识已完成；当前继续开放式方法发展。** 当前保留路线A（节点特定比较粒度）、路线B（节点对多尺度上下文关系轨迹），以及路线C的细化方向（成员贡献与节点负向角色联动）。路线C中的消息传递梯度冲突作为已有GCL研究背景，不再与群体成员职责混为一个问题。
 
-- 本轮资料边界：使用W005-B、W005-E论文资产及阶段1总体GCL认识；补充核查ReGCL、PiGCL、G2CL、SPGCL、SpeGCL等公开GCL方法和作者实现。未调用W001–W004历史研究、Suitable历史实验或main的SHARED_METHOD_DEVELOPMENT；不读取、不引用、不延续此前open-method-development下旧R01–R08具体方法报告及候选。
+- 本轮资料边界：使用W005-B、W005-E论文资产、阶段1总体GCL认识和B×E R05/R10/R11；定向核对MUSE、FOSSIL、DCMSL、TriCL、H²CL、MGDRL、HomoGCL、DPCAC、S3-CL及ReGCL、PiGCL、G2CL、SPGCL。未调用W001–W004历史研究、Suitable历史实验或main的SHARED_METHOD_DEVELOPMENT；不读取、不引用、不延续此前open-method-development下旧R01–R08具体报告及候选。
 
 ## 1. 项目目标
 
@@ -16,12 +16,12 @@
 
 ## 2. 当前研究组织与工作状态
 
-**当前任务：开放式GCL方法构思与发展。** 当前保留三条不同的研究思路，不预设排名或强制交叉：
+**当前任务：开放式GCL方法构思与发展。** 当前保留三条思路，不设强制排名：
 - 路线A“节点特定的比较粒度选择”：不同节点采用不同粒度的上下文对象参与额外比较。详见[路线A报告](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)。
 - 路线B“节点对的多尺度上下文关系轨迹”：考察同一anchor与候选真实节点在不同上下文尺度下的关系如何出现、持续、减弱或冲突。详见[路线B报告](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)。
-- 路线C“消息传递来源角色与节点对比角色的协调”：研究同一节点作为消息来源、群体成员和对比样本时的不同学习职责，尤其考虑群体/成员表示能否承载共同上下文，同时让节点实例对比保留个体区分。详见[路线C报告](method-conception/independent-conception-04-message-passing-and-contrastive-role-coordination-2026-12-02.md)。
+- 路线C细化方向“成员贡献与节点负向角色的联动”：研究重叠局部群体中的成员贡献，能否同时影响群体表示形成和节点级真实负样本的实际参与程度；所有其他真实节点仍保留为负样本，不硬删除或转正。详见[本轮报告](method-conception/independent-conception-05-member-contribution-conditioned-node-contrast-2026-12-02.md)。
 
-本轮没有确定最终方法。路线C来自ReGCL、PiGCL、G2CL、SPGCL等GCL方法对消息传递与对比目标冲突/冗余的研究，以及B/E方法对成员集合和节点实例共同学习的不同组织方式。后续需先判断其学习职责分工是否有实质价值，不能直接构造双分支或增加损失。
+路线C的消息传递与InfoNCE梯度冲突是ReGCL、PiGCL、G2CL等已有GCL研究的直接主题；本项目当前不把它本身当作新问题，也不宣称群体表示能够自动解决该冲突。更具体的增量机会在于把H²CL式成员贡献与DCMSL式节点负向作用联系起来，并研究其在普通图重叠局部群体中的作用。群体—群体与节点—群体两种任务形式、成员贡献估计方式仍待研究；不强制组合，不急于定稿。
 
 ### 当前工作方式
 
