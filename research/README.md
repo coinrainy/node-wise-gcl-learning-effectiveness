@@ -4,7 +4,7 @@
 
 ## 新对话恢复
 
-读取 main 的 `AGENTS.md`、`RESEARCH_TOPIC.md`、`DECISIONS.md)，再读取本分支 `STATE.md` 的当前状态及第1、2节。无需通读历史记录；按当前研究问题调用具体论文和报告。
+读取 main 的 `AGENTS.md`、`RESEARCH_TOPIC.md`、`DECISIONS.md`，再读取本分支 `STATE.md` 的当前状态及第1、2节。无需通读历史记录；按当前研究问题调用具体论文和报告。
 
 ## 主要研究资产
 
