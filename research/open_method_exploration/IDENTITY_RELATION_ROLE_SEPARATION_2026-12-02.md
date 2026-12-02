@@ -314,3 +314,51 @@ e_i=
 - Community-CL: [W005-E单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/Community_CL.md)
 - SCGAT: [W005-F单篇方法记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/SCGAT_2026.md)
 - DSGC: [WWW 2022论文](https://doi.org/10.1145/3485447.3512211)
+
+
+## 6. 为什么需要分开表示：一个节点对的两种梯度角色
+
+这一设计的关键不是简单地增加第二个损失，而是同一个节点对在两种学习要求下可能得到相反的相似度更新。
+
+设身份分支中节点 \(j\ne i\) 是锚点 \(i\) 的真实负样本，其logit为 \(l_{ij}^{\mathrm{id}}\)。标准InfoNCE有：
+
+\[
+\frac{\partial\ell_i^{\mathrm{id}}}
+{\partial l_{ij}^{\mathrm{id}}}
+=
+p_{ij}^{\mathrm{id}}>0
+\]
+
+因此梯度下降会降低该节点对在身份空间中的相似度。
+
+再看结构关系分支。对当前跳数成员集合，令：
+
+\[
+A=\sum_{j\in\mathcal S_i^{[n]}}\exp(l_{ij}^{\mathrm{rel}}),
+\qquad
+B=\sum_{j\in\mathcal S_i^{[>n]}}\exp(l_{ij}^{\mathrm{rel}})
+\]
+
+当 \(A/(A+B)<\alpha\) 时，RELGCL式列表目标处于有效优化区间。对当前跳数成员 \(j\in\mathcal S_i^{[n]}\)：
+
+\[
+\frac{\partial[-\log(A/(A+B))]}
+{\partial l_{ij}^{\mathrm{rel}}}
+=
+-\frac{\exp(l_{ij}^{\mathrm{rel}})B}{A(A+B)}
+<0
+\]
+
+梯度下降会提高它在结构关系空间中的相似度。对于更远成员，梯度方向则相反。
+
+所以，一个一阶邻居 \(j\) 可以同时满足：
+
+- 在身份空间中，它是与锚点不同的真实节点，应该保留负向区分；
+- 在结构关系空间中，它是近距离成员集合的一部分，应该参与集体相似关系。
+
+如果两种目标直接作用于同一个相似度 \(s(z_i,z_j)\)，它们会对同一个节点对施加方向相反的更新，最终结果取决于损失权重和不同集合的数量。
+
+使用两个表示头后，身份目标作用于 \(s(z_i^{\mathrm{id}},z_j^{\mathrm{id}})\)，结构关系目标作用于 \(s(z_i^{\mathrm{rel}},z_j^{\mathrm{rel}})\)。这样，两种要求不再直接争夺同一个输出相似度。
+
+**边界：** 这只能避免输出相似度层面的直接抵消。两个表示头仍共享编码器，因此参数梯度仍可能相互影响。是否实际缓解任务冲突，必须通过后续分析和实验判断，不能从公式直接推出分类性能提升。
+
