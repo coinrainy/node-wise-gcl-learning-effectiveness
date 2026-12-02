@@ -21,7 +21,7 @@
 
 - [STATE](STATE.md)
 - [LOG](LOG.md)
-- [研究过程中发现的问题](DISCOVERED_QUESTIONS.md)
+- [方法构思过程中的问题记录](IDEATION_ISSUES.md)
 - [研究启动提示词](START_PROMPT.md)
 
 本入口是研究出发点，不是封闭范围；可以根据研究发现自然拓展或与其他入口联系。
