@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-02）：** 当前开放式方法研究保留路线A（节点特定比较粒度）、路线B（节点对多尺度关系轨迹），并将路线C细化为“成员贡献与节点负向角色的联动”。该方向考虑重叠局部群体中的成员贡献如何同时影响群体表示形成和节点级负样本的实际参与程度，同时保留所有真实节点负样本。消息传递与InfoNCE的梯度冲突已有ReGCL/PiGCL/G2CL直接研究，不与群体成员职责混为一谈。详见[路线C细化报告](method-conception/independent-conception-05-member-contribution-conditioned-node-contrast-2026-12-02.md)。
+**当前状态（2026-12-02）：** 本轮纠正了传统节点级负样本机制的理解：仅让其他节点仍在分母中且权重非零，不等于原有节点实例对比目标不变。路线C05“成员贡献直接影响节点负向作用”因缺少机制依据而暂停。当前重点学习GRACE、TriCL、FOSSIL、H²CL、DCMSL等方法为什么有效，并研究普通属性图中群体/成员任务如何与原有节点实例对比共同组织。详见[本轮纠偏报告](method-conception/independent-conception-06-negative-mechanism-correction-and-method-rationale-2026-12-02.md)。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -18,27 +18,20 @@
 [研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
 ## 当前工作：开放式GCL方法构思与发展
 
-当前工作重心是利用已有GCL论文知识，主动发展完整学习方式；允许有依据的增量改进，不要求所有机制首次出现，也不把相似论文当作自动否定理由。
+当前重点是理解成熟GCL方法为什么有效，并在其完整学习过程基础上研究普通属性图中的合理发展方式。
 
-**当前开放研究思路**
+**保留的开放思路**
+- [路线A：节点特定的比较粒度选择](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)。
+- [路线B：节点对的多尺度上下文关系轨迹](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)。
 
-- [路线A：节点特定的比较粒度选择](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)：不同节点采用不同粒度的上下文对象参与额外比较。
-- [路线B：节点对的多尺度上下文关系轨迹](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)：同一anchor与候选真实节点在不同上下文尺度下的关系可能出现、持续、减弱或冲突。
-- [路线C细化：成员贡献与节点负向角色的联动](method-conception/independent-conception-05-member-contribution-conditioned-node-contrast-2026-12-02.md)：重叠局部群体中的成员贡献，同时影响群体表示形成和节点级真实负样本的实际参与程度，所有真实节点负样本仍保留。
+**已暂停的历史构思**
+- [C05：成员贡献与节点负向角色联动](method-conception/independent-conception-05-member-contribution-conditioned-node-contrast-2026-12-02.md)。该构想把成员贡献直接映射到节点负向作用，但这一映射尚无充分依据；仅保持负样本非零权重也不等于保留原有节点实例对比机制。当前不沿此方案继续发展。
 
-路线C中“消息传递与InfoNCE的梯度冲突”是ReGCL、PiGCL、G2CL等已有GCL方法直接研究的问题，不把它与群体/成员学习混为一谈。当前更具体的增量方向是将H²CL式成员特定贡献与DCMSL式节点负向作用联系起来，研究其在普通图重叠局部群体中的作用。
+**当前负样本机制要求**
+默认保留所继承基线的节点级正样本对应、负样本候选及原始竞争方式。群体/成员任务若加入，应有独立的学习对象和比较关系，不替代或暗中改写节点实例对比项。
 
-**上一轮探索记录**
-
-- [节点身份与局部上下文对象的共同竞争](method-conception/independent-conception-01-node-context-joint-contrast-2026-12-02.md)：经用户反馈后不再作为当前研究方向，保留为历史探索。
-
-**其他领域方法的使用原则**
-
-其他领域相似思想可以提供启发，但不作为GCL创新的排除条件。需要比较完整学习过程和实际训练职责，不能仅因概念或名称相似就认定方法相同。
-
-**历史开放式方法探索**
-
-此前open-method-development R01–R08仅保留为历史资料，不作为当前研究依据、候选或接续路线。除非用户另行要求，不读取、不引用、不延续这些具体报告。
+**本轮纠偏与方法理解**
+- [研究纠偏06：传统节点负样本机制、成员贡献方法依据与实现条件](method-conception/independent-conception-06-negative-mechanism-correction-and-method-rationale-2026-12-02.md)。
 
 **主要入口**
 - [B方向论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research)
