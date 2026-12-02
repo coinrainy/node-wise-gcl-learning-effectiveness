@@ -24,6 +24,7 @@ B/E/F和阶段1成果是开放的知识基础，不是封闭资料范围或固�
 
 ## 当前记录
 
+- [群体作为关系上下文的节点级GCL方法探索](open_method_exploration/GROUP_AS_RELATIONAL_CONTEXT_METHOD_EXPLORATION_2026-12-02.md)：本轮开放式方法构思，包含负向角色上下文、共享/特有成员分工、逐节点群体任务参与和表示层次职责等不同学习组织方向。
 - [STATE](STATE.md)：当前研究状态。
 - [RESEARCH_GUIDE](RESEARCH_GUIDE.md)：简要研究方式。
 - [LOG](LOG.md)：必要的项目变更记录。
