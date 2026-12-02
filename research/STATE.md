@@ -1,6 +1,6 @@
 # Current Research State — W005
 
-> **当前研究方式（2026-12-02更新）：** W005按main [AGENTS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)中的“W005后续方法研究的固定执行约定”开展工作。目标是尽快形成有依据、完整、可实现且有价值的GCL方法；先保持必要探索宽度，再根据成熟论文及其发展关系深入方法。不得因最近候选自动收敛，不凭机制相似直接拼接，也不因其他领域近邻自动否定GCL机会。此前R02/R03/C05/C07等均为历史探索，不构成默认主线。
+> **当前研究方式（2026-12-02更新）：** W005按main [AGENTS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)中的W005研究约定开展工作。目标是尽快形成有依据、完整、可实现且有价值的GCL方法；先保持必要探索宽度，再根据成熟论文及其发展关系深入方法。不得因最近候选自动收敛，不凭机制相似直接拼接，也不因其他领域近邻自动否定GCL机会。此前所有方法候选均为历史探索，不构成默认主线。
 
 - 更新日期：2026-12-02
 - 分支：phase2/w005-open-gcl
