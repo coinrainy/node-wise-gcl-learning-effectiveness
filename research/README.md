@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-02）：** 本轮形成“节点身份与局部上下文对象的共同竞争”这一项新的完整方法构思，重点是让节点和重叠局部上下文候选在同一个归一化目标中共同竞争。该思路尚待进一步发展，不是正式选题或已确认研究空白。此前`open-method-development` R01–R08仅保留为历史记录，不作为本轮研究输入。见[本轮独立方法构思报告](method-conception/independent-conception-01-node-context-joint-contrast-2026-12-02.md)。
+**当前状态（2026-12-02）：** 当前开放式方法构思聚焦“节点特定的比较粒度选择”：所有节点保留节点实例对比，额外上下文比较的粒度可因节点而异。该思路来自对N2N、NHGMI、CurGL、G-Zoom、HPoolGCL、MGDRL、FOSSIL和H²CL等成熟方法的比较，尚未定稿。上一轮共同候选分母构思保留为历史探索，不作为当前接续方向。见[本轮方法构思报告](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -18,15 +18,19 @@
 [研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
 ## 当前工作：开放式GCL方法构思与发展
 
-B、E方向的论文资产和方向综合已完成；W005阶段1总体认识及B×E R01–R11已完成。本轮直接开展新的方法构思，不重新整理资料，也不沿用此前候选。
+当前工作重心是利用已经完成的GCL论文知识，主动发展完整学习方式，不再重复资料整理，也不把上一轮自行构造的共同分母方案作为默认方向。
 
-**当前构思成果**
+**当前方法思路**
 
-- [节点身份与局部上下文对象的共同竞争](method-conception/independent-conception-01-node-context-joint-contrast-2026-12-02.md)：将节点身份候选与重叠局部上下文候选放入同一个归一化分布，保留其他真实节点负样本，并使不同粒度候选直接共同影响节点表示学习。当前为待发展假设，最近的成熟前序为N2N。
+- [节点特定的比较粒度选择](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)：所有节点保留节点实例对比，额外上下文比较则根据节点自身关系情况，选择邻居、邻域或局部子图等不同粒度。它区别于节点特定样本选择、节点特定任务分配和统一多粒度任务，当前仍是待发展假设。
 
-**历史探索边界**
+**上一轮探索记录**
 
-此前`open-method-development` R01–R08及其候选保留为历史资料，不作为本轮研究依据、当前候选或接续路线。除非用户另行要求，不读取、不引用、不延续这些具体报告。
+- [节点身份与局部上下文对象的共同竞争](method-conception/independent-conception-01-node-context-joint-contrast-2026-12-02.md)：上一轮形成的初步方案。经用户反馈后不再作为当前研究方向，保留为历史探索，不沿其继续发展。
+
+**历史开放式方法探索**
+
+此前open-method-development R01–R08仅保留为历史资料，不作为当前研究依据、候选或接续路线。除非用户另行要求，不读取、不引用、不延续这些具体报告。
 
 **主要入口**
 - [B方向论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research)
