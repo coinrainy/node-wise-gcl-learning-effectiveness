@@ -8,6 +8,11 @@
 
 这里不是对已有方法逐篇重新综述，而是以已有知识为基础开展方法构思。
 
+## 启动本入口
+
+1. 先使用[共用项目背景恢复提示词](../00-CONTEXT-RECOVERY-PROMPT.md)，本轮入口目录填写为`research/method-exploration/01-gcl-methods-and-problems`。
+2. 背景恢复完成后，发送[入口01研究启动提示词](START_PROMPT.md)。
+
 ## 项目与知识
 
 项目目标和任务边界以main的RESEARCH_TOPIC、DECISIONS为准。B/E/F单篇论文资产、阶段1总体认识及P001–P202记录已经完成，按需调用，不重复基础研究。
@@ -16,5 +21,6 @@
 
 - [STATE](STATE.md)
 - [LOG](LOG.md)
+- [研究启动提示词](START_PROMPT.md)
 
 本入口是研究出发点，不是封闭范围；可以根据研究发现自然拓展或与其他入口联系。
