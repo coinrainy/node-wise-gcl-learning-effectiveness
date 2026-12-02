@@ -1,6 +1,6 @@
 # W005研究资料导航
 
-**当前状态（2026-12-02）：** 本轮纠正了传统节点级负样本机制的理解：仅让其他节点仍在分母中且权重非零，不等于原有节点实例对比目标不变。路线C05“成员贡献直接影响节点负向作用”因缺少机制依据而暂停。当前重点学习GRACE、TriCL、FOSSIL、H²CL、DCMSL等方法为什么有效，并研究普通属性图中群体/成员任务如何与原有节点实例对比共同组织。详见[本轮纠偏报告](method-conception/independent-conception-06-negative-mechanism-correction-and-method-rationale-2026-12-02.md)。
+**当前状态（2026-12-02）：** 当前重点研究普通图局部子图中的成员学习。本轮形成“成员贡献条件下的子图运输匹配”这一增量方向：在FOSSIL的FGWD中，以局部上下文条件下的成员质量替代均匀OT边缘分布，同时保持原节点级InfoNCE不变。C05成员贡献直接影响节点负样本作用的构想继续暂停。详见[本轮报告](method-conception/independent-conception-07-member-aware-subgraph-transport-2026-12-02.md)。
 
 本目录记录W005的GCL总体研究认识、专题比较、论文资产、证据核查和当前研究状态。阶段1详细报告统一收纳在[stage1目录](stage1/README.md)，本文件保留总体导航。后续研究采用问题驱动的持续循环，不把旧阶段2—5作为严格顺序，也不预设具体研究方向或方法。
 
@@ -18,20 +18,20 @@
 [研究路线](W005_RESEARCH_ROADMAP.md)用于了解后续研究组织方式；[LOG](LOG.md)用于追溯工作过程，不代替当前STATE。
 ## 当前工作：开放式GCL方法构思与发展
 
-当前重点是理解成熟GCL方法为什么有效，并在其完整学习过程基础上研究普通属性图中的合理发展方式。
+当前重点是理解成熟GCL方法为什么有效，并在其完整学习过程基础上研究普通属性图中的合理增量发展。
 
 **保留的开放思路**
 - [路线A：节点特定的比较粒度选择](method-conception/independent-conception-02-node-adaptive-comparison-granularity-2026-12-02.md)。
 - [路线B：节点对的多尺度上下文关系轨迹](method-conception/independent-conception-03-multiscale-context-relation-trajectory-2026-12-02.md)。
 
+**当前具体发展方向**
+- [成员贡献条件下的子图运输匹配](method-conception/independent-conception-07-member-aware-subgraph-transport-2026-12-02.md)：基于FOSSIL的普通图局部子图FGWD匹配，将均匀OT边缘分布发展为局部上下文条件下的成员质量，同时保持原节点级InfoNCE不变。该方向借鉴H²CL关于成员异质性和双向传播的设计思想，但不把成员权重映射为节点负样本权重。
+
 **已暂停的历史构思**
-- [C05：成员贡献与节点负向角色联动](method-conception/independent-conception-05-member-contribution-conditioned-node-contrast-2026-12-02.md)。该构想把成员贡献直接映射到节点负向作用，但这一映射尚无充分依据；仅保持负样本非零权重也不等于保留原有节点实例对比机制。当前不沿此方案继续发展。
+- [C05：成员贡献与节点负向角色联动](method-conception/independent-conception-06-negative-mechanism-correction-and-method-rationale-2026-12-02.md)。该构想把成员贡献直接映射到节点负向作用，缺少充分依据；仅保持负样本非零权重也不等于保留原有节点实例对比机制。
 
 **当前负样本机制要求**
-默认保留所继承基线的节点级正样本对应、负样本候选及原始竞争方式。群体/成员任务若加入，应有独立的学习对象和比较关系，不替代或暗中改写节点实例对比项。
-
-**本轮纠偏与方法理解**
-- [研究纠偏06：传统节点负样本机制、成员贡献方法依据与实现条件](method-conception/independent-conception-06-negative-mechanism-correction-and-method-rationale-2026-12-02.md)。
+默认保留所继承基线的节点级正样本对应、负样本候选及原始竞争方式。当前成员质量只作用于子图级FGWD，不暗中改写节点实例对比项。
 
 **主要入口**
 - [B方向论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research)
