@@ -12,10 +12,14 @@
 
 ## 当前方法研究
 
+- [锚点学习进展与负样本暴露：目标澄清及论文比较](research/OPEN_METHOD_RESEARCH_ANCHOR_PROGRESS_AND_EXPOSURE_NEED_2026-12-03.md)
 - [全局调度、锚点级调度与候选节点整体参与：完整训练行为比较](research/OPEN_METHOD_RESEARCH_GLOBAL_ANCHOR_CANDIDATE_EXPOSURE_2026-12-03.md)
-- [从负样本选择到负样本暴露：完整方法比较与新的设计问题](research/OPEN_METHOD_RESEARCH_NEGATIVE_EXPOSURE_AND_ANCHOR_PROGRESS_2026-12-03.md)
 
-当前研究重点是区分全局调度、锚点级参与控制和候选节点跨锚点整体参与。AdNGCL v2采用每锚点候选池与全局共享激活比例的混合组织。尚未确定正式方法候选，不预设必须组合三个层次。
+本阶段不预设锚点级数量调度为方法主线。当前重点是区分候选关系、当前正负竞争状态和时间上的学习进展，并判断锚点之间的差异是否足以支持不同负样本参与方式。新增比较AdaS（TNNLS 2023），它已覆盖锚点条件的负样本重要性分布，但未覆盖锚点独立的实际参与数量调度。
+
+## 前一轮研究
+
+- [从负样本选择到负样本暴露：完整方法比较与新的设计问题](research/OPEN_METHOD_RESEARCH_NEGATIVE_EXPOSURE_AND_ANCHOR_PROGRESS_2026-12-03.md)
 
 ## 历史方法发展探索
 
