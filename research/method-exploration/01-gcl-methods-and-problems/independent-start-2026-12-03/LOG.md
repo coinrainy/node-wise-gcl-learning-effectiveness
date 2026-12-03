@@ -37,3 +37,45 @@ margin/ranking目标在GCL中已有先例，因此“把InfoNCE换成triplet los
 5. 与InfoNCE、SimGRL、GraphRank、GCL-GT的公平机制比较和完整相关工作边界。
 
 未开展实验，未修改Suitable，未启动训练。
+
+
+## 2026-12-03 — 首轮深入：比较InfoNCE、margin ranking及pair weighting
+
+### 研究推进
+
+从InfoNCE和margin ranking的梯度行为出发，分析不同目标如何决定真实节点负样本何时继续产生梯度。核查SimGRL、GraphRank、GCL-GT，并补充跨领域Circle Loss和Multi-Similarity Loss作为成熟pair-weighting实现参照。
+
+### 关键数学认识
+
+标准InfoNCE可改写为：
+\[
+L_i^{NCE}=\log(1+\sum_{j\ne i}\exp((s_{ij}^- - s_i^+)/\\tau))
+\]
+它本身是所有负样本相对于正样本的平滑集合比较，而不是与ranking完全无关。每个负样本的梯度与其softmax概率成正比；容易负样本梯度很小但通常不严格为零。
+
+Triplet hinge则为每个负样本设置间隔，满足间隔后该次比较的梯度为零。全负样本实现有平均hinge、求和hinge、活跃违例平均、Top-k和软违例聚合等不同方式。它们的总梯度尺度、困难负样本支配程度和假负风险不同。
+
+均匀随机采一个负样本的hinge，其期望梯度等于固定候选集合上全负平均hinge的梯度（均匀采样、同一正样本和同一间隔下）。因此SimGRL/GraphRank的单负采样与全负平均hinge主要在每步覆盖范围和采样方差上不同，不应将它们描述为完全不同的优化目标。
+
+### 方法核查
+
+- SimGRL（2023）使用一阶邻居作正、全图随机真实节点作负，每个anchor一个triplet；它不是同一节点跨视图身份正样本。
+- GraphRank（arXiv v2, 2024）使用同一节点跨视图正样本、每个anchor随机一个真实节点负样本和ranking hinge。作者通常设margin=0。
+- GCL-GT（2026在线）采用局部与全局正样本、非邻接负样本和triplet margin，但损失公式/边界与实现证据不完整。
+- Circle Loss（CVPR2020）提供根据正负pair当前优化状态动态分配梯度权重的成熟度量学习方式。
+- Multi-Similarity Loss（CVPR2019）通过pair mining及pair自身/同组pair间的相对相似度共同确定pair权重。
+
+### 新发现的关键风险
+
+GraphRank常用margin=0。此时若所有节点表示完全相同，则正负相似度相等，hinge为0，完全坍缩是目标的零损失解。这不说明作者实验发生坍缩，但说明margin=0的ranking目标本身不能排除该退化解。正margin可惩罚坍缩，却会让同类假负在违反间隔时继续被推远。
+
+### 当前研究问题
+
+在保留同一节点跨视图身份正样本和全部其他真实节点负样本候选的前提下，研究如何组织正负相似度差，使模型只对未达到合理区分程度的比较继续施加压力，同时避免少数假负/困难负样本支配锚点更新。
+
+当前比较路线为：
+- hard margin及活跃违例集合；
+- Circle/MS式状态相关pair权重；
+- 全负样本违例的均匀、Top-k及软最难负聚合。
+
+本轮未确定方法，不开展实验，不修改Suitable，不启动训练。
