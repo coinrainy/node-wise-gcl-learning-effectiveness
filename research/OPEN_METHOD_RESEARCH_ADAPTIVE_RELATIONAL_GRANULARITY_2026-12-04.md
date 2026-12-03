@@ -236,16 +236,17 @@ u_{ij}=\frac{A_{ij}}{d_i},\qquad j\ne i
 对锚点 \(i\) 和局部群体 \(g\)，定义群体正向质量及成员覆盖量：
 
 \[
-Q_{ig}=\sum_{j\ne i}W_{jg}u_{ij},\qquad
+C_{ig}=\sum_{j\ne i}W_{jg}A_{ij},\qquad
 M_{ig}=\sum_{j\ne i}W_{jg}
 \]
 
 \[
-\rho_{ig}^{+}=\frac{Q_{ig}}{M_{ig}},
-\qquad M_{ig}>0
+Q_{ig}=\frac{C_{ig}}{d_i},\qquad
+\rho_{ig}^{+}=\frac{C_{ig}}{M_{ig}},
+\quad M_{ig}>0,\ d_i>0
 \]
 
-其中 \(\rho_{ig}^{+}\) 是该局部群体成员中，锚点邻居所占的结构份额，不是语义置信度。
+其中 \(\rho_{ig}^{+}\) 是该局部群体成员中，锚点邻居所占的结构份额；\(Q_{ig}\) 则是锚点邻居分配到群体 \(g\) 的正向目标质量。\(\rho_{ig}^{+}\) 不是语义置信度。
 
 对应的细粒度与群体级目标分别为：
 
