@@ -16,7 +16,10 @@
 
 不以某一篇论文作为新方法起点，不把B/E当作严格方法分类，不预设研究问题、技术路线或创新位置。通过跨论文联系和单篇方法内部的其他实现方式，逐步发展值得研究的完整GCL方法。
 
-- [本轮跨论文比较：节点关系、学习角色与训练参与方式](research/OPEN_METHOD_RESEARCH_RELATION_ROLE_COMPARISON_2026-12-03.md)
+阶段性研究记录：
+
+- [节点关系、学习角色与训练参与方式](research/OPEN_METHOD_RESEARCH_RELATION_ROLE_COMPARISON_2026-12-03.md)
+- [群体成员的集体作用与个体比较角色](research/OPEN_METHOD_RESEARCH_MEMBER_ROLE_COORDINATION_2026-12-03.md)
 
 此前三个研究入口目录保留为历史研究资料和不同思考视角，不再作为三个独立对话或必须分别推进的方法路线。
 
