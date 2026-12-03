@@ -26,6 +26,7 @@
 - [同一候选节点集合上的关系目标如何组织](research/OPEN_METHOD_RESEARCH_CANDIDATE_RELATION_TARGETS_2026-12-03.md)
 - [节点区分与特征维度组织](research/OPEN_METHOD_RESEARCH_NODE_AND_DIMENSION_RELATIONS_2026-12-03.md)
 - [节点身份保持与关系背景变化](research/OPEN_METHOD_RESEARCH_IDENTITY_INVARIANCE_AND_RELATIONAL_CHANGE_2026-12-03.md)
+- [增强变化、关系一致性与任务相关不变性](research/OPEN_METHOD_RESEARCH_AUGMENTATION_AND_RELATIONAL_INVARIANCE_2026-12-03.md)
 
 此前三个研究入口目录保留为历史研究资料和不同思考视角，不再作为三个独立对话或必须分别推进的方法路线。
 
