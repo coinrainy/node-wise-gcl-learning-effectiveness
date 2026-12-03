@@ -4,6 +4,8 @@
 
 ## 当前研究入口
 
+- [群体整体与成员相对差异的联合对比学习（当前研究）](research/OPEN_METHOD_RESEARCH_GROUP_MEAN_MEMBER_RESIDUAL_2026-12-04.md)
+
 - [B/E论文资产全面梳理与GCL方法路线重组](research/OPEN_METHOD_RESEARCH_BE_ASSET_REVIEW_AND_ROUTE_REBUILD_2026-12-03.md)
 - [方法路线组合：基于B/E全面梳理的路线重组](research/OPEN_METHOD_RESEARCH_ROUTE_PORTFOLIO_2026-12-03.md)
 - [节点与群体候选共同参与节点级对比学习（当前方法探索）](research/OPEN_METHOD_RESEARCH_NODE_GROUP_JOINT_CANDIDATE_COMPARISON_2026-12-04.md)
@@ -12,7 +14,7 @@
 - [节点身份与群体任务的深度分工（暂缓优先发展）](research/OPEN_METHOD_RESEARCH_DEPTH_ASSIGNED_GROUP_NODE_CONTRAST_2026-12-04.md)
 - [群体组织节点级负向贡献的一致性学习（暂缓优先发展）](research/OPEN_METHOD_RESEARCH_GROUP_CONDITIONED_NEGATIVE_MASS_CONSISTENCY_2026-12-04.md)
 - [群体级有符号关系目标（基础形式）](research/OPEN_METHOD_RESEARCH_GROUP_LEVEL_SIGNED_RELATIONAL_TARGET_2026-12-04.md)
-- [自适应比较粒度：有符号关系与局部邻居纯度（当前工作性研究）](research/OPEN_METHOD_RESEARCH_ADAPTIVE_RELATIONAL_GRANULARITY_2026-12-04.md)
+- [自适应比较粒度：有符号关系与局部邻居纯度（暂缓优先发展）](research/OPEN_METHOD_RESEARCH_ADAPTIVE_RELATIONAL_GRANULARITY_2026-12-04.md)
 - [当前研究状态](research/STATE.md)
 - [研究指南](research/RESEARCH_GUIDE.md)
 - [分支协作规则](AGENTS.md)
