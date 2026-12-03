@@ -242,7 +242,7 @@ Wang et al., **Multimodal Learning Rebalanced: Negative Correlation Ensembles fo
 
 因此，NCL提供了一个新的研究出发点：**不通过视图角色反转或正负候选转移来获取互补性，而是通过分支之间的节点级对比错误互补来组织训练。**
 
-## 当前关键问题补充
+## NCL线索的未解决问题
 
 5. **NCL迁移线**：
    - NCL原始惩罚针对每个训练样本的网络输出及集成输出；节点级GCL需要把输出扩展为按真实节点候选索引排列的概率分布，具体惩罚形式尚未确定。
