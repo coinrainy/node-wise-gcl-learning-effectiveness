@@ -10,13 +10,16 @@
 - [分支协作规则](AGENTS.md)
 - [项目目标与正式决策](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)
 
-## 当前方法发展探索
+## 当前方法研究
 
-- [负样本学习的论文设计逻辑与方法发展机会](research/OPEN_METHOD_DEVELOPMENT_NEGATIVE_COMPETITION_ALTERNATIVES_2026-12-03.md)
+- [从负样本选择到负样本暴露：完整方法比较与新的设计问题](research/OPEN_METHOD_RESEARCH_NEGATIVE_EXPOSURE_AND_ANCHOR_PROGRESS_2026-12-03.md)
 
-当前以ProGCL、PNS、NegAmplify、PHASES、NML-GCL、GRAPE、CSGCL、DPCAC、GRAIL等完整方法为依据，比较候选关系、负样本集合组成及训练阶段参与方式。暂不预设必须分组，也不把公式草案作为方法候选。
+本轮以AdNGCL v2为近期完整方法参照，并与ProGCL、PNS、NegAmplify、PHASES、NML-GCL、IFL-GCL、GRAPE等比较。当前重点是负样本参与过程的控制粒度：全局训练响应与anchor自身学习进展之间的关系。尚未形成正式方法候选。
 
-此前的[节点—局部上下文共同候选空间](research/OPEN_METHOD_DEVELOPMENT_NODE_CONTEXT_JOINT_CANDIDATE_SPACE_2026-12-03.md)已暂时搁置。
+## 历史方法发展探索
+
+- [负样本整体竞争的多种组织方式比较](research/OPEN_METHOD_DEVELOPMENT_NEGATIVE_COMPETITION_ALTERNATIVES_2026-12-03.md)：此前公式草案及其重新评判，保留作历史记录，不作为当前默认主线。
+- [节点—局部上下文共同候选空间](research/OPEN_METHOD_DEVELOPMENT_NODE_CONTEXT_JOINT_CANDIDATE_SPACE_2026-12-03.md)：暂时搁置。
 
 ## 阶段性探索记录
 
