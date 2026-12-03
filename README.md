@@ -20,6 +20,7 @@
 
 - [节点关系、学习角色与训练参与方式](research/OPEN_METHOD_RESEARCH_RELATION_ROLE_COMPARISON_2026-12-03.md)
 - [群体成员的集体作用与个体比较角色](research/OPEN_METHOD_RESEARCH_MEMBER_ROLE_COORDINATION_2026-12-03.md)
+- [关系形成、比较角色分配与训练反馈](research/OPEN_METHOD_RESEARCH_RELATION_FORMATION_AND_FEEDBACK_2026-12-03.md)
 
 此前三个研究入口目录保留为历史研究资料和不同思考视角，不再作为三个独立对话或必须分别推进的方法路线。
 
