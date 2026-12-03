@@ -18,9 +18,9 @@ W005采用统一研究过程，不再按三个入口分别开展。B/E/F是论�
 
 ## 当前方法发展探索
 
-- [负样本组级竞争：保留全部真实节点的负向组织](research/OPEN_METHOD_DEVELOPMENT_GROUPED_NEGATIVE_COMPETITION_2026-12-03.md)
+- [负样本整体竞争的多种组织方式比较](research/OPEN_METHOD_DEVELOPMENT_NEGATIVE_COMPETITION_ALTERNATIVES_2026-12-03.md)
 
-这是当前优先研究的工作原型，尚非正式方法候选。
+当前同时比较负样本模式混合、集合联合竞争、有效独立数量竞争和组内困难尾部竞争，尚未选定正式方法。上一轮组内幂平均方案只是其中一个基线，不再作为默认主线。
 
 此前的[节点—局部上下文共同候选空间](research/OPEN_METHOD_DEVELOPMENT_NODE_CONTEXT_JOINT_CANDIDATE_SPACE_2026-12-03.md)已暂时搁置，不作为当前主线。
 
