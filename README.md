@@ -6,6 +6,7 @@
 
 - [B/E论文资产全面梳理与GCL方法路线重组](research/OPEN_METHOD_RESEARCH_BE_ASSET_REVIEW_AND_ROUTE_REBUILD_2026-12-03.md)
 - [方法路线组合：基于B/E全面梳理的路线重组](research/OPEN_METHOD_RESEARCH_ROUTE_PORTFOLIO_2026-12-03.md)
+- [节点与群体候选共同参与节点级对比学习（当前方法探索）](research/OPEN_METHOD_RESEARCH_NODE_GROUP_JOINT_CANDIDATE_COMPARISON_2026-12-04.md)
 - [当前研究状态](research/STATE.md)
 - [研究指南](research/RESEARCH_GUIDE.md)
 - [分支协作规则](AGENTS.md)
