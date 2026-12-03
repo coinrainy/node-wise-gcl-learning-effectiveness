@@ -124,3 +124,17 @@
 - 发现SlotCon原始教师分组交叉熵属于潜在分配状态预测，不能直接作为本项目核心预训练任务；需要研究能否仅通过slot级对比和适当的非预测式约束学出稳定分组。
 - 当前认为局部slot分组比“非参数多表示”泛化概念更具体、更有研究价值，但尚未确定slot数、正负比较对象、空slot处理、最终固定维度读出，也未形成正式方法。
 - 未启动训练，未修改Suitable。
+
+
+## 2026-12-03 — 第十一轮研究：匹配式对象中心对比学习与无预测slot分组
+
+- 补读SlotCon（NeurIPS 2022）正式论文完整方法，核实其分组目标并非普通slot匹配，而是共享全局原型对patch分配，EMA教师生成跨视图分组分配目标，学生通过像素位置对齐后的交叉熵学习分组；logit centering与teacher/student温度用于避免分组坍塌。组级slot再按同一原型索引形成正样本，使用InfoNCE与其他slot/图像比较。
+- 发现SlotCon的K=256（COCO）和K=2048（ImageNet）参考人工标注类别规模设定，尽管预训练损失不使用人工标签，K选择仍不适合直接迁移到本项目的未知类别数设置。
+- 阅读Baldassarre & Azizpour（ICLR Workshop on Objects, Structure and Causality 2022）完整论文。该方法使用Slot Attention竞争式patch分组、GRU迭代更新、Hungarian跨视图slot匹配、对象级InfoNCE或负样本无关CosSim，并与全局SimCLR目标联合优化；不使用像素重建，也不使用跨视图分组分配交叉熵。
+- 核实其对象级负样本的三种方案：CtrAll使用batch中所有其他图像slots，CtrImg仅使用同一图像两个增强观察中的其他slots，CosSim使用匹配slot相似度和stop-gradient目标、不使用slot负样本。作者在CLEVR实验中发现CtrImg/CosSim有更好的对象分割结果，CtrAll会因重复对象产生假负样本；全局目标对对象表示学习也很重要。该证据来自小规模合成场景和Workshop论文，不能视为真实图GCL效果证据。
+- 因此，针对“去掉重建和潜在分组预测后如何学习slot”的问题，发现一个更自然的完整参照：竞争式slot分组 + Hungarian跨视图匹配 + 组级相似性/对比学习 + 全局节点身份对比。负样本无关的局部组匹配可以避免直接把其他节点的重叠邻域slots作为负样本。
+- 阅读Slot Mixture Module（ICLR 2024），核实其以GMM式学习分组，slot由均值和对角协方差构成，混合权重可识别空slot；原文主要用重建与有监督set-property prediction评价，因此仅保留为局部组表示参数化参照。
+- 重新核实SlotGAT（ICML 2023）：其slots按异构图节点类型建立，并执行slot-wise message passing；这证明slot机制已有图领域先例，但不是同配图节点条件局部成员分组或节点级自监督slot对比。
+- 形成新的核心适配问题：图节点局部成员高度重叠且可能具有多重关系角色，Slot Attention在图像中使用的竞争式互斥分配不一定适合；还需处理节点度数差异、空slot、匹配错误和最终固定维度读出。
+- 当前不再把SlotCon分组预测作为局部slot路线的唯一实现。匹配式对象中心对比提供了更符合项目边界的替代参照，但仍未形成正式方法或候选。
+- 未启动训练，未修改Suitable。
