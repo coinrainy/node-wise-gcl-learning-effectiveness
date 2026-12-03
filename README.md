@@ -12,7 +12,7 @@
 - [节点身份与群体任务的深度分工（暂缓优先发展）](research/OPEN_METHOD_RESEARCH_DEPTH_ASSIGNED_GROUP_NODE_CONTRAST_2026-12-04.md)
 - [群体组织节点级负向贡献的一致性学习（暂缓优先发展）](research/OPEN_METHOD_RESEARCH_GROUP_CONDITIONED_NEGATIVE_MASS_CONSISTENCY_2026-12-04.md)
 - [群体级有符号关系目标（基础形式）](research/OPEN_METHOD_RESEARCH_GROUP_LEVEL_SIGNED_RELATIONAL_TARGET_2026-12-04.md)
-- [关系冲突驱动的自适应比较粒度（当前工作性研究）](research/OPEN_METHOD_RESEARCH_ADAPTIVE_RELATIONAL_GRANULARITY_2026-12-04.md)
+- [自适应比较粒度：有符号关系与局部邻居纯度（当前工作性研究）](research/OPEN_METHOD_RESEARCH_ADAPTIVE_RELATIONAL_GRANULARITY_2026-12-04.md)
 - [关系冲突驱动的自适应比较粒度（当前工作性研究）](research/OPEN_METHOD_RESEARCH_ADAPTIVE_RELATIONAL_GRANULARITY_2026-12-04.md)
 - [当前研究状态](research/STATE.md)
 - [研究指南](research/RESEARCH_GUIDE.md)
