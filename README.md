@@ -1,48 +1,38 @@
 # W005：开放式GCL方法研究
 
-**当前任务：** 并行发展多条有依据的完整GCL方法路线，经过持续研究、比较和修订，最终收敛到最值得发展的路线。
+**当前任务：** 基于B/E论文资产持续发展多条完整GCL方法路线，经过深入比较、修订和反向审查，最终逐步收敛。
 
 ## 当前研究入口
 
-- [方法路线组合：并行发展、持续保留与逐步收敛](research/OPEN_METHOD_RESEARCH_ROUTE_PORTFOLIO_2026-12-03.md)
+- [B/E论文资产全面梳理与GCL方法路线重组](research/OPEN_METHOD_RESEARCH_BE_ASSET_REVIEW_AND_ROUTE_REBUILD_2026-12-03.md)
+- [方法路线组合：基于B/E全面梳理的路线重组](research/OPEN_METHOD_RESEARCH_ROUTE_PORTFOLIO_2026-12-03.md)
 - [当前研究状态](research/STATE.md)
 - [研究指南](research/RESEARCH_GUIDE.md)
 - [分支协作规则](AGENTS.md)
 - [项目目标与正式决策](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)
-- [当前综合复盘](research/OPEN_METHOD_RESEARCH_REVIEW_AND_REORGANIZATION_2026-12-03.md)
 
-## 当前路线组合
+## 当前六条方法路线
 
-- **A：锚点条件下的负样本关系与角色学习**（持续发展）
-- **B：真实负样本集合的组成与共同作用**（持续发展）
-- **C：负样本学习过程的动态变化**（持续发展）
-- **D：候选节点跨锚点的整体参与作用**（观察与孵化）
-- **E：负向比较目标的组织方式**（新兴路线，观察与发展）
+1. 关系证据如何决定节点之间的比较方式
+2. 真实负样本集合如何共同提供节点区分信号
+3. 群体成员如何以不同角色参与节点表示学习
+4. 节点、群体和子图等不同粒度如何承担不同学习任务
+5. 不同来源的表示如何共同训练并形成最终节点表示
+6. 节点关系与负样本参与如何随训练过程变化
 
-路线不是模块或公式。某个实现失败不代表路线消失；路线可以分化、交叉、暂停和重新激活，也允许从新论文和跨论文联系中产生新路线。当前没有选定最终路线或正式方法候选。
+当前优先发展路线1、2、3；路线4、5并行推进；路线6观察与发展。路线不是模块或公式，一个具体实现失败不意味着路线消失。新论文和跨论文联系可以重塑、分化、合并或产生新路线。
 
-## 当前研究报告
+## B/E论文资产
 
-- [锚点学习进展与负样本暴露：目标澄清及论文比较](research/OPEN_METHOD_RESEARCH_ANCHOR_PROGRESS_AND_EXPOSURE_NEED_2026-12-03.md)
-- [全局调度、锚点级调度与候选节点整体参与](research/OPEN_METHOD_RESEARCH_GLOBAL_ANCHOR_CANDIDATE_EXPOSURE_2026-12-03.md)
-- [从负样本选择到负样本暴露](research/OPEN_METHOD_RESEARCH_NEGATIVE_EXPOSURE_AND_ANCHOR_PROGRESS_2026-12-03.md)
+- [B：节点比较关系与负样本学习论文资产（63份）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research/w005_methods)
+- [E：群体、成员与多粒度关系学习论文资产（68份）](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning/research/w005_methods)
 
-## 历史方法实现尝试
+本轮已逐篇检查131份单篇研究文档；原始论文全文、代码和复现证据因论文而异，具体证据边界见综合报告和各单篇文档。
 
-- [负样本整体竞争公式草案](research/OPEN_METHOD_DEVELOPMENT_NEGATIVE_COMPETITION_ALTERNATIVES_2026-12-03.md)：保留为具体实现探索，不代表某条路线必须采用。
-- [节点—局部上下文共同候选空间](research/OPEN_METHOD_DEVELOPMENT_NODE_CONTEXT_JOINT_CANDIDATE_SPACE_2026-12-03.md)：具体实现暂时搁置，不代表相关路线永久放弃。
+## 历史方法研究
 
-## 阶段性探索记录
-
-此前九份主题报告保留为历史资料，供各路线按需调用，不代表九个独立研究方向。
-
-## 已有论文知识资产
-
-- [B：负样本学习论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research/w005_methods)
-- [E：群体、成员与多粒度学习论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning/research/w005_methods)
-- [F：学习任务与训练组织论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-f-task-organization/research/w005_methods)
-- 阶段1总体GCL研究认识及P001–P202逐篇记录。
+此前的负样本公式草案、节点—局部上下文共同候选空间和旧主题报告保留为历史资料，不代表当前必须延续的路线。
 
 ## 项目边界
 
-遵守main正式项目任务与决策。当前方法设计继续保留传统节点级真实负样本；未经用户明确授权，不修改Suitable、不启动训练。
+遵守main正式项目目标与决策。当前方法设计继续保留传统节点级真实负样本；未经用户明确授权，不修改Suitable、不启动训练。
