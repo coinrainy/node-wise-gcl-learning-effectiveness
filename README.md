@@ -10,19 +10,13 @@
 - [分支协作规则](AGENTS.md)
 - [项目目标与正式决策](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)
 
-## 当前研究组织
-
-W005采用统一研究过程，不再按三个入口分别开展。B/E/F是论文资产的组织视角，不是方法分类或必须组合的路线。
-
-当前重点是从多篇成熟方法的完整学习过程出发，理解相近学习内容的不同实现、设计动机和取舍，再发展其他合理的完整GCL学习方式。当前尚未形成正式方法候选。
-
 ## 当前方法发展探索
 
-- [负样本整体竞争的多种组织方式比较](research/OPEN_METHOD_DEVELOPMENT_NEGATIVE_COMPETITION_ALTERNATIVES_2026-12-03.md)
+- [负样本学习的论文设计逻辑与方法发展机会](research/OPEN_METHOD_DEVELOPMENT_NEGATIVE_COMPETITION_ALTERNATIVES_2026-12-03.md)
 
-当前同时比较负样本模式混合、集合联合竞争、有效独立数量竞争和组内困难尾部竞争，尚未选定正式方法。上一轮组内幂平均方案只是其中一个基线，不再作为默认主线。
+当前以ProGCL、PNS、NegAmplify、PHASES、NML-GCL、GRAPE、CSGCL、DPCAC、GRAIL等完整方法为依据，比较候选关系、负样本集合组成及训练阶段参与方式。暂不预设必须分组，也不把公式草案作为方法候选。
 
-此前的[节点—局部上下文共同候选空间](research/OPEN_METHOD_DEVELOPMENT_NODE_CONTEXT_JOINT_CANDIDATE_SPACE_2026-12-03.md)已暂时搁置，不作为当前主线。
+此前的[节点—局部上下文共同候选空间](research/OPEN_METHOD_DEVELOPMENT_NODE_CONTEXT_JOINT_CANDIDATE_SPACE_2026-12-03.md)已暂时搁置。
 
 ## 阶段性探索记录
 
