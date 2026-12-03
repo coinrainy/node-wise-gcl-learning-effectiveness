@@ -22,6 +22,7 @@
 - [群体成员的集体作用与个体比较角色](research/OPEN_METHOD_RESEARCH_MEMBER_ROLE_COORDINATION_2026-12-03.md)
 - [关系形成、比较角色分配与训练反馈](research/OPEN_METHOD_RESEARCH_RELATION_FORMATION_AND_FEEDBACK_2026-12-03.md)
 - [训练表示与最终节点表示的关系](research/OPEN_METHOD_RESEARCH_TRAINING_AND_READOUT_REPRESENTATIONS_2026-12-03.md)
+- [对比对象、正向关系与负向作用的不同含义](research/OPEN_METHOD_RESEARCH_CONTRASTIVE_OBJECTS_AND_SIGNALS_2026-12-03.md)
 
 此前三个研究入口目录保留为历史研究资料和不同思考视角，不再作为三个独立对话或必须分别推进的方法路线。
 
@@ -29,7 +30,7 @@
 
 - [B：负样本学习单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research/w005_methods/README.md)
 - [E：群体、成员与多粒度学习单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-e-group-learning/research/w005_methods/README.md)
-- [F：学习任务与训练组织单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/README.md)
+- [F：学习任务与训练组织论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/README.md)
 - [阶段1总体GCL研究认识](research/stage1/final-overall-gcl-understanding-2026-11-29.md)
 - [P001–P202逐篇论文记录](research/paperwise_problem_collection/README.md)
 
