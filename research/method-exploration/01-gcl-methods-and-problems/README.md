@@ -27,6 +27,17 @@
 
 以上是研究质量校准，不是每轮必须填写的固定模板，也不要求所有方法都必须包含群体信息。
 
+
+## 独立研究线（2026-12-03）
+
+为避免此前方法构思对新研究产生路径依赖，已建立独立研究目录：
+
+- [独立研究线说明](independent-start-2026-12-03/README.md)
+- [独立研究状态](independent-start-2026-12-03/STATE.md)
+- [独立研究日志](independent-start-2026-12-03/LOG.md)
+
+该研究线不以本目录既有STATE、LOG和历史候选作为起点，只继承项目目标、正式决策和已完成的B/E/F论文知识资产。后续若继续这条研究线，优先读取上述独立目录，不需要恢复父目录的历史构思过程。
+
 ## 启动本入口
 
 1. 先使用[共用项目背景恢复提示词](../00-CONTEXT-RECOVERY-PROMPT.md)，本轮入口目录填写为`research/method-exploration/01-gcl-methods-and-problems`。
