@@ -1,25 +1,26 @@
 # W005：开放式GCL方法研究
 
-**当前任务：** 开放探索无监督节点级GCL中的不同完整学习方式，逐步发展有价值的方法。
+**当前任务：** 通过多篇成熟GCL方法的横向比较，持续探索不同的完整无监督节点级图对比学习方式。
 
 ## 项目入口
 
 - [项目目标与任务边界](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)
 - [正式研究决策](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/DECISIONS.md)
-- [共同研究指导](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/AGENTS.md)
+- [共同研究指导](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/AGENTS.md)
 - [当前研究状态](research/STATE.md)
 - [研究指南](research/RESEARCH_GUIDE.md)
 
-## 三个研究入口
+## 当前研究
 
-- [01：从已有GCL方法与研究问题出发](research/method-exploration/01-gcl-methods-and-problems/README.md)
-- [02：从不同论文的设计差异与联系出发](research/method-exploration/02-cross-paper-differences-and-connections/README.md)
-- [03：从其他领域的成熟方法出发](research/method-exploration/03-cross-domain-mature-methods/README.md)
-- [三个入口的共同说明](research/method-exploration/README.md)
+以多篇成熟方法的完整学习过程为研究对象，围绕相同或相近的学习内容比较它们在学习对象、关系依据、节点比较、训练目标、编码器更新及最终表示方面的不同设计。
 
-三个入口是不同的初始思考视角，共同探索GCL方法空间；不要求各自形成一个方法，也不要求刻意产生不同成果。
+不以某一篇论文作为新方法起点，不把B/E当作严格方法分类，不预设研究问题、技术路线或创新位置。通过跨论文联系和单篇方法内部的其他实现方式，逐步发展值得研究的完整GCL方法。
 
-## 已有知识
+- [本轮跨论文比较：节点关系、学习角色与训练参与方式](research/OPEN_METHOD_RESEARCH_RELATION_ROLE_COMPARISON_2026-12-03.md)
+
+此前三个研究入口目录保留为历史研究资料和不同思考视角，不再作为三个独立对话或必须分别推进的方法路线。
+
+## 已有知识资产
 
 - [B：负样本学习单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research/w005_methods/README.md)
 - [E：群体、成员与多粒度学习单篇论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning/research/w005_methods/README.md)
@@ -27,10 +28,10 @@
 - [阶段1总体GCL研究认识](research/stage1/final-overall-gcl-understanding-2026-11-29.md)
 - [P001–P202逐篇论文记录](research/paperwise_problem_collection/README.md)
 
-这些成果已经完成，按需调用，不重复全量综述、问题分类和覆盖审查。B/E是重要知识积累，不是固定研究边界。
+这些资产已经建立，按研究需要定向调用，不重新开展全量综述、问题分类和覆盖审查。B/E是重要知识来源，不构成方法边界。
 
-## 新对话恢复
+## 研究记录与边界
 
-读取main的AGENTS、RESEARCH_TOPIC、DECISIONS，以及W005的STATE和RESEARCH_GUIDE；再读取所选入口的README和STATE。按需查阅问题记录，不默认通读全部LOG或所有历史问题案例。
+只记录重要研究认识和实质性进展，不记录每轮分析。区分论文事实、作者实现、作者实验、研究者分析和待验证假设。
 
-未经用户明确授权，不修改Suitable、不启动训练。
+遵守main正式项目边界。未经用户明确授权，不修改Suitable、不启动训练。
