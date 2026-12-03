@@ -12,9 +12,10 @@
 
 ## 当前方法研究
 
+- [全局调度、锚点级调度与候选节点整体参与：完整训练行为比较](research/OPEN_METHOD_RESEARCH_GLOBAL_ANCHOR_CANDIDATE_EXPOSURE_2026-12-03.md)
 - [从负样本选择到负样本暴露：完整方法比较与新的设计问题](research/OPEN_METHOD_RESEARCH_NEGATIVE_EXPOSURE_AND_ANCHOR_PROGRESS_2026-12-03.md)
 
-本轮以AdNGCL v2为近期完整方法参照，并与ProGCL、PNS、NegAmplify、PHASES、NML-GCL、IFL-GCL、GRAPE等比较。当前重点是负样本参与过程的控制粒度：全局训练响应与anchor自身学习进展之间的关系。尚未形成正式方法候选。
+当前研究重点是区分全局调度、锚点级参与控制和候选节点跨锚点整体参与。AdNGCL v2采用每锚点候选池与全局共享激活比例的混合组织。尚未确定正式方法候选，不预设必须组合三个层次。
 
 ## 历史方法发展探索
 
