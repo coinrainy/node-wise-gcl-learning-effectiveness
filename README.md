@@ -18,9 +18,11 @@ W005采用统一研究过程，不再按三个入口分别开展。B/E/F是论�
 
 ## 当前方法发展探索
 
-- [节点—局部上下文共同候选空间：第一轮方法发展探索](research/OPEN_METHOD_DEVELOPMENT_NODE_CONTEXT_JOINT_CANDIDATE_SPACE_2026-12-03.md)
+- [负样本组级竞争：保留全部真实节点的负向组织](research/OPEN_METHOD_DEVELOPMENT_GROUPED_NEGATIVE_COMPETITION_2026-12-03.md)
 
-该原型尚非正式方法候选，具体判断见报告。
+这是当前优先研究的工作原型，尚非正式方法候选。
+
+此前的[节点—局部上下文共同候选空间](research/OPEN_METHOD_DEVELOPMENT_NODE_CONTEXT_JOINT_CANDIDATE_SPACE_2026-12-03.md)已暂时搁置，不作为当前主线。
 
 ## 阶段性探索记录
 
