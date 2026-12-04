@@ -1,3 +1,5 @@
+> **ARCHIVED STATE SNAPSHOT:** This file records the state of `phase2/direction-3` at the time this branch was last active. It is not the current project state and its historical next steps are not active instructions. Use [W005 current STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md).
+
 # Current Research State
 
 ## 当前主题
