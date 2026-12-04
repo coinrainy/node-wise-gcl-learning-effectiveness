@@ -19,6 +19,11 @@
 
 当前没有选定具体研究方向。后续应从完整 GCL 方法的整体学习方式出发重新判断，而不是将节点、边、群体或多来源表示当作待轮换的附加模块。
 
+
+## 当前方法层面研究（2026-12-04）
+
+- [从完整 GCL 训练目标出发的重新研究](reports/OPEN_METHOD_RESEARCH_COMPLETE_GCL_OBJECTIVE_ORGANIZATION_2026-12-04.md)：比较身份匹配、关系分布、负度量学习、训练目标更新及最终节点表示，形成当前工作性研究问题；尚非正式方法候选。
+
 ## 一、节点关系与候选集合组织
 
 - [保留全部真实节点的负样本组级竞争](reports/OPEN_METHOD_DEVELOPMENT_GROUPED_NEGATIVE_COMPETITION_2026-12-03.md)：负样本组级竞争的工作原型。
