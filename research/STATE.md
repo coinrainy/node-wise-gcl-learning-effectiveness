@@ -1,3 +1,5 @@
+> **ARCHIVED STATE SNAPSHOT:** This file records the state of `phase2/integrated-review` at the time this branch was last active. Its old research stages, candidate directions and next steps are not current instructions. Use [W005 current STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md).
+
 # Current Research State
 
 > **2026-11-28 整体整合（当前生效）**：从成熟完整 GCL 和已有效学习方式发展方法，不预设 GRACE、H/Z 或其他默认开发底座。共同证据、方法资产及跨 W 协作见 [main 共同研究基础](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/SHARED_METHOD_DEVELOPMENT.md)，已同步 AGENTS。历史状态、建议及候选保留，旧默认底座/旧下一步不自动恢复；本轮未新增实验授权。
