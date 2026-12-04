@@ -4,7 +4,7 @@
 
 ## 阶段1总体研究认识
 
-- [阶段1最终总体 GCL 认识](stage1/final-overall-gcl-understanding-2026-11-29.md)：总体方法理解、六项专题、研究问题地图及完整学习过程分析。
+- [阶段1最终总体 GCL 认识](stage1/final-overall-gcl-understanding-2026-11-29.md)：总体方法理解、六项专题、研究问题地图及完整学习过程分析。阶段1框架用于理解和比较完整方法；当前方法探索范围以 W005 的 [六条研究路线](../method-research/ROUTES.md) 为准。
 
 ## 逐篇论文问题记录
 
