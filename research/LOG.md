@@ -1,3 +1,14 @@
+## 2026-12-05 — Anchor 与 negative candidate 角色分工核查
+
+- 对照 E2Neg、B²-Sampling、PNS、NegAmplify、HNGCL，并补充 E²GCL 与 2026 年 CGEN，区分 anchor/正样本对齐、真实负候选、共享生成负库和图消息传递上下文四种实际角色。
+- 确认 E2Neg 同时缩减 anchor 与负候选：代表中心承担损失行和负key，非中心节点主要作为中心表示的消息传递输入；固定公开代码的中心交换增强存在原地修改输入、两视图复用同一张量的实现问题。
+- 确认 PNS 与 NegAmplify 保留全体 anchor，但按 anchor 独立形成负候选集合；HNGCL 保留全体真实节点 anchor 和真实负候选，并额外使用所有anchor共享的合成负向量库。
+- 补充 E²GCL：代表节点作为训练anchor，每个anchor从图中采样负样本；其梯度近似分析并不等同于全体anchor训练，也没有确认共享代表负池。
+- B²-Sampling 新证据：KDD正式摘要确认 balanced sampling 选择拓扑/表示多样的负pair、biased sampling按slow-learning信号修订难学pair；作者主页确认HeCo+B²是对官方HeCo代码添加BBSampling模块，并展示GCA+B²同质图结果。HeCo基础代码全部目标节点均承担anchor；但B²修改代码Drive链接无法取得，不能认证B²实际保留的anchor行或负pair更新细节。已将证据边界补入B资产。
+- 检查 2026 年 CGEN：所有节点作为anchor，但每个anchor只依据第二近簇选择一个全局真实代表节点，再构造混合负样本；不是共享真实代表节点embedding池直接进入所有anchor分母。
+- 当前判断：在已核查方法中未发现完整的“全体anchor + 同一共享代表性真实节点负key池”实现；但该角色组合本身不足以构成方法贡献，且可能使代表节点累积过强的负key梯度。暂不建立方法候选。
+- 更新 W005 STATE 与 B²-Sampling 单篇资产；未修改 Suitable，未启动训练。
+
 ## 2026-12-05 — 评估“负样本之间的关系”研究入口
 
 - 重新核查 InfoNCE 的负样本梯度结构，明确共同分母带来候选间竞争，但标准目标没有显式的负样本—负样本相似度项。
