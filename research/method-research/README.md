@@ -18,6 +18,7 @@
 - [全局调度、锚点级调度与候选整体参与](reports/OPEN_METHOD_RESEARCH_GLOBAL_ANCHOR_CANDIDATE_EXPOSURE_2026-12-03.md)：不同负样本参与组织方式的完整比较。
 - [负样本暴露与锚点学习进展](reports/OPEN_METHOD_RESEARCH_NEGATIVE_EXPOSURE_AND_ANCHOR_PROGRESS_2026-12-03.md)：从候选选择转向实际训练暴露的研究认识。
 - [候选节点集合上的关系目标](reports/OPEN_METHOD_RESEARCH_CANDIDATE_RELATION_TARGETS_2026-12-03.md)：同一候选集合上的关系目标组织比较。
+- [双向交叉候选排序学习](reports/OPEN_METHOD_RESEARCH_BIDIRECTIONAL_CROSS_CANDIDATE_RANKING_2026-12-04.md)：拓扑候选集合内按属性关系排序、属性候选集合内按拓扑关系排序的完整工作性方法；尚未登记正式候选。
 - [对比对象、正向关系与负向作用](reports/OPEN_METHOD_RESEARCH_CONTRASTIVE_OBJECTS_AND_SIGNALS_2026-12-03.md)：不同对比对象和训练信号的含义。
 - [负样本集合与群体关系对象](reports/OPEN_METHOD_RESEARCH_NEGATIVE_SET_AND_GROUP_RELATION_OBJECTS_2026-12-04.md)：负样本集合与群体内部关系的两种完整构思。
 - [群体条件负向贡献一致性（已暂缓优先）](reports/OPEN_METHOD_RESEARCH_GROUP_CONDITIONED_NEGATIVE_MASS_CONSISTENCY_2026-12-04.md)：跨视图群体负向质量一致性，后续复核后暂缓。
