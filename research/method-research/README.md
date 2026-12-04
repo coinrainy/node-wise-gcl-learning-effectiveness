@@ -10,6 +10,12 @@
 - [当前研究状态](../STATE.md)：唯一当前状态入口。
 - [论文使用记录](PAPER_USAGE.md)：记录实质参与方法研究的论文及其使用情况，帮助跨对话接续。
 
+
+
+## 当前优先研究方向（2026-12-04）
+
+- [属性与结构分支的独立节点对比学习及融合](reports/OPEN_METHOD_RESEARCH_ATTRIBUTE_STRUCTURE_SEPARATE_CONTRAST_2026-12-04.md)：新一轮路线5工作性方向；关注属性与结构来源分别进行节点区分学习，以及最终融合表示如何训练。尚未登记正式方法候选。
+
 ## 一、节点关系与候选集合组织
 
 - [保留全部真实节点的负样本组级竞争](reports/OPEN_METHOD_DEVELOPMENT_GROUPED_NEGATIVE_COMPETITION_2026-12-03.md)：负样本组级竞争的工作原型。
