@@ -4,7 +4,8 @@
 
 ## 当前研究入口
 
-- [节点多层表示序列对比（最新工作性研究）](research/OPEN_METHOD_RESEARCH_NODE_DEPTH_PROFILE_CONTRAST_2026-12-04.md)
+- [节点多层表示的节点身份级联合竞争（最新深入研究）](research/OPEN_METHOD_RESEARCH_NODE_DEPTH_PROFILE_JOINT_COMPETITION_2026-12-04.md)
+- [节点多层表示序列对比（前序工作性研究）](research/OPEN_METHOD_RESEARCH_NODE_DEPTH_PROFILE_CONTRAST_2026-12-04.md)
 - [路线3与路线2：完整学习方式探索（前序并行探索）](research/OPEN_METHOD_RESEARCH_ROUTE3_ROUTE2_COMPLETE_LEARNING_2026-12-04.md)
 
 - [共享群体上下文下的成员相对相似度（暂缓具体实现）](research/OPEN_METHOD_RESEARCH_SHARED_CONTEXT_RESIDUAL_SIMILARITY_2026-12-04.md)
