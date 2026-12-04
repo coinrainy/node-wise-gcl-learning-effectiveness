@@ -58,6 +58,11 @@
 - [节点关系、学习角色与训练参与方式](reports/OPEN_METHOD_RESEARCH_RELATION_ROLE_COMPARISON_2026-12-03.md)：跨论文研究认识。
 - [当前研究复盘与组织调整](reports/OPEN_METHOD_RESEARCH_REVIEW_AND_REORGANIZATION_2026-12-03.md)：对早期研究扩张、方法发展不足和后续调整的复盘。
 
+
+## 五、训练过程与动态任务参与
+
+- [节点身份学习与局部上下文任务的动态参与](reports/OPEN_METHOD_RESEARCH_DYNAMIC_NODE_CONTEXT_TASK_PARTICIPATION_2026-12-04.md)：所有节点持续进行身份对比，局部邻域对比按节点状态动态参与；当前为工作性方向，任务参与依据和邻域比较目标尚未确定。
+
 ## 使用说明
 
 - 报告文件名保留原样，以维持报告之间的相互引用和历史可追溯性。
