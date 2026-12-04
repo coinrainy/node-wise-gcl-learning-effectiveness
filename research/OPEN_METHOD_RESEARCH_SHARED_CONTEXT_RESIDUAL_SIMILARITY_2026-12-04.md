@@ -64,36 +64,11 @@ r_{ig}^{(v)}=\frac{\hat h_i^{(v)}-c_g^{(v)}}{2},\quad a_{ig}>0.
 先保留所有节点间都可比较的全局相似度：
 
 \[
-k_{\mathrm{global}}(i,j)=
-\frac{h_i^\top h_j}
-{(\|h_i\|+\epsilon)(\|h_j\|+\epsilon)}.
+k_{\mathrm{global}}^{(u,v)}(i,j)
+=\langle\hat h_i^{(u)},\hat h_j^{(v)}\rangle.
 \]
 
-为避免把极小残差单独归一化后放大，定义有界相对偏差：
-
-\[
-\tilde r_{ig}^{(v)}
-=
-\frac{h_i^{(v)}-c_g^{(v)}}
-{\|h_i^{(v)}\|+\|c_g^{(v)}\|+\epsilon}.
-\]
-
-其范数不超过1。将成员归属权重作L2归一：
-
-\[
-a_{ig}=\frac{W_{ig}}{\sqrt{\sum_qW_{iq}^2}}.
-\]
-
-然后定义共享上下文残差核：
-
-\[
-k_{\mathrm{res}}^{(u,v)}(i,j)
-=
-\sum_g a_{ig}a_{jg}
-\left\langle
-\tilde r_{ig}^{(u)},\tilde r_{jg}^{(v)}
-\right\rangle.
-\]
+前一节定义的 \(r_{ig}^{(v)}\) 已按统一尺度2缩放，因此小残差不会被单独归一化放大。
 
 最终用于节点对比的相似度为：
 
