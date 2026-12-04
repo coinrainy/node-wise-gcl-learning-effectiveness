@@ -4,7 +4,7 @@
 
 ## B：节点关系与负样本学习
 
-Node Similarity、NeRS、GraphRank、SUGRL、HCHSM、PHASES、NegAmplify、NML-GCL、IFL-GCL、ProGCL、PNS、E2Neg。
+Node Similarity、NeRS、GraphRank、SUGRL、HCHSM、PHASES、NegAmplify、NML-GCL、IFL-GCL、ProGCL、PNS、E2Neg、B²-Sampling、HNGCL。
 
 ## E：群体、成员与多粒度学习
 
@@ -12,11 +12,11 @@ ASP 2023、MUSE、CAMEL、GCLPS、NCLA、N2N、FOSSIL、CurGL、AFECL、TriCL、
 
 ## F：学习任务与训练组织
 
-SimGRL、RELGCL、RGRL、G-Zoom、ControlG、NHGMI、LCN、ASPECT v2、SAGCL、AlignGate v3、GRASS、HDMI、MUL、C2F。
+SimGRL、RELGCL、RGRL、G-Zoom、ControlG、NHGMI、LCN、ASPECT v2、SAGCL、AlignGate v3、GRASS、HDMI、MUL、C2F、E²GCL。
 
 ## 其他曾用于定向比较的论文
 
-SGRL、ConGM、ECLiP、CGMN、SSGE。
+SGRL、ConGM、ECLiP、CGMN、SSGE、CGEN（2026）。
 
 ## 使用说明
 
