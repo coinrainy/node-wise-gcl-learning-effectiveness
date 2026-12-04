@@ -38,7 +38,7 @@ B/E/F 是知识资产的组织方式，不是必须遵循的研究路线，也�
 
 ## 5. W005 研究方式
 
-W005 的具体研究规则由其根目录 `AGENTS.md` 维护。新对话默认恢复 main 的 AGENTS、RESEARCH_TOPIC、DECISIONS，以及 W005 的 AGENTS、STATE 和六条路线说明。
+W005 的具体研究规则由其根目录 `AGENTS.md` 维护。新对话默认恢复 main 的 AGENTS、RESEARCH_TOPIC、DECISIONS，以及 W005 的 AGENTS、STATE、六条路线说明和 PAPER_USAGE 论文使用记录。
 
 不要在 main 中重复维护 W005 的方法构思细则、候选报告或研究过程；项目目标和正式决策写入 main，当前研究状态与历史过程写入 W005。
 
