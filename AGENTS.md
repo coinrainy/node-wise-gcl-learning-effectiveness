@@ -1,9 +1,9 @@
-# F分支：学习任务与训练组织论文资产
+# F：GCL 学习对象与训练组织论文资产
 
-本分支只维护F方向的单篇论文研究资产及其必要导航。
+本分支只保存不同学习对象、表示来源和训练组织相关的单篇论文研究文档，供 W005 按当前研究问题定向调用。F 是资料组织视角，不是用户兴趣排序、固定研究路线或必须采用的方法类型。
 
-- 项目目标、正式约束和共同规则以[main](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/main)为准。
-- 当前活跃研究以[W005总体分支](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-open-gcl)为准。
-- 单篇论文资产见[方法目录](research/w005_methods/README.md)。
-- 不从本分支历史轮次、报告标题或旧建议自动恢复研究任务。
-- 更新论文文档时区分论文事实、作者实现、作者实验、研究者分析和未知内容。
+- 资产目录：[research/w005_methods/README.md](research/w005_methods/README.md)
+- 当前项目目标和硬约束以 [main](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/main) 为准。
+- 当前研究问题、兴趣和方法状态以 [W005](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-open-gcl) 为准。
+
+单篇文档可能涉及不同任务或相邻领域，不能仅凭收录就认定其符合项目全部约束。文档中的历史研究者分析、候选方向或后续建议不构成当前研究指令。使用时核对实际学习对象、目标、梯度更新和最终节点读出，并区分论文事实、作者实现、作者实验和研究者分析。

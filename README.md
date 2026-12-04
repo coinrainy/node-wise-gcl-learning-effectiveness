@@ -1,13 +1,11 @@
-# W005-F：学习任务与训练组织论文资产
+# F：GCL 学习对象与训练组织论文资产
 
-本分支保存多种学习要求、表示来源、参数共享、训练协调及最终节点读出相关的单篇GCL论文文档，作为W005开放式研究可调用的知识来源。
+本分支是论文知识资产库，不是当前方法研究分支。
 
 ## 入口
 
-- [单篇论文资产目录](research/w005_methods/README.md)
-- [分支状态](research/STATE.md)
-- [简要使用说明](research/RESEARCH_GUIDE.md)
-- [W005当前研究](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-open-gcl)
-- [项目目标](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_TOPIC.md)
+- [单篇论文资产索引](research/w005_methods/README.md)
+- [当前开放式 GCL 研究](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-open-gcl)
+- [项目目标与正式约束](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/main)
 
-本分支是论文知识资产库，不是当前项目选题或方法发展路线。
+F 收录不同图观察、学习对象、表示来源、参数更新和最终节点读出相关论文。它与 B/E 不是互斥分类，也不代表用户偏好多任务协同或某种固定训练方式。当前研究方向以 W005 STATE 和用户最新反馈为准。
