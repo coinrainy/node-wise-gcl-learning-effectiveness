@@ -95,9 +95,9 @@ k_{\mathrm{global}}^{(u,v)}(i,j)
 \left[
 \hat h_i^{(v)}
 \;\Vert\;
-\sqrt{\lambda}\,a_{i1}\tilde r_{i1}^{(v)}
+\sqrt{\lambda}\,a_{i1}r_{i1}^{(v)}
 \;\Vert\cdots\Vert\;
-\sqrt{\lambda}\,a_{iK}\tilde r_{iK}^{(v)}
+\sqrt{\lambda}\,a_{iK}r_{iK}^{(v)}
 \right].
 \]
 
