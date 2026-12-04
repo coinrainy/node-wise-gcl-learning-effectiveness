@@ -1,30 +1,25 @@
-# W005研究资料导航
+# W005 研究资料导航
 
-**当前任务：** 开放探索无监督节点级GCL中的不同完整学习方式，逐步发展有价值的方法。
+本文件只负责导航；项目规则见仓库根目录 `AGENTS.md)，当前进度见本文件夹中的 `STATE.md)。
 
-## 新对话恢复
+## 当前研究
 
-1. 读取main的`AGENTS.md`、`research/RESEARCH_TOPIC.md`和`research/DECISIONS.md`。
-2. 读取W005的`STATE.md`和`RESEARCH_GUIDE.md`。
-3. 选择一个[方法研究入口](method-exploration/README.md)，读取该入口的README和STATE。
-4. 根据当前研究需要调用论文资产；不重新开展已经完成的全量综述、问题分类和覆盖审查。
+- [当前状态](STATE.md)
+- [研究日志](LOG.md)
+- [六条开放研究路线](method-research/ROUTES.md)
+- [方法研究报告索引](method-research/README.md)
+- [知识资产导航](knowledge/README.md)
 
-## 三个研究入口
+## 文件职责
 
-- [01：从已有GCL方法与研究问题出发](method-exploration/01-gcl-methods-and-problems/README.md)
-- [02：从不同论文的差异与联系出发](method-exploration/02-cross-paper-differences-and-connections/README.md)
-- [03：从其他领域的成熟方法出发](method-exploration/03-cross-domain-mature-methods/README.md)
+- `STATE.md)：当前唯一状态入口。
+- `LOG.md)：研究过程与调整历史。
+- `method-research/`：六条路线说明及所有方法研究报告的统一索引。
+- `knowledge/`：阶段1总体认识、P001–P202 记录和 B/E 综合梳理。
+- `archive/`：已退出当前工作流程的旧研究入口和历史启动材料。
 
-三个入口是不同的初始思考视角，共同服务于一个研究目标；不要求分别产出方法，也不强制组合或刻意制造差异。对话各自维护记录，研究过程中可以按需跨入口参考。
+## 重要说明
 
-## 主要知识资产
+当前采用统一的开放式方法研究，不再使用三个独立研究入口。B/E/F 是论文资产分支，不是必须选择的研究路线。保留传统节点级真实负样本学习是项目约束，但不等于固定 InfoNCE 或要求方法创新围绕负样本展开。
 
-- [B：负样本学习论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-b-negative-learning/research/w005_methods/README.md)
-- [E：群体、成员与多粒度学习论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning/research/w005_methods/README.md)
-- [F：学习任务与训练组织论文资产](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-f-task-organization/research/w005_methods/README.md)
-- [阶段1总体GCL研究认识](stage1/final-overall-gcl-understanding-2026-11-29.md)
-- [P001–P202逐篇论文记录](paperwise_problem_collection/README.md)
-
-这些基础研究已经完成，按当前问题选择性调用。B/E是重要知识来源，但不是固定边界。
-
-未经用户明确授权，不修改Suitable、不启动训练。
+按需调用论文资产和历史报告；不重新开展已经完成的全量综述、问题分类和覆盖审查。未经用户明确授权，不修改 Suitable、不启动训练。
