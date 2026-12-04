@@ -70,4 +70,4 @@
 
 首轮比较了N2N、SUGRL、NCLA、G-Zoom、FOSSIL、CurGL、HCHSM、ControlG、NHGMI、PHASES、NegAmplify等方法。详细依据和当前工作性构思见[动态节点—邻域任务参与报告](method-research/reports/OPEN_METHOD_RESEARCH_DYNAMIC_NODE_CONTEXT_TASK_PARTICIPATION_2026-12-04.md)。
 
-**下一步：** 比较两种无标签任务参与依据：不同图观察下的邻域成员一致程度，以及邻域表示的一致程度。随后再决定邻域任务的具体比较对象。当前方向仍是工作性研究，不是正式方法候选。
+**下一步：** 优先研究邻居表示的一致程度，判断节点的邻域均值是否稳定；不把随机删边下的两视图邻居集合重叠率作为默认判据。进一步比较邻居两两相似度与随机子集均值一致性，再决定邻域任务的具体比较对象。当前方向仍是工作性研究，不是正式方法候选。
