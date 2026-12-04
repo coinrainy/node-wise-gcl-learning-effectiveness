@@ -12,7 +12,7 @@
 正式边界以 main 为准：
 - `research/RESEARCH_TOPIC.md`：研究对象、预训练要求和冻结表示评价；
 - `research/DECISIONS.md`：正式研究决策，当前有效的 D001 不主动重开“图传播与对比学习协同”方向；
-- `research/RESEARCH_INTERESTS.md`：用户对 GCL 研究问题的兴趣，仅作软参考，不是项目约束或方法类型偏好。
+- main 的 [`research/RESEARCH_INTERESTS.md`](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_INTERESTS.md)：用户对 GCL 研究问题的兴趣，仅作软参考，不是项目约束或方法类型偏好。
 
 未经用户明确授权，不修改 Suitable、不启动训练。
 
