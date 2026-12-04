@@ -23,7 +23,9 @@
 
 - [从完整 GCL 训练目标出发的重新研究](reports/OPEN_METHOD_RESEARCH_COMPLETE_GCL_OBJECTIVE_ORGANIZATION_2026-12-04.md)：曾比较身份匹配、关系分布、负度量学习及候选目标组织；保留为历史研究记录，不作为当前默认研究问题。
 
-## 一、节点关系与候选集合组织
+## 历史报告索引（按主题整理，以下均非当前研究方向）
+
+### 历史主题一：节点关系与候选集合组织
 
 - [保留全部真实节点的负样本组级竞争](reports/OPEN_METHOD_DEVELOPMENT_GROUPED_NEGATIVE_COMPETITION_2026-12-03.md)：负样本组级竞争的工作原型。
 - [负样本学习的论文设计逻辑与方法发展机会](reports/OPEN_METHOD_DEVELOPMENT_NEGATIVE_COMPETITION_ALTERNATIVES_2026-12-03.md)：B/E 论文比较与负样本学习设计差异。
@@ -39,7 +41,7 @@
 - [群体级有符号关系目标（基础形式）](reports/OPEN_METHOD_RESEARCH_GROUP_LEVEL_SIGNED_RELATIONAL_TARGET_2026-12-04.md)：固定粒度的基础形式，后续发展为自适应比较粒度。
 - [自适应比较粒度](reports/OPEN_METHOD_RESEARCH_ADAPTIVE_RELATIONAL_GRANULARITY_2026-12-04.md)：局部邻居纯度控制成员级/群体级目标分配；当前贡献边界仍窄，未形成正式候选。
 
-## 二、群体、成员与局部上下文
+### 历史主题二：群体、成员与局部上下文
 
 - [局部成员作为第三方关系证据](reports/OPEN_METHOD_RESEARCH_CONTEXT_WITNESSED_NODE_RELATIONS_2026-12-04.md)：两种由局部成员参与节点关系判断的完整工作性组织。
 - [群体外部关系分布](reports/OPEN_METHOD_RESEARCH_GROUP_EXTERNAL_RELATION_PROFILE_2026-12-04.md)：将群体对外部节点的关系分布作为学习对象的概念方向。
@@ -52,7 +54,7 @@
 - [群体成员比较与负样本集合比较](reports/OPEN_METHOD_RESEARCH_ROUTE3_ROUTE2_COMPLETE_LEARNING_2026-12-04.md)：路线3与路线2下的两种完整学习构思。
 - [上下文角色与候选竞争的开放拓展](reports/OPEN_METHOD_RESEARCH_OPEN_EXPANSION_CONTEXT_ROLES_AND_CANDIDATE_COMPETITION_2026-12-04.md)：从多条路线重新拓展完整学习组织。
 
-## 三、多深度、多粒度与最终节点表示
+### 历史主题三：多深度、多粒度与最终节点表示
 
 - [群体任务与节点任务的深度分工（已复核）](reports/OPEN_METHOD_RESEARCH_DEPTH_ASSIGNED_GROUP_NODE_CONTRAST_2026-12-04.md)：中间层群体任务与最终层节点任务；已有近邻较多，暂不优先。
 - [节点关系随 GNN 深度变化](reports/OPEN_METHOD_RESEARCH_DEPTH_TRANSITION_RELATION_PROFILE_2026-12-04.md)：从多深度身份集合转向节点关系随网络深度变化的工作性方向。
@@ -62,7 +64,7 @@
 - [多粒度任务与最终节点表示](reports/OPEN_METHOD_RESEARCH_ROUTE4_ROUTE5_FINAL_REPRESENTATION_2026-12-04.md)：路线4/5下的整体方法组织认识，尚无明确实现。
 - [训练表示与最终节点表示](reports/OPEN_METHOD_RESEARCH_TRAINING_AND_READOUT_REPRESENTATIONS_2026-12-03.md)：训练期辅助表示如何影响最终冻结读出。
 
-## 四、跨论文认识与阶段复盘
+### 历史主题四：跨论文认识与阶段复盘
 
 - [增强变化、关系一致性与任务相关不变性](reports/OPEN_METHOD_RESEARCH_AUGMENTATION_AND_RELATIONAL_INVARIANCE_2026-12-03.md)：跨论文比较不同图观察和关系保持要求。
 - [节点身份保持与关系背景变化](reports/OPEN_METHOD_RESEARCH_IDENTITY_INVARIANCE_AND_RELATIONAL_CHANGE_2026-12-03.md)：节点身份与关系变化的研究认识。
@@ -72,11 +74,11 @@
 - [当前研究复盘与组织调整](reports/OPEN_METHOD_RESEARCH_REVIEW_AND_REORGANIZATION_2026-12-03.md)：对早期研究扩张、方法发展不足和后续调整的复盘。
 
 
-## 五、训练过程与动态任务参与
+### 历史主题五：训练过程与动态任务参与
 
 - [节点身份学习与局部上下文任务的动态参与](reports/OPEN_METHOD_RESEARCH_DYNAMIC_NODE_CONTEXT_TASK_PARTICIPATION_2026-12-04.md)：所有节点持续进行身份对比，局部邻域对比按节点状态动态参与；当前为工作性方向，任务参与依据和邻域比较目标尚未确定。
 
-## 六、局部上下文对象与动态参与
+### 历史主题六：局部上下文对象与动态参与
 
 - [动态局部上下文对象学习](reports/OPEN_METHOD_RESEARCH_DYNAMIC_EGO_CONTEXT_OBJECT_LEARNING_2026-12-04.md)：将动态参与单位从节点中心改为重叠局部上下文对象，区分中心、成员及整体上下文角色；当前为工作性路线。
 
