@@ -16,3 +16,30 @@ KDD摘要和作者报告将biased sampling描述为学习并纠正高风险negat
 
 ## B10-H2 访问补核
 定位到[作者高校个人主页PDF入口](https://linyun.info/publications/kdd23a.pdf)，主页确列论文，但当前PDF连接超时；ACM DOI及PDF仍403；DDST入口超时。进一步打开[作者B²-Sampling项目主页](https://sites.google.com/view/b2-sampling/home)：主页明确说明最短路径距离用于采样不同距离的负样本，覆盖从局部到全局的拓扑多样性；同时展示GCA+B²同质图敏感性/收敛分析。主页可见的代码入口仍是HeCo+B²-Sampling，并明确说明该代码是在官方HeCo代码上添加B²模块；未提供可验证的GCA+B²完整实现。因此可以确认作者在GCA同质图上做过实验性展示，但不能据此恢复同质节点级GCA实现细节或推断HeCo代码中的模块与GCA损失完全相同。保持biased sampling更新规则、核心公式、GCA实现、标签/类别数边界及最终冻结读出未核。未用HeCo异构任务推断GCA同质节点负目标。
+
+## 2026-12-05 — anchor覆盖与负样本pair角色补充核查
+
+### 新增可核实的作者证据
+
+作者项目主页明确说明：B²-Sampling是对已有GCL方法的插件式扩展；其HeCo+B²代码是在官方HeCo代码上添加BBSampling模块，作者主页还展示了GCA+B²在同质图上的敏感性/收敛实验。但主页没有提供可核验的GCA+B²代码。HeCo+B²代码链接指向Google Drive共享文件夹，本轮无法取得文件；作者高校主页PDF、ACM全文入口也未能取得可读全文。因此，以下严格区分HeCo基础实现和B²-Sampling实际实现。
+
+### HeCo基础实现中的角色（已静态核查，不等于B²代码）
+
+官方HeCo固定版本的 `code/module/contrast.py` 对目标类型的全部节点构造跨视图相似矩阵。矩阵每一行都参与正样本集合概率的归一化和损失平均，因此HeCo基础方法中全部目标节点均承担anchor角色；每个anchor的正样本由 `pos` 矩阵指定，其他目标节点进入其候选比较范围。
+
+官方作者仓库：
+- [HeCo训练入口](https://github.com/liun-online/HeCo/blob/main/code/main.py)
+- [HeCo对比目标](https://github.com/liun-online/HeCo/blob/20e8ca2042838877b2c815279920218b6bbea1db/code/module/contrast.py)
+
+B²作者主页说明其HeCo版本在基础代码上添加BBSampling模块，这使“保留HeCo原有目标节点anchor覆盖、改变负pair参与”成为合理的工作性理解；但由于B²实际代码不可访问，**尚不能确认每个anchor行是否始终保留、负pair如何筛选/修正、被修正的pair是否进入正项或仅退出负项**。不得将HeCo基础代码直接当作B²实现证据。
+
+### 对B²角色组织的当前结论
+
+目前可确认的采样单位是anchor—candidate负样本对，而不是已经确认的一组全局共享代表节点ID。balanced sampling根据拓扑距离与表示距离选择具有代表性的负pair；biased sampling根据slow-learning信号修订难以学习的pair关系。由于论文全文、算法公式和B²代码均未取得，尚不能判断pair选择是在每个anchor内部独立完成，还是在全图pair集合上统一组织；也不能确认是否有部分anchor没有负pair、是否使用统一共享候选池。
+
+因此：
+- 可以把B²作为“全体anchor可能保留、负pair按关系与覆盖进行调整”的重要近邻；
+- 不能把它描述成“所有anchor共享同一组代表性真实节点负样本”；
+- 不能据此声称该角色组织已被B²完整覆盖，也不能声称它未被覆盖。
+
+本轮只补充了作者主页、HeCo基础代码和证据边界，没有补造B²算法细节，也没有运行代码。
