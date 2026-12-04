@@ -8,6 +8,7 @@
 - [研究日志](LOG.md)
 - [六条主要研究路线](method-research/ROUTES.md)
 - [方法研究报告索引](method-research/README.md)
+- [论文使用记录](method-research/PAPER_USAGE.md)
 - [知识资产导航](knowledge/README.md)
 
 ## 文件职责

@@ -8,7 +8,7 @@
 
 1. 阅读 main 的 `AGENTS.md`、`research/RESEARCH_TOPIC.md`、`research/DECISIONS.md`。
 2. 阅读本分支的 `AGENTS.md`、`research/STATE.md`、`research/method-research/ROUTES.md`。
-3. 需要了解历史构思时，查阅 [方法研究报告索引](research/method-research/README.md)；需要恢复已有论文知识时，查阅 [知识资产导航](research/knowledge/README.md)。
+3. 阅读 [论文使用记录](research/method-research/PAPER_USAGE.md)，了解近期实质使用过的论文；需要了解历史构思时，查阅 [方法研究报告索引](research/method-research/README.md)；需要恢复已有论文知识时，查阅 [知识资产导航](research/knowledge/README.md)。
 
 当前只有一个统一的方法研究入口。此前的三个独立研究入口已经归档，不再作为新对话启动方式。
 
@@ -22,6 +22,7 @@
 | [research/README.md](research/README.md) | 研究资料导航 |
 | [method-research/ROUTES.md](research/method-research/ROUTES.md) | 六条开放研究路线 |
 | [method-research/README.md](research/method-research/README.md) | 历史方法报告索引 |
+| [method-research/PAPER_USAGE.md](research/method-research/PAPER_USAGE.md) | 跨对话论文使用记录 |
 | [knowledge/README.md](research/knowledge/README.md) | 论文与阶段1知识资产 |
 | [archive/README.md](research/archive/README.md) | 历史资料说明 |
 
