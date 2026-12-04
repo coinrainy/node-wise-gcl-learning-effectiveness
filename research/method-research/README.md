@@ -16,6 +16,12 @@
 
 - [属性与结构分支的独立节点对比学习及融合](reports/OPEN_METHOD_RESEARCH_ATTRIBUTE_STRUCTURE_SEPARATE_CONTRAST_2026-12-04.md)：新一轮路线5工作性方向；关注属性与结构来源分别进行节点区分学习，以及最终融合表示如何训练。尚未登记正式方法候选。
 
+
+## 当前探索方向（2026-12-04）
+
+- [节点匹配与边匹配共同训练节点表示](reports/OPEN_METHOD_RESEARCH_NODE_EDGE_MATCHING_2026-12-04.md)：路线4/1的初步工作性方向，研究节点身份匹配与端点驱动的边级匹配如何共同训练节点表示；ConGM完整论文仍待核查。
+- [属性与结构分支的独立节点对比学习及融合（已停止推进）](reports/OPEN_METHOD_RESEARCH_ATTRIBUTE_STRUCTURE_SEPARATE_CONTRAST_2026-12-04.md)：保留为历史工作性构思，不再作为当前接续方向。
+
 ## 一、节点关系与候选集合组织
 
 - [保留全部真实节点的负样本组级竞争](reports/OPEN_METHOD_DEVELOPMENT_GROUPED_NEGATIVE_COMPETITION_2026-12-03.md)：负样本组级竞争的工作原型。
