@@ -1,13 +1,10 @@
-# B分支：节点级比较关系与负样本学习论文资产
+# B：节点比较关系与负样本学习论文资产
 
-本分支维护与节点级比较关系、正负样本组织及负样本学习有关的单篇论文资产。B是文献检索和知识整理入口，不是封闭的方法分类，也不代表当前研究必须沿着某一种负样本技术路线发展。
+本分支只保存相关 GCL 论文的单篇研究文档，供 W005 按当前研究问题定向调用。B 是资料组织视角，不是封闭的方法分类、用户兴趣排序或当前研究方向。
 
-B不局限于负样本采样、筛选或加权。相关研究还包括正负关系如何形成、哪些真实节点或其他对象参与比较、候选集合与实际比较集合如何确定、不同比较目标如何组织，以及这些学习信号如何共同影响编码器和最终节点表示。
+- 资产目录：[research/w005_methods/README.md](research/w005_methods/README.md)
+- 未完成全文/实现核查的线索：[research/w005_gcl_method_leads](research/w005_gcl_method_leads)
+- 当前项目目标和硬约束以 [main](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/main) 为准。
+- 当前研究问题、兴趣和方法状态以 [W005](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-open-gcl) 为准。
 
-B与E不是互斥分类。同一篇论文可能同时涉及节点正负关系、群体和成员学习；需要时应跨分支读取相关论文，不因论文存放位置限制理解或构思。也不要把B与E的交叉理解为必须拼接两个局部模块。
-
-- 项目目标、正式约束和共同规则以[main](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/main)为准。
-- 当前活跃研究以[W005总体分支](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-open-gcl)为准。
-- 单篇论文资产见[方法目录](research/w005_methods/README.md)。
-- 不从本分支历史轮次、报告标题或旧建议自动恢复研究任务。
-- 更新论文文档时区分论文事实、作者实现、作者实验、研究者分析和未知内容。
+单篇文档可能包含历史研究者分析、候选方向或后续建议。这些内容只用于追溯当时的研究判断，不构成当前研究指令、用户偏好或创新限制。更新或使用论文文档时，区分论文事实、作者实现、作者实验、研究者分析和未知内容；重要结论回到原文及作者代码核查。
