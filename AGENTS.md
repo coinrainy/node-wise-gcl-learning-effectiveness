@@ -12,6 +12,8 @@
 
 main 是项目目标与正式决策的权威入口；当前具体方法研究由 W005 分支负责。
 
+用户对 GCL 研究问题的兴趣单独记录在 [RESEARCH_INTERESTS](research/RESEARCH_INTERESTS.md)。它只是方法构思时的软参考，不是正式项目约束、固定方法类型或创新限制；不得用它覆盖用户最新反馈。
+
 ## 2. 项目目标
 
 面向真实同配属性图开展无监督节点级 GCL 研究，充分利用已有研究积累，发展有独立研究贡献、能够改善冻结节点表示分类效果的完整方法。具体任务边界以 [RESEARCH_TOPIC](research/RESEARCH_TOPIC.md) 为准，正式决策以 [DECISIONS](research/DECISIONS.md) 为准。
@@ -38,7 +40,7 @@ B/E/F 是知识资产的组织方式，不是必须遵循的研究路线，也�
 
 ## 5. W005 研究方式
 
-W005 的具体研究规则由其根目录 `AGENTS.md` 维护。新对话默认恢复 main 的 AGENTS、RESEARCH_TOPIC、DECISIONS，以及 W005 的 AGENTS、STATE、六条路线说明和 PAPER_USAGE 论文使用记录。
+W005 的具体研究规则由其根目录 `AGENTS.md` 维护。新对话默认恢复 main 的 AGENTS、RESEARCH_TOPIC、DECISIONS、RESEARCH_INTERESTS，以及 W005 的 AGENTS、STATE、六条路线说明和 PAPER_USAGE 论文使用记录。
 
 不要在 main 中重复维护 W005 的方法构思细则、候选报告或研究过程；项目目标和正式决策写入 main，当前研究状态与历史过程写入 W005。
 
