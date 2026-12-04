@@ -1,3 +1,5 @@
+> **ARCHIVED EXPERIMENT STATE:** This file records the status of the Cora group-weak-relations experiment at the time this branch was active. It is not the current project state or a current method direction. Use [W005 current STATE](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md).
+
 # Current Research State
 
 > 当前工作分支：`codex/group-weak-relations-cora`
