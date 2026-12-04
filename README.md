@@ -4,7 +4,8 @@
 
 ## 当前研究入口
 
-- [群体整体与成员相对差异的联合对比学习（当前研究）](research/OPEN_METHOD_RESEARCH_GROUP_MEAN_MEMBER_RESIDUAL_2026-12-04.md)
+- [共享群体上下文下的成员相对相似度（当前研究）](research/OPEN_METHOD_RESEARCH_SHARED_CONTEXT_RESIDUAL_SIMILARITY_2026-12-04.md)
+- [群体整体与成员相对差异的联合对比学习（前序实现）](research/OPEN_METHOD_RESEARCH_GROUP_MEAN_MEMBER_RESIDUAL_2026-12-04.md)
 
 - [B/E论文资产全面梳理与GCL方法路线重组](research/OPEN_METHOD_RESEARCH_BE_ASSET_REVIEW_AND_ROUTE_REBUILD_2026-12-03.md)
 - [方法路线组合：基于B/E全面梳理的路线重组](research/OPEN_METHOD_RESEARCH_ROUTE_PORTFOLIO_2026-12-03.md)
