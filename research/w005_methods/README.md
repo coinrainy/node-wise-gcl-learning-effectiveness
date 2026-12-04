@@ -94,7 +94,7 @@
 | [TS](Temperature_Schedules.md) | 跨领域，原文及SimCLR主代码已核；MoCo/评价实现待核 |
 | [Topology_Preserving_Hypergraph_GCL.md](Topology_Preserving_Hypergraph_GCL.md) | *Topology-Preserving and Structure-Aware (Hyper)graph Contrastive Learning for Node Classification*（2025） ／ 摘要与附录 A 可读 ／ 图/超图结构视图仍使用单一节点级跨视图对比目标，附加结构敏感项 |
 | [UGCL(ICDM2022)](UGCL_2022.md) | 正式题录及作者稿v1、固定训练/读出代码，IEEE最终全文与测试隔离未认证；区别B的UGCL |
-| [UGCL（IJCAI2025）](UGCL_IJCAI2025.md) | IJCAI2025；正式全文与公式已核；未找到作者代码 ／ 同一pair uncertainty控制增强边与真实节点负权重；C5/C6直接候选，K-means簇数待核 |
-| [UGT-GCL](UGT_GCL.md) | TKDE2024；摘要级，未取得全文/作者代码 ／ augmentation-free Graph Transformer、nearest-neighbor正样本、多尺度表示；C3/C5候选 |
+| [UGCL（IJCAI2025）](UGCL_IJCAI2025.md) | IJCAI2025；正式全文与公式已核；未找到作者代码 ／ 同一pair uncertainty控制增强边与真实节点负权重；K-means簇数待核 |
+| [UGT-GCL](UGT_GCL.md) | TKDE2024；摘要级，未取得全文/作者代码 ／ augmentation-free Graph Transformer、nearest-neighbor正样本、多尺度表示 |
 | [USAF-GCL](USAF_GCL.md) | Pattern Recognition2024；摘要级，未取得全文/作者代码 ／ global/local语义视图与pseudo-homology；真实标签含义和负池待核 |
 | [WCL](WCL.md) | 跨领域，原文两编码器相对难度及线性结果已核；源码/梯度边界待核 |
