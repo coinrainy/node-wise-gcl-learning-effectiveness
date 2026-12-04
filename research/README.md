@@ -1,10 +1,11 @@
 # W005 研究资料导航
 
-本文件负责导航；项目规则见仓库根目录 `AGENTS.md`，当前进度见 `STATE.md`。
+本文件负责导航；项目规则见仓库根目录 `AGENTS.md`，当前进度见 `STATE.md`。用户的 GCL 研究问题兴趣单独记录在 main 的 [RESEARCH_INTERESTS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_INTERESTS.md)，仅作软参考。
 
 ## 当前研究
 
 - [当前状态](STATE.md)
+- [用户的 GCL 研究问题兴趣](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_INTERESTS.md)（main；软参考，不是项目约束或方法偏好）
 - [研究日志](LOG.md)
 - [六条主要研究路线](method-research/ROUTES.md)
 - [方法研究报告索引](method-research/README.md)
