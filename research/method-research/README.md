@@ -63,6 +63,10 @@
 
 - [节点身份学习与局部上下文任务的动态参与](reports/OPEN_METHOD_RESEARCH_DYNAMIC_NODE_CONTEXT_TASK_PARTICIPATION_2026-12-04.md)：所有节点持续进行身份对比，局部邻域对比按节点状态动态参与；当前为工作性方向，任务参与依据和邻域比较目标尚未确定。
 
+## 六、局部上下文对象与动态参与
+
+- [动态局部上下文对象学习](reports/OPEN_METHOD_RESEARCH_DYNAMIC_EGO_CONTEXT_OBJECT_LEARNING_2026-12-04.md)：将动态参与单位从节点中心改为重叠局部上下文对象，区分中心、成员及整体上下文角色；当前为工作性路线。
+
 ## 使用说明
 
 - 报告文件名保留原样，以维持报告之间的相互引用和历史可追溯性。
