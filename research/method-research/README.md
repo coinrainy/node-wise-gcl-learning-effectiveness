@@ -12,15 +12,12 @@
 
 
 
-## 当前优先研究方向（2026-12-04）
+## 近期工作性构思（均非当前主线）
 
-- [属性与结构分支的独立节点对比学习及融合](reports/OPEN_METHOD_RESEARCH_ATTRIBUTE_STRUCTURE_SEPARATE_CONTRAST_2026-12-04.md)：新一轮路线5工作性方向；关注属性与结构来源分别进行节点区分学习，以及最终融合表示如何训练。尚未登记正式方法候选。
+- [节点匹配与边匹配共同训练节点表示](reports/OPEN_METHOD_RESEARCH_NODE_EDGE_MATCHING_2026-12-04.md)：曾作为更换学习对象的探索入口；后续判断其仍停留在局部附加任务层面，不作为当前方向。
+- [属性与结构分支的独立节点对比学习及融合](reports/OPEN_METHOD_RESEARCH_ATTRIBUTE_STRUCTURE_SEPARATE_CONTRAST_2026-12-04.md)：用户明确表示不感兴趣，已停止推进。
 
-
-## 当前探索方向（2026-12-04）
-
-- [节点匹配与边匹配共同训练节点表示](reports/OPEN_METHOD_RESEARCH_NODE_EDGE_MATCHING_2026-12-04.md)：路线4/1的初步工作性方向，研究节点身份匹配与端点驱动的边级匹配如何共同训练节点表示；ConGM完整论文仍待核查。
-- [属性与结构分支的独立节点对比学习及融合（已停止推进）](reports/OPEN_METHOD_RESEARCH_ATTRIBUTE_STRUCTURE_SEPARATE_CONTRAST_2026-12-04.md)：保留为历史工作性构思，不再作为当前接续方向。
+当前没有选定具体研究方向。后续应从完整 GCL 方法的整体学习方式出发重新判断，而不是将节点、边、群体或多来源表示当作待轮换的附加模块。
 
 ## 一、节点关系与候选集合组织
 
