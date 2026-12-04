@@ -6,7 +6,7 @@
 
 ## 新对话入口
 
-1. 阅读 main 的 `AGENTS.md`、`research/RESEARCH_TOPIC.md`、`research/DECISIONS.md`。
+1. 阅读 main 的 `AGENTS.md`、`research/RESEARCH_TOPIC.md`、`research/DECISIONS.md` 和 `research/RESEARCH_INTERESTS.md`。
 2. 阅读本分支的 `AGENTS.md`、`research/STATE.md`、`research/method-research/ROUTES.md`。
 3. 阅读 [论文使用记录](research/method-research/PAPER_USAGE.md)，了解近期实质使用过的论文；需要了解历史构思时，查阅 [方法研究报告索引](research/method-research/README.md)；需要恢复已有论文知识时，查阅 [知识资产导航](research/knowledge/README.md)。
 
@@ -18,6 +18,7 @@
 |---|---|
 | [AGENTS.md](AGENTS.md) | 当前研究规则与协作要求 |
 | [research/STATE.md](research/STATE.md) | 当前研究状态 |
+| main：[RESEARCH_INTERESTS.md](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/RESEARCH_INTERESTS.md) | 用户的 GCL 研究问题兴趣（软参考，不是项目约束或方法偏好） |
 | [research/LOG.md](research/LOG.md) | 研究过程记录 |
 | [research/README.md](research/README.md) | 研究资料导航 |
 | [method-research/ROUTES.md](research/method-research/ROUTES.md) | 六条开放研究路线 |
@@ -28,7 +29,7 @@
 
 ## 研究路线
 
-六条路线构成当前方法研究的主要探索范围，用于把方法构思聚焦在 GCL 中有研究基础的学习内容与组织方式。路线1—5描述不同方法内容，路线6关注训练过程中的动态变化。具体说明见 [ROUTES.md](research/method-research/ROUTES.md)。
+六条路线是 GCL 研究范围导航，不代表用户对每条路线都有兴趣，也不是必须采用的模块。用户的研究问题兴趣单独记录在 main 的 RESEARCH_INTERESTS.md；具体方法由真实研究问题决定。
 
 ## 已有知识资产
 
@@ -36,6 +37,6 @@ B/E/F 分支保存单篇论文研究资产；本分支的 `knowledge/` 保存阶
 
 ## 当前状态
 
-- 没有正式确定的方法候选或默认延续的具体方法主线。
+- 当前没有正在推进的具体方法方向、正式方法候选或默认延续的具体方法主线。
 - 历史方法报告全部保留并建立索引；工作性构思不自动成为当前主线。
 - 未经用户明确授权，不修改 Suitable、不启动训练。
