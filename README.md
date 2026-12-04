@@ -4,7 +4,8 @@
 
 ## 当前研究入口
 
-- [路线3与路线2：完整学习方式探索（当前研究）](research/OPEN_METHOD_RESEARCH_ROUTE3_ROUTE2_COMPLETE_LEARNING_2026-12-04.md)
+- [路线4/5/1：多粒度与多来源如何塑造最终节点表示（当前研究）](research/OPEN_METHOD_RESEARCH_ROUTE4_ROUTE5_FINAL_REPRESENTATION_2026-12-04.md)
+- [路线3与路线2：完整学习方式探索（前序并行探索）](research/OPEN_METHOD_RESEARCH_ROUTE3_ROUTE2_COMPLETE_LEARNING_2026-12-04.md)
 
 - [共享群体上下文下的成员相对相似度（暂缓具体实现）](research/OPEN_METHOD_RESEARCH_SHARED_CONTEXT_RESIDUAL_SIMILARITY_2026-12-04.md)
 - [群体整体与成员相对差异的联合对比学习（前序实现）](research/OPEN_METHOD_RESEARCH_GROUP_MEAN_MEMBER_RESIDUAL_2026-12-04.md)
@@ -32,7 +33,7 @@
 5. 不同来源的表示如何共同训练并形成最终节点表示
 6. 节点关系与负样本参与如何随训练过程变化
 
-当前优先发展路线1、2、3；路线4、5并行推进；路线6观察与发展。路线不是模块或公式，一个具体实现失败不意味着路线消失。新论文和跨论文联系可以重塑、分化、合并或产生新路线。
+当前路线1、2、3持续发展；本轮重点重新审视路线4、5与路线1的交叉；路线6观察与发展。具体投入重点随研究进展调整，不代表其他路线暂停。路线不是模块或公式，一个具体实现失败不意味着路线消失。新论文和跨论文联系可以重塑、分化、合并或产生新路线。
 
 ## B/E论文资产
 
