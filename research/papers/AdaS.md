@@ -17,7 +17,7 @@ TableIII（Cora/CiteSeer/PubMed ACC%）GRACE 80.31/69.35/78.67；HBNM+GR 83.02/7
 ## 可发展认识
 相比ProGCL按估计可靠性×相似度、AUGCL不确定性、NegAmplify/AdNGCL参与难度日程，AdaS同时发展改变负学习区域的正则与采样目标。值得研究整体编码目标怎样使后续竞争有价值，而不是再设计一个相似度函数；与NML-GCL的学习负度量、IFL的重新匹配形成不同反馈方式。独立比较须包含普通目标、仅采样、极化/去偏各机制、原图冻结表示及真实负作用；不默认迁移PU推导、α或GRACE，不宣布实际分类提升。
 
-## R6逐篇梳理补充：问题形成、前序工作与贡献边界（2026-11-29）
+## 补充核查：问题形成、前序工作与贡献边界（2026-11-29）
 
 **正式题录：** Sheng Wan, Yibing Zhan, Shuo Chen, Shirui Pan, Jian Yang, Dacheng Tao, Chen Gong. *Boosting Graph Contrastive Learning via Adaptive Sampling*. IEEE TNNLS 35(11), 15971–15983 (2024). DOI: [10.1109/TNNLS.2023.3291358](https://doi.org/10.1109/TNNLS.2023.3291358)。[PubMed正式题录](https://pubmed.ncbi.nlm.nih.gov/37440376/)；[作者全文](https://gcatnjust.github.io/ChenGong/paper/wan_tnnls23.pdf)。
 
