@@ -42,9 +42,9 @@ The available preview does not expose enough of the core equations to reconstruc
 
 ## 2. What this adds to the F map
 
-- **C3:** the target encoder is used as a training reference, while the online encoder representation H^theta is returned for downstream use. This is a different training/readout asymmetry from MUX-GCL's intermediate-layer reference representations.
-- **C4:** node, local and global levels are explicitly present in the learning organization. The exact object unit and contrastive denominator for each level still need full-text verification.
-- **C6:** the online-target parameter update introduces training-time state through the target network. It is not the same as DiGCL's epoch-level task curriculum or AutoSSL's global task-weight optimization.
+- The target encoder is used as a training reference, while the online encoder representation H^theta is returned for downstream use. This differs from MUX-GCL's intermediate-layer reference representations.
+- Node, local and global levels are explicitly present in the learning organization. The exact object unit and contrastive denominator for each level still need full-text verification.
+- The online-target parameter update introduces training-time state through the target network. It is not the same as DiGCL's epoch-level task curriculum or AutoSSL's global task-weight optimization.
 
 ## 3. Project-constraint checks
 
@@ -68,4 +68,4 @@ Do not count h-GCL as a method satisfying the project's full constraints until t
 4. the final node readout and downstream classifier protocol;
 5. the role and gradients of L_OC and L_MI.
 
-**Current judgment:** h-GCL is a useful C3/C4/C6 candidate because it explicitly separates node/local/global learning and uses a training-only target representation. It is currently a partial-evidence reference, not a confirmed project-compliant method.
+**Current judgment:** h-GCL is a useful reference because it explicitly separates node/local/global learning and uses a training-only target representation. It is currently a partial-evidence reference, not a confirmed project-compliant method.
