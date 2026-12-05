@@ -1,6 +1,6 @@
 # MLGCL — Multi-level graph contrastive learning
 
-Pengpeng Shao, Jianhua Tao. Neurocomputing 570 (2024), Article 127101. [DOI](https://doi.org/10.1016/j.neucom.2023.127101)、[正式预印本全文 arXiv:2107.02639](https://arxiv.org/pdf/2107.02639)。E14-M3。**预印本v1全文（§3–5、Eq4–15、Tables3–5）与出版社2024正式题录/摘要已核；未找到可确认作者代码，未运行。** 预印本2021、正式期刊2024，未逐字对照出版社最终全文，版本差异待核。
+Pengpeng Shao, Jianhua Tao. Neurocomputing 570 (2024), Article 127101. [DOI](https://doi.org/10.1016/j.neucom.2023.127101)、[正式预印本全文 arXiv:2107.02639](https://arxiv.org/pdf/2107.02639)。补充核查。**预印本v1全文（§3–5、Eq4–15、Tables3–5）与出版社2024正式题录/摘要已核；未找到可确认作者代码，未运行。** 预印本2021、正式期刊2024，未逐字对照出版社最终全文，版本差异待核。
 
 ## 1. 完整学习框架
 作者从单一拓扑图之外构造一个feature-space kNN graph。先对原图G(A,X)编码得到节点embedding Z，再按Z间cosine相似度选每节点top-k连接，形成G_f(A_f,X)。这里作者称其具有community structure，但具体机制是feature kNN建图，**没有显式社区检测/社区成员分配/群体原型**。k是近邻数，不是类别数。论文没有清楚说明A_f在每轮是否重算、top-k对称化、自环及阈值等实现细节。
@@ -21,4 +21,4 @@ Table5节点/图级目标消融（ACC%）：
 
 ## 3. 项目关联与限制
 **直接节点级相关**：预训练无标签/未知类数，真实异节点负明确保留，冻结节点LR读出，普通同配数据包括Cora/CiteSeer/PubMed/Amazon等相关数据中的Cora/CiteSeer/PubMed。是值得比较的节点级成熟方法。
-但它不是本轮所称“多个成员构成群体并共同学习”的直接证据：feature kNN是另一个图关系视图，图级目标比较的是pooling后的全图向量与腐化图；没有独立的群体成员集合任务。其真正价值是一个**节点实例任务与全局图任务联合训练**的例子，且两种负对象不同。与MERIT（F分支已有主文档）比较：MERIT是局部/扩散两视图及cross-network/cross-view节点任务；MLGCL是拓扑/kNN两图、节点实例对比任务＋图级全局任务。与MUSE三项节点目标不同，MLGCL确有图级目标，但不单独学习社区语义。无作者代码，公式Eq4疑点、kNN更新策略、严格评估待核。无新训练/复现。
+但它不是本次核查所称“多个成员构成群体并共同学习”的直接证据：feature kNN是另一个图关系视图，图级目标比较的是pooling后的全图向量与腐化图；没有独立的群体成员集合任务。其真正价值是一个**节点实例任务与全局图任务联合训练**的例子，且两种负对象不同。与MERIT（训练组织相关研究已有主文档）比较：MERIT是局部/扩散两视图及cross-network/cross-view节点任务；MLGCL是拓扑/kNN两图、节点实例对比任务＋图级全局任务。与MUSE三项节点目标不同，MLGCL确有图级目标，但不单独学习社区语义。无作者代码，公式Eq4疑点、kNN更新策略、严格评估待核。/复现。
