@@ -1,0 +1,13 @@
+# QARe — Contrasting Quadratic Assignments for Set-Based Representation Learning
+Artem Moskalev, Ivan Sosnovik, Volker Fischer, Arnold Smeulders. ECCV 2022. [正式PDF](https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136870087.pdf)、[arXiv](https://arxiv.org/abs/2205.15814)、[固定作者代码8a679cd](https://github.com/amoskalev/contrasting_quadratic/tree/8a679cdfec0dc2a90677c92bc74359ab4e3c0194)。W005-E R9。**跨域视觉资产而非GCL论文。** 原文§4.1 Eq5–7、Alg1、Table1/2及关键页截图；固定SimCLR+QARe与普通SimCLR、QARe损失、训练和linear evaluation实现已静态核对。未运行；SparseCLR及ReID完整代码未逐项审计。
+## 学习组织
+作者以一个mini-batch中同一组图像的两种增强观察构成两个集合A/B；共享CNN及MLP投影。不是类别群体、图社区或每个anchor的局部邻域。保留图像实例级对比（同一图像实例的两种增强观察构成正样本对，其他真实图像实例参与负向竞争），另用各集合内部相似矩阵S_A/S_B的二次分配代价上界形成集合正则。理论原始QAP包含跨集合线性项及集合内两两关系项，显式组合匹配较昂贵，作者采用特征值相关的界/近似，而非实际求每组成员置换并逐对匹配。两项共同更新编码器和投影器，最终只读单图像backbone表示，不需集合读出或推理匹配。
+## 原文与实际代码
+[simclr_qare.py](https://github.com/amoskalev/contrasting_quadratic/blob/8a679cdfec0dc2a90677c92bc74359ab4e3c0194/methods/simclr_qare.py)、[objectives.py](https://github.com/amoskalev/contrasting_quadratic/blob/8a679cdfec0dc2a90677c92bc74359ab4e3c0194/methods/objectives.py)、[simclr.py](https://github.com/amoskalev/contrasting_quadratic/blob/8a679cdfec0dc2a90677c92bc74359ab4e3c0194/methods/simclr.py)、[train_unsupervised.py](https://github.com/amoskalev/contrasting_quadratic/blob/8a679cdfec0dc2a90677c92bc74359ab4e3c0194/train_unsupervised.py)、[standard.py](https://github.com/amoskalev/contrasting_quadratic/blob/8a679cdfec0dc2a90677c92bc74359ab4e3c0194/methods/standard.py)。
+- 两增强交错排列，按奇偶拆视图；各视图余弦矩阵与联合实例相似矩阵均clamp(min=eps)，负余弦变为近零。LAP实例项为正伙伴索引交换行、除去同侧自身exp(1/t)后的比例，再取−log(mean positive probability)，非mean(−log)。普通simclr.py也用前者，但没有同样的余弦截断。因此公开两实现差异不只是集合正则，不能把所有结果直接归为该项。
+- QARe代码对s1、s2各元素加1（不是加单位矩阵），求对称矩阵特征值，两个特征值序列同序排序做点积，除B(B−1)；该正值以beta加到总loss并最小化。原文距离代价约定下Alg1使用异序最小点积及负号，但正文明确相似度版本需使用最大对应点积。不能仅据符号/排序差宣布代码错误。实现用torch.symeig，现代依赖版本兼容未运行。
+- 代码gt默认identity但未进入最终计算；集合项在任一集合内部同步重排行列时不变。因此不是保证A_i/A_j与B_i/B_j关系逐一相等的损失，不是显式社区匹配，也不等同强制谱相等。其作用是对两个集合内部相似结构的整体约束，个体身份仍由原实例项决定。两端均回传，无detach。不可由理论推断实际类语义分离已被验证。
+- 自监督train loop忽略标签，定期保存checkpoint，未见按分类test挑encoder。linear_evaluation默认finetune=False，backbone.eval+detach，Adam仅优化线性头；最后在test split测试。完整调参/种子选择边界未核。ReID依赖任务身份关系，不能将该分支当无监督图证据。
+## 作者证据及可发展价值
+Table2 Conv4 SimCLR→SimCLR+QARe CIFAR10 59.64→61.54、CIFAR100 30.75→31.18、Tiny 21.15→21.33；ResNet32 76.45→76.85、40.18→41.20、23.44→25.05。支持作者视觉配方中集合正则可能有作用，不是GCL分类证据，不能归因于逐成员对应。作者另有SparseCLR稀疏负采样和监督metric learning实验，不默认采用，不以删除其他真实节点负样本为方向。
+与FOSSIL显式子图成员匹配及STAR集合函数的区别：QARe在整个batch的两种观察中约束内部关系，非学习单个局部集合编码，且保留原实例任务。与Str-GCL整体矩匹配一样应注意不保证逐对象关系。值得继承的是从个体判别扩展到多对象关系的实际学习组织，不需要引入原二次分配/特征值或恢复几何、重理论方向。无新实验/选题。

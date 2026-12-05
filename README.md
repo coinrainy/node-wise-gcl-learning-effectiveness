@@ -1,35 +1,29 @@
 # GCL Research Workspace
 
-面向真实同配属性图的无监督节点级图对比学习，发展有独立研究贡献、能够改善冻结节点表示分类效果的完整 GCL 方法。
+面向真实同配属性图的无监督节点级图对比学习，发展有独立研究贡献、能够改善冻结节点表示分类效果的完整方法。
 
 ## 项目入口
 
 - [项目目标与任务边界](research/RESEARCH_TOPIC.md)
 - [正式研究决策](research/DECISIONS.md)
-- [用户的 GCL 研究问题兴趣](research/RESEARCH_INTERESTS.md)
-- [当前项目状态](research/STATE.md)
-- [分支与工作区说明](research/BRANCHES.md)
-- [W005 当前研究工作区](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-open-gcl)
-- [W005 当前状态](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/STATE.md)
-- [W005 研究导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/README.md)
-- [W005 知识资产导航](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/knowledge/README.md)
+- [用户的 GCL 研究兴趣与反馈](research/RESEARCH_INTERESTS.md)
+- [当前研究状态](research/STATE.md)
+- [研究协作规范](AGENTS.md)
+- [GCL 论文知识库（208篇）](research/papers/README.md)
+- [阶段1总体认识与历史知识](research/knowledge/README.md)
+- [关键研究日志](research/LOG.md)
 
-## 当前工作区
+## 统一工作区
 
-| 工作区 | 分支 | 职责 |
-|---|---|---|
-| 项目管理 | `main` | 项目目标、正式决策、全局规则和分支导航 |
-| 当前研究 | `phase2/w005-open-gcl` | 开放式 GCL 方法研究 |
-| 论文资产 | B / E / F | 单篇论文研究资产，供 W005 按需调用 |
+所有项目管理、方法研究、论文知识和研究记录统一在 main 分支维护。不再按研究方向拆分日常工作分支，也不使用方向字母作为论文分类体系。
 
-B/E/F 是知识组织视角，不预设当前方法方向。
+## 研究资料
 
-## 主要知识资产
+- `research/papers/`：统一的单篇论文库，按论文名称检索，不按旧研究方向分组。
+- `research/knowledge/`：阶段1总体GCL认识及P001–P202首轮论文问题记录，属于历史知识参考。
+- `research/archive/`：阶段1独立审查等历史材料，仅在需要追溯时使用。
 
-- **B：** 节点比较关系、正负样本组织和负样本学习。
-- **E：** 群体形成、成员参与、集合关系和多粒度学习。
-- **F：** 学习任务、表示来源与训练组织。
-- **W005 knowledge：** 阶段1总体 GCL 认识及 P001–P202 论文问题记录；B/E/F 单篇论文资产保留在各自知识分支。
+论文收录不代表其全部符合项目约束，也不代表所有论文完成了同等深度的全文、代码和实验审计。具体证据状态以单篇记录为准。
 
 ## 实验
 
