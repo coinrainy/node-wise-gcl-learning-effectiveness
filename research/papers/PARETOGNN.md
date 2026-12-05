@@ -1,7 +1,7 @@
 # PARETOGNN — Multi-Task Self-Supervised Graph Neural Networks Enable Stronger Task Generalization
 
 ## 身份与证据
-Mingxuan Ju, Tong Zhao, Qianlong Wen, Wenhao Yu, Neil Shah, Yanfang Ye, Chuxu Zhang. ICLR 2023，[正式OpenReview论文](https://openreview.net/forum?id=1x3Lfb6wRn)、[PDF](https://openreview.net/pdf?id=1x3Lfb6wRn)；[作者代码固定提交e6092b0a](https://github.com/jumxglhf/ParetoGNN/tree/e6092b0a3db0b93342482cfcc295162ae284d0c3)。，2026-11-28。核原文§2.1–2.3、Eq1–5、Table1/2、§3.1–3.2及Appendix B/G；代码pretrain_model_pareto.py、src/model.py、data_train.py、options.py、evaluator.py和homophilic数据脚本。**正式原文及作者主要任务/梯度代码已核；未运行。** 这是一般图多任务SSL框架，含一项真正节点级对比任务，不是完整单一GCL方法。
+Mingxuan Ju, Tong Zhao, Qianlong Wen, Wenhao Yu, Neil Shah, Yanfang Ye, Chuxu Zhang. ICLR 2023，[正式OpenReview论文](https://openreview.net/forum?id=1x3Lfb6wRn)、[PDF](https://openreview.net/pdf?id=1x3Lfb6wRn)；[作者代码固定提交e6092b0a](https://github.com/jumxglhf/ParetoGNN/tree/e6092b0a3db0b93342482cfcc295162ae284d0c3)。已核原文§2.1–2.3、Eq1–5、Table1/2、§3.1–3.2及Appendix B/G，并静态检查代码pretrain_model_pareto.py、src/model.py、data_train.py、options.py、evaluator.py和homophilic数据脚本。**正式原文及作者主要任务/梯度代码已核；未运行。** 这是一般图多任务SSL框架，含一项真正节点级对比任务，不是完整单一GCL方法。
 
 ## 五个预训练任务与完整框架
 一张图输入，共享一个GNN encoder θ_g，各任务有自己的数据采样/增强和task-specific projection/decoder θ_k；所有任务在同一训练过程中作用于共享表示。作者将五任务分成三种SSL philosophy：
@@ -28,4 +28,4 @@ Mingxuan Ju, Tong Zhao, Qianlong Wen, Wenhao Yu, Neil Shah, Yanfang Ye, Chuxu Zh
 ## 与AutoSSL、GraphTCM及项目直接GCL任务的关系
 - AutoSSL：共享encoder上的任务loss加权和，权重由伪同配性代理通过CMA-ES或元梯度决定；PARETOGNN的权重来自每步共享encoder梯度的Pareto最小范数组合。前者偏全局结构代理，后者偏任务梯度协调。PARETOGNN作者明确批评AutoSSL的同配先验不适用于所有图/下游任务；但这并不证明同配图上伪同配性没有价值。
 - GraphTCM：先独立训练多项任务，测冻结表示跨任务线性迁移，再融合任务表示；它测的是transferability，不是当前任务梯度冲突或联合更新效果。
-- 项目F已有MERIT、Contrast-Reg、POT、Str-GCL、FB-GCL、HAGCL、DNGCL、CurGL等直接GCL多任务/任务切换资产，E已有ASP两代、AMPGCL等。PARETOGNN提供成熟的梯度协调参考，但主任务池含feature reconstruction与edge prediction，且只有MI-NSG保留标准节点身份负，不能直接替换项目GCL框架或把mask reconstruction作为新主线。它最有价值的证据是“固定加权联合任务有时能改善泛化，但可能不如单任务专家；按共享encoder梯度协调能改变多任务折中”，而非证明MGDA必然提高同配节点线性分类。
+- MERIT、Contrast-Reg、POT、Str-GCL、FB-GCL、HAGCL、DNGCL、CurGL、ASP和AMPGCL等直接GCL方法提供了不同的任务组织与更新方式。PARETOGNN提供的是共享编码器上的梯度协调参考，但主任务池含feature reconstruction与edge prediction，且只有MI-NSG保留标准节点身份负，不能直接替换本项目的GCL框架，也不能将mask reconstruction作为核心预训练任务。它最有价值的证据是“固定加权联合任务有时能改善泛化，但可能不如单任务专家；按共享encoder梯度协调能改变多任务折中”，而非证明MGDA必然提高同配节点线性分类。
