@@ -1,6 +1,6 @@
 # MSSGCL — Multi-Scale Subgraph Contrastive Learning
 
-Yanbei Liu, Yu Zhao, Xiao Wang, Lei Geng, Zhitao Xiao. IJCAI 2023, pp.2215–2222. [正式论文PDF](https://www.ijcai.org/proceedings/2023/0246.pdf)。E14-M3。**完整正式原文（§2–4、Eq1–15、Algorithm1、Tables1–5）已核；未找到可确认作者代码，未运行。** 这是图级表示学习，不是本项目节点级直接方法；保留为M3SGCL多尺度子图学习的重要前置邻近参照。
+Yanbei Liu, Yu Zhao, Xiao Wang, Lei Geng, Zhitao Xiao. IJCAI 2023, pp.2215–2222. [正式论文PDF](https://www.ijcai.org/proceedings/2023/0246.pdf)。补充核查。**完整正式原文（§2–4、Eq1–15、Algorithm1、Tables1–5）已核；未找到可确认作者代码，未运行。** 这是图级表示学习，不是本项目节点级直接方法；保留为M3SGCL多尺度子图学习的重要前置邻近参照。
 
 ## 1. 核心观察和完整训练对象
 作者先实测同一图随机游走采样的不同尺寸子图间语义相似度：规模越大，平均相似度越高、方差越低；小子图可能包含不同局部内容。于是对每个原始图用random walk采样两份global views和两份local views，分子图尺寸：分子图数据global 80%/local20%，社交图global90%/local10%。共享GIN encoder、sum READOUT和MLP投影得到四个图级向量。
