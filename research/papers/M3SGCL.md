@@ -30,7 +30,7 @@ Rende Hong, Kaibiao Lin, Binsheng Hong, Zhaori Guo, Fan Yang. *Applied Soft Comp
 
 M3SGCL引言把Jin et al. (2021)的Siamese工作写作“MEIRT”，很可能指[MERIT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/MERIT.md)；但完整参考文献表未取得，暂记为高置信度对应，而非已核实排印错误。
 
-**MERIT（IJCAI 2021）**的完整原文已在F分支研究。它使用online/target Siamese结构，但并非完全去除负样本：跨网络InfoNCE和跨视图对比仍包含其他真实节点作为负样本。Siamese自举路径与真实节点负样本竞争可以并存。M3SGCL对MERIT的描述强调了减少对负样本的依赖，但不能把这句话读成MERIT不使用负样本。M3SGCL对target网络“信息过时/被忽略”的批评属于作者动机，MERIT原文实际直接使用target表示作为对比目标，是否存在作者所说的问题须结合完整公式和消融判断。
+**MERIT（IJCAI 2021）**的完整原文已在训练组织相关研究研究。它使用online/target Siamese结构，但并非完全去除负样本：跨网络InfoNCE和跨视图对比仍包含其他真实节点作为负样本。Siamese自举路径与真实节点负样本竞争可以并存。M3SGCL对MERIT的描述强调了减少对负样本的依赖，但不能把这句话读成MERIT不使用负样本。M3SGCL对target网络“信息过时/被忽略”的批评属于作者动机，MERIT原文实际直接使用target表示作为对比目标，是否存在作者所说的问题须结合完整公式和消融判断。
 
 M3SGCL还提到**MPGCL: Multi-perspective Graph Contrastive Learning**（DASFAA 2023）。[Springer正式章节页](https://link.springer.com/chapter/10.1007/978-3-031-30675-4_25)确认其通过相似性全局信息构建higher-order network，结合adaptive与random augmentation形成两个视图，并用全局信息识别positive samples。作者公开代码位于[GitHub](https://github.com/asfdd3/-miao/tree/src/MPGCL)。对可见文件的静态核查发现：
 - 训练脚本的图构造路径结合PPR/GDC扩散关系与feature-KNN关系，将二者交集补入原图；
