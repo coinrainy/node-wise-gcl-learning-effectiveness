@@ -1,6 +1,6 @@
 # ROSEN — Graph Contrastive Learning Reimagined: Exploring Universality
 
-Jiaming Zhu（正式PDF首页与引用格式如此，running header写Zhuo）, Can Cui, Kun Fu, Bingxin Niu, Dongxiao He, Chuan Wang, Yuanfang Guo, Zhen Wang, Xiaochun Cao, Liang Yang. WWW 2024, 11 pages. [DOI](https://doi.org/10.1145/3589334.3645480)，[作者托管正式PDF](https://yangliang.github.io/pdf/www24-zhuo.pdf)。W005-E R12。**原文完整核心机制、公式与消融已核（§2–4、Eq5–12、Algorithm1、Tables1/4、Fig4及关键页截图）；未找到可确认官方代码，精确训练分母和冻结读出实现仍待核。** 不是本项目直接合规方法。
+Jiaming Zhu（正式PDF首页与引用格式如此，running header写Zhuo）, Can Cui, Kun Fu, Bingxin Niu, Dongxiao He, Chuan Wang, Yuanfang Guo, Zhen Wang, Xiaochun Cao, Liang Yang. WWW 2024, 11 pages. [DOI](https://doi.org/10.1145/3589334.3645480)，[作者托管正式PDF](https://yangliang.github.io/pdf/www24-zhuo.pdf)。**原文完整核心机制、公式与消融已核（§2–4、Eq5–12、Algorithm1、Tables1/4、Fig4及关键页截图）；未找到可确认官方代码，精确训练分母和冻结读出实现仍待核。** 不是本项目直接合规方法。
 
 ## 学习组织
 作者面向同配/异配图统一学习，希望从局部成员关系推断更合适的图结构，用于编码及局部正关系选择。对每个中心节点，取包含自身的一阶ego-network成员，依据属性/当前编码表示构成局部特征矩阵；Eq5等以自表达和块对角约束推断非负、对称、零对角的成员亲和矩阵B，使用图Laplacian最小k特征值之和鼓励k个块；进一步引入Z/W等分裂变量交替求解（Eq8及附录）。这是一种整体关系估计，并非逐对余弦阈值，亦不意味着发现真实类别。取中心对应的亲和矩阵行作为其已有邻边权重，再全局对称化S=(|A_B|+|A_B^T|)/2或Z版，阈值β以下置零；只对原有邻边重估，不新增任意远节点关系。
