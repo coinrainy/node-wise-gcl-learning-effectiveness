@@ -1,5 +1,5 @@
 # Architecture Matters: Uncovering Implicit Mechanisms in Graph Contrastive Learning
-Guo et al., NeurIPS 2023. [正式论文](https://proceedings.neurips.cc/paper_files/paper/2023/file/5acf5a0ee5c17d372bfe7fdaeffd6e33-Paper-Conference.pdf)；[作者代码](https://github.com/PKU-ML/ArchitectureMattersGCL/tree/612131e60d442f20437c8318c49f5e1a12d8858b)。 复核；历史 C1-111 及  已有核心认识。此次完成正式原文、作者 GRACE 训练/目标/评价/运行配置静态核查，未运行复现。
+Guo et al., NeurIPS 2023. [正式论文](https://proceedings.neurips.cc/paper_files/paper/2023/file/5acf5a0ee5c17d372bfe7fdaeffd6e33-Paper-Conference.pdf)；[作者代码](https://github.com/PKU-ML/ArchitectureMattersGCL/tree/612131e60d442f20437c8318c49f5e1a12d8858b)。 复核；历史 及 已有核心认识。此次完成正式原文、作者 GRACE 训练/目标/评价/运行配置静态核查，未运行复现。
 
 ## 完整学习框架及任务分工
 GRACE 路径：同一原图分别删边/遮蔽属性、共享 GCN 或 MLP 生成 H，经共享 MLP 投影得到 Z，双向身份对比。令 D_i=同侧所有指数余弦和减去自身项+跨侧所有指数余弦和。实际代码 info=-s(i,i')/τ+log D_i；uniform=log D_i；align=-s(i,i')/τ。uniform 去掉显式正向分子吸引项，却仍保留跨视图同身份候选在分母，并非分母只剩严格异身份；align 去掉真实负竞争，不是项目合规方案。保持其他机制时可辨析正向学习、负向竞争及编码器作用，不能把目标拆解直接当作新的类别监督。
