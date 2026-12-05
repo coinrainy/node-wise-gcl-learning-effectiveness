@@ -25,7 +25,7 @@ Figure 1 illustrates selective edge removal. Figure 2 shows two augmented graph 
 
 These figure labels establish that the framework considers several relation categories. They do not expose the exact equations, candidate sets or loss aggregation, so this document does not infer the precise gradient or denominator from the diagram.
 
-## 2. Position in 
+## 2. Node-specific sample participation and training behavior
 
 - **Node-specific sample participation:** the method is a candidate for positive-neighbor selection using topology and feature information. It changes which neighboring nodes participate as positives; the available evidence does not show that different nodes are assigned different task types.
 - **Training behavior:** edge weights influence graph augmentation. This changes view construction, not necessarily the training schedule or the set of learning tasks.
@@ -45,7 +45,7 @@ The publisher's data-availability section lists Cora, CiteSeer, PubMed, Amazon-P
 | Frozen linear node classification | Not established by available preview |
 | Author implementation | Repository exists, but only a ZIP archive was visible and was not inspected |
 
-## 4. Comparison with existing F assets
+## 4. Comparison with related methods
 
 - **NHGMI:** per-node positive/negative candidates are selected from a similarity matrix across heterogeneous meta-path/schema views. GCL-GATH instead describes topology-feature-level positive-neighbor selection in a graph contrastive framework with adaptive edge augmentation. The exact sample-selection rules are not yet available for a formula-level comparison.
 - **CurGL:** assigns a node to one of two task types. GCL-GATH's available evidence concerns positive sample selection, not task routing.
