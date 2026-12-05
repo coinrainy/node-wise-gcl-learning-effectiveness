@@ -9,8 +9,8 @@ Yafang Li, Wenbo Wang, Guixiang Ma, Baokai Zu. KSEM 2023, LNCS 14117, pp. 300–
 Springer摘要确认作者提出MEDC，使用Siamese网络对增强图视图中的节点表示进行对比学习，并加入deep clustering layer。该层学习潜在community structure，再利用群体结构指导positive/negative node sample selection。作者在三个真实数据集上进行实验。
 
 Springer参考文献表还明确列出两条相关工作：
-- Jin et al. (2021), *Multi-Scale Contrastive Siamese Networks for Self-Supervised Graph Representation Learning*，即F分支已有完整主文档的[MERIT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MERIT.md)。
-- Zhao et al. (2021), *Graph Debiased Contrastive Learning with Joint Representation Clustering*，即B分支已有主文档的[GDCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-b-negative-learning/research/w005_methods/GDCL.md)。
+- Jin et al. (2021), *Multi-Scale Contrastive Siamese Networks for Self-Supervised Graph Representation Learning*，即F分支已有完整主文档的[MERIT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/MERIT.md)。
+- Zhao et al. (2021), *Graph Debiased Contrastive Learning with Joint Representation Clustering*，即B分支已有主文档的[GDCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/GDCL.md)。
 
 这表明MEDC至少处在Siamese节点对比与聚类辅助样本选择两条研究脉络的交汇处；引用关系本身不等于它直接复用了两篇论文的具体损失或代码。
 
