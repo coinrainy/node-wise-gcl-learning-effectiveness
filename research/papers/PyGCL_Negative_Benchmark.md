@@ -2,7 +2,7 @@
 
 ## 来源与范围
 
-Yanqiao Zhu 等，NeurIPS Datasets and Benchmarks 2021. [正式论文](https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/0e01938fc48a2cfb5f2217fbfb00722d-Paper-round2.pdf)，[补充材料](https://sxkdz.github.io/files/publications/NeurIPS/PyGCL/Supplementary.pdf)，[PyGCL作者仓库](https://github.com/PyGCL/PyGCL)。本轮核查正文§2.2、§3.3 Fig.6，补充§D Fig.S1、§F.4及相关设置，实际查看相关PDF页图。此文件是基准证据资产，不是一个新GCL算法。 
+Yanqiao Zhu 等，NeurIPS Datasets and Benchmarks 2021. [正式论文](https://datasets-benchmarks-proceedings.neurips.cc/paper/2021/file/0e01938fc48a2cfb5f2217fbfb00722d-Paper-round2.pdf)，[补充材料](https://sxkdz.github.io/files/publications/NeurIPS/PyGCL/Supplementary.pdf)，[PyGCL作者仓库](https://github.com/PyGCL/PyGCL)。本次核查核查正文§2.2、§3.3 Fig.6，补充§D Fig.S1、§F.4及相关设置，实际查看相关PDF页图。此文件是基准证据资产，不是一个新GCL算法。 
 
 ## 统一比较为何重要
 
@@ -39,6 +39,6 @@ Yanqiao Zhu 等，NeurIPS Datasets and Benchmarks 2021. [正式论文](https://d
 
 与[已有AdaS作者证据](AdaS.md) TableIII对照：GRACE Cora/CiteSeer/PubMed 80.31/69.35/78.67；HBNM+GR 83.02/70.72/79.30，DCL+GR 81.33/70.65/79.50，AdaS+GR 83.51/72.19/79.86。不能跨论文直接排名。后两项研究提示负策略的价值受数据、配方及目标影响；不能把早期统一比较的有限收益当作整个方向不成立。PyGCL与ProGCL研究关联，也不能简单当互相独立复现实证。
 
-项目[W001真实负集合报告](https://github.com/coinrainy/Suitable/blob/90178214d6fd5531de994a5447bd0c04b26d1128/reports/w001_negative_set/report.md)中三seed开发验证、同K64/背景32/候选256：随机82.7654、质量83.0000、简单多样性83.0864、facility82.9012。更强配方seed0随机83.9630/质量81.8148/简单多样性82.1481。它不是上述论文复现，但说明合理比较应区分固定实际候选预算、可靠估计、困难采样、权及梯度作用；后续方法研究必须考虑成熟的普通目标和简单负策略。 
+项目[既有负样本对照真实负集合报告](https://github.com/coinrainy/Suitable/blob/90178214d6fd5531de994a5447bd0c04b26d1128/reports/w001_negative_set/report.md)中三seed开发验证、同K64/背景32/候选256：随机82.7654、质量83.0000、简单多样性83.0864、facility82.9012。更强配方seed0随机83.9630/质量81.8148/简单多样性82.1481。它不是上述论文复现，但说明合理比较应区分固定实际候选预算、可靠估计、困难采样、权及梯度作用；后续方法研究必须考虑成熟的普通目标和简单负策略。 
 
-本轮没有新训练，亦没有复现原始基准。
+本次核查没有新训练，亦没有复现原始基准。
