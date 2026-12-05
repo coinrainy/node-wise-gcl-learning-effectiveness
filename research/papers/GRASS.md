@@ -64,7 +64,7 @@ Important observations:
 
 The repository has no README in the visible tree. The code was statically inspected and not run.
 
-## 5. Position in W005-F C1-C6
+## 5. Position in C1-C6
 
 - **C3:** distinct node-side and attribute-side representation sources are jointly involved in one self-contrast objective.
 - **C4:** the second object is an attribute node, not a graph summary, subgraph, community or prototype.
