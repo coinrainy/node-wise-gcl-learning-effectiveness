@@ -18,7 +18,7 @@ Lee, Hyun, Lee, Park. CIKM 2022, DOI 10.1145/3511808.3557428. [正式作者稿 v
 
 ## 4. 作者实验及项目实验（分开解释）
 原文Table3/4作者ACC%：RGRL vs BGRL WikiCS80.29/79.60、Computers89.70/89.23、Photo93.43/93.06、Cora83.98/82.82、CiteSeer71.29/69.06、PubMed85.33/86.16。并非所有图对每基线都提升。§6.3 Fig6 Computers/Photo局部only明显低于global only，完整两者最好；Fig7低度节点采样有正线索；§6.4全局更尖目标/局部更平目标在这两图有依据，非通用温度定律。分类1:1:8或公开划分，验证选择；不跨论文直接排名。
-Suitable固定[历史完整RGRL教师输入对照](https://github.com/coinrainy/Suitable/blob/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8/runs/rgrl_teacher_input/comparison.json)重读原JSON：native→clean_teacher Cora83.5655→81.0839(-2.4815pp)、CiteSeer70.3680→69.3729(-0.9951pp)。教师global view JS均值从0.35585/0.30453分别降至约3.5e-10/3.7e-10，末期global/local KL也下降，但分类下降。记录显示同学生增强、参考抽样、初始化/终态RNG、教师BN调用数和非输入profile；固定作者最后epoch、118协议、单encoder seed0每臂十probe，4新GCN，test-guided开发，不是作者评价复现，未重放。不把更易匹配/更稳定教师当更优节点表示；反例约束具体clean teacher干预，不否定训练过程研究或关系学习。
+Suitable固定[RGRL教师输入对照](https://github.com/coinrainy/Suitable/blob/2c519a1f04bc9b41e054fa1d569b95c4fd30f2c8/runs/rgrl_teacher_input/comparison.json)重读原JSON：native→clean_teacher Cora83.5655→81.0839(-2.4815pp)、CiteSeer70.3680→69.3729(-0.9951pp)。教师global view JS均值从0.35585/0.30453分别降至约3.5e-10/3.7e-10，末期global/local KL也下降，但分类下降。记录显示同学生增强、参考抽样、初始化/终态RNG、教师BN调用数和非输入profile；固定作者最后epoch、118协议、单encoder seed0每臂十probe，4新GCN，test-guided开发，不是作者评价复现，未重放。不把更易匹配/更稳定教师当更优节点表示；反例约束具体clean teacher干预，不否定训练过程研究或关系学习。
 
 ## 5. 可发展资产（独立判断）
 真正有用的是在不同参照范围设不同的学习目的、学习同一表示的全局区别和局部关系，而不是默认在普通身份任务外再叠两个KL。RGRL的局部/全局目标同一online表征但参考集不同，且各自归一化；与RELGCL固定结构集合的相对比较不同，参照分数由当前EMA学习状态决定。可发展真实节点身份竞争内部的任务组织，保留真实传统负及明确最终读出；既有局部难负集中与clean teacher对照的结果需要一并考虑。不把关系一致性本身当创新，也不默认教师越稳定越好。尚未验证此类发展。
