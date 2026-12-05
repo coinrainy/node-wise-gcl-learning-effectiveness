@@ -1,7 +1,7 @@
 # Dual-Kernel GCCL（DKGCCL）：个体与群体双粒度关系学习
 
 ## 身份、来源与证据状态
-Xiang Chen, Kun Yue, Wenjie Liu, Zhenyu Zhang, Liang Duan. AAAI 2026, 40(17):14583–14591, DOI 10.1609/aaai.v40i17.38476。[正式 PDF](https://ojs.aaai.org/index.php/AAAI/article/download/38476/42438)；[扩展稿及附录](https://arxiv.org/html/2511.08287v1)；[固定公开代码](https://github.com/chenx-hi/DKGCCL/tree/992ba40a8c1c3c0fc43fdf39d753fe8f38038f85)。R10 核查原文公式、表格、附录和关键页图，核查同配图主代码，未执行实验。作者附录 C.1 明确将 StructComp 作为群体压缩先例并讨论纯群体信息损失；不推断两者存在直接代码继承。与 IGCL-CS 同一团队。
+Xiang Chen, Kun Yue, Wenjie Liu, Zhenyu Zhang, Liang Duan. AAAI 2026, 40(17):14583–14591, DOI 10.1609/aaai.v40i17.38476。[正式 PDF](https://ojs.aaai.org/index.php/AAAI/article/download/38476/42438)；[扩展稿及附录](https://arxiv.org/html/2511.08287v1)；[固定公开代码](https://github.com/chenx-hi/DKGCCL/tree/992ba40a8c1c3c0fc43fdf39d753fe8f38038f85)。核查原文公式、表格、附录和关键页图，并检查同配图主代码；未执行实验。作者附录 C.1 明确将 StructComp 作为群体压缩先例并讨论纯群体信息损失；不推断两者存在直接代码继承。与 IGCL-CS 同一团队。
 
 ## 完整原文机制
 固定 METIS 社区划分，编码节点自身特征及社区成员均值；节点核使用 sigmoid 特征内积，社区核使用归一化社区向量的指数相似度。式(6)节点与社区投影 W_G、W_P；式(8)/(9)乘积与加和组合。在群体结构相邻关系指导下，比较 anchor 与相关群体成员的个体核、群体核；分母计算全体候选群体所包含的成员贡献（含正关系）；不是两项完全独立节点/社区 InfoNCE。核分解使个体真实成员的相似度贡献可以在不显式构造全部 NxN 矩阵的情况下计算。原文后续将特征编码与图传播结果联系起来，式(12)含原始表示及多跳均值；式(13)蒸馏 MLP 逼近传播表示；式(14)残差 V+MLP(V) 为快速推理。α=0 的群体核特例是作者意义上的概括，不能认作与 StructComp 的 GRACE 实现严格相同；附录一处端点文字与公式、代码相反，以公式和实际代码为准。
