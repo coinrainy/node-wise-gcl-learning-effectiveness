@@ -1,5 +1,5 @@
 # B²-Sampling — Fusing Balanced and Biased Sampling for Graph Contrastive Learning
-Mengyue Liu, Yun Lin, Jun Liu, Bohao Liu, Qinghua Zheng, Jin Song Dong. KDD 2023. [DOI 10.1145/3580305.3599262](https://doi.org/10.1145/3580305.3599262)、[KDD论文集摘要](https://www.kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html)、[作者项目主页](https://sites.google.com/view/b2-sampling/home)、[作者会议报告描述](https://www.youtube.com/watch?v=NroowDq7Q5I)。**部分核实：正式摘要、作者补充项目说明及报告描述；全文/核心公式/实际代码未得。** ACM DOI403，作者链接的HeCo代码+数据Drive文件夹跳登录页；未审视频内容，仅可见作者描述；未核实同质GCA改动源码。更新旧摘要记录。作为重要比较的部分证据入口，不计为完整精读。
+Mengyue Liu, Yun Lin, Jun Liu, Bohao Liu, Qinghua Zheng, Jin Song Dong. KDD 2023. [DOI 10.1145/3580305.3599262](https://doi.org/10.1145/3580305.3599262)、[KDD论文集摘要](https://www.kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html)、[作者项目主页](https://sites.google.com/view/b2-sampling/home)、[作者会议报告描述](https://www.youtube.com/watch?v=NroowDq7Q5I)。**部分核实：正式摘要、作者补充项目说明及报告描述；全文/核心公式/实际代码未得。** ACM DOI403，作者链接的HeCo代码+数据Drive文件夹跳登录页；未审视频内容，仅可见作者描述；未核实同质GCA改动源码。当前记录仅为部分证据入口，不计为完整精读。
 
 ## 作者明确的研究思想与框架边界
 既有GCL的启发式正负关系有噪声，巨大负池也有重复。作者在原有GCL模型上迭代组织两种方式：balanced采样从拓扑距离和表示距离获得多样、较具代表性的负节点；biased采样面向容易错误分类的关系，根据作者所称slow learning现象学习并纠正对比伪关系标记。作者主页明确以最短路距离覆盖局部至全局，提供GCA+B2同质图敏感性/收敛结果图和HeCo+B2异构代码入口；后者说明在原HeCo基础上加模块。作者报告适用于节点分类/聚类和图分类。由此确认“覆盖学习对象”和“修订对比关系”是两个相互作用的过程，而非仅基于当前相似度选hard negatives。
