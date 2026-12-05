@@ -33,4 +33,4 @@ Xu, Wang, Chen, Chen, Li, Pan. Information Processing & Management 62(5), 104211
 4. **冻结评价路径：** eval.py从detach后的原图节点表示提取embedding，L2归一化后训练One-vs-Rest Logistic Regression；每次使用随机10%训练、90%测试，训练集内通过5折GridSearchCV选择C，重复20次。train.py每20轮调用评价用于打印，当前可见代码未发现以test结果选择encoder checkpoint的逻辑。该评价是冻结embedding线性分类，但数据划分不是项目当前固定协议。
 5. **作者证据与实现证据：** 论文摘要/引言明确提出等量伪簇困难负样本和balanced loss；公开实现只能确认训练外围、KMeans中心工具和评价代码，无法确认核心选择与平衡损失的实际执行。论文方法主张和代码可执行性必须分开记录。
 
-**对B×E研究的意义：** GRAIL已经明确将伪群体关系用于组织真实节点负样本，并且不仅控制每组抽样数量，还提出损失层梯度平衡。因此不能将“按群体组织负样本并平衡贡献”作为宽泛新问题。其与DPP集合多样性、DPCAC/DCMSL pair权重、MHGC多粒度pair权重的差异仍需按实际损失位置比较。
+**对群体组织负样本研究的意义：** GRAIL已经明确将伪群体关系用于组织真实节点负样本，并且不仅控制每组抽样数量，还提出损失层梯度平衡。因此，若要发展按群体组织负样本的方法，不能只将等量分组采样或组间贡献平衡本身视为宽泛的新问题。其与DPP集合多样性、DPCAC/DCMSL pair权重、MHGC多粒度pair权重的差异仍需按实际损失位置比较。
