@@ -116,7 +116,7 @@ Important implementation details:
 
 The code was statically inspected and not run.
 
-## 6. Position in W005-F C1-C6
+## 6. Position in C1-C6
 
 - **C3:** one shared node representation is optimized directly; there is no separate training-only reference representation.
 - **C4:** the local neighborhood is a candidate set of real nodes, not a pooled subgraph or graph-level representation. The method does not create a separate group-level readout.
