@@ -1,6 +1,6 @@
 # DGCL (graph-level) — Disentangled Contrastive Learning on Graphs
 
-Haoyang Li, Xin Wang, Ziwei Zhang, Zehuan Yuan, Hang Li, Wenwu Zhu. NeurIPS 2021. [正式题录](https://papers.nips.cc/paper/2021/hash/b6cda17abb967ed28ec9610137aa45f7-Abstract.html)、[原文PDF](https://papers.nips.cc/paper_files/paper/2021/file/b6cda17abb967ed28ec9610137aa45f7-Paper.pdf)、[补充材料](https://proceedings.neurips.cc/paper_files/paper/2021/file/b6cda17abb967ed28ec9610137aa45f7-Supplemental.pdf)。W005-E R11。**图级邻近研究资产，非普通图节点级GCL。** 原文§3–4 Eq5–8、算法和Table2，关键机制页截图已核，个别结果页截图超时、表值由原文文本复核；未找到可确认官方实现，未运行。不与其他同简称DGCL论文混名。
+Haoyang Li, Xin Wang, Ziwei Zhang, Zehuan Yuan, Hang Li, Wenwu Zhu. NeurIPS 2021. [正式题录](https://papers.nips.cc/paper/2021/hash/b6cda17abb967ed28ec9610137aa45f7-Abstract.html)、[原文PDF](https://papers.nips.cc/paper_files/paper/2021/file/b6cda17abb967ed28ec9610137aa45f7-Paper.pdf)、[补充材料](https://proceedings.neurips.cc/paper_files/paper/2021/file/b6cda17abb967ed28ec9610137aa45f7-Supplemental.pdf)。**图级邻近研究资产，非普通图节点级GCL。** 原文§3–4 Eq5–8、算法和Table2，关键机制页截图已核，个别结果页截图超时、表值由原文文本复核；未找到可确认官方实现，未运行。不与其他同简称DGCL论文混名。
 
 ## 完整学习组织
 以图集合为输入，使用GraphCL式图增强（节点删除、边扰动、属性mask、子图采样），共享GIN特征编码，最后以K个通道形成每张图的因素表示、每通道图级readout及独立MLP投影；最终拼接因素表示作图分类。不是每张图的单节点表示。K为潜在因素数，作者搜索1..10，不代表真实类别数。
