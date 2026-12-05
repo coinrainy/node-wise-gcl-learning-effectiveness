@@ -12,5 +12,5 @@ Table5 Cora/CiteSeer/Photo：SubgCon77.28/68.57/87.33；直接多loss57.76/52.74
 ## 公开实现和关键缺口
 [module.py](https://github.com/zjunet/GraphTCM/blob/e742bda73b5ad4f80a2c2d1100e4dcb4e35fe38b/module.py)、[train_GraphTCM.py](https://github.com/zjunet/GraphTCM/blob/e742bda73b5ad4f80a2c2d1100e4dcb4e35fe38b/train_GraphTCM.py)、[train_emb.py](https://github.com/zjunet/GraphTCM/blob/e742bda73b5ad4f80a2c2d1100e4dcb4e35fe38b/train_emb.py)、[downstream/train.py](https://github.com/zjunet/GraphTCM/blob/e742bda73b5ad4f80a2c2d1100e4dcb4e35fe38b/downstream/train.py)。使用发布的八种pickle固定表示和硬编码预计算y关联值；上游任务生成及标签/类数依赖未认证。默认valid_rate=.1，与作者稿70/30条目划分不同。预测score-score.diag()为逐列广播减对应自任务score，exp后对角为1。MSE拟合，验证为相对比值MSE。Combiner定义self.p却forward读取未定义self.agg_weight，当前代码静态可见不一致，不认定作者表出自此代码；其预期softmax按任务归一后组合。train_emb用MSE逼近全零/全一关联向量，没有Eq10的1/ATD_j项；cor_model参数不在combiner optimizer（并非requires_grad明确关闭）。默认下游layer_num=2 MLP，且run.sh部分方案--enhance拼原始属性X，论文线性声明与所核公开默认路径不一致；不能认定可严格复现，未运行。验证选下游最佳，仍需具体实验协议核实。
 
-## 关联及后续
-有价值的成熟思想是将单任务能力、任务之间可迁移性与最终任务组合区分；多任务组合本身并不证明联合训练有效。与MERIT、Contrast-Reg、POT、Str-GCL和ASP等方法比较时，应核对各任务的实际学习对象、参数共享、梯度路径及最终读出。AutoSSL、ParetoGNN和ControlG也提供了不同的任务组织参照。若研究多任务，应以直接GCL的联合训练证据为依据，不默认采用复杂任务优化或直接迁移GraphTCM的框架。
+## 与相关GCL方法的关系和适用边界
+有价值的认识是将单任务能力、任务之间可迁移性与最终任务组合区分；多任务组合本身并不证明联合训练有效。与MERIT、Contrast-Reg、POT、Str-GCL和ASP等方法比较时，应核对各任务的实际学习对象、参数共享、梯度路径及最终读出。AutoSSL、ParetoGNN和ControlG也提供不同的任务组织方式。GraphTCM主要展示任务关系估计与独立任务表示融合，不能直接证明其八项任务联合训练能改善节点级GCL冻结表示；其中预测/重建任务也不符合本项目核心预训练边界。
