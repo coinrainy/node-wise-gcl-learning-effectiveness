@@ -1,7 +1,7 @@
 # HAGCL — Homophilic-aware Graph Contrastive Learning
 
 ## 身份与证据
-Li Zhang, Hua Mao, Wai Lok Woo, Jie Chen. Pattern Recognition 177 (2026) 113328，online 2026-02-16。[DOI](https://doi.org/10.1016/j.patcog.2026.113328)，[作者代码固定提交 403da187](https://github.com/LiZhang222/HAGCL-master/tree/403da18744f08cf11bb63bd02bba7939736ce597)。历史 C1-098/F-R9 待核入口；本轮正式摘要/预览、作者存档入口及主转导代码核查。接受稿下载 403，正式全文及作者主表/消融未取得。以下明确区分摘要的多关系/频率设计描述与实际公开代码，不声称二者全部一致。
+Li Zhang, Hua Mao, Wai Lok Woo, Jie Chen. Pattern Recognition 177 (2026) 113328，online 2026-02-16。[DOI](https://doi.org/10.1016/j.patcog.2026.113328)，[作者代码固定提交 403da187](https://github.com/LiZhang222/HAGCL-master/tree/403da18744f08cf11bb63bd02bba7939736ce597)。历史 / 待核入口；本次核查正式摘要/预览、作者存档入口及主转导代码核查。接受稿下载 403，正式全文及作者主表/消融未取得。以下明确区分摘要的多关系/频率设计描述与实际公开代码，不声称二者全部一致。
 
 ## 实际训练框架（固定提交）
 - utils.py 的 load_dataset 两个分支均设 add_edges=None，compute_k 被注释；虽配置 Cora add_edge_rate=.4，默认高阶候选边添加并不执行。不能将论文描述的高阶关系直接认定为该公开运行路径。
