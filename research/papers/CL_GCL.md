@@ -1,7 +1,7 @@
 # CL-GCL：社区锚点与成员联合学习
 
 ## 论文与证据状态
-Jianqing Liang, Xinkai Wei, Zhiqiang Li. **CL-GCL**, ICML 2026, PMLR 306:73611–73630。[正式题录与摘要](https://proceedings.mlr.press/v306/liang26y.html)。[公开同名实现](https://github.com/a-hou/CL-GCL/tree/4d5ccef54613259038e010d031a4e8fa6ec51ba6)。R10 核实正式发表摘要；PMLR raw PDF 的内容类型不支持，OpenReview 页面验证未通过，未获完整论文、公式或数值表。核查题名对应的公开仓库核心路径；未从正式论文独立确认该仓库为作者最终官方版本，以下机制是该公开实现的事实，不以此反推所有论文实现或作者实验。未运行。
+Jianqing Liang, Xinkai Wei, Zhiqiang Li. **CL-GCL**, ICML 2026, PMLR 306:73611–73630。[正式题录与摘要](https://proceedings.mlr.press/v306/liang26y.html)。[公开同名实现](https://github.com/a-hou/CL-GCL/tree/4d5ccef54613259038e010d031a4e8fa6ec51ba6)。补充核实正式发表摘要；PMLR raw PDF 的内容类型不支持，OpenReview 页面验证未通过，未获完整论文、公式或数值表。核查题名对应的公开仓库核心路径；未从正式论文独立确认该仓库为作者最终官方版本，以下机制是该公开实现的事实，不以此反推所有论文实现或作者实验。未运行。
 
 ## 公开实现的端到端机制
 [train.py](https://github.com/a-hou/CL-GCL/blob/4d5ccef54613259038e010d031a4e8fa6ec51ba6/train.py)、[model.py](https://github.com/a-hou/CL-GCL/blob/4d5ccef54613259038e010d031a4e8fa6ec51ba6/model.py)、[loss.py](https://github.com/a-hou/CL-GCL/blob/4d5ccef54613259038e010d031a4e8fa6ec51ba6/loss.py)、[weight.py](https://github.com/a-hou/CL-GCL/blob/4d5ccef54613259038e010d031a4e8fa6ec51ba6/weight.py)、[utils.py](https://github.com/a-hou/CL-GCL/blob/4d5ccef54613259038e010d031a4e8fa6ec51ba6/utils.py)。
