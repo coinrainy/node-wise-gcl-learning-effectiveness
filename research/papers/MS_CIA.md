@@ -1,7 +1,7 @@
 # MS-CIA — Multi-Scale Self-Supervised Graph Contrastive Learning With Injective Node Augmentation
 
 ## 身份与证据
-Haonan Zhang, Yuyang Ren, Luoyi Fu, Xinbing Wang, Guihai Chen, Chenghu Zhou. IEEE Transactions on Knowledge and Data Engineering 36(1):261–274, January 2024，DOI [10.1109/TKDE.2023.3278463](https://doi.org/10.1109/TKDE.2023.3278463)，[IEEE Xplore](https://ieeexplore.ieee.org/document/10130468)，[ResearchGate作者/摘要页](https://www.researchgate.net/publication/370969527_Multi-Scale_Self-Supervised_Graph_Contrastive_Learning_With_Injective_Node_Augmentation)，[作者主页题录](https://ryy980622.github.io/)。F-R17，2026-11-28。旧F-R9只留题录/摘要线索，本轮补核作者摘要、正式题录和研究脉络。**证据状态：部分已核（摘要/作者公开题录）；未取得全文、公式、作者代码或数值消融，不冒称完整机制。** 定向GitHub题名/作者搜索未找到可确认官方实现。
+Haonan Zhang, Yuyang Ren, Luoyi Fu, Xinbing Wang, Guihai Chen, Chenghu Zhou. IEEE Transactions on Knowledge and Data Engineering 36(1):261–274, January 2024，DOI [10.1109/TKDE.2023.3278463](https://doi.org/10.1109/TKDE.2023.3278463)，[IEEE Xplore](https://ieeexplore.ieee.org/document/10130468)，[ResearchGate作者/摘要页](https://www.researchgate.net/publication/370969527_Multi-Scale_Self-Supervised_Graph_Contrastive_Learning_With_Injective_Node_Augmentation)，[作者主页题录](https://ryy980622.github.io/)。，2026-11-28。旧只留题录/摘要线索，补充核查作者摘要、正式题录和研究脉络。**证据状态：部分已核（摘要/作者公开题录）；未取得全文、公式、作者代码或数值消融，不冒称完整机制。** 定向GitHub题名/作者搜索未找到可确认官方实现。
 
 ## 作者提出的学习组织
 作者针对随机增强可能生成相似视图、节点上下文不完整的问题，提出可训练的injective node augmentation：使用每个节点及其邻居组成的子图来增强节点视图的可区分性。作者称该增强方案具有injective性质；具体映射、定理条件、注入对象及是否共享参数需全文核实。
@@ -25,10 +25,9 @@ Haonan Zhang, Yuyang Ren, Luoyi Fu, Xinbing Wang, Guihai Chen, Chenghu Zhou. IEE
 - 与M3SGCL（E主文档）不同：M3SGCL当前仅有online/target encoder、多尺度子图视图及多条对比路径的摘要线索，真实负池和学习单位未核；不能仅因标题相近就合并。
 MS-CIA是值得继续补全文的直接节点级GCL候选，但目前只能确认三粒度目标的作者设计意图，不能判断是否满足传统节点负、未知类数和冻结线性评价。下一次若取得完整原文，应先还原三个目标各自的anchor/positive/negative、共享encoder及联合梯度，再判断它是否为真正多任务，而不是把多尺度视图数量当作任务数量。未训练、未复现、未选题。
 
+## 补充核查 补充：多目标类型的二级分类线索（2026-11-28）
 
-## R19 补充：多目标类型的二级分类线索（2026-11-28）
-
-本轮补查了 Newiz430 的 *A Survey on Self-Supervised Graph Foundation Models: Knowledge-Based Perspective* 配套公开文献表。该表在两个分类位置都列出 MS-CIA：
+本次核查补查了 Newiz430 的 *A Survey on Self-Supervised Graph Foundation Models: Knowledge-Based Perspective* 配套公开文献表。该表在两个分类位置都列出 MS-CIA：
 - 在 node instance discrimination 分类下标为 InfoNCE；
 - 在 node-graph discrimination 分类下标为 JS（Jensen–Shannon）。
 
