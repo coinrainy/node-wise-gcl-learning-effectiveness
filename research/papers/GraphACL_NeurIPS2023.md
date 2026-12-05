@@ -1,7 +1,7 @@
 # GraphACL (NeurIPS 2023) — Simple and Asymmetric Graph Contrastive Learning without Augmentations
 
-Teng Xiao, Huaisheng Zhu, Zhengyu Chen, Suhang Wang. NeurIPS 2023, pp. 16129–16152. [正式论文PDF](https://papers.neurips.cc/paper_files/paper/2023/file/3430bcc30cdaabd0bf6c5d0c31bda67c-Paper-Conference.pdf)，[arXiv](https://arxiv.org/abs/2310.18884)，[作者官方代码](https://github.com/tengxiao1/GraphACL)，固定main代码树SHA \`c3aa4b2ba8b901c630140c7ab689a8cb4a693457\`。  
-**注意：** 本文与TKDD 2024同名的图级GraphACL（Graph Adversarial Contrastive Learning）不是同一篇论文。  
+Teng Xiao, Huaisheng Zhu, Zhengyu Chen, Suhang Wang. NeurIPS 2023, pp. 16129–16152. [正式论文PDF](https://papers.neurips.cc/paper_files/paper/2023/file/3430bcc30cdaabd0bf6c5d0c31bda67c-Paper-Conference.pdf)，[arXiv](https://arxiv.org/abs/2310.18884)，[作者官方代码](https://github.com/tengxiao1/GraphACL)，固定main代码树SHA \`c3aa4b2ba8b901c630140c7ab689a8cb4a693457\`。 
+**注意：** 本文与TKDD 2024同名的图级GraphACL（Graph Adversarial Contrastive Learning）不是同一篇论文。 
 证据状态：NeurIPS正式全文、Eq.(3)–(5)、Appendix A.1、官方同配图代码homo/main.py、model.py、utils.py已核；未运行代码。
 
 ## 1. 完整学习目标：邻居预测与负样本均匀性
@@ -78,4 +78,4 @@ GraphACL使用：
 - 其uniformity项是理解负样本如何与另一学习目标共同塑造节点表示的重要参照；
 - 因此本项目将其作为主题四的邻近比较目标案例，不作为直接方法底座或已满足传统节点级负样本约束的合规候选。
 
-本轮未运行、未复现。
+本次核查未运行、未复现。
