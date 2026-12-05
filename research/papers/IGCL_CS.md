@@ -1,6 +1,6 @@
 # IGCL-CS — Improving Graph Contrastive Learning with Community Structure
 
-Xiang Chen, Kun Yue, Liang Duan, Lixing Yu. UAI 2025, PMLR 286:568–585. [正式题录](https://proceedings.mlr.press/v286/chen25a.html)、[作者论文全文可读版](https://openreview.net/pdf/aa9ac4d13602d35a2ee199cd0a8f5d444b513f4b.pdf)、[作者代码@829891c](https://github.com/chenx-hi/IGCL-CS/tree/829891cade83063650770bdb9b0b369beb790e39)。W005-E R4。**完整核心机制已核：论文§3 Eq3–7/Alg1/§4 Table5/Fig3–4/App.B.2，公开同配中型图main/model/data/eval路径；大图、异配专用实现及所有理论证明未逐项核。** PMLR PDF链接返回不支持content-type，OpenReview PDF正文可读但索引3、5、6页截图均触发验证，表格为文本核查，未视觉复核。未运行作者代码/训练。旧已知不保留真实节点级负，本轮补精确机制及实现差异。
+Xiang Chen, Kun Yue, Liang Duan, Lixing Yu. UAI 2025, PMLR 286:568–585. [正式题录](https://proceedings.mlr.press/v286/chen25a.html)、[作者论文全文可读版](https://openreview.net/pdf/aa9ac4d13602d35a2ee199cd0a8f5d444b513f4b.pdf)、[作者代码@829891c](https://github.com/chenx-hi/IGCL-CS/tree/829891cade83063650770bdb9b0b369beb790e39)。**完整核心机制已核：论文§3 Eq3–7/Alg1/§4 Table5/Fig3–4/App.B.2，公开同配中型图main/model/data/eval路径；大图、异配专用实现及所有理论证明未逐项核。** PMLR PDF链接返回不支持content-type，OpenReview PDF正文可读但索引3、5、6页截图均触发验证，表格为文本核查，未视觉复核。未运行作者代码/训练。旧已知不保留真实节点级负，本次核查补精确机制及实现差异。
 
 ## 论文学习思想与完整训练
 用固定图分区同时减少逐边传播和全图逐节点负比较的开销，保留局部共同关系和群体间关系。与gCooL/DCMSL在完整节点对比外引入群体目标不同，群体在本方法中代替细粒度训练的主要单位。
@@ -21,10 +21,9 @@ Xiang Chen, Kun Yue, Liang Duan, Lixing Yu. UAI 2025, PMLR 286:568–585. [正�
 论文Table5（CiteSeer/PubMed/Photo）：完整74.2/82.8/93.8，去Lcr 70.8/45.7/90.2，去Lcn 72.7/80.9/93.3，去推理图传播69.5/76.2/88.3。作者配方支持成员与邻组关系及最终传播各自有贡献；不能直接归因于代码广播、某个群体粒度或外推本项目。Fig3显示分区比例增大后效果会趋平/下降；Fig4作者报告结构熵分区优于其他选择，METIS取效率折中，未视觉核具体曲线数值。论文Appendix B.2明确模型及粒度超参按数据集调节。未确认作者所有消融代码与公开main一致。
 可继承的是群体可作为共同学习单位，学习到的参数可服务个体最终表示；群体内部、群体之间的关系是两种职责，不必用一个固定群体标签处理所有对象。与DCMSL保留其他真实节点负样本的节点实例任务并行组织、FOSSIL保留成员内部关系的集合任务、STAR集合直接读出对照。对本项目仍须保留含其他真实节点负样本的节点实例对比，不以替换传播、移除其他真实节点负样本或引入预测重建为默认创新。没有新增项目实验、未定题。
 
+## 补充核查跨方向补充核查：EMA更新方向与分区目标实现（2026-11-28）
 
-## R27跨方向补充核查：EMA更新方向与分区目标实现（2026-11-28）
-
-本轮F方向从“节点实例对比任务与群体任务怎样共同组织”的角度重新检查了同一公开代码快照，确认以下额外实现细节。该补充不改变原研究归属，也不重复建立主文档。
+本次核查训练组织方向从“节点实例对比任务与群体任务怎样共同组织”的角度重新检查了同一公开代码快照，确认以下额外实现细节。该补充不改变原研究归属，也不重复建立主文档。
 
 ### 1. 目标编码器EMA方向与论文算法相反
 
@@ -57,7 +56,7 @@ neg_score(h)直接计算归一化群体中心两两相似度h @ h.T / tau，未�
 
 code/main.py在每轮分类器训练后计算validation和test；当validation accuracy与validation loss同时满足更新条件时，使用final_test=max(acc_test, final_test)更新最终test值。因此最终报告可能在多个validation合格轮次之间按test accuracy取最大值，测试集参与了跨轮选择。论文正文写明冻结表示后训练Logistic Regression，但该公开实现不满足严格的验证选择后一次性测试协议。
 
-### 5. 对F方向的关键意义
+### 5. 对训练组织方向的关键意义
 
 IGCL-CS提供一个有价值的对照：它用METIS分区比例避免真实类别数依赖，并把成员节点、群体中心及群体之间关系放入群体级目标；但它以群体中心竞争替代传统节点级负样本。与gCooL、DPCAC、SCGAT相比，这形成不同取舍：
 - gCooL/DPCAC保留节点实例竞争，并另加群体关系目标，但原配置依赖K个社区/中心；
