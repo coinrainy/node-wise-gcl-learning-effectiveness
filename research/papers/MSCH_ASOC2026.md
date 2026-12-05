@@ -11,7 +11,7 @@
 
 ## 1. Why MSCH matters to F
 
-MSCH is a 2026 attributed-graph clustering method that combines graph-to-node and node-to-node contrastive tasks, cluster-guided sample selection, and a staged training schedule. It is a useful C3/C4/C5/C6 neighboring method, but the accessible evidence is incomplete.
+MSCH is a 2026 attributed-graph clustering method that combines graph-to-node and node-to-node contrastive tasks, cluster-guided sample selection, and a staged training schedule. It is a useful neighboring method for studying how graph-to-node and node-to-node objectives can be organized with cluster-guided sample selection, but the accessible evidence is incomplete.
 
 ## 2. Confirmed paper-level organization
 
