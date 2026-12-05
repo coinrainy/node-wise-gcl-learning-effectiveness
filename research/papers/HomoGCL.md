@@ -1,6 +1,6 @@
 # HomoGCL — 在线群体关系参与节点学习
 KDD 2023，arXiv:2306.09614。状态：原文机制、节点代码、作者主要结果已核；完整选参和各版本待确认。2026-11-28整理。
-来源：[论文](https://arxiv.org/pdf/2306.09614) §3.1–3.5 Eq5–12、Table2/7；[固定代码a253ee1a](https://github.com/wenzhilics/HomoGCL/tree/a253ee1a0c0cbbb75850398ae7b680248f42277a)、[E-R1 §2.2](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/490b7a23ce5b8d7c249db54214ee350e0c05ae48/research/W005_E_R1_NODE_GROUP_COLEARNING_2026-11-28.md)。
+来源：[论文](https://arxiv.org/pdf/2306.09614) §3.1–3.5 Eq5–12、Table2/7；[固定代码a253ee1a](https://github.com/wenzhilics/HomoGCL/tree/a253ee1a0c0cbbb75850398ae7b680248f42277a)、。
 
 ## 研究思想
 利用同配图的成员关系，但不默认所有邻居等价。在线聚类得到软分配相似性，组织邻居正质量及原图同配辅助目标，随着节点表示更新而变化。
