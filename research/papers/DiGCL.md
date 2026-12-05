@@ -49,7 +49,7 @@ d_m=1-\frac{\Delta\alpha_m}{1-\alpha}.
 - 预训练目标不使用真实节点标签或类别数。
 - 下游 label_classification 对 detach 后节点表示做 L2 normalization，使用 Logistic Regression；每类20个训练节点、500个验证节点，其余为测试节点，并在训练子集内用5-fold CV选择分类器 C。
 - 训练结束后进行最终线性评价，没有用测试集指标选择预训练 checkpoint。
-- 研究对象是有向图，且方法以 Laplacian perturbation 为主要视图构造。它的任务日程可以作为 C6 训练动态的参考，但不直接证明该策略适用于普通无向同配图。
+- 研究对象是有向图，且方法以 Laplacian perturbation 为主要视图构造。它的任务日程可以作为训练动态的参考，但不直接证明该策略适用于普通无向同配图。
 
 ## 6. 对 的价值与边界
 
