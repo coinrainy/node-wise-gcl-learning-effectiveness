@@ -1,5 +1,5 @@
 # GraphTCM — Exploring Correlations of Self-Supervised Tasks for Graphs
-ICML 2024, [PMLR正式题录](https://proceedings.mlr.press/v235/fang24b.html)；[作者托管论文](https://yangy.org/works/gnn/ICML2024_Correlation_SSL.pdf)；[arXiv v1](https://arxiv.org/html/2405.04245v1)；[公开代码](https://github.com/zjunet/GraphTCM/tree/e742bda73b5ad4f80a2c2d1100e4dcb4e35fe38b)。PMLR列Wei Chow，作者稿列Wei Zhou，记录来源版本差异，不计两篇。补C2，作者稿核心§3–4/Table4–5/App A–B及核心代码静态核查，PMLR PDF直取失败，未运行。**图SSL邻近证据，非直接合规GCL框架**。
+ICML 2024, [PMLR正式题录](https://proceedings.mlr.press/v235/fang24b.html)；[作者托管论文](https://yangy.org/works/gnn/ICML2024_Correlation_SSL.pdf)；[arXiv v1](https://arxiv.org/html/2405.04245v1)；[公开代码](https://github.com/zjunet/GraphTCM/tree/e742bda73b5ad4f80a2c2d1100e4dcb4e35fe38b)。PMLR列Wei Chow，作者稿列Wei Zhou，记录来源版本差异，不计两篇。补充核查作者稿核心§3–4/Table4–5/App A–B及核心代码静态核查，PMLR PDF直取失败，未运行。**图SSL邻近证据，非直接合规GCL框架**。
 
 ## 学习问题与完整过程
 八项任务独立训练形成固定节点表示H_t：GraphComp/AttributeMask（属性重建），GAE/EdgeMask（结构重建/预测），NodeProp/DisCluster（属性性质/距离预测），DGI/SubgCon（跨粒度对比、腐化负）。普通GRACE不是主任务池，而是作者留出任务泛化检查之一（另有PairAttSim/GraphMAE）。不能把八项说成真实节点身份负GCL，也不建议重启预测/重建。
