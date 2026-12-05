@@ -91,11 +91,11 @@ The public \`setup()\` in \`utils.py\` hardcodes \`n_clusters\` by dataset (e.g.
 | **S3-CL (E)** | Pseudo-prototype assignment filters node negatives; node-to-prototype semantic contrast is a separate objective | Yes, selected from different pseudo-prototypes | Explicit node-to-prototype contrast, with DPMM-inferred K in the paper |
 | **DPCAC (E)** | Two clustering views change node negative weights and node-to-community targets | Yes | Uses dual partitions; public K is tied to true category count |
 | **IGCL-CS (E)** | Community centroids become the group-level comparison units | No traditional node negative pool | Group centroids replace node-level negative competition |
-| **CGWD (F-R29)** | Pseudo-cluster centroids are the negative objects in node-level loss and are contrasted at cluster level | No traditional other-node negative pool | Separate node/cluster losses, but centroid negatives replace node negatives |
+| **CGWD ()** | Pseudo-cluster centroids are the negative objects in node-level loss and are contrasted at cluster level | No traditional other-node negative pool | Separate node/cluster losses, but centroid negatives replace node negatives |
 
 ## 6. Current judgment
 
-HALO is a valuable 2026 example for C2/C5 and for the B/E/F intersection:
+HALO is a valuable 2026 example for C2/C5 and for the 不同GCL研究主题 intersection:
 - it preserves real node negatives;
 - cluster relations affect the node-level negative comparisons;
 - a separate assignment-consistency objective trains the cluster head;
