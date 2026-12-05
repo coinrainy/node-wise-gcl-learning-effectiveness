@@ -59,6 +59,7 @@
 | [ConCur](ConCur.md) | 部分已核：出版社摘要/引言、三路及课程记忆库意图；全文/实际负目标/源码待核 |
 | [Contrast-Reg](Contrast_Reg.md) | 辅助判别；TMLR正式全文及作者消融已核，官方实现、具体基础方法集成和选参待核 |
 | [ControlG](ControlG.md) | 任务时间分配；ICML2026正式题录与作者稿全文/消融已核；最终正式版、代码未核，非传统节点身份负GCL |
+| [ConGM](ConGM.md) | CIKM2025官方摘要确认线性节点匹配、二次边对齐及两级困难负选择；全文未取得；公开demo代码与训练调用存在严重不一致，作者归属未确认 |
 | [CSGCL](CSGCL.md) | 原文及固定代码已有核查记录；目前出版社原文访问受限 |
 | [CTAug](CTAug.md) | WWW2024原文HTML与固定节点主代码；真实节点负保持、GRACE uniform绕过权重及test选择边界 |
 | [CueGCL（v2；v1题名 CEGCL）](CueGCL.md) | arXiv:2311.11073v2；medoid伪监督＋DEC式聚类空间对齐＋节点级对比；正文公式/作者代码/K设定/冻结线性协议未核，部分机制来自架构图及二手说明 |
