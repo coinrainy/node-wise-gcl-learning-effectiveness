@@ -8,14 +8,14 @@
 - **Author code:** [yueliu1999/RGC](https://github.com/yueliu1999/RGC), statically checked at commit \`209dec8943c683abea98c3a4a2e9bac04c921a47\`.
 - **Evidence:** Main paper text and official code for encoder, training, clustering, and Q-network were checked. The HTML-extracted paper does not expose Appendix A.1–A.4 formulas in full; code supplies implementation details. No run or reproduction was performed.
 
-## 1. Why it matters to R28
+## 1. Why it matters
 
 RGC is a concrete example of combining:
 - a node-level instance contrastive objective with real other-node negatives;
 - an automatically selected cluster number rather than a fixed ground-truth class count;
 - cluster assignments, cluster centers, and a cluster-quality reward that feed a reinforcement-learning controller.
 
-This is a useful neighboring method for the intersection being checked in W005-F. It is a graph-clustering method, not a frozen-linear node-classification method.
+This is a useful neighboring method for combining node-level instance contrast with cluster-state learning. It is a graph-clustering method, not a frozen-linear node-classification method.
 
 ## 2. Paper-level learning organization
 
@@ -94,4 +94,4 @@ RGC should be retained as a **relevant neighboring method**, not a direct compli
 - limitations: only clustering evaluation, bounded K range, and code selects reported K using NMI calculated from true labels;
 - it does not directly demonstrate frozen-linear node classification.
 
-It materially expands the R28 evidence map, but does not replace S3-CL as the closest paper-level example of unknown-K node/prototype contrastive learning.
+It complements S3-CL as a distinct example of unknown-K node/prototype contrastive learning, while using a different cluster-selection mechanism.
