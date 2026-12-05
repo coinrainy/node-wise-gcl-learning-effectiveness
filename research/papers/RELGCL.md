@@ -1,5 +1,5 @@
 # RELGCL — Rethinking Graph Contrastive Learning Through Relative Similarity Preservation
-Ning, Wang, Qiao, Wang, Zhou. IJCAI 2025, pp.3217–3225, DOI 10.24963/ijcai.2025/358. [正式论文](https://ijcai.org/proceedings/2025/358)、[PDF](https://ijcai.org/proceedings/2025/0358.pdf)、[预印本](https://arxiv.org/abs/2505.05533)。状态：完整原文核心机制已核（§2–4、Eq8–14、Fig3–6、Table1/5），作者代码未取得，实际空集合、采样/归一化、选参细节待核。2026-11-28 F-R2。继承[W005 R3](../W005_R3_REUSABLE_NEGATIVE_DISCRIMINATION_2026-11-28.md)已核思想，本轮补完整目标、作者实证与边界；非复现。
+Ning, Wang, Qiao, Wang, Zhou. IJCAI 2025, pp.3217–3225, DOI 10.24963/ijcai.2025/358. [正式论文](https://ijcai.org/proceedings/2025/358)、[PDF](https://ijcai.org/proceedings/2025/0358.pdf)、[预印本](https://arxiv.org/abs/2505.05533)。状态：完整原文核心机制已核（§2–4、Eq8–14、Fig3–6、Table1/5），作者代码未取得，实际空集合、采样/归一化、选参细节待核。2026-11-28整理。完整原文核心机制已核；本记录补充作者实证与适用边界，未进行复现。
 
 ## 1. 研究目的与完整训练
 作者用11图真实标签做研究动机分析，观察不同结构距离的同类比例总体下降；理论讨论随机游走标签分布收敛，训练目标本身不输入真实标签或类数。本文研究真实同配图，不需要依赖其异配普适性主张。随机游走步数和最短路径壳层不同，收敛本身也不保证每节点/每hop严格单调，不将作者统计观察变成训练真值。
