@@ -1,6 +1,6 @@
 # GraphECL — 跨模型邻域对比与最终单路表示
 ICML 2024。状态：完整原文、同配图主代码及主要消融已核；采样分支等价性未核。2026-11-28整理。
-来源：[正式论文](https://proceedings.mlr.press/v235/xiao24g.html)、[作者PDF](https://faculty.ist.psu.edu/vhonavar/Papers/ICML2024-CGL.pdf) §4–5、Table4/5；[固定代码952f3868](https://github.com/tengxiao1/GraphECL/tree/952f38686caaca352bccb4f5bb56eafe8ea45cd5)、[W005 R4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_R4_MATURE_FRAMEWORK_DEVELOPMENT_2026-11-28.md)、[F-R1 §2.1](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。
+来源：[正式论文](https://proceedings.mlr.press/v235/xiao24g.html)、[作者PDF](https://faculty.ist.psu.edu/vhonavar/Papers/ICML2024-CGL.pdf) §4–5、Table4/5；[固定代码952f3868](https://github.com/tengxiao1/GraphECL/tree/952f38686caaca352bccb4f5bb56eafe8ea45cd5)、、[ §2.1](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/e66c64ce2d2e17b5a9e1665c64bf24c7fe2ce448/research/W005_F_R1_REPRESENTATION_TASK_ORGANIZATION_2026-11-28.md)。
 
 ## 研究思想与完整框架
 从原图一次输入而非双增强：GNN(A,X)提供结构条件表示g，MLP(X)提供自身属性表示m。对中心v及邻居u，正分数m_v·g_u/tau；论文Eq4广义分母包含GNN内部与跨模型真实节点竞争（分别以g_u、m_v为参照，lambda控制），对邻居逐log平均。全图或随机真实候选，分母可能含正/自身，不能将所有分母项称互斥负。两个编码器共同Adam更新，无EMA教师；最终冻结投影前MLP。原结构与属性编码的职责由同一个学习目标连接，不是各自学完后拼接。
