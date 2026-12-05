@@ -1,7 +1,7 @@
 # Contrast-Reg — Calibrating and Improving Graph Contrastive Learning
 
 ## 身份与证据
-Kaili Ma, Garry Yang, Han Yang, Yongqiang Chen, James Cheng. TMLR, 2023-07. [正式入口](https://openreview.net/forum?id=LdSP6cvTS4)，[正式PDF附件](https://openreview.net/notes/edits/attachment?id=zssPDzckAt&name=pdf)，[arXiv:2101.11525](https://arxiv.org/abs/2101.11525)。旧C1-075，F-R14补深。**正式原文核心框架、Eq7及作者节点分类/消融已核；实现未核。** 核§4.1–4.2/Fig1–2、§5/Alg1、§6/Table1/5/6及PDF截图6/8/9。OpenReview forum验证受限，正式PDF附件可读；未定位可确认官方实现，不称没有发布。非首次发现、未训练。
+Kaili Ma, Garry Yang, Han Yang, Yongqiang Chen, James Cheng. TMLR, 2023-07. [正式入口](https://openreview.net/forum?id=LdSP6cvTS4)，[正式PDF附件](https://openreview.net/notes/edits/attachment?id=zssPDzckAt&name=pdf)，[arXiv:2101.11525](https://arxiv.org/abs/2101.11525)。既有文献线索，补深。**正式原文核心框架、Eq7及作者节点分类/消融已核；实现未核。** 核§4.1–4.2/Fig1–2、§5/Alg1、§6/Table1/5/6及PDF截图6/8/9。OpenReview forum验证受限，正式PDF附件可读；未定位可确认官方实现，不称没有发布。、未训练。
 
 ## 学习问题及完整机制
 作者在自监督GCL中观察到训练NCE下降不必然对应真实关系正确率改善。定义用于诊断的ECE、正关系中真实同类比例q+与随机节点对sigmoid(dot)的均值；标签只用于作者后验校准/同类诊断，不把这些指标当作可直接用在项目预训练的信号。Claim4.1有随机负采样、基于表示距离采正等假设，不能直接泛化到所有GCL。
