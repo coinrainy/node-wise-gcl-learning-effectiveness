@@ -70,11 +70,11 @@ Important reproducibility/code issues:
 
 These are code-snapshot findings, not evidence that the paper's intended method is invalid. The repository was not run.
 
-## 6. Position in W005-F C1-C6
+## 6. Method design observations
 
-- **C3:** strong adjacent evidence for training-only reference representations: LLM/NodeMoE representations guide the GNN, while the final readout is the GNN FP representation.
-- **C4:** feature transformation, feature propagation and LLM semantic representation are distinct node-level sources, not node/local/global graph summaries.
-- **C5:** NodeMoE uses node-specific expert weights; this is per-node representation-source routing, not per-node task-type assignment.
-- **C6:** the stage-specific objectives are jointly optimized; there is no epoch-level curriculum in the described framework.
+- LLM/NodeMoE representations guide the GNN during training, while the final readout is the GNN FP representation; these sources do not all enter the final representation.
+- Feature transformation, feature propagation and LLM semantic representation are distinct node-level sources, not node/local/global graph summaries.
+- NodeMoE uses node-specific expert weights; this is per-node representation-source routing, not per-node task-type assignment.
+- The stage-specific objectives are jointly optimized; the described framework does not use an epoch-level curriculum.
 
 **Current judgment:** a useful C3/C5 adjacent method for node-wise source routing and stage-aware alignment. Its TAG/LLM setting and incomplete implementation prevent treating it as a directly reusable method under the project's general attributed-graph constraints.
