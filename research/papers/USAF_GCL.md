@@ -48,4 +48,4 @@ The exact negative pool is also not exposed in the abstract.
 | Frozen linear node classification | Not verified |
 | Author implementation | Not located in this round |
 
-**Current judgment:** USAF-GCL is a C3/C4 candidate worth retaining, especially for global/local semantic organization. It is not counted as a strict unsupervised node-level GCL method until the pseudo-homology target, negative pool and readout protocol are checked from the full paper or code.
+**Current judgment:** USAF-GCL is a method worth retaining as a reference, especially for global/local semantic organization. It is not counted as a strict unsupervised node-level GCL method until the pseudo-homology target, negative pool and readout protocol are checked from the full paper or code.
