@@ -10,7 +10,7 @@
 - **Code snapshot inspected:** master, commit 3af9df9e0cce57a67182877455479124d56ac512.
 - **Evidence status:** Full paper and visible code statically inspected; code is incomplete and was not run.
 
-> **Name disambiguation:** This AAAI2026 SAGCL is distinct from the F-branch asset SAGCL_Zhao.md (Structure-Adaptive Graph Contrastive Learning, TNNLS2024).
+> **Name disambiguation:** This AAAI2026 SAGCL is distinct from the TNNLS2024 paper [Structure-Adaptive Graph Contrastive Learning](SAGCL_Zhao.md).
 
 ## 1. Research setting and complete framework
 
