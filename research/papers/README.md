@@ -170,6 +170,7 @@
 | [MUX-GCL](MUX_GCL.md) | Electronics2025；正式全文、消融和作者代码静态核查；代码缺失依赖/配置，默认权重及test-selection存在边界 ／ 最终层与所有中间层跨视图比较；真实节点负样本按拓扑patch affinity软加权；中间层只承担训练职责 |
 | [MVGRL](MVGRL.md) | ICML2020；完整原文与作者 node 代码 ／ 双视图对称 local-global MI；node task 负样本来自 corruption；最终节点表示为两视图相加 |
 | [MVMI-FT](MVMI_FT.md) | arXiv2021；完整预印本与作者代码 ／ 多视图 local-global、common local-global、重构和差异约束；代码 test-selection 有问题 |
+| [OTGCL](OTGCL.md) | KBS2026；出版社摘要/附录/复杂度与评价边界已核 ／ DOTA保持加权度边缘，MSS按节点度筛选同视图负样本；正文主体受限、无公开代码，不是跨 anchor 全局耦合 |
 | [N2N](N2N.md) | 会议/期刊含负版与URL/JL区分，原文及旧代码补核，真实类数不合规，预印本消融 |
 | [NCLA](NCLA.md) | 普通图多头邻居对比，原文及固定主代码/消融已核，改变实例负关系边界 |
 | [NDSCL](NDSCL.md) | 正式全文已核；监督伪标签，明确不符合无监督约束 |
