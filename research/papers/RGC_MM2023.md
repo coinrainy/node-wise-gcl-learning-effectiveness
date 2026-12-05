@@ -81,9 +81,9 @@ RGC reports clustering metrics (NMI/ARI and related clustering scores), not a fr
 
 | Method | Unknown K | Real node negatives | Group-level mechanism | Final evaluation |
 |---|---|---|---|---|
-| **S3-CL (AAAI 2023, E asset)** | DPMM infers prototype count | Yes; negative nodes are sampled from different inferred prototypes | Node-to-prototype semantic contrastive loss directly updates the encoder | Paper reports linear evaluation; official main code does not faithfully implement the paper path |
+| [S3-CL](S3_CL.md) (AAAI 2023) | DPMM infers prototype count | Yes; negative nodes are sampled from different inferred prototypes | Node-to-prototype semantic contrastive loss directly updates the encoder | Paper reports linear evaluation; official main code does not faithfully implement the paper path |
 | **RGC (MM 2023)** | RL chooses K from a bounded range | Yes; other real nodes in both views are negatives | Cluster KL guidance plus cluster-state/reward-based K controller | Clustering metrics, with test-NMI selection in code |
-| **gCooL (E asset)** | Original configuration uses K close to true class count | Yes | Node-to-community contrastive objective | Linear evaluation, but original K setting is not compliant |
+| [gCooL](gCooL.md) | Original configuration uses K close to true class count | Yes | Node-to-community contrastive objective | Linear evaluation, but original K setting is not compliant |
 
 RGC is an important independent paper-level example that unknown-K selection and real node-instance negatives can coexist. However, its group contribution is cluster-guidance and K-policy feedback rather than an independent node-to-prototype contrastive objective. It does not establish the project's frozen-linear classification effectiveness.
 
