@@ -1,6 +1,6 @@
 # DPCAC — Effective multi-scale graph contrastive learning via dual-perspective clustering and adaptive contrast
 
-Fangjing Li, Zhihai Wang, Diping Wang, Haiyang Liu, Xinxin Ding. Knowledge-Based Systems 328 (2025), 114247. [DOI](https://doi.org/10.1016/j.knosys.2025.114247)、[出版社预览](https://www.sciencedirect.com/science/article/pii/S0950705125012882)、[作者固定代码1073eddb](https://github.com/elianafang/DPCAC_CSC/tree/1073eddb08e7871cf38e51f4d7a0c2d18079af40)。W005-E R4。**部分已核：正式预览的动机/贡献/数据集与公开端到端节点分类主代码已核，原文方法全文、消融表及最终发表配方未取得。** 恢复[旧EA-MGCL审查§2.3](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/EA_MGCL_AUDIT_AND_DIRECTION_DECISION_2026-11-25.md)。本轮未运行代码或新增实验。
+Fangjing Li, Zhihai Wang, Diping Wang, Haiyang Liu, Xinxin Ding. Knowledge-Based Systems 328 (2025), 114247. [DOI](https://doi.org/10.1016/j.knosys.2025.114247)、[出版社预览](https://www.sciencedirect.com/science/article/pii/S0950705125012882)、[作者固定代码1073eddb](https://github.com/elianafang/DPCAC_CSC/tree/1073eddb08e7871cf38e51f4d7a0c2d18079af40)。W005-E R4。**部分已核：正式预览的动机/贡献/数据集与公开端到端节点分类主代码已核，原文方法全文、消融表及最终发表配方未取得。** 恢复。本轮未运行代码或新增实验。
 
 ## 研究目的及完整学习框架（公开实现）
 作者希望互补属性相似和结构联系，用双聚类降低不可靠的负样本作用，同时学习群体关系。与gCooL的结构密度分配、节点与社区目标有直接机制联系；作者预览明确比较gCooL等。不将摘要的属性/结构二分直接视为实际独立原图X聚类和拓扑分区。
@@ -17,4 +17,4 @@ Fangjing Li, Zhihai Wang, Diping Wang, Haiyang Liu, Xinxin Ding. Knowledge-Based
 [src/eval_new.py](https://github.com/elianafang/DPCAC_CSC/blob/1073eddb08e7871cf38e51f4d7a0c2d18079af40/DPCAC/src/eval_new.py)每5轮分别取测试acc/F1等最大；主训练每100epoch调用test，用测试指标更新各自最大值与patience、best_epoch，实际未见保存/恢复最佳encoder代码。故更准确说测试驱动停止及结果选择，而不是一定保存checkpoint。下游聚类使用标签评价。不能推定发表所有数据均由此版本生成；严格项目适配须重设验证/测试。代码静态核查、未执行KMeans或训练。
 
 ## 可继承与发展
-DPCAC实质推进是同一节点在不同群体关系中有不同证据，并将关系交叉一致性用于原真实节点任务；群体目标和节点关系指导可以在不同训练时期承担职责。和HomoGCL单一在线软关系/可微saliency、gCooL结构中心目标、DCMSL固定社区及可微池化不同。值得研究多种群体关系如何匹配不同学习职责、早期形成与后期实际学习如何衔接，不把双聚类交集或普通负权本身说成创新，也不把不一致关系自动解释为假负/真负。可用该简单交集权重作为B/E/F后续匹配对照，结合W001局部竞争和W004自身辅助反例；不预设继续负权、增强或训练调度路线。未正式选题或新增训练。
+DPCAC实质推进是同一节点在不同群体关系中有不同证据，并将关系交叉一致性用于原真实节点任务；群体目标和节点关系指导可以在不同训练时期承担职责。和HomoGCL单一在线软关系/可微saliency、gCooL结构中心目标、DCMSL固定社区及可微池化不同。值得研究多种群体关系如何匹配不同学习职责、早期形成与后期实际学习如何衔接，不把双聚类交集或普通负权本身说成创新，也不把不一致关系自动解释为假负/真负。可用该简单交集权重作为F后续匹配对照，结合W001局部竞争和W004自身辅助反例；不预设继续负权、增强或训练调度路线。未正式选题或新增训练。
