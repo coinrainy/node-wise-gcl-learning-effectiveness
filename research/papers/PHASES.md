@@ -4,7 +4,7 @@
 
 Qingqiang Sun, Wenjie Zhang, Xuemin Lin. *Progressive Hard Negative Masking: From Global Uniformity to Local Tolerance*. IEEE TKDE 35(12):12932–12943, 2023. [正式出版记录](https://doi.org/10.1109/TKDE.2023.3269795)；[IEEE](https://ieeexplore.ieee.org/abstract/document/10111083)；[2022作者预印本](https://doi.org/10.36227/techrxiv.21203096.v1)，[可检索PDF](https://d197for5662m48.cloudfront.net/documents/publicationstatus/164233/preprint_pdf/806cccb2a640ad481a8c32458e51b45a.pdf)。
 
-本轮实际核查作者预印本§3.1–3.4、Eq.7–18、§4.1–4.7及表2–5的可读取文字。PDF直接打开/截图受限（502）；正式期刊版本全文及官方代码未取得确认。因此下述机制、公式与数值均标明为预印本证据，不冒充正式版逐字核对。此前B目录遗漏此篇；已研究的[NML-GCL（IJCAI2025）](https://ijcai.org/proceedings/2025/0794.pdf)参考文献直接引用它。
+本次核查实际核查作者预印本§3.1–3.4、Eq.7–18、§4.1–4.7及表2–5的可读取文字。PDF直接打开/截图受限（502）；正式期刊版本全文及官方代码未取得确认。因此下述机制、公式与数值均标明为预印本证据，不冒充正式版逐字核对。此前B目录遗漏此篇；已研究的[NML-GCL（IJCAI2025）](https://ijcai.org/proceedings/2025/0794.pdf)参考文献直接引用它。
 
 ## 完整学习框架
 
@@ -38,6 +38,6 @@ Qingqiang Sun, Wenjie Zhang, Xuemin Lin. *Progressive Hard Negative Masking: Fro
 
 ProGCL估计潜在真实负可靠性再利用困难度；PHASES不显式估计概率，保留早期全局区别、后期减轻高相似排斥；AdaS非单调取样+极化+PU去偏；AUGCL利用关系分界不确定性赋权；NegAmplify和AdNGCL管理不同困难区域参与及时间变化，但并不等价于PHASES渐进屏蔽。PHASES在保持原编码职责和真实负池的大部分机制下改变学习策略，是难负训练日程/退出机制的重要直接先例。其贡献不能归结为简单增加近邻正样本。后续研究需要区分何时避免有害排斥、何时保留有效困难真实负、普通目标已有的困难度偏好、实际负指数质量和最终H的分类作用。
 
-相关后续：[SIGNA](SIGNA.md)同第一作者、引用PHASES，采用不同的图关系职责分配而非继续使用最难负topK；IDEAL TKDE2024为历史索引C1-151的邻近工作，不能只依据摘要认定为直接困难负方法。
+相关后续：[SIGNA](SIGNA.md)同第一作者、引用PHASES，采用不同的图关系职责分配而非继续使用最难负topK；IDEAL TKDE2024为历史索引的邻近工作，不能只依据摘要认定为直接困难负方法。
 
-本轮未运行代码或实验，不新增方法候选。
+本次核查未运行代码或实验，不新增方法候选。
