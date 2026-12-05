@@ -1,13 +1,13 @@
 # GCL-LRR / GCL-LR-Attention — Graph Contrastive Learning with Low-Rank Regularization and Low-Rank Attention for Noisy Node Classification
 
 - 正式题录：Yancheng Wang, Ping Li, Yingzhen Yang. UAI 2026, PMLR 337, 7200–7228. [正式页面](https://proceedings.mlr.press/v337/wang26h.html)。
-- 机制与表格依据：[arXiv:2402.09600v2，2025-06-28](https://arxiv.org/html/2402.09600v2)（旧稿作者与正式题录有差异）。本轮正式全文下载未成功；不能把下列 v2 公式和实验数值直接当成 UAI 正式版本结果。
+- 机制与表格依据：[arXiv:2402.09600v2，2025-06-28](https://arxiv.org/html/2402.09600v2)（旧稿作者与正式题录有差异）。本次核查正式全文下载未成功；不能把下列 v2 公式和实验数值直接当成 UAI 正式版本结果。
 - [作者公开仓库固定版本 3d92b5c5](https://github.com/Statistical-Deep-Learning/GCL-LR-Attention/tree/3d92b5c5be5b2fb5a6ace2e1f0a25fb20286b67f)，检查 README、train.py、proto.py、execute.py、GNN.py、evaluation.py、process.py。
-- 来源纠正：整合历史文献 C1-042 已收录，并在 W001_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md 有相关核查；F-R9 的“旧库精确题名未确认”本轮已解决。是补深并形成 F 主文档，而非首次发现。
+- 来源纠正：整合历史文献 已收录，并在 既有负样本对照_COMPOSITIONAL_NODE_LEARNING_ITERATION_2026-11-27.md 有相关核查； 的“旧库精确题名未确认”本次核查已解决。是补深并形成 F 主文档，而
 
 ## 2026-12-01正式版本补核
 
-PMLR正式页面已确认本文发表于UAI 2026，收录于PMLR 337，页码7200–7228，正式作者为Yancheng Wang、Ping Li、Yingzhen Yang。正式摘要确认第一阶段为prototypical contrastive learning与low-rank regularization，第二阶段使用linear transductive classifier预测未标注节点；改进版GCL-LR-Attention增加LR-Attention层。由于本轮未取得正式全文可读内容，以下详细公式、旧稿数值和旧稿代码差异仍明确标为arXiv v2证据，不自动升级为正式版最终机制。正式摘要还将任务定位为noisy node classification，并以图及标签的low-frequency property作为理论动机；第一阶段是否完全不使用标签、原型数如何设定及冻结线性协议，仍需正式全文核实。
+PMLR正式页面已确认本文发表于UAI 2026，收录于PMLR 337，页码7200–7228，正式作者为Yancheng Wang、Ping Li、Yingzhen Yang。正式摘要确认第一阶段为prototypical contrastive learning与low-rank regularization，第二阶段使用linear transductive classifier预测未标注节点；改进版GCL-LR-Attention增加LR-Attention层。由于本次核查未取得正式全文可读内容，以下详细公式、旧稿数值和旧稿代码差异仍明确标为arXiv v2证据，不自动升级为正式版最终机制。正式摘要还将任务定位为noisy node classification，并以图及标签的low-frequency property作为理论动机；第一阶段是否完全不使用标签、原型数如何设定及冻结线性协议，仍需正式全文核实。
 
 ## 原文完整学习组织（v2 §4.1–4.2）
 
