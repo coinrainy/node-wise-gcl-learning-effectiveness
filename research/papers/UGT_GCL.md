@@ -17,7 +17,7 @@
 - **Evidence status:** IEEE publisher abstract and official bibliographic record checked. The full paper and a confirmable author implementation were not obtained in this round.
 - **Naming note:** “UGT-GCL” is used only as a short repository label in this index; the paper's official acronym was not verified.
 
-> This paper is distinct from the F-branch asset UGCL (ICDM2022). The similar abbreviations must not be merged.
+> **Name disambiguation:** This TKDE2024 UGT-GCL paper is distinct from UGCL (ICDM2022). The similar abbreviations must not be merged.
 
 ## 1. Method outline supported by the abstract
 
