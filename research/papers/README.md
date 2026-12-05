@@ -34,6 +34,7 @@
 | [AutoSSL](AutoSSL.md) | ICLR2022正式全文与固定a136cfdd代码；全局伪同配代理任务权重搜索，非传统节点身份负GCL |
 | [B2-Sampling](B2_Sampling.md) | 部分已核：正式摘要、作者主页/报告文字；新定位作者PDF但超时，全文/实现未得 |
 | [BalanceGCL](BalanceGCL.md) | AAAI-26论文全文已核；按伪类别生成K−1个图级负图，类别数/分类器依赖，不计节点级直接覆盖 |
+| [BGCL](BGCL.md) | arXiv2021；贝叶斯随机编码器、节点概率表示及可学习增强概率已核 ／ 仍用逐节点InfoNCE负样本；OS-GCL的概率表示前序 |
 | [Bayes-MIL](Bayes_MIL.md) | ICLR2023正式全文；概率化实例attention、model/data uncertainty分解、bag标签条件SDPR与空间CRF；跨域弱监督MIL，不是无监督GCL |
 | [C-AFGCL](C_AFGCL.md) | 正式出版页摘要/引言/框架片段；局部邻居正/真实节点负、全局传播补全、属性重建；全文公式/代码/冻结读出待核 |
 | [C2F](C2F.md) | 比较要求；TNNLS正式题录、作者稿完整核心及消融已核；正式全文、Eq12方向/梯度及代码待核 |
@@ -174,6 +175,7 @@
 | [MVGRL](MVGRL.md) | ICML2020；完整原文与作者 node 代码 ／ 双视图对称 local-global MI；node task 负样本来自 corruption；最终节点表示为两视图相加 |
 | [MVMI-FT](MVMI_FT.md) | arXiv2021；完整预印本与作者代码 ／ 多视图 local-global、common local-global、重构和差异约束；代码 test-selection 有问题 |
 | [OTGCL](OTGCL.md) | KBS2026；出版社摘要/附录/复杂度与评价边界已核 ／ DOTA保持加权度边缘，MSS按节点度筛选同视图负样本；正文主体受限、无公开代码，不是跨 anchor 全局耦合 |
+| [OS-GCL](OS_GCL.md) | IJCAI2025正式全文与作者代码静态核查 ／ 节点高斯表示、概率消息传递、ProbNCE及负样本高斯汇总；代码与论文目标有差异 |
 | [N2N](N2N.md) | 会议/期刊含负版与URL/JL区分，原文及旧代码补核，真实类数不合规，预印本消融 |
 | [NCLA](NCLA.md) | 普通图多头邻居对比，原文及固定主代码/消融已核，改变实例负关系边界 |
 | [NDSCL](NDSCL.md) | 正式全文已核；监督伪标签，明确不符合无监督约束 |
@@ -202,6 +204,7 @@
 | [SAMCL](SAMCL.md) | IEEE TNNLS2025摘要＋论文链接代码静态核查；非对齐子图EMD/Sinkhorn、节点—子图判别及masked reconstruction；GAD任务，子图负而非完整节点负，重构核心，代码存在梯度/负筛选疑点，未运行 |
 | [SCGAT](SCGAT_2026.md) | Chaos, Solitons & Fractals 2026；出版社摘要、Highlights、引言与框架片段；完整公式/作者代码未取得 ／ ICP/ICD节点InfoNCE、节点—社区中心CE、hub正则；K、真实负池与冻结线性读出待核 |
 | [SCE](SCE.md) | KDD2020；图平滑隐式提供正向关系，负样本对组成稀疏图并共同最大化整体距离；固定传播＋可训练线性映射 |
+| [SSGE](SSGE.md) | Neural Networks2025正式全文与作者代码静态核查 ／ 节点正样本对齐＋整体协方差匹配各向同性高斯；无显式负样本 |
 | [SGCL](SGCL.md) | 原文及固定338e3646代码，项目单seed试运行记录，非作者结果复现；相似目标/实现差异 |
 | [SIGNA](SIGNA.md) | 及PHASES引用链，作者稿与固定3436157核心实现复核；近邻角色学习，非直接难负挖掘 |
 | [SimGRL](SimGRL.md) | 比较要求；正式原文triplet/真实节点采样及实验已核；代码、排除自身、归一及评价待核 |
