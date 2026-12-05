@@ -45,7 +45,7 @@ The publisher reports six benchmark datasets:
 
 The publisher abstract reports improvements over most state-of-the-art baselines on downstream graph tasks. The full task list, numerical results, ablations, train/validation/test protocol and linear-probe details were not available in the accessible preview.
 
-## 4. Relation to existing W005-E/B assets
+## 4. Relation to existing /B assets
 
 - **SPGCL:** both alter the positive set while retaining other real node pairs as negatives in the described objective. SPGCL samples original edges using low-energy feature similarity; GCLPS intersects original one-hop topology candidates with feature-similar pairs scored by k-hop subgraph kernels.
 - **GPS:** selects positive counterparts using multiple node-level similarity indicators (centrality, topology distance, neighborhood overlap and semantic distance); GCLPS uses an explicit intersection of a one-hop topology candidate set and a subgraph-kernel feature set.
@@ -69,7 +69,7 @@ Still unverified:
 
 No code was run or experiment reproduced in this review.
 
-## R3-6前序关系与prior-art补充（2026-11-30）
+## 补充核查前序关系与prior-art补充（2026-11-30）
 
 ### 作者引用的主要前序
 
@@ -101,7 +101,7 @@ GIB的local-dependence assumption是条件独立假设，并不等于“一个�
 
 来源：[CN119202713A](https://patents.google.com/patent/CN119202713A/zh)、[GCLPS出版社索引](https://www.sciencedirect.com/)、[GCLPS单篇资产](GCLPS.md)。
 
-## R3-6 R6与WLGCL的近邻方法补充（2026-11-30）
+## 补充核查与WLGCL的近邻方法补充（2026-11-30）
 
 WLGCL（TMLR 2026）是GCLPS在“特征关系与结构关系共同定义正样本”方面的重要近邻，不能只比较GCLPS与NCLA而忽略它。
 
@@ -113,7 +113,7 @@ WLGCL（TMLR 2026）是GCLPS在“特征关系与结构关系共同定义正样�
 
 因此，WLGCL不是GCLPS的简单版本升级：它更换结构关系来源，并增加显式不一致候选和MoCHi困难负样本组织。但两者在“特征关系与结构关系取交集定义正样本”这一核心设计上高度接近。GCLPS的可访问预印本/正式在线时间早于WLGCL正式TMLR发表；WLGCL匿名稿可读Related Work未发现GCLPS条目。当前标记为较早近邻方法/未确认影响关系，不推断直接继承或抄袭；WLGCL最终TMLR版引用列表仍需核对。
 
-## R3-6 R6补充：与WLGCL的正样本组织关系（2026-11-30）
+## 补充核查补充：与WLGCL的正样本组织关系（2026-11-30）
 
 WLGCL（TMLR 2026）是GCLPS在“特征关系与结构关系共同定义正样本”方面的重要近邻。
 
@@ -123,14 +123,13 @@ WLGCL（TMLR 2026）是GCLPS在“特征关系与结构关系共同定义正样�
 - WLGCL匿名稿可读Related Work未发现GCLPS条目；GCLPS公开时间早于WLGCL正式发表。当前只能标记为较早近邻方法/未确认影响关系，不推断直接继承或抄袭。
 - 另需注意WLGCL当前作者代码默认没有把论文定义的P_v和P_inter加入正样本mask，详见WLGCL单篇方法资产；不能将其作者结果直接当作这类正样本交集机制的实现证据。
 
-
-### R3-6 R6补充：WLGCL论文集合定义修正
+### 补充核查补充：WLGCL论文集合定义修正
 
 对照WLGCL可读匿名稿，论文扩展正集合是原图一跳邻居集合P_v与特征/WL交集P_inter=F∩S的并集，而不是只保留F∩S。前文“特征关系与结构关系取交集定义正样本”是对P_inter内部构造的概括，不能替代完整P_extend定义。
 
 此外，当前WLGCL官方代码默认没有把P_v或P_inter加入pos_mask：P_v没有在训练loss路径构造，P_inter虽计算为extra_pos但默认topN_pos=None而未使用。故论文层面的集合关系与代码实际训练必须分开，不以作者代码证明该扩展正集合已被实现。
 
-## R3-6 R7补充：CN119202713A专利公开流程对照（2026-11-30）
+## 补充核查补充：CN119202713A专利公开流程对照（2026-11-30）
 
 对专利公开文本进一步按技术步骤梳理后，可确认其与GCLPS论文公开描述在以下流程上高度相似：
 1. 对原始图构造两份图观察；
