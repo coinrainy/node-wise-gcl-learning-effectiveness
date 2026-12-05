@@ -13,7 +13,7 @@ Shengzhong Zhang, Wenjie Yang, Xinyuan Cao, Hongwei Zhang, Zengfeng Huang. **Str
 - METIS 默认 cluster=300，去重空 partptr。view1 是全部成员平均，view2 每轮 random.sample 无放回抽 floor(size/2) 个成员（与论文 Bernoulli DropMember 描述并非逐字一致）。若产生单成员社区，空集合均值可能为 NaN，静态风险，未执行确认。
 - 一层 Linear+PReLU，二层投影 ELU，温度 .5；GRACE 双向分母包括全部跨视图社区及同视图其他社区。训练中没有传统节点实例对比中的其他真实节点负样本池。
 - 周期性复制 lin1 权重和 bias、PReLU 至原图 GCNConv；无需再训练 GCN。no_grad 读取，model_test 未显式 eval，但该 GCN 路径无 dropout/BN，不能据此声称结果错误。
-- classify 加载预存 train/test split 文件，50 次 LogisticRegression；每 10 epoch 及第 1 epoch 评价，未见自动 test-max 保存，但有周期性测试暴露。训练目标和分区参数未见直接读取真实类数；完整调参协议未独立核验。单视图代码本轮未逐一审计。
+- classify 加载预存 train/test split 文件，50 次 LogisticRegression；每 10 epoch 及第 1 epoch 评价，未见自动 test-max 保存，但有周期性测试暴露。训练目标和分区参数未见直接读取真实类数；完整调参协议未独立核验。单视图代码尚未逐一审计。
 
 ## 作者实验与判断
 正式稿 Table 1 同作者协议（每类20标签，其余测试；50次划分/运行，不能当50独立预训练种子）：GRACE→GRACE+StructComp：Cora 78.5→79.7，CiteSeer 68.9→70.5，PubMed 76.1→77.2，Computers 76.2→80.6，Photo 85.1→90.0。作者报告平均提升2.6pp。其他底座总体有收益但非每个数据集均升（SCE CiteSeer71.7→71.5、COLES Computers79.5→79.4）。协议与本项目不直接匹配，不是我们实测。
