@@ -1,5 +1,5 @@
 # SimGRL — A simple self-supervised graph representation learning framework via triplets
-Da Huang, Fangyuan Lei, Xi Zeng. Complex & Intelligent Systems 9 (2023), 5049–5062, [DOI/正式全文](https://doi.org/10.1007/s40747-023-00997-6), [PDF](https://link.springer.com/content/pdf/10.1007/s40747-023-00997-6.pdf). W005-F R8 2026-11-28。**原文核心完整机制已核，实际源码未得。** 核§4–5 Eq1–6、Alg1、Table2/5/6、Fig3–6；截图PDF零基索引4/5/7/10。定向题名、简称、作者及GitHub检索未定位可确认作者仓库，不声称未发布。未运行。
+Da Huang, Fangyuan Lei, Xi Zeng. Complex & Intelligent Systems 9 (2023), 5049–5062, [DOI/正式全文](https://doi.org/10.1007/s40747-023-00997-6), [PDF](https://link.springer.com/content/pdf/10.1007/s40747-023-00997-6.pdf). 2026-11-28整理。**原文核心完整机制已核，实际源码未得。** 核§4–5 Eq1–6、Alg1、Table2/5/6、Fig3–6；截图PDF零基索引4/5/7/10。定向题名、简称、作者及GitHub检索未定位可确认作者仓库，不声称未发布。未运行。
 ## 完整训练方式
 作者以单图学习减少增强、重复编码和大负池开销。原图A/X→带自环对称归一邻接的一层GCN（Eq1，PReLU），H为实际输出，没有额外投影。每轮先算全图H，再由distributor为每个anchor i从一阶邻居均匀抽正节点j，从全图均匀抽真实节点k作为负，形成(h_i,h_j,h_k)。Eq4 triplet hinge为 max(0,||h_i-h_j||−||h_i-h_k||+M)，每节点平均；同一H中三个对象均为真实节点表示，原文未引入detach/目标编码器。Adam更新原encoder，最终用H训练线性分类器。不是普通同ID跨视图对齐或全库InfoNCE。
 注意原文Eq3的全图随机集合没有显式排除i或j；§4另提非邻居采样，§5.6把这作为比较选择器，不能把主方法一律说成仅非邻居负，也不能保证默认不会抽自身/正例。空邻域节点、负采样排重、多负版本如何聚合、梯度实现和评价源码未核。正负关系用无标签结构，不需要真类数；Table2真标签同配率为数据统计/动机，不作为项目预训练或选参信号。实际传统真实节点负机制仍存在（采样），但不等同完整普通身份实例对比，若后续与后者组合需明确其职责。
