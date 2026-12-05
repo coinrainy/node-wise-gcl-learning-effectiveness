@@ -1,6 +1,6 @@
 # CAMEL — Strategy-Architecture Synergy: A Multi-View Graph Contrastive Paradigm for Consistent Representations
 
-Shuman Zhuang, Zhihao Wu, Yuhong Chen, Zihan Fang, Jiali Yin, Ximeng Liu. IJCAI 2025. [正式论文](https://www.ijcai.org/proceedings/2025/0811.pdf)、[DOI](https://doi.org/10.24963/ijcai.2025/811)。W005-E R13。**正式主文核心Eq11–20及Fig4/Table1已核，关键页3–6截图可读；附录A/D及可确认作者代码未获得，实际最终融合、冻结与严格任务协议待核。** 主任务为原生多视图图，原文§4.2称semi-supervised node classification，不直接当作普通单图无监督冻结分类证据。原文§1将CAMEL展开为Consistency-Aware Multi-view graph contrastivE Learning。
+Shuman Zhuang, Zhihao Wu, Yuhong Chen, Zihan Fang, Jiali Yin, Ximeng Liu. IJCAI 2025. [正式论文](https://www.ijcai.org/proceedings/2025/0811.pdf)、[DOI](https://doi.org/10.24963/ijcai.2025/811)。**正式主文核心Eq11–20及Fig4/Table1已核，关键页3–6截图可读；附录A/D及可确认作者代码未获得，实际最终融合、冻结与严格任务协议待核。** 主任务为原生多视图图，原文§4.2称semi-supervised node classification，不直接当作普通单图无监督冻结分类证据。原文§1将CAMEL展开为Consistency-Aware Multi-view graph contrastivE Learning。
 
 ## 完整主文学习组织
 输入同一节点集合的多个关系/属性/模态图观察，区别从一个普通图通过人工KNN构造视图。共享参数编码器产生各视图表示。每个视图根据节点表示和度归一计算原边的可学习评分，概率相关的Bernoulli采样生成观察（Eq11/14）；不能仅凭离散采样声称整个评分路径对比梯度可微，实际边评分更新实现待核。传播将自身表示β及邻居贡献(1−β)组合；原文部分z符号复用，不能补猜具体实现。
