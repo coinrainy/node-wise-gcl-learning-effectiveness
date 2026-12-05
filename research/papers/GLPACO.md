@@ -1,9 +1,9 @@
 # GLPACO — Global and local perspective adaptive collaborative optimisation for graph contrastive learning
 
-Lei Meng, Mingyuan Li, Yanlin Yang, Zhonglin Ye, Haixing Zhao. *Expert Systems with Applications*, 305:130898 (2026-04-05).  
+Lei Meng, Mingyuan Li, Yanlin Yang, Zhonglin Ye, Haixing Zhao. *Expert Systems with Applications*, 305:130898 (2026-04-05). 
 [DOI: 10.1016/j.eswa.2025.130898](https://doi.org/10.1016/j.eswa.2025.130898) · [Publisher abstract](https://www.sciencedirect.com/science/article/abs/pii/S0957417425045130)
 
-**研究状态：部分核查（出版社摘要与作者/索引元数据；正文付费，未取得可读全文或作者实现）。** 本文此前在F-R12及E覆盖审查中仅作摘要级线索；本轮将其作为E4重要候选单独记录，不能把摘要中的框架描述补写成已核损失公式。
+**研究状态：部分核查（出版社摘要与作者/索引元数据；正文付费，未取得可读全文或作者实现）。** 本文此前在及E覆盖审查中仅作摘要级线索；本次核查将其作为E4重要候选单独记录，不能把摘要中的框架描述补写成已核损失公式。
 
 ## 1. 研究目标与可确认框架
 
@@ -37,7 +37,7 @@ Lei Meng, Mingyuan Li, Yanlin Yang, Zhonglin Ye, Haixing Zhao. *Expert Systems w
 - 最终线性探针使用哪个通道或融合表示，是否严格冻结；
 - Amazon-Computers上的退化来自局部/全局任务冲突、增强偏差还是其他因素。
 
-本轮对GLPACO、完整题名、DOI及作者开展定向GitHub检索，未找到可确认的作者官方代码。不能据此断言不存在代码。
+本次核查对GLPACO、完整题名、DOI及作者开展定向GitHub检索，未找到可确认的作者官方代码。不能据此断言不存在代码。
 
 ## 4. 与E4已有方法的关系
 
@@ -58,4 +58,4 @@ Lei Meng, Mingyuan Li, Yanlin Yang, Zhonglin Ye, Haixing Zhao. *Expert Systems w
 
 **独立判断：** GLPACO是E4的重要近期候选，尤其值得核实其局部/全局目标如何协同、adaptive loss calibration是否真正改变任务贡献，以及是否保留传统节点负。当前只能作为部分证据方法资产，不计为已核合规方法，也不作为直接底座。
 
-本轮没有运行代码或训练。
+本次核查没有运行代码或训练。
