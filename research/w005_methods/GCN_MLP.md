@@ -1,22 +1,22 @@
 # GCN-MLP — Less is More: Towards Simple Graph Contrastive Learning
 
 - **Paper:** Yanan Zhao, Feng Ji, Jingyang Dai, Jiaze Ma, Wee Peng Tay. arXiv:2509.25742v4, 2026-05-10. [Full paper](https://arxiv.org/pdf/2509.25742).
-- **Evidence:** Full paper (v4) and its equations, node-classification tables and evaluation protocol were checked. No official implementation was located in this review. No code was run.
+- **Evidence:** Full paper (v4), equations, node-classification tables and evaluation protocol checked. No official implementation was located in this review. No code was run.
 
 ## 1. Complete learning process
 
 The method argues that node attributes and graph topology provide two views with different noise sources:
 
-1. A (k)-layer GCN encodes the original graph and produces structural representations (Z_s).
-2. An MLP encodes the original node features without graph propagation and produces feature representations (Z_f).
+1. A k-layer GCN encodes the original graph and produces structural representations \(Z_s\).
+2. An MLP encodes the original node features without graph propagation and produces feature representations \(Z_f\).
 3. For every node, the same node's GCN and MLP representations form a positive pair. The two encoders are optimized symmetrically using the cosine-mean objective:
-   [
-   L=1-rac{1}{N}sum_i
-   rac{langle z_{s,i},z_{f,i}angle}
-   {|z_{s,i}|_2|z_{f,i}|_2}.
-   ]
+   \[
+   \mathcal L=1-\frac{1}{N}\sum_i
+   \frac{\langle z_{s,i},z_{f,i}\rangle}
+   {\|z_{s,i}\|_2\|z_{f,i}\|_2}.
+   \]
 4. There is no graph augmentation, no negative sample, no predictor/target network and no separate reconstruction objective in this model.
-5. The downstream representation is the weighted sum (Z=eta Z_s+(1-eta)Z_f), where (eta) is set to 0.5 or tuned on validation data. The paper evaluates a frozen linear classifier.
+5. The downstream representation is the weighted sum \(Z=\beta Z_s+(1-\beta)Z_f\), where \(\beta\) is set to 0.5 or tuned on validation data. The paper evaluates a frozen linear classifier.
 
 Both encoders receive gradients from the same symmetric alignment loss. The method does not create node-specific positive/negative candidate sets; it aligns two representations of each node and relies on the complementary properties of the two encoders.
 
@@ -49,7 +49,7 @@ The authors describe the homophilic accuracy gains as less pronounced, while emp
 **Why it is not a current method candidate:**
 
 - Its reported homophilic node-classification accuracy is substantially below strong GCL baselines on Cora, CiteSeer, PubMed and Computers; on Photo it is also below SDMG.
-- The method has no explicit inter-node negative competition or other variance/decorrelation term. A constant nonzero representation shared by both encoders would minimize the stated cosine-mean objective if the encoders can represent it; the objective itself therefore does not rule out collapse. This is an objective-level observation, not a claim that the authors' reported runs collapsed.
+- The method has no explicit inter-node negative competition or other variance/decorrelation term. A common nonzero constant representation from both encoders would minimize the stated cosine-mean objective if the encoders can represent it; the objective itself therefore does not rule out collapse. This is an objective-level observation, not a claim that the authors' reported runs collapsed.
 - The paper's own motivation explains why the method is less advantageous in homophilic graphs: the two views are less complementary when structural and feature signals already align.
 
 The paper is therefore useful as a counterexample and a source of a general view-design principle, but not a suitable base for this project's target. Simply adding a node-level InfoNCE term would be a local objective addition, not a sufficiently developed method.
