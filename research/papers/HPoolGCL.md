@@ -1,5 +1,5 @@
 # HPoolGCL — Augmentation-Free Cross-Granularity Graph Contrastive Learning With Hierarchical Pooling
-Fenglin Cen, Shijie Liu, Quan Feng, Tiantian He, Ji Xu. CAAI Transactions on Intelligence Technology 11(2), 610–632, 2026-01-19 online. [DOI及正式开放全文](https://doi.org/10.1049/cit2.70096)、[固定作者代码@ab39573](https://github.com/Heycen/HPoolGCL/tree/ab3957358d359a686abb73c0aaf3ca69a42b3821)。W005-E R6。**论文核心机制及公开训练/目标/读出代码已核，公开实现不完整，实际池化层文件缺失。** 原文HTML §3.3–3.5 Eq1–8、Fig2说明、Table3/4/8、§4.7（图示消融作者描述）；未解析PDF，不宣称重核每个理论证明/图数值；无训练或复现。历史E3线索及GL-GCL报告相关比较作为起点。
+Fenglin Cen, Shijie Liu, Quan Feng, Tiantian He, Ji Xu. CAAI Transactions on Intelligence Technology 11(2), 610–632, 2026-01-19 online. [DOI及正式开放全文](https://doi.org/10.1049/cit2.70096)、[固定作者代码@ab39573](https://github.com/Heycen/HPoolGCL/tree/ab3957358d359a686abb73c0aaf3ca69a42b3821)。**论文核心机制及公开训练/目标/读出代码已核，公开实现不完整，实际池化层文件缺失。** 原文HTML §3.3–3.5 Eq1–8、Fig2说明、Table3/4/8、§4.7（图示消融作者描述）；未解析PDF，不宣称重核每个理论证明/图数值；无训练或复现。历史E3线索及GL-GCL报告相关比较作为起点。
 
 ## 研究目的及完整论文机制
 区别群体平均/聚类式coarsening：这里保留真实节点的逐层子集而不是将多个成员映射成一个新超节点。图层次改变同一节点的结构观察与实际参与角色。无随机图增强。以当前共享GCN编码原图H0；SAGPool在当前层H上用GCN计算重要性，按固定比例p取top-k，原输入特征/邻接按保留索引形成诱导粗图；共享编码器重编码，迭代K层。论文兼容gPool、MVPool等选择池化；并非任意聚类池化都能直接保留同一节点实例的跨层对应关系。K是池化层数，p是保留比例，均非真实类数。每层独立投影器产生Z_k。上一迭代原图H作为停止梯度目标（不使用EMA或独立学习target）。每层均对原图目标，而非仅与上一层对比。
