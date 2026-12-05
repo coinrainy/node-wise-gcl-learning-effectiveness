@@ -27,9 +27,9 @@ These figure labels establish that the framework considers several relation cate
 
 ## 2. Position in 
 
-- **C5 — sample participation:** the method is a candidate for node-specific positive-neighbor selection using topology and feature information. It changes which neighboring nodes participate as positives; the available evidence does not show that different nodes are assigned different task types.
-- **C6 — training dynamics:** edge weights influence graph augmentation. This changes view construction, not necessarily the training schedule or the set of learning tasks.
-- **C3/C4:** the available preview does not establish separate representation roles or independent node/local/global tasks.
+- **Node-specific sample participation:** the method is a candidate for positive-neighbor selection using topology and feature information. It changes which neighboring nodes participate as positives; the available evidence does not show that different nodes are assigned different task types.
+- **Training behavior:** edge weights influence graph augmentation. This changes view construction, not necessarily the training schedule or the set of learning tasks.
+- The available preview does not establish separate representation roles or independent node/local/global tasks.
 
 ## 3. Project-constraint checks
 
@@ -51,4 +51,4 @@ The publisher's data-availability section lists Cora, CiteSeer, PubMed, Amazon-P
 - **CurGL:** assigns a node to one of two task types. GCL-GATH's available evidence concerns positive sample selection, not task routing.
 - **DiGCL:** changes the view/task difficulty over training epochs. GCL-GATH changes edge weights during view construction; this is not evidence of epoch-level task scheduling.
 
-**Current judgment:** GCL-GATH is a relevant C5/C6 candidate from ordinary attributed-graph GCL. It is not yet counted as a verified project-compliant method because the exact negative pool, label/class-count use and frozen readout remain unknown.
+**Current judgment:** GCL-GATH is a relevant attributed-graph GCL method. It is not yet counted as a verified project-compliant method because the exact negative pool, label/class-count use and frozen readout remain unknown.
