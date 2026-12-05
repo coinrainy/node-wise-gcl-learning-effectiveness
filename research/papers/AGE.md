@@ -1,6 +1,6 @@
 # AGE — Adaptive Graph Encoder for Attributed Graph Embedding
 
-Ganqu Cui, Jie Zhou, Cheng Yang, Zhiyuan Liu. KDD 2020。[DOI](https://doi.org/10.1145/3394486.3403140)，[作者PDF](https://nlp.csai.tsinghua.edu.cn/documents/80/Adaptive_Graph_Encoder_for_Attributed_Graph_Embedding.pdf)，[固定源码 f5ee4195](https://github.com/thunlp/AGtree/f5ee4195fbf0523bc1830b7c264c265c06794cdb)。R8核§3.3–3.4 Eq11–17、实验任务及train.py/model.py/optimizer.py/layers.py；PDF第4页截图访问超时。**邻近图表示学习，非传统身份负GCL完整底座**。原文核心+公开主路径已核，未执行。
+Ganqu Cui, Jie Zhou, Cheng Yang, Zhiyuan Liu. KDD 2020。[DOI](https://doi.org/10.1145/3394486.3403140)，[作者PDF](https://nlp.csai.tsinghua.edu.cn/documents/80/Adaptive_Graph_Encoder_for_Attributed_Graph_Embedding.pdf)，[固定源码 f5ee4195](https://github.com/thunlp/AGtree/f5ee4195fbf0523bc1830b7c264c265c06794cdb)。核§3.3–3.4 Eq11–17、实验任务及train.py/model.py/optimizer.py/layers.py；PDF第4页截图访问超时。**邻近图表示学习，非传统身份负GCL完整底座**。原文核心+公开主路径已核，未执行。
 
 ## 完整学习
 原图经过固定多层Laplacian低通滤波（论文H^t X），共享线性变换W产生Z，按节点表示计算全局相似矩阵。第一次以滤波属性初始化。全N²节点对整体排名（不是每anchor独立top-k）：高端标1、低端标0，中间不进入该轮pair目标；从低端采与正数相同的真实节点对，独立二元损失更新W。随训练周期重新计算当前嵌入排序；r_pos下降、r_neg上升，两端池缩小，保留更高置信度。未选对象没有此pair loss的直接比较，但其他pair仍可更新该节点。无普通同身份跨视图正或全负分母、非预测头/重建主要目标。
