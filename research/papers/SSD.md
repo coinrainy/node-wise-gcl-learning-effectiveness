@@ -13,5 +13,5 @@ TIB与FIB两个蒸馏块分别学习结构及特征不变性，各有teacher/stu
 - L=loss1+loss2+lambda(MSE(v1,v2)+MSE(u1,u2))。v1/v2共享在线encoder，MSE可更新它；u1/u2来自冻结target、输入X无梯度，故在所核路径中teacher MSE无参数反传，不等于双向训练teacher；teacher仍由EMA更新。此为静态梯度分析，未运行。optimizer Adam step后EMA .99默认。默认PubMed50epoch、hid/out2048、tau1/tau2=.75、lambda=1，非作者各数据正式配置。
 - 固定epoch后chose_stu：一般同配图用原图online GCN输出，Cornell/Texas/Wisconsin用仅自环输出；get_embedding detach，未在评价前显式model.eval，模式相关行为需核运行。下游单线性LogReg、10次按类随机划分（约10/10/80）、500epoch，验证>=保留对应test，每轮计算test但未见encoder以test自动早停。10次probe不是10 encoder seeds；完整超参/正式协议待核。
 
-## F关联与边界
-公开主路径的两个观察具有不同真实正关系与共同负竞争，且通过在线MSE连接；teacher不是简单“另一个可学习分支”。与MERIT跨网络/在线两目标不同、GraphECL的GCN/MLP异构角色不同、LCN的编码层次不同；也与GTCA两个独立编码器共同判断关系不同。仅记录可确认任务协作及实际真实节点竞争，不将摘要里两个独立蒸馏块与此共享实现强行等同。不将异配学习动机/模型坍缩结论直接推广到一般同配属性图；不预设蒸馏技术路线。作者正式全文和消融未获得，未复现。
+## 与相关方法的关系和适用边界
+公开主路径的两个观察具有不同的正关系，并通过共享在线编码器、共同真实节点竞争和在线MSE相互联系；target由EMA更新，MSE对target输出不产生参数梯度。与MERIT的online/target跨网络对比、GraphECL的GCN/MLP异构角色、LCN的层次表示比较及GTCA的双编码器共同关系判断不同。摘要中的双蒸馏块不能直接等同于当前可见的共享模型实现。异配学习动机及其表示坍缩结论不能直接推广到一般同配属性图。正式全文和消融未获得，未复现。
