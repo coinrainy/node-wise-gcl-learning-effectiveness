@@ -111,12 +111,12 @@ Important reproducibility gaps:
 
 The repository is therefore useful for checking the loss organization, but the currently visible snapshot is not a clean runnable reproduction.
 
-## 7. Position in C1-C6
+## 7. Method design observations
 
-- **C3 — representation responsibilities and sharing:** strong evidence. Intermediate representations participate in training, while the final encoder representation is used for downstream evaluation.
-- **C4 — node and multi-scale learning:** strong evidence for cross-layer node identity comparison and implicit k-hop effective patches. It is not a separate graph-level or community-level task.
-- **C5 — per-node task assignment:** not addressed. Every node participates in the same scale-wise objective.
-- **C6 — training dynamics:** not a curriculum or dynamic task-routing method. PAE is described as one-time preprocessing; the paper does not schedule different tasks over epochs.
+- Intermediate representations participate in training, while the final encoder representation is used for downstream evaluation.
+- The method performs cross-layer node identity comparison with implicit k-hop effective patches. It is not a separate graph-level or community-level task.
+- Every node participates in the same scale-wise objective; the method does not assign different task types to different nodes.
+- PAE is described as one-time preprocessing; the paper does not schedule different tasks over epochs.
 
 ## 8. Relevance and limitations for the project
 
@@ -138,7 +138,7 @@ Limitations that must remain visible:
 - The paper's code snapshot has missing dependencies/configuration and a test-selection issue; it has not been reproduced here.
 - The paper's reported gains and ablations do not establish that the same behavior will transfer to every homophilous attributed graph.
 
-**Current judgment:** MUX-GCL is a strong, directly relevant C3/C4 literature asset. It should be compared with LCN and existing node-global/node-community methods without being mislabeled as a node-to-graph or independent group-task method.
+**Current judgment:** MUX-GCL is a strong, directly relevant method for cross-layer node comparison and multi-scale representation learning. It should be compared with LCN and existing node-global/node-community methods without being mislabeled as a node-to-graph or independent group-task method.
 
 ## 9. Comparison with the related method LCN
 
@@ -147,7 +147,7 @@ LCN is an established related method, not a newly introduced paper in this recor
 - **LCN:** contrasts shallow and deep representations on the original graph, with an additional input-feature-to-shallow-layer contrastive term in the inspected implementation; it does not rely on the same two-view GRACE-style augmentation path as MUX-GCL.
 - **MUX-GCL:** uses two augmented views and compares the final layer with every encoder scale. It additionally estimates effective-patch positional affinity and weights the real-node negative contributions.
 
-Thus, MUX-GCL is not simply another name for LCN or a duplicate of its two-level comparison. Both support C3, while MUX-GCL adds a broader scale-wise comparison and explicit soft weighting of negative nodes. Neither method assigns different semantic tasks to different nodes or creates a separate community-level readout.
+Thus, MUX-GCL is not simply another name for LCN or a duplicate of its two-level comparison. Both use intermediate representations during training, while MUX-GCL adds a broader scale-wise comparison and explicit soft weighting of negative nodes. Neither method assigns different semantic tasks to different nodes or creates a separate community-level readout.
 
 ## 补充核查：跨尺度与负样本学习两条前序线索（2026-11-30）
 
