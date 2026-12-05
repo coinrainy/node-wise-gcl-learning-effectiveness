@@ -54,10 +54,10 @@ The publisher reports six attributed-graph datasets and an average ACC gain of 1
 
 ## 4. Relation to F assets
 
-- **MHGC (F-R28):** node-node, node-subgraph and subgraph-subgraph tasks are jointly used; the author code uses true class count. MSCH instead emphasizes graph-to-node and node-to-node tasks, cluster-guided hard-pair selection and staged activation.
+- **MHGC ():** node-node, node-subgraph and subgraph-subgraph tasks are jointly used; the author code uses true class count. MSCH instead emphasizes graph-to-node and node-to-node tasks, cluster-guided hard-pair selection and staged activation.
 - **S3-CL (E):** node identity contrast and node-to-prototype semantic contrast are jointly optimized; MSCH's accessible text does not yet establish a node-to-prototype contrastive objective.
-- **HALO (F-R29):** cluster assignment discrepancy modulates node-pair weights while retaining real node negatives in the code; MSCH's exact negative pool remains unknown.
-- **DiGCL (F-R23):** changes the view/task difficulty over time while keeping the same node identity objective; MSCH changes which distinct objectives are active over time.
+- **HALO ():** cluster assignment discrepancy modulates node-pair weights while retaining real node negatives in the code; MSCH's exact negative pool remains unknown.
+- **DiGCL ():** changes the view/task difficulty over time while keeping the same node identity objective; MSCH changes which distinct objectives are active over time.
 
 ## 5. Project boundary and current judgment
 
