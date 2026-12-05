@@ -1,6 +1,6 @@
 # HCHSM — Hierarchically Contrastive Hard Sample Mining for Graph Self-supervised Pre-training
 
-Wenxuan Tu, Sihang Zhou, Xinwang Liu, Chunpeng Ge, Zhiping Cai, Yue Liu. *IEEE Transactions on Neural Networks and Learning Systems* 35(11), 16748–16761 (November 2024). [DOI](https://doi.org/10.1109/TNNLS.2023.3297607). [作者论文PDF](https://lab-ant.github.io/Papers/2024/Hierarchically_Contrastive_Hard_Sample_Mining_for_Graph_Self-Supervised_Pretraining.pdf)，[作者代码仓库](https://github.com/WxTu/HCHSM)。/R16，2026-11-28。**论文方法框架及公开仓库中主要训练、模型、判别器代码已静态核查；未运行。仓库README称完整代码将后续发布，当前文件不等于完整复现包。**
+Wenxuan Tu, Sihang Zhou, Xinwang Liu, Chunpeng Ge, Zhiping Cai, Yue Liu. *IEEE Transactions on Neural Networks and Learning Systems* 35(11), 16748–16761 (November 2024). [DOI](https://doi.org/10.1109/TNNLS.2023.3297607). [作者论文PDF](https://lab-ant.github.io/Papers/2024/Hierarchically_Contrastive_Hard_Sample_Mining_for_Graph_Self-Supervised_Pretraining.pdf)，[作者代码仓库](https://github.com/WxTu/HCHSM)。2026-11-28整理。**论文方法框架及公开仓库中主要训练、模型、判别器代码已静态核查；未运行。仓库README称完整代码将后续发布，当前文件不等于完整复现包。**
 
 ## 1. 完整学习方式
 
