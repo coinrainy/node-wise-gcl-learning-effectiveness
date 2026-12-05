@@ -111,7 +111,7 @@ Important reproducibility gaps:
 
 The repository is therefore useful for checking the loss organization, but the currently visible snapshot is not a clean runnable reproduction.
 
-## 7. Position in W005-F C1-C6
+## 7. Position in C1-C6
 
 - **C3 — representation responsibilities and sharing:** strong evidence. Intermediate representations participate in training, while the final encoder representation is used for downstream evaluation.
 - **C4 — node and multi-scale learning:** strong evidence for cross-layer node identity comparison and implicit k-hop effective patches. It is not a separate graph-level or community-level task.
@@ -140,17 +140,16 @@ Limitations that must remain visible:
 
 **Current judgment:** MUX-GCL is a strong, directly relevant C3/C4 literature asset. It should be compared with LCN and existing node-global/node-community methods without being mislabeled as a node-to-graph or independent group-task method.
 
-
 ## 9. Comparison with the existing F asset LCN
 
-LCN is already documented in F-R9 and is not a new R24 paper. The two methods share the idea that shallow/intermediate representations can act as training references while the final deep representation is used downstream, but their learning organizations differ:
+LCN is already documented in and is not a new R24 paper. The two methods share the idea that shallow/intermediate representations can act as training references while the final deep representation is used downstream, but their learning organizations differ:
 
 - **LCN:** contrasts shallow and deep representations on the original graph, with an additional input-feature-to-shallow-layer contrastive term in the inspected implementation; it does not rely on the same two-view GRACE-style augmentation path as MUX-GCL.
 - **MUX-GCL:** uses two augmented views and compares the final layer with every encoder scale. It additionally estimates effective-patch positional affinity and weights the real-node negative contributions.
 
 Thus, MUX-GCL is not simply another name for LCN or a duplicate of its two-level comparison. Both support C3, while MUX-GCL adds a broader scale-wise comparison and explicit soft weighting of negative nodes. Neither method assigns different semantic tasks to different nodes or creates a separate community-level readout.
 
-## R3-6 R7：跨尺度与负样本学习两条前序线索（2026-11-30）
+## 补充核查：跨尺度与负样本学习两条前序线索（2026-11-30）
 
 Electronics正式全文Related Work将前序研究分成两条：
 1. **跨尺度GCL：** DGI的node-patch/graph-summary、InfoGraph的不同尺度子结构、MVGRL的扩散增强patch-to-graph；
@@ -171,7 +170,7 @@ Electronics正式全文Related Work将前序研究分成两条：
 - **DGI/InfoGraph/MVGRL：** 明确的跨尺度研究先例，MUX-GCL发展的是patch对象构造和比较组织；不应称为MVGRL的直接算法版本。
 - **GRACE/GCA：** 同尺度节点InfoNCE的基础参照；MUX-GCL扩展其比较尺度。
 - **ProGCL/AUGCL/HomoGCL：** 负样本可靠性/关系调整的相关前序；MUX-GCL把拓扑位置亲和度用于跨尺度patch负项，属于问题适配，不是沿用其BMM/不确定性估计器。
-- **LCN：** 本轮同主题比较资产而非MUX-GCL原文直接前序。LCN在单图浅深层之间比较同一节点；MUX-GCL在两增强视图间由最终层对各中间层比较，并另设patch亲和度负权。
+- **LCN：** 本次核查同主题比较资产而非MUX-GCL原文直接前序。LCN在单图浅深层之间比较同一节点；MUX-GCL在两增强视图间由最终层对各中间层比较，并另设patch亲和度负权。
 
 ### 贡献与证据边界
 
