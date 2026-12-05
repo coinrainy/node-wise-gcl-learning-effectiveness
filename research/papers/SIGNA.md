@@ -1,6 +1,6 @@
 # SIGNA — Single-View Graph Contrastive Learning with Soft Neighborhood Awareness
 
-Qingqiang Sun, Chaoqi Chen, Ziyue Qiao, Xubin Zheng, Kai Wang. AAAI 2025 39(19):20708–20716. [正式论文](https://doi.org/10.1609/aaai.v39i19.34282)，[作者预印本v1](https://arxiv.org/html/2412.09261v1)，[固定作者代码3436157](https://github.com/sunisfighting/SIGNA/tree/34361570ea9a02dcc448e7e367dcb8872570f4aa)。历史索引C1-192及B路线曾研究，本次复用并补查主静态路径，非首次发现。论文参考文献直接引用PHASES，同第一作者；不能仅凭引用认定是直接算法扩展。它是对真假负关系处理有价值的近邻，不是专门的困难负topK或难度估计方法。
+Qingqiang Sun, Chaoqi Chen, Ziyue Qiao, Xubin Zheng, Kai Wang. AAAI 2025 39(19):20708–20716. [正式论文](https://doi.org/10.1609/aaai.v39i19.34282)，[作者预印本v1](https://arxiv.org/html/2412.09261v1)，[固定作者代码3436157](https://github.com/sunisfighting/SIGNA/tree/34361570ea9a02dcc448e7e367dcb8872570f4aa)。既有记录已涉及该论文，本次复用并补查主静态路径，非首次发现。论文参考文献直接引用PHASES，同第一作者；不能仅凭引用认定是直接算法扩展。它是对真假负关系处理有价值的近邻，不是专门的困难负topK或难度估计方法。
 
 ## 机制与实现
 
