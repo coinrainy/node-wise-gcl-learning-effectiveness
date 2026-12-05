@@ -1,7 +1,7 @@
 # POT — Provable Training for Graph Contrastive Learning
 
 ## 身份及证据
-Yue Yu, Xiao Wang, Mengmei Zhang, Nian Liu, Chuan Shi. NeurIPS 2023. [正式PDF](https://proceedings.neurips.cc/paper_files/paper/2023/file/9d75de47462ffe77addaa7b985fc6d8e-Paper-Conference.pdf)。既有文献线索及（blob d6b1c0db）；建立主文档，复用已核理论问题并补核当前[作者代码ad4910b9](https://github.com/VoidHaruhi/POT-GCL/tree/ad4910b9b400a51c14d5f4205a0d2a633da3e610) GRACE路径model/train/my_utils/eval/config。核原文Def1/2、Eq3–5/Alg1/Table2及截图3/6。**原文核心框架与GRACE实际代码已核，未复现；不宣称最坏情况理论保证成立。** 其他三个插件实现沿用历史证据/未逐一重审。
+Yue Yu, Xiao Wang, Mengmei Zhang, Nian Liu, Chuan Shi. NeurIPS 2023. [正式PDF](https://proceedings.neurips.cc/paper_files/paper/2023/file/9d75de47462ffe77addaa7b985fc6d8e-Paper-Conference.pdf)。已核正式论文Def1/2、Eq3–5、Alg1、Table2及关键页图，并静态检查当前[作者代码ad4910b9](https://github.com/VoidHaruhi/POT-GCL/tree/ad4910b9b400a51c14d5f4205a0d2a633da3e610)的GRACE路径model/train/my_utils/eval/config。**原文核心框架与GRACE实际代码已核，未复现；不宣称最坏情况理论保证成立。** 其他作者实现未逐一重审。
 
 ## 学习组织
 保留基础GCL的双观察共享GCN和身份正、真实异节点负及普通NCE。原文对两层GCN、允许的拓扑删边范围建立传播矩阵元素界及激活线性松弛。对每节点在另一视图构造W_i=normalize(z_i)-mean_{j≠i}normalize(z_j)，即同ID正与平均真实负的差向量。固定该观察，尝试为另一观察的anchor z_i·W_i计算最坏情况的下界；交换两观察再计算。不同于最大困难负或原InfoNCE的log-sum-exp。用两个方向各自的compactness分数作为BCE logit、全1为目标（非真实标签），联合(1-kappa)L_NCE+kappa L_POT，原真实负竞争保留。低分数的BCE对logit梯度绝对值较大，但不保证整体参数梯度或真实类别收益；不做节点困难采样，不是训练轨迹反馈。
@@ -18,5 +18,5 @@ Yue Yu, Xiao Wang, Mengmei Zhang, Nian Liu, Chuan Shi. NeurIPS 2023. [正式PDF]
 ## 作者实证（原文）
 Table2 Micro-F1%，Cora/CiteSeer/Photo：
 GRACE78.2/66.8/91.2→79.2/68.7/91.8；GCA78.6/65.0/91.5→79.6/69.0/92.0；ProGCL77.9/65.9/92.1→79.9/67.7/92.4；COSTA79.9/66.8/91.5→80.5/67.9/92.2。均为作者配方结果，引用图公开划分、其余随机10/10/80，冻结分类声明；前述公开split问题使不能认证作者表实际评价完全严格。Computers各方法改善亦有，但不证POT对原先高loss节点逐节点收益。作者边界推导主要覆盖拓扑删边，属性增强附录尚未完成。
-## F关联
-POT保留普通竞争且在另一表示位置增加稳定判别要求，连接H/Z历史有效位置认识、SimGRL/RELGCL有限比较与Contrast-Reg辅助判别。不是IFM统一margin的行权等价，也不是必须采用复杂bound的方案。既有理论疑点不否定实证或宽泛研究方向；保持经验机制和证据边界，未重新训练或选题。
+## 与相关方法的关系和适用边界
+POT保留普通节点身份对比与真实异节点负样本，同时在未投影的GCN表示上增加辅助判别目标；这与仅改变InfoNCE负项权重或直接替换比较对象不同。与SimGRL、RELGCL、Contrast-Reg等方法比较时，应核对辅助目标作用于哪一路表示、是否保留原对比分母，以及梯度如何进入共享编码器。POT的理论推导和公开代码实现存在上述差异，不能把理论保证直接归于实际训练路径。
