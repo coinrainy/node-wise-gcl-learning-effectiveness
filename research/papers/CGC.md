@@ -1,6 +1,6 @@
 # CGC — Generating Counterfactual Hard Negative Samples for Graph Contrastive Learning
 
-Haoran Yang, Hongxu Chen, Sixiao Zhang, Xiangguo Sun, Qian Li, Xiangyu Zhao, Guandong Xu. WWW 2023. [DOI: 10.1145/3543507.3583499](https://doi.org/10.1145/3543507.3583499)。  
+Haoran Yang, Hongxu Chen, Sixiao Zhang, Xiangguo Sun, Qian Li, Xiangyu Zhao, Guandong Xu. WWW 2023. [DOI: 10.1145/3543507.3583499](https://doi.org/10.1145/3543507.3583499)。 
 论文：[作者机构存档PDF](https://opus.lib.uts.edu.au/bitstream/10453/177336/3/2-s2.0-85159261962%20%20%20%20%20%20%20am.pdf)。证据状态：论文完整方法与损失已核；作者代码链接为Dropbox，未核实现。
 
 ## 1. 负样本对象是整张图
@@ -41,4 +41,4 @@ CGC是明确的图级counterfactual negative graph generation方法。其“通�
 - 生成依赖图类别概率预测器，标签/类别数边界未认证；
 - 实验主要在TUDataset图分类任务上。
 
-本轮未运行作者代码或复现。
+本次核查未运行作者代码或复现。
