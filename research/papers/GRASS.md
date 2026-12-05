@@ -64,11 +64,11 @@ Important observations:
 
 The repository has no README in the visible tree. The code was statically inspected and not run.
 
-## 5. Position in C1-C6
+## 5. Method design observations
 
-- **C3:** distinct node-side and attribute-side representation sources are jointly involved in one self-contrast objective.
-- **C4:** the second object is an attribute node, not a graph summary, subgraph, community or prototype.
-- **C5:** the method changes the comparison candidate unit from node-node to node-attribute inclusion/non-inclusion.
-- **C6:** no task schedule or dynamic routing is described; the core framework is a fixed bipartite self-contrast objective.
+- Node-side and attribute-side representations are jointly involved in one self-contrast objective.
+- The second comparison object is an attribute node, not a graph summary, subgraph, community or prototype.
+- The comparison candidate unit is node–attribute inclusion/non-inclusion, rather than node–node identity contrast.
+- No task schedule or dynamic routing is described; the core framework is a fixed bipartite self-contrast objective.
 
-**Current judgment:** a useful alternative-object reference for C3/C4, but not a project-compliant node-level negative-learning method. The paper's theoretical implicit node-node co-inclusion should not be conflated with an explicit real-node negative pool. The public code snapshot has a major readout/training discrepancy and should not be treated as a validated reproduction.
+**Current judgment:** a useful reference for alternative comparison objects and joint representation learning, but not a project-compliant node-level negative-learning method. The paper's theoretical implicit node-node co-inclusion should not be conflated with an explicit real-node negative pool. The public code snapshot has a major readout/training discrepancy and should not be treated as a validated reproduction.
