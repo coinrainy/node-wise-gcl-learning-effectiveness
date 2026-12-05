@@ -1,5 +1,5 @@
 # MTGCL — Multi-scale tree-guided contrastive learning for structure-aware graph representation
-Jiajie Du et al. Complex & Intelligent Systems 12, article 92 (2026-01-06). [DOI/正式开放全文](https://link.springer.com/article/10.1007/s40747-025-02219-7)。**原文核心框架与作者实验已核，实际源码、树边定义/具体读出仍有缺口。** 复用，本次核查定向补核正式HTML §方法 Eq1–20、实验/消融与Data availability；无PDF分析、无训练。论文未提供明确源码链接，按题名及作者检索未找到可确认官方仓库。注意区别同名其他MTGCL。
+Jiajie Du et al. Complex & Intelligent Systems 12, article 92 (2026-01-06). [DOI/正式开放全文](https://link.springer.com/article/10.1007/s40747-025-02219-7)。**原文核心框架与作者实验已核，实际源码、树边定义/具体读出仍有缺口。** 本次核查阅读正式HTML §方法 Eq1–20、实验/消融与Data availability；无PDF分析、无训练。论文未提供明确源码链接，按题名及作者检索未找到可确认官方仓库。注意区别同名其他MTGCL。
 ## 完整原文框架
 输入真实属性图A/X，作者首先围绕各节点用BFS提取k-hop局部树，固定度上限Dmax=10，访问集合/排序邻接决定树，合并各中心的树边得到保持N节点的全图结构视图T_k。它不是HCL/HPoolGCL删除节点的嵌套层次，也不是最小结构熵社区编码树。作者Eq2写E_k(v)={(v,u):u∈N_k(v)}且称first-visited；正文及算法讨论BFS树与访问路径，Eq2看似root到多跳节点的边，和论文报告Cora K=2、degree10时5158条unique edge/原图5429的描述并不完全澄清实际实现。局部正例究竟原图一阶邻居、BFS父子树边还是root连接多跳节点须核代码。
 双观察边drop、属性mask，原文Eq5–8使用预先定概率/每轮重采样，并非已经实现每节点在线自适应概率；Eq5写树邻接，Eq7/8写A且两个视图式相同，具体视图构造细节需实际实现确认。共享两层GCN+BN/ReLU，双视图及树结构观察均通过共享编码器与两层MLP投影（BN/ReLU）。所有节点进入full graph encoder。两个任务：
@@ -10,7 +10,7 @@ Jiajie Du et al. Complex & Intelligent Systems 12, article 92 (2026-01-06). [DOI
 作者Table3完整Cora85.3/CiteSeer76.4/PubMed86.4/DBLP85.1/PolBlogs93.3。Table4去TV Cora83.3/CiteSeer72.1/PubMed86.7/DBLP84.2/PolBlogs82.8；完整前三图85.3/76.4/86.4。PubMed去TV反而更高，不能说每个图受益。去ED/FM也有对照，但TV消融改变树视图与相关任务配方，不独立隔离结构loss的效果；作者对GAT/GraphSAGE的弱底座比较亦不能归为单个机制的因果。原文没有证实动态增强，且PolBlogs不是真实同配属性图的直接等价证据。所有数字为作者协议，不是Suitable新结果。
 与[HPoolGCL](HPoolGCL.md)/[HCL](HCL.md)的实际区别：MTGCL全图实例区别保持，通过结构视图再组织细粒度关系判别，不以节点丢弃或摘要负代替实例任务。与RELGCL多hop群体相对比较、DCMSL节点+社区、HomoGCL邻居关系学习有关联；MTGCL主要是逐边节点任务，不能仅因名为tree就理解为真正的层次群体对比。后续可研究不同粒度学习任务如何保留原有实例区别、怎样自然处理结构与共同语义，而非默认把多跳变成负或改传播/增强作为主方向。重要对照是固定架构/读出下任务开关、简单可靠结构关系；保留论文/代码边界和D001。无新增实验或选题。
 
-## 补充核查第三轮补充：局部结构负样本与同配图风险（2026-11-28）
+## 局部结构负样本与同配图风险（2026-11-28补充核查）
 
 正式开放全文进一步确认：MTGCL的全局InfoNCE以跨视图同节点为正、其他真实节点作为负样本；局部结构对比则以树视图邻接节点为正、其他非邻接真实节点为负。作者将多跳非邻接节点（正文称hop distance≥2）纳入局部负样本，因此它保留传统节点实例对比中的其他真实节点负样本，并额外施加局部结构判别。
 
@@ -22,9 +22,9 @@ Jiajie Du et al. Complex & Intelligent Systems 12, article 92 (2026-01-06). [DOI
 - 局部权重w_ij=(p_i+p_j)/2中的p_i/p_j没有在可读方法正文中清楚定义；
 - 冻结LR使用的最终节点表示具体来自树视图、原图视图还是融合表示，仍需作者代码/进一步正文说明。
 
-因此MTGCL是E4中较强的直接机制参照，但不应忽略局部负样本可能与同配语义冲突的风险。
+因此，MTGCL是全局节点实例对比与局部结构节点比较并行训练的直接机制参照，但不应忽略局部负样本可能与同配语义冲突的风险。
 
-## 补充核查第三轮补核：出版社正式全文的局部任务与评价边界（2026-11-28）
+## 出版社正式全文补核：局部任务与评价边界（2026-11-28）
 
 本次核查再次核对[Springer正式全文](https://link.springer.com/article/10.1007/s40747-025-02219-7) §方法与实验，确认：
 - 全局路径Eq12–14为跨两个增强视图的同节点正例、其他真实节点负样本，双向InfoNCE。
