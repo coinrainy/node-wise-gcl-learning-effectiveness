@@ -184,6 +184,7 @@
 | [NeRS](NeRS.md) | 作者全文signed目标/双关系任务，融合更新/严格线性待核 |
 | [NHGMI](NHGMI.md) | Knowledge-Based Systems2024；正式摘要/可检索方法片段与作者模型、样本掩码、训练/评价代码已核；get_hybrid_sim外部依赖缺失 ／ 异构图node-wise样本集合选择；按节点相似度选多正与真实节点负，meta-path/schema inter-intra联合；schema训练分支不进入最终读出，验证代码有test-selection泄漏 |
 | [NML-GCL](NML_GCL.md) | IJCAI2025原文/算法/实验及官方32b6013代码已静态核；代码的pairwise度量参数化、E更新输入梯度和单预训练seed与论文描述/10次运行需区分，未运行 |
+| [NeuCGC](NeuCGC.md) | TKDE2026论文全文及官方代码静态核查；原邻居中性对、全局中性因子与高置信伪簇邻居；真实类别数K及聚类测试选epoch，不符合本项目直接实验协议 |
 | [Node Similarity](Node_Similarity.md) | 早期预印本与作者官方38bc4549主实现/读出已核，正式ACM全文、版本差异及严格测试隔离待核 |
 | [PARETOGNN](PARETOGNN.md) | ICLR2023正式全文与固定e6092b0a代码；每步共享encoder梯度MGDA，五任务中仅MI-NSG有真实节点负，含重建/预测 |
 | [PASCAL](PASCAL.md) | 普通图正式原文和作者实验已核，真实节点负保留，源码及严格评价待核 |
