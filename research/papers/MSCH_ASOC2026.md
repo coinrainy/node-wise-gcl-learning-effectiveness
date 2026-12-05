@@ -9,7 +9,7 @@
 - **Author homepage:** [Bin Wu's publication list](https://wubinzzu.github.io/).
 - **Evidence:** Publisher abstract, highlights, introduction and method overview snippets are accessible. The publisher full page/PDF returns 403 in this review; no verified author code repository was located. Full equations, exact denominators, K selection and final readout remain unverified.
 
-## 1. Why MSCH matters to F
+## 1. Why MSCH is relevant
 
 MSCH is a 2026 attributed-graph clustering method that combines graph-to-node and node-to-node contrastive tasks, cluster-guided sample selection, and a staged training schedule. It is a useful neighboring method for studying how graph-to-node and node-to-node objectives can be organized with cluster-guided sample selection, but the accessible evidence is incomplete.
 
@@ -52,12 +52,12 @@ These details remain unknown and must not be inferred from the phrase “graph-t
 
 The publisher reports six attributed-graph datasets and an average ACC gain of 1.2% over the best existing method. The task is attributed graph clustering. This is an author-reported clustering result, not evidence of frozen node classification improvement.
 
-## 4. Relation to F assets
+## 4. Relation to related methods
 
-- **MHGC ():** node-node, node-subgraph and subgraph-subgraph tasks are jointly used; the author code uses true class count. MSCH instead emphasizes graph-to-node and node-to-node tasks, cluster-guided hard-pair selection and staged activation.
-- **S3-CL (E):** node identity contrast and node-to-prototype semantic contrast are jointly optimized; MSCH's accessible text does not yet establish a node-to-prototype contrastive objective.
-- **HALO ():** cluster assignment discrepancy modulates node-pair weights while retaining real node negatives in the code; MSCH's exact negative pool remains unknown.
-- **DiGCL ():** changes the view/task difficulty over time while keeping the same node identity objective; MSCH changes which distinct objectives are active over time.
+- [MHGC](MHGC_IPM2025.md): node-node, node-subgraph and subgraph-subgraph tasks are jointly used; the author code uses true class count. MSCH instead emphasizes graph-to-node and node-to-node tasks, cluster-guided hard-pair selection and staged activation.
+- [S3-CL](S3_CL.md): node identity contrast and node-to-prototype semantic contrast are jointly optimized; MSCH's accessible text does not yet establish a node-to-prototype contrastive objective.
+- [HALO](HALO_IJAR2026.md): cluster assignment discrepancy modulates node-pair weights while retaining real node negatives in the code; MSCH's exact negative pool remains unknown.
+- [DiGCL](DiGCL.md): changes the view/task difficulty over time while keeping the same node identity objective; MSCH changes which distinct objectives are active over time.
 
 ## 5. Project boundary and current judgment
 
