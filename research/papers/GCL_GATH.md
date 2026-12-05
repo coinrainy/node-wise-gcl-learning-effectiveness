@@ -25,7 +25,7 @@ Figure 1 illustrates selective edge removal. Figure 2 shows two augmented graph 
 
 These figure labels establish that the framework considers several relation categories. They do not expose the exact equations, candidate sets or loss aggregation, so this document does not infer the precise gradient or denominator from the diagram.
 
-## 2. Position in W005-F
+## 2. Position in 
 
 - **C5 — sample participation:** the method is a candidate for node-specific positive-neighbor selection using topology and feature information. It changes which neighboring nodes participate as positives; the available evidence does not show that different nodes are assigned different task types.
 - **C6 — training dynamics:** edge weights influence graph augmentation. This changes view construction, not necessarily the training schedule or the set of learning tasks.
