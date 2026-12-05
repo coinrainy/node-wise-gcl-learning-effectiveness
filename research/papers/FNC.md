@@ -12,4 +12,4 @@ objective.py blob 6ae270a1…：add_contrastive_loss拆为2+support_size视图�
 ## 作者证据
 ImageNet100epoch、batch4096、LARS、冻结LR Table1：基线66.41，最佳报告elimination 67.43（max, support8, top8）、attraction 68.16（max, support8, top4）；不同top-k，非同集合严格因果对照。Fig4/5说明不可靠检测对attraction更敏感。Table3 multi-crop 68.50→70.42，加入momentum 69.16→71.43。不能跨视觉图任务排名。
 ## 研究认识
-和B的IFL（原池全保留的额外匹配）、GRAPE的降权/增正、MDGCL的消除+剩余缩放、IFND的逐步关系采纳有直接比较价值。识别正确与否、利用行为、候选数量及梯度彼此相关；支持集合不自动等于更好分类。不默认移植图增强、support crops或视觉批量/记忆设置；图上多种结构关系与普通真实负共存的问题需单独研究。
+和IFL（原池全保留的额外匹配）、GRAPE的降权/增正、MDGCL的消除+剩余缩放、IFND的逐步关系采纳有直接比较价值。识别正确与否、利用行为、候选数量及梯度彼此相关；支持集合不自动等于更好分类。不默认移植图增强、support crops或视觉批量/记忆设置；图上多种结构关系与普通真实负共存的问题需单独研究。
