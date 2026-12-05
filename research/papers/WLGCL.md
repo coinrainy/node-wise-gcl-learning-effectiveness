@@ -1,7 +1,7 @@
 # WLGCL — Graph Contrastive Learning via Weisfeiler-Leman Dual-View Sampling
 
 ## 证据范围
-W005-B R7，2026-11-28；R3-6 R6补核，2026-11-30。TMLR正式目录、作者主页和官方仓库README已确认2026年8月正式发表；[OpenReview可读匿名稿](https://openreview.net/attachment?id=uuk14WVKyj&name=pdf)仍是目前可读的详细方法正文，[作者官方仓库固定提交7cd958dc](https://github.com/172698691/WLGCL/tree/7cd958dce5251927c7b38e31df1d5287920cef1a)与当前main关键文件一致。最终去匿名TMLR PDF尚未取得，匿名稿公式/表格不自动等同正式版。已静态核查稿件§3.2–3.5、Eq1–10、Alg1、Tables3–5及官方main的train.py、custom_loss.py、models/wlhn.py、utils.py；未运行。
+2026-11-28整理；2026-11-30补充核查。TMLR正式目录、作者主页和官方仓库README已确认2026年8月正式发表；[OpenReview可读匿名稿](https://openreview.net/attachment?id=uuk14WVKyj&name=pdf)仍是目前可读的详细方法正文，[作者官方仓库固定提交7cd958dc](https://github.com/172698691/WLGCL/tree/7cd958dce5251927c7b38e31df1d5287920cef1a)与当前main关键文件一致。最终去匿名TMLR PDF尚未取得，匿名稿公式/表格不自动等同正式版。已静态核查稿件§3.2–3.5、Eq1–10、Alg1、Tables3–5及官方main的train.py、custom_loss.py、models/wlhn.py、utils.py；未运行。
 
 ## 完整学习方式及作者实证
 原图双增强，编码器把节点表示用于身份与结构引导的对比。WL树由结构逐层细分，节点树距离用首次分离层对应的深度差定义；结构相似集合S与当前表示相似集合F分别取得。论文层面：保留同节点跨视图身份正关系，并将原图一跳邻居集合P_v与特征相似/ WL结构相似交集P_inter=F∩S合并为扩展正关系P_extend；特征与WL集合的对称差F△S作为困难负来源，然后采用MoCHi式难负—难负与query—难负插值，额外合成表示。稿件目标按多个正关系逐项平均，Eq9中的负项集中于异或和生成负，不能直接断言其保留全体其余真实异节点分母。作者稿表3 Cora 76.4±1.3、CiteSeer 67.8±1.0、Photo 77.4±3.4；表4不同编码器有不同结果。该稿使用不同于本项目常规设置的模型/评估，不能横向当作本项目增益；模型与选择消融并非单独证实异或有效。真实类数独立性仍须根据源码与最终稿核。
