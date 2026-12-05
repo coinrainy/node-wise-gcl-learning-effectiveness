@@ -1,6 +1,6 @@
 # GROC — Towards Robust Graph Contrastive Learning
 
-Nikola Jovanović, Zhao Meng, Lukas Faber, Roger Wattenhofer. arXiv:2102.13085v1 (25 February 2021). [论文全文PDF](https://tik-db.ee.ethz.ch/file/1b9921e1051d2d31c8b5f6539d0418b7/graph_cl.pdf)。  
+Nikola Jovanović, Zhao Meng, Lukas Faber, Roger Wattenhofer. arXiv:2102.13085v1 (25 February 2021). [论文全文PDF](https://tik-db.ee.ethz.ch/file/1b9921e1051d2d31c8b5f6539d0418b7/graph_cl.pdf)。 
 证据状态：论文全文、Algorithm 1、Eq.(1)及节点分类评价段已核；未找到/未核作者实现。
 
 ## 1. 完整节点级GCL学习方式
@@ -50,4 +50,4 @@ GROC改变的是**两个视图中的节点表示所对应的图结构**，不是
 
 这三篇形成了节点级对抗视图研究的一条清晰发展脉络，但它们都不是独立负样本向量生成方法。
 
-本轮未运行、未复现。
+本次核查未运行、未复现。
