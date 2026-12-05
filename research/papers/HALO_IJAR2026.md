@@ -9,7 +9,7 @@
 - **Author code:** [H1nkik/HALO](https://github.com/H1nkik/HALO), statically checked at commit \`dc73ac0f40fdeef86979787a2504986eca1ff907\` (2026-03-08).
 - **Evidence:** Publisher abstract/highlights and author code \`main.py\`, \`train.py\`, \`GAE.py\`, \`opt.py\`, and \`utils.py\` were checked. No code was run. The code commit predates the journal publication; paper and code must remain separate evidence sources.
 
-## 1. Why HALO matters to F
+## 1. Methodological relevance
 
 HALO is useful because it does not simply append a cluster-centroid contrastive loss to node InfoNCE. It uses cluster assignment relations to modify the contribution of individual node pairs in an instance-level contrastive objective, while also training the cluster assignments through a swapped-prediction objective.
 
@@ -83,15 +83,15 @@ The public \`setup()\` in \`utils.py\` hardcodes \`n_clusters\` by dataset (e.g.
 - The two graph views are formed by diffusion and edge dropping, so view construction is a substantial part of the framework.
 - No experiment was run and no claim is made that the public code reproduces every publisher result.
 
-## 5. Relation to F/B/E assets
+## 5. Relation to related methods
 
 | Method | How group information enters | Real node negatives | Difference |
 |---|---|---|---|
 | **HALO** | Cluster assignment discrepancy changes pair weights in node InfoNCE-like loss; swapped assignment consistency is a second objective | Yes, all other cross-view nodes remain in denominator | Group relation changes the contribution of node comparisons rather than replacing their negative objects |
-| **S3-CL (E)** | Pseudo-prototype assignment filters node negatives; node-to-prototype semantic contrast is a separate objective | Yes, selected from different pseudo-prototypes | Explicit node-to-prototype contrast, with DPMM-inferred K in the paper |
-| **DPCAC (E)** | Two clustering views change node negative weights and node-to-community targets | Yes | Uses dual partitions; public K is tied to true category count |
-| **IGCL-CS (E)** | Community centroids become the group-level comparison units | No traditional node negative pool | Group centroids replace node-level negative competition |
-| **CGWD ()** | Pseudo-cluster centroids are the negative objects in node-level loss and are contrasted at cluster level | No traditional other-node negative pool | Separate node/cluster losses, but centroid negatives replace node negatives |
+| [S3-CL](S3_CL.md) | Pseudo-prototype assignment filters node negatives; node-to-prototype semantic contrast is a separate objective | Yes, selected from different pseudo-prototypes | Explicit node-to-prototype contrast, with DPMM-inferred K in the paper |
+| [DPCAC](DPCAC.md) | Two clustering views change node negative weights and node-to-community targets | Yes | Uses dual partitions; public K is tied to true category count |
+| [IGCL-CS](IGCL_CS.md) | Community centroids become the group-level comparison units | No traditional node negative pool | Group centroids replace node-level negative competition |
+| [CGWD](CGWD_KBS2026.md) | Pseudo-cluster centroids are the negative objects in node-level loss and are contrasted at cluster level | No traditional other-node negative pool | Separate node/cluster losses, but centroid negatives replace node negatives |
 
 ## 6. Current judgment
 
@@ -101,4 +101,4 @@ HALO is a valuable 2026 example of combining cluster-aware assignment informatio
 - a separate assignment-consistency objective trains the cluster head;
 - the pairwise relation is updated through the shared encoder.
 
-It is not a direct project-compliant method because the cluster count is set from dataset categories and the evaluation is clustering rather than frozen linear node classification. Its most useful contribution to the F map is the **coupling of cluster assignment relations with the node-level contrastive denominator**, not a new independent community contrastive loss.
+It is not a direct project-compliant method because the cluster count is set from dataset categories and the evaluation is clustering rather than frozen linear node classification. Its most useful methodological contribution is the **coupling of cluster assignment relations with the node-level contrastive denominator**, rather than a new independent community contrastive loss.
