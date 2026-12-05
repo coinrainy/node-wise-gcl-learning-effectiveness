@@ -74,7 +74,7 @@ The authors also report results on CiteSeer, PubMed and Cornell. These are commu
 
 ## 6. Current judgment
 
-SCGAT is a relevant 2026 adjacent method because it combines node identity consistency and node-to-community alignment in one self-supervised framework. It is useful for C3/C4 and for understanding how a group-level target can complement node-level learning.
+SCGAT is a relevant 2026 adjacent method because it combines node identity consistency and node-to-community alignment in one self-supervised framework. It is useful for understanding how a group-level target can complement node-level learning.
 
 It is not yet a confirmed project-compliant method:
 - the exact real-node negative pool is unknown;
