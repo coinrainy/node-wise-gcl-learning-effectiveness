@@ -95,7 +95,7 @@ The public \`setup()\` in \`utils.py\` hardcodes \`n_clusters\` by dataset (e.g.
 
 ## 6. Current judgment
 
-HALO is a valuable 2026 example for C2/C5 and for the 不同GCL研究主题 intersection:
+HALO is a valuable 2026 example of combining cluster-aware assignment information with node-pair weighting:
 - it preserves real node negatives;
 - cluster relations affect the node-level negative comparisons;
 - a separate assignment-consistency objective trains the cluster head;
