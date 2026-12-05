@@ -88,12 +88,12 @@ The paper describes three terms:
 
 1. **Intra-alignment:** pull a node representation \(z_i\) toward its assigned centroid.
 2. **Inter-alignment:** align the same node across the GMCN and AGSF channels. The denominator sums over \(j=1,\ldots,N\):
-   \[
-   L_{\mathrm{inter}}=-\frac{1}{N}\sum_i
-   \log\frac{\exp(\mathrm{sim}(h_i,z_i))}
-   {\sum_{j=1}^{N}\exp(\mathrm{sim}(h_i,z_j))}.
-   \]
-   Thus, although the paper says it does not perform negative *sampling*, the inter-alignment objective does compare each anchor with the representations of all other real nodes in the denominator. It is not accurate to classify AUAR as wholly negative-free. The uniformity component is centroid-based, but the inter-channel alignment still has an all-node contrastive denominator.
+ \[
+ L_{\mathrm{inter}}=-\frac{1}{N}\sum_i
+ \log\frac{\exp(\mathrm{sim}(h_i,z_i))}
+ {\sum_{j=1}^{N}\exp(\mathrm{sim}(h_i,z_j))}.
+ \]
+ Thus, although the paper says it does not perform negative *sampling*, the inter-alignment objective does compare each anchor with the representations of all other real nodes in the denominator. It is not accurate to classify AUAR as wholly negative-free. The uniformity component is centroid-based, but the inter-channel alignment still has an all-node contrastive denominator.
 3. **Centroid uniformity:** the paper defines a log-average of \(\exp(-2\|z_i-\mu_c\|_2^2)\) over nodes and centroids, intended to push node representations away from centroids and improve global spread.
 
 The paper's accessible text renders Eq. (16) with a leading negative sign before the squared-distance term, while the surrounding prose says to narrow the distance between each node and its assigned centroid. If interpreted as a minimized loss, these directions conflict. Without the original formula image or author code, this sign should be treated as an unresolved source/notation issue rather than silently corrected.
@@ -122,7 +122,7 @@ Reported node-classification accuracy is 87.3% / 74.2% / 81.5% on Cora / CiteSee
 
 The paper lists dataset class counts (7/6/3), but the accessible main text does not explicitly establish whether the clustering-layer \(C\) is set independently of the true class count. The source also does not make the precise frozen-readout protocol fully explicit. These remain task-compatibility questions.
 
-## 7. Relation to W005-E group-formation assets
+## 7. Relation to group-formation assets
 
 | Method | How groups are formed | How group information changes node learning |
 |---|---|---|
