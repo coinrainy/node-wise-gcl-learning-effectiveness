@@ -1,6 +1,6 @@
 # HSAN — Hard Sample Aware Network for Contrastive Deep Graph Clustering（邻近方法）
 
-Yue Liu et al. *Proceedings of the AAAI Conference on Artificial Intelligence* 37(7), 8914–8922 (2023). [正式论文](https://doi.org/10.1609/aaai.v37i7.26071)，[作者代码](https://github.com/yueliu1999/HSAN)。W005-B R15，2026-11-28。**原文Eq.(3)–(11)、算法1及官方训练/模型/损失代码已核；未运行。**
+Yue Liu et al. *Proceedings of the AAAI Conference on Artificial Intelligence* 37(7), 8914–8922 (2023). [正式论文](https://doi.org/10.1609/aaai.v37i7.26071)，[作者代码](https://github.com/yueliu1999/HSAN)。，2026-11-28。**原文Eq.(3)–(11)、算法1及官方训练/模型/损失代码已核；未运行。**
 
 ## 1. 完整学习框架
 
@@ -47,4 +47,4 @@ M_{ik}=|Q_{ik}-\operatorname{Norm}(S_{ik})|^{\beta};
 
 因此HSAN不作为项目合规方法或直接底座。它的价值在于提供了一个代码可核的**周期性、模型反馈驱动的pair-level动态权重**实例：同一批真实节点候选可根据当前伪关系与表示相似度，同时调整困难正对和困难负对的贡献。若借鉴，必须重新处理无真实类别数、无标签模型选择及最终冻结线性评价等约束。
 
-本轮仅静态核查原文和代码，不运行训练，不将聚类性能作为节点分类证据。
+本次核查仅静态核查原文和代码，不运行训练，不将聚类性能作为节点分类证据。
