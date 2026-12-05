@@ -5,7 +5,7 @@
 - 作者：Yutong Wang、Junheng Zhang、Ren Cao、Minhao Zou、Chun Guan、Siyang Leng。
 - 期刊：Applied Soft Computing，171（2025），文章号 112783。
 - 出版方页面：<https://www.sciencedirect.com/science/article/pii/S1568494625000948>
-- 证据等级：出版方摘要/检索可见正文片段，以及同研究组后续 SMHCL 对该文的明确引用与讨论；原文全文和官方训练代码本轮未取得。
+- 证据等级：出版方摘要/检索可见正文片段，以及同研究组后续 SMHCL 对该文的明确引用与讨论；原文全文和官方训练代码本次核查未取得。
 
 ## 1. 已确认的学习方式
 
@@ -37,7 +37,7 @@ MHVGCL 从节点表示出发，利用多跳邻域信息构造多个 hop views，
 
 同一研究组还发表了 UniGCL、Stepwise Diffusion Contrastive Learning 和 MHGCL-HA 等相关工作。它们属于相关研究线索，但不能因为作者重合就默认是 MHVGCL 的直接后续或同一方法变体。MHGCL-HA 已有独立文档 [MHGCL_HA.md](MHGCL_HA.md)，本文件不与其合并。
 
-## 4. 对 W005-F 的研究价值
+## 4. 对 的研究价值
 
 MHVGCL 是“多跳视图不等于多个独立任务”的重要候选案例：多种传播范围可以改变节点表示来源，但仍可能由同一个节点级跨视图对比目标统一训练。
 
