@@ -1,6 +1,6 @@
 # NegAmplify — 数量、困难度覆盖与负样本动态参与
 Adnan Ali, Jinlong Li, Huanhuan Chen, Ali Kashif Bashir；Applied Soft Computing 170 (2025), 112672，[DOI](https://doi.org/10.1016/j.asoc.2024.112672)。[arXiv v1](https://arxiv.org/html/2406.15044v1) 2024-06-21。
-**证据状态：核心框架已核；作者预印本及固定公开主训练代码静态核查，版本不完全一致。** 2026-11-28 W005-B R2。复用[历史完整参与比较](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/7943c98e6b2883c64dff2f4187be8ca58832d9aa/research/PHASE4_NODE_PARTICIPATION_MECHANISM_COMPARISON_E2NEG_ADNGCL_NEGAMPLIFY_2026-11-26.md) §5，重新读原文§3.1–3.4 Eq14/15 Alg1、§4.1、§5.3 Table4；[固定源码6647e2ad](https://github.com/mhadnanali/NegAmplify/blob/6647e2adc7a6a62bcc858c11d418ce9ae3b970ff/NegAmplify.py) blob 0b5ff2f982abf1b55d96b629e05f8bf10190a47f。本轮未运行，未核正式出版全文与全部实验配置是否一致。
+**证据状态：核心框架已核；作者预印本及固定公开主训练代码静态核查，版本不完全一致。** 2026-11-28。复用 §5，重新读原文§3.1–3.4 Eq14/15 Alg1、§4.1、§5.3 Table4；[固定源码6647e2ad](https://github.com/mhadnanali/NegAmplify/blob/6647e2adc7a6a62bcc858c11d418ce9ae3b970ff/NegAmplify.py) blob 0b5ff2f982abf1b55d96b629e05f8bf10190a47f。本次核查未运行，未核正式出版全文与全部实验配置是否一致。
 
 ## 学习问题与思想
 负样本学习不只依赖最难负或精确真假判断；过度集中某一种困难程度可能损害表示，负数量与身份也会影响训练。作者用同一对比任务同时覆盖不同困难度，并在训练变化趋缓时逐步增加负样本比例；保留节点自身的学习，而非只选少数anchor。作者有关过拟合的解释是研究动机，不能由分类表直接证明因果。
@@ -32,10 +32,6 @@ Adnan Ali, Jinlong Li, Huanhuan Chen, Ali Kashif Bashir；Applied Soft Computing
 
 作者描述为不同池起步的方案，不理解为恒定只用该难度（具体后续切换需代码）。混合覆盖在部分图有优势、非所有图最优；CiteSeer hard低、Photo hard高。作者没有提供足以排除配方/采样数量轨迹差异的全部证据，不直接归因于假负消除。与AdNGCL v2统一协议重新比较的数值不能混用。
 
-## 可发展资产
-难度覆盖与PNS负间互补性、AdNGCL跨时身份刷新是不同学习行为。若在完整成熟GCL中固定实际预算，同一anchor对不同难度层负样本可有互补作用，但分层数量相等/按比例并不意味着梯度贡献均衡，softmax仍偏重高指数分数。全局loss会因增加负数机械增大，因此训练信号与数量混杂；AdNGCL v2用按组平均指数竞争响应弱化计数影响。后续可研究不同难度对象的实际任务职责及阶段参与方式，不默认更多采样或新分数是贡献。比较同预算随机、固定难度覆盖、同数量轨迹不同身份、相同身份不同任务；不恢复W001失败的质量硬top或复杂覆盖。
-
-## B10-F3 作者对“假负是否必须消除”的明确立场（2026-11-28）
+## 补充核查 作者对“假负是否必须消除”的明确立场（2026-11-28）
 补读[2025正式出版摘要及引言/方法](https://www.sciencedirect.com/science/article/abs/pii/S1568494624014467)（Applied Soft Computing 170, 112672）和作者v1预印本。作者明确提出：假负不一定总是需要解决，过度聚焦假负检测可能计算昂贵且相似度不能保证真实语义；只训练“真实负”也可能使表示偏向已知正例、损害未见数据鲁棒性。作者主张负样本的quality、quantity、variety共同重要，三池easy/medium/hard的覆盖可比单一hard更泛化。该论点是作者研究立场与动机，不等于已用严格受控实验证明假负能普遍促进泛化。
 这使NegAmplify成为本专项的重要反例/平衡证据：ProGCL、PHASES、GRAPE等研究如何减少有害排斥，而NegAmplify提醒不要把所有高相似/疑似假负都视为必须消除的噪声。需在同一完整节点GCL目标中区分假负误排斥与对潜在语义邻近节点保持区分能力；作者报告不同难度池结果并非所有数据集Hard最优。其代码与论文CSS池边界/损失差异仍按上文静态核查，不把作者观点当成项目结论。
-
