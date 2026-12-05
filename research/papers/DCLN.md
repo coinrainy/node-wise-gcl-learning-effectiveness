@@ -2,7 +2,7 @@
 
 Xin Peng, Jieren Cheng, Xiangyan Tang, Jingxin Liu, Jiahua Wu. *IEEE Transactions on Neural Networks and Learning Systems*, 35(8):10846–10856 (2024). [DOI: 10.1109/TNNLS.2023.3244397](https://doi.org/10.1109/TNNLS.2023.3244397)；[作者代码](https://github.com/XinPeng97/TNNLS_DCLN)。
 
-**证据状态：正式题录和作者摘要已核；作者公开代码固定提交 `556f57315d0fe11a40aafe014b78102a8792c9dc` 的模型、训练、数据和评价流程已静态核查；本次核查未取得可读的完整论文正文，故具体实现描述以作者代码为证据，不将代码细节冒充为已逐式核实的论文公式。未运行。R10进一步核对了其中节点—全局判别的跨视图配对方式。**
+**证据状态：正式题录和作者摘要已核；作者公开代码固定提交 `556f57315d0fe11a40aafe014b78102a8792c9dc` 的模型、训练、数据和评价流程已静态核查；本次核查未取得可读的完整论文正文，故具体实现描述以作者代码为证据，不将代码细节冒充为已逐式核实的论文公式。未运行。另行核对了其中节点—全局判别的跨视图配对方式。**
 
 ## 1. 完整训练框架
 
@@ -93,7 +93,7 @@ S=\exp(\operatorname{cosine}(H,H)^2/\tau).
 
 ## 6. 补充核查：DGI/MVGRL关系与GGD的机制边界
 
-R10静态复核固定作者代码提交 `556f57315d0fe11a40aafe014b78102a8792c9dc` 后，修正一个容易混淆的表述：DCLN的Readout/Discriminator代码来自DGI，但它的实际正负配对是跨原图/PPR视图的对称local-global目标，更接近MVGRL的任务组织。完整论文正文尚未取得，因此这是代码事实，不据此声称论文Related Work明确写出了该继承链。
+补充静态复核固定作者代码提交 `556f57315d0fe11a40aafe014b78102a8792c9dc` 后，修正一个容易混淆的表述：DCLN的Readout/Discriminator代码来自DGI，但它的实际正负配对是跨原图/PPR视图的对称local-global目标，更接近MVGRL的任务组织。完整论文正文尚未取得，因此这是代码事实，不据此声称论文Related Work明确写出了该继承链。
 
 GGD作者指出DGI和MVGRL使用sigmoid(mean(H))得到的全图摘要在Cora、CiteSeer、PubMed上接近常量，并据此将其简化为按原图/腐化来源给节点样本打标的BCE group discrimination。DCLN代码也使用PReLU编码、mean readout和sigmoid，因此其local-global分支存在值得检查的相同风险。但当前没有测量DCLN两个摘要在初始化及训练后的方差，不能断言DCLN已出现同样现象。
 
