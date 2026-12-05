@@ -1,6 +1,6 @@
 # IGCL-CS — Improving Graph Contrastive Learning with Community Structure
 
-Xiang Chen, Kun Yue, Liang Duan, Lixing Yu. UAI 2025, PMLR 286:568–585. [正式题录](https://proceedings.mlr.press/v286/chen25a.html)、[作者论文全文可读版](https://openreview.net/pdf/aa9ac4d13602d35a2ee199cd0a8f5d444b513f4b.pdf)、[作者代码@829891c](https://github.com/chenx-hi/IGCL-CS/tree/829891cade83063650770bdb9b0b369beb790e39)。W005-E R4。**完整核心机制已核：论文§3 Eq3–7/Alg1/§4 Table5/Fig3–4/App.B.2，公开同配中型图main/model/data/eval路径；大图、异配专用实现及所有理论证明未逐项核。** PMLR PDF链接返回不支持content-type，OpenReview PDF正文可读但索引3、5、6页截图均触发验证，表格为文本核查，未视觉复核。未运行作者代码/训练。旧[EA-MGCL审查§2.5](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/EA_MGCL_AUDIT_AND_DIRECTION_DECISION_2026-11-25.md)已知不保留真实节点级负，本轮补精确机制及实现差异。
+Xiang Chen, Kun Yue, Liang Duan, Lixing Yu. UAI 2025, PMLR 286:568–585. [正式题录](https://proceedings.mlr.press/v286/chen25a.html)、[作者论文全文可读版](https://openreview.net/pdf/aa9ac4d13602d35a2ee199cd0a8f5d444b513f4b.pdf)、[作者代码@829891c](https://github.com/chenx-hi/IGCL-CS/tree/829891cade83063650770bdb9b0b369beb790e39)。W005-E R4。**完整核心机制已核：论文§3 Eq3–7/Alg1/§4 Table5/Fig3–4/App.B.2，公开同配中型图main/model/data/eval路径；大图、异配专用实现及所有理论证明未逐项核。** PMLR PDF链接返回不支持content-type，OpenReview PDF正文可读但索引3、5、6页截图均触发验证，表格为文本核查，未视觉复核。未运行作者代码/训练。旧已知不保留真实节点级负，本轮补精确机制及实现差异。
 
 ## 论文学习思想与完整训练
 用固定图分区同时减少逐边传播和全图逐节点负比较的开销，保留局部共同关系和群体间关系。与gCooL/DCMSL在完整节点对比外引入群体目标不同，群体在本方法中代替细粒度训练的主要单位。
@@ -24,7 +24,7 @@ Xiang Chen, Kun Yue, Liang Duan, Lixing Yu. UAI 2025, PMLR 286:568–585. [正�
 
 ## R27跨方向补充核查：EMA更新方向与分区目标实现（2026-11-28）
 
-本轮F方向从“节点实例对比任务与群体任务怎样共同组织”的角度重新检查了同一公开代码快照，确认以下额外实现细节。该补充不改变E-R4原研究归属，也不重复建立主文档。
+本轮F方向从“节点实例对比任务与群体任务怎样共同组织”的角度重新检查了同一公开代码快照，确认以下额外实现细节。该补充不改变原研究归属，也不重复建立主文档。
 
 ### 1. 目标编码器EMA方向与论文算法相反
 
