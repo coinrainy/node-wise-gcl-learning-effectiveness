@@ -1,7 +1,7 @@
 # MERIT — Multi-Scale Contrastive Siamese Networks for Self-Supervised Graph Representation Learning
 
 ## 身份与证据
-Ming Jin, Yizhen Zheng, Yuan-Fang Li, Chen Gong, Chuan Zhou, Shirui Pan. IJCAI 2021, 1477–1483. [DOI](https://doi.org/10.24963/ijcai.2021/204)，[正式PDF](https://www.ijcai.org/proceedings/2021/0204.pdf)。F-R13，2026-11-28。历史direction-3已有MERIT非无负样本方法的修正认识；本轮补完整主文档，非首次发现。实际核原文§3.1–3.4 Eq1–11、Fig1/2、§4.1–4.4、Tables2/3（PDF截图索引2–5）。论文链接GRAND-Lab/MERIT已迁移至[TrustAGI-Lab/MERIT固定提交f36e9a99](https://github.com/TrustAGI-Lab/MERIT/tree/f36e9a99915a3855cf01b9dbd52f17e3f336f8fb)。**完整核心原文及公开训练、目标、冻结评价路径已核；未运行/复现。**
+Ming Jin, Yizhen Zheng, Yuan-Fang Li, Chen Gong, Chuan Zhou, Shirui Pan. IJCAI 2021, 1477–1483. [DOI](https://doi.org/10.24963/ijcai.2021/204)，[正式PDF](https://www.ijcai.org/proceedings/2021/0204.pdf)。，2026-11-28。历史历史研究已有MERIT非无负样本方法的修正认识；本次核查补完整主文档，实际核原文§3.1–3.4 Eq1–11、Fig1/2、§4.1–4.4、Tables2/3（PDF截图索引2–5）。论文链接GRAND-Lab/MERIT已迁移至[TrustAGI-Lab/MERIT固定提交f36e9a99](https://github.com/TrustAGI-Lab/MERIT/tree/f36e9a99915a3855cf01b9dbd52f17e3f336f8fb)。**完整核心原文及公开训练、目标、冻结评价路径已核；未运行/复现。**
 
 ## 学习问题及完整框架
 作者试图联合历史目标网络的稳定学习和现有节点判别任务，而不是以bootstrap完全替代传统负样本。
@@ -26,4 +26,4 @@ Ming Jin, Yizhen Zheng, Yuan-Fang Li, Chen Gong, Chuan Zhou, Shirui Pan. IJCAI 2
 作者Fig3报告beta=.4–.6通常较优，m=1较弱、m=0也可表现更好，并提出predictor/stopgrad可能是重要成分（作者推测）；不能认为较长历史一定改善分类。消融差距有限，源码存在测试选择边界，不称已验证独立因果。
 
 ## F关联认识
-MERIT说明真实实例竞争、停止梯度教师及当前模型直接学习可以共同存在；有教师不自动去负。与RGRL的分布关系目标、GTCA共同训练两参数独立模型、WCL辅助困难判断相比，教师在此是真实候选key，当前模型承担另一完整对比；不预设EMA为研究核心。结合Suitable RGRL clean teacher历史反例（F-R2）认识稳定性不等于分类；作者m=0结果使“历史信息有效”不能脱离任务和更新职责讨论。保留成熟框架与精确负分区区别，后续可按需引用，不开展新候选/实验。
+MERIT说明真实实例竞争、停止梯度教师及当前模型直接学习可以共同存在；有教师不自动去负。与RGRL的分布关系目标、GTCA共同训练两参数独立模型、WCL辅助困难判断相比，教师在此是真实候选key，当前模型承担另一完整对比；不预设EMA为研究核心。结合Suitable RGRL clean teacher历史反例（）认识稳定性不等于分类；作者m=0结果使“历史信息有效”不能脱离任务和更新职责讨论。保留成熟框架与精确负分区区别，后续可按需引用，不开展新候选/实验。
