@@ -1,6 +1,6 @@
 # ConCur — 课程式负样本采样（部分已核）
 
-Rong Yan, Peng Bao. *ConCur: Self-supervised graph representation based on contrastive learning with curriculum negative sampling*. Neurocomputing 551, 126525 (2023). [DOI](https://doi.org/10.1016/j.neucom.2023.126525)，[出版社摘要/引言及章节预览](https://www.sciencedirect.com/science/article/abs/pii/S0925231223006483)。B10-H2已有部分记录；R15补核出版社可见完整引言/章节摘要。**未取得原始方法全文、公式和可确认作者完整实现，不计完整机制精读或复现。**
+Rong Yan, Peng Bao. *ConCur: Self-supervised graph representation based on contrastive learning with curriculum negative sampling*. Neurocomputing 551, 126525 (2023). [DOI](https://doi.org/10.1016/j.neucom.2023.126525)，[出版社摘要/引言及章节预览](https://www.sciencedirect.com/science/article/abs/pii/S0925231223006483)。已有部分记录；补充核查出版社可见完整引言/章节摘要。**未取得原始方法全文、公式和可确认作者完整实现，不计完整机制精读或复现。**
 
 ## 已核框架轮廓
 
