@@ -28,7 +28,7 @@ TMLR正式目录已列出 **Graph Contrastive Learning via Weisfeiler-Leman Dual
 
 另一条前序是Weisfeiler-Leman算法、WL-subtree graph kernel及GNN表达能力研究。它们提供结构相似度依据，不是GCL算法继承关系。GRACE、DGI、BGRL、MUSE、PolyGCL、EPAGCL和FOSSIL主要是GCL背景/比较对象。
 
-### 与GCLPS（P090）的近邻关系
+### 与GCLPS的近邻关系
 
 WLGCL和GCLPS都将两种不同来源的节点关系取交集形成正关系，属于需要直接并列比较的近邻方法：
 
@@ -71,7 +71,7 @@ TMLR正式目录已确认该论文于2026年8月发表，作者为Ziyu Wu、Dani
 
 因此，WLGCL的完整论文正样本不是单纯的两种相似集合交集，而是**一跳邻居与特征/WL交集的并集**；两种相似来源不一致的候选形成hard-negative集合，再加入MoCHi式负样本插值。
 
-### 与GCLPS（P090）的精确差异
+### 与GCLPS的精确差异
 
 - GCLPS：原图一跳拓扑候选与k-hop子图图核特征/结构相似候选求交；正关系是两者交集，其余候选作为负关系。
 - WLGCL：原图一跳邻居本身进入基础正关系，另加特征相似与WL结构相似的交集；两种相似集合的对称差作为hard-negative来源，并进一步加入MoCHi插值。
