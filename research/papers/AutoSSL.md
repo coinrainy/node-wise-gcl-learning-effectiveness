@@ -1,7 +1,7 @@
 # AutoSSL — Automated Self-Supervised Learning for Graphs
 
 ## 身份与证据
-Wei Jin, Xiaorui Liu, Xiaoyu Zhao, Yao Ma, Neil Shah, Jiliang Tang. ICLR 2022，[正式OpenReview论文](https://openreview.net/forum?id=rFbR4Fv-D6-)、[PDF](https://openreview.net/pdf?id=rFbR4Fv-D6-)；[作者代码固定提交a136cfdd](https://github.com/ChandlerBang/AutoSSL/tree/a136cfdd97606dab4cf974188b85efd812c17c0c)。，2026-11-28，既有文献线索线索及R14 C2补强任务，原文§3.1–3.2/4.1–4.3、Table1/2/4、Appendix C/E及核心代码auto_ssl.py/meta_auto_ssl_homo.py/train_es.py/train_meta.py与5个task实现已核；未运行。**这是一般图SSL任务组合框架，不是完整节点身份负样本GCL。**
+Wei Jin, Xiaorui Liu, Xiaoyu Zhao, Yao Ma, Neil Shah, Jiliang Tang. ICLR 2022，[正式OpenReview论文](https://openreview.net/forum?id=rFbR4Fv-D6-)、[PDF](https://openreview.net/pdf?id=rFbR4Fv-D6-)；[作者代码固定提交a136cfdd](https://github.com/ChandlerBang/AutoSSL/tree/a136cfdd97606dab4cf974188b85efd812c17c0c)。2026-11-28补充核查原文§3.1–3.2/4.1–4.3、Table1/2/4、Appendix C/E及核心代码auto_ssl.py/meta_auto_ssl_homo.py/train_es.py/train_meta.py与5个task实现已核；未运行。**这是一般图SSL任务组合框架，不是完整节点身份负样本GCL。**
 
 ## 完整学习框架与五项任务
 单图X/A，共享一套一层GCN encoder，五项任务各有task-specific discriminator/预测头。每项任务的loss加权和更新共享encoder，任务头分别由各任务损失训练；任务权重不是编码器/任务分支独立训练。
@@ -38,4 +38,4 @@ AutoSSL多数图/变体超过最佳单任务，但Photo-ES略低于DGI、Compute
 
 ## 与PARETOGNN、GraphTCM及直接GCL的关系
 AutoSSL的协调位置是**全局任务权重由伪同配性代理决定**；PARETOGNN则在每步用共享encoder的任务梯度做MGDA，不依赖同配代理；GraphTCM测量一个任务的冻结表示对其他任务的可迁移性，再后融合，不是共同训练。三者不是同一类“自动加权”。
-AutoSSL作为C2邻近证据，说明任务权重可以随数据而变，但不直接证明适合项目的节点身份负GCL：五任务中只有DGI为MI对比且负例为特征腐化；PAIRSIM/PAIRDIS是节点对伪目标，不是传统同ID正/真实异ID负InfoNCE。它不能直接作为本项目底座，也不应把伪同配性代理当下游分类替代。
+AutoSSL作为任务权重学习的邻近证据，说明任务权重可以随数据而变，但不直接证明适合项目的节点身份负GCL：五任务中只有DGI为MI对比且负例为特征腐化；PAIRSIM/PAIRDIS是节点对伪目标，不是传统同ID正/真实异ID负InfoNCE。它不能直接作为本项目底座，也不应把伪同配性代理当下游分类替代。
