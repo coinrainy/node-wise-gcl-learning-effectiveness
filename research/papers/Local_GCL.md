@@ -1,7 +1,7 @@
 # Local-GCL — Localized Contrastive Learning on Graphs
 
 ## 证据身份
-Hengrui Zhang, Qitian Wu, Yu Wang, Shaofeng Zhang, Junchi Yan, Philip S. Yu. [arXiv:2212.04604v1](https://arxiv.org/pdf/2212.04604v1), 2022-12-08（PDF 题名 Localized Graph Contrastive Learning）。正式同行评审发表情况未核实，不称已录用会议论文。核全文 §§3–4、Eq.3–12、Tables1/2/4/6；[OpenReview 关联入口](https://openreview.net/forum?id=dSYkYNNZkV) 仅保留，未定位可核实作者代码。本轮建立 F 主文档，原文核心已核、实现未核。
+Hengrui Zhang, Qitian Wu, Yu Wang, Shaofeng Zhang, Junchi Yan, Philip S. Yu. [arXiv:2212.04604v1](https://arxiv.org/pdf/2212.04604v1), 2022-12-08（PDF 题名 Localized Graph Contrastive Learning）。正式同行评审发表情况未核实，不称已录用会议论文。核全文 §§3–4、Eq.3–12、Tables1/2/4/6；[OpenReview 关联入口](https://openreview.net/forum?id=dSYkYNNZkV) 仅保留，未定位可核实作者代码。本次核查建立 F 主文档，原文核心已核、实现未核。
 
 ## 完整学习方式
 单图 A,X 输入共享编码器（GCN 或 MLP），不生成两增强视图。得到单位归一化 z_i；真实一阶邻居提供局部正关系，所有真实节点构成全局竞争质量。目标按 anchor 可写为
