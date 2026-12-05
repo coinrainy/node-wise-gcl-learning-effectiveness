@@ -108,7 +108,7 @@ Table 4 reports that removing any of the three objectives reduces clustering sco
 
 These are author-reported clustering results. The ablations support the importance of the three components in this clustering setup; they do not establish that the same organization improves frozen node classification under unknown class count.
 
-## 8. Position in W005-F C1-C6
+## 8. Position in C1-C6
 
 - **C3 — representation responsibilities:** strong adjacent evidence. Feature, prototype and cluster-assignment representations have different objectives and separate spaces.
 - **C4 — multi-level learning objects:** prototype-level and cluster-statistics comparisons introduce group-level objects, but the method's endpoint is clustering rather than a node representation readout.
