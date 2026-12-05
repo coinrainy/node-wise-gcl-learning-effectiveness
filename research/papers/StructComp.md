@@ -1,7 +1,7 @@
 # StructComp：结构压缩与节点表示学习
 
 ## 身份、来源与证据状态
-Shengzhong Zhang, Wenjie Yang, Xinyuan Cao, Hongwei Zhang, Zengfeng Huang. **StructComp: Substituting propagation with structural compression in training graph contrastive learning.** ICLR 2024。[原文](https://arxiv.org/pdf/2312.04865)；[OpenReview](https://openreview.net/pdf?id=a4DBEeGfQq)；[固定代码](https://github.com/szzhang17/StructComp/tree/fa5d095444f750e9bdd72b600e8e11e9b24a6e58)。R10 核查正式稿正文、公式与关键页图，核查 GRACE 路径的 train/networks/utils/classification。未运行代码。OpenReview PDF 截图受限，使用 arXiv 正文页核对。
+Shengzhong Zhang, Wenjie Yang, Xinyuan Cao, Hongwei Zhang, Zengfeng Huang. **StructComp: Substituting propagation with structural compression in training graph contrastive learning.** ICLR 2024。[原文](https://arxiv.org/pdf/2312.04865)；[OpenReview](https://openreview.net/pdf?id=a4DBEeGfQq)；[固定代码](https://github.com/szzhang17/StructComp/tree/fa5d095444f750e9bdd72b600e8e11e9b24a6e58)。补充核查正式稿正文、公式与关键页图，并检查 GRACE 路径的 train/networks/utils/classification。未运行代码。OpenReview PDF 截图受限，使用 arXiv 正文页核对。
 
 ## 完整框架
 - 输入属性图 A、X，固定 METIS 分区。设 P 为按群体规模归一化的节点到社区矩阵。用 Xc=P^T X 得到各社区的平均特征，Ac=P^T A P 得到粗图结构（在依赖邻接关系的单视图目标中使用）。
