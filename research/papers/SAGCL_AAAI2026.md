@@ -77,4 +77,4 @@ These are code-snapshot findings, not evidence that the paper's intended method 
 - NodeMoE uses node-specific expert weights; this is per-node representation-source routing, not per-node task-type assignment.
 - The stage-specific objectives are jointly optimized; the described framework does not use an epoch-level curriculum.
 
-**Current judgment:** a useful C3/C5 adjacent method for node-wise source routing and stage-aware alignment. Its TAG/LLM setting and incomplete implementation prevent treating it as a directly reusable method under the project's general attributed-graph constraints.
+**Current judgment:** a useful adjacent method for node-wise source routing and stage-aware alignment. Its TAG/LLM setting and incomplete implementation prevent treating it as a directly reusable method under the project's general attributed-graph constraints.
