@@ -10,11 +10,11 @@ The method argues that node attributes and graph topology provide two views with
 1. A k-layer GCN encodes the original graph and produces structural representations \(Z_s\).
 2. An MLP encodes the original node features without graph propagation and produces feature representations \(Z_f\).
 3. For every node, the same node's GCN and MLP representations form a positive pair. The two encoders are optimized symmetrically using the cosine-mean objective:
-   \[
-   \mathcal L=1-\frac{1}{N}\sum_i
-   \frac{\langle z_{s,i},z_{f,i}\rangle}
-   {\|z_{s,i}\|_2\|z_{f,i}\|_2}.
-   \]
+ \[
+ \mathcal L=1-\frac{1}{N}\sum_i
+ \frac{\langle z_{s,i},z_{f,i}\rangle}
+ {\|z_{s,i}\|_2\|z_{f,i}\|_2}.
+ \]
 4. There is no graph augmentation, no negative sample, no predictor/target network and no separate reconstruction objective in this model.
 5. The downstream representation is the weighted sum \(Z=\beta Z_s+(1-\beta)Z_f\), where \(\beta\) is set to 0.5 or tuned on validation data. The paper evaluates a frozen linear classifier.
 
