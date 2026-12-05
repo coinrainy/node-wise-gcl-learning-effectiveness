@@ -1,7 +1,7 @@
 # CGDS — Curriculum-guided dynamic division strategy for graph contrastive learning
 
 ## 证据范围
-Yu-Xi Lin, Qi-Rong Zhang, Jin Li, Xiao-Ting Gong, Yang-Geng Fu. Knowledge-Based Systems 2024, 112163。[DOI](https://doi.org/10.1016/j.knosys.2024.112163)，[出版社](https://www.sciencedirect.com/science/article/pii/S0950705124007974)。R8 在历史摘要/引言记录基础上补核可见作者预览。**部分已核**：正文仍403，未取得完整公式、实现及作者消融；不把本文件当可复现完整算法。R4/历史证据沿用。
+Yu-Xi Lin, Qi-Rong Zhang, Jin Li, Xiao-Ting Gong, Yang-Geng Fu. Knowledge-Based Systems 2024, 112163。[DOI](https://doi.org/10.1016/j.knosys.2024.112163)，[出版社](https://www.sciencedirect.com/science/article/pii/S0950705124007974)。在既有摘要/引言记录基础上补核可见作者预览。**部分已核**：正文仍403，未取得完整公式、实现及作者消融；不把本文件当可复现完整算法。沿用已有证据记录。
 
 ## 已核学习方式
 本次核查进一步读取出版社可见作者全文预览（2026-11-28），补充了引言中的动态边界设计；完整方法公式、实现和消融仍未取得。
