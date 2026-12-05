@@ -12,4 +12,4 @@ Table 2 GRACE Cora/CiteSeer/PubMed/Photo/Computers：无训练69.12/60.60/80.65/
 [model.py](https://github.com/PKU-ML/ArchitectureMattersGCL/blob/612131e60d442f20437c8318c49f5e1a12d8858b/GCL/GRACmodel.py)、[train.py](https://github.com/PKU-ML/ArchitectureMattersGCL/blob/612131e60d442f20437c8318c49f5e1a12d8858b/GCL/GRACtrain.py)、[run_grace.sh](https://github.com/PKU-ML/ArchitectureMattersGCL/blob/612131e60d442f20437c8318c49f5e1a12d8858b/GCL/GRACrun_grace.sh)。实际固定 epoch，原图 H 冻结，5次 probe 随机10/10/80，LREvaluator按验证F1选头；不能用probe次数代替encoder seeds。Cora完整/NO Pos公开脚本边drop分别0/.1和1/0，τ=.8/1；CiteSeer也有不同配置，故不是固定其余条件的单变量因果消融。Model构造时传入真实num_classes创建class_head，实际预训练forward/loss未使用它，但真实类数参与初始化，严格项目实现仍需移除，不声称整个源实现已合规。其他插件/评估入口未全面重审。
 
 ## 关联认识
-分析重点：区分显式训练目标、编码器隐式学习能力和真实节点负竞争；判断辅助任务的收益时，必须相对于完整框架已有能力比较。关联 LCN、MERIT、Contrast-Reg、POT 等方法，不能仅因多一个损失就认为增加了一种独立能力。后续核查相关基础目标文献及论文引用中的 SCE 等真实入口，不凭缩写判定机制。
+分析重点：区分显式训练目标、编码器隐式学习能力和真实节点负竞争；判断辅助任务的收益时，必须相对于完整框架已有能力比较。关联 LCN、MERIT、Contrast-Reg、POT 等方法，不能仅因多一个损失就认为增加了一种独立能力。相关基础目标文献及论文引用中的 SCE 等机制，应根据原文实际训练目标核对，不凭缩写判定机制。
