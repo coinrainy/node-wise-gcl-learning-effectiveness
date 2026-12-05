@@ -1,10 +1,10 @@
 # CGDS — Curriculum-guided dynamic division strategy for graph contrastive learning
 
 ## 证据范围
-Yu-Xi Lin, Qi-Rong Zhang, Jin Li, Xiao-Ting Gong, Yang-Geng Fu. Knowledge-Based Systems 2024, 112163。[DOI](https://doi.org/10.1016/j.knosys.2024.112163)，[出版社](https://www.sciencedirect.com/science/article/pii/S0950705124007974)。R8 在历史摘要/引言记录基础上补核可见作者预览。**部分已核**：正文仍403，未取得完整公式、实现及作者消融；不把本文件当可复现完整算法。R4/历史证据沿用 C1-110。
+Yu-Xi Lin, Qi-Rong Zhang, Jin Li, Xiao-Ting Gong, Yang-Geng Fu. Knowledge-Based Systems 2024, 112163。[DOI](https://doi.org/10.1016/j.knosys.2024.112163)，[出版社](https://www.sciencedirect.com/science/article/pii/S0950705124007974)。R8 在历史摘要/引言记录基础上补核可见作者预览。**部分已核**：正文仍403，未取得完整公式、实现及作者消融；不把本文件当可复现完整算法。R4/历史证据沿用。
 
 ## 已核学习方式
-本轮进一步读取出版社可见作者全文预览（2026-11-28），补充了引言中的动态边界设计；完整方法公式、实现和消融仍未取得。
+本次核查进一步读取出版社可见作者全文预览（2026-11-28），补充了引言中的动态边界设计；完整方法公式、实现和消融仍未取得。
 
 作者针对固定正负二分，提出对每个anchor利用结构与特征关系完成预处理排序，并将候选划分为正、负及fuzzy zone。作者指出，同配图中边/结构关系更有参考价值；异配图中邻居可能含噪，因此特征相似度更重要。预处理时先选择少量最有希望的正、负候选；训练迭代中逐步扩大正集合与负集合，fuzzy zone从最大逐渐缩小，并用easy-to-difficult课程平滑这一扩展。作者将每轮样本训练视作一个task。
 
