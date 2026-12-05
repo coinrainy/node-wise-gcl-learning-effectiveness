@@ -1,7 +1,7 @@
 # SMHCL — Multi-Hop Contrastive Learning with Feature Augmentation for Node Classification
 
 - Xuxia Zeng, Guangquan Lu, Cuifang Zou, Shilong Lin, Longqing Du, Shichao Zhang. ECAI 2025 论文集；[DOI 10.3233/FAIA251207](https://doi.org/10.3233/FAIA251207)，[出版全文](https://journals.sagepub.com/doi/10.3233/FAIA251207)（当前页面标注2026-08-25上线）。
-- F-R10 新增相关文献入口，已核原文 §3–5、Eq.3–15、Table 3–5；实现未核实。**半监督邻近方法，不是符合本项目任务的完整无监督 GCL。**
+- 相关文献记录：已核原文 §3–5、Eq.3–15、Table 3–5；实现未核实。**半监督邻近方法，不是符合本项目任务的完整无监督 GCL。**
 
 ## 完整机制
 
@@ -20,7 +20,7 @@ Table 3，少量标签与20标签/类条件，Cora SMHCL 67.1/83.4，MHVGCL 65.4
 补充不同深度观察之间如何安排比较任务的先例，可与 LCN（层间身份对比）、MHGCL-HA（固定首头与其余头对比）和 C2F（不同候选目标职责）对照。随机中心与全对比在上述条件下期望等价，是后续阅读时的重要辨析点，不能只看到比较方式不同就推断学习思想完全不同。保留该邻近论文用于扩展知识，不改变预训练无标签、真实节点负样本和冻结分类的要求；不将其特征增强或半监督任务作为本项目路线。
 
 
-## R18 补充核查：训练标签使用与实验描述存在内部矛盾（2026-11-28）
+## 补充核查：训练标签使用与实验描述存在内部矛盾（2026-11-28）
 
 再次核对原文后，必须明确区分两个部分：
 
