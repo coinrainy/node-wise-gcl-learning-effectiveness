@@ -1,6 +1,6 @@
 # NeRS — Negative Relational Smoothing for Graph Contrastive Learning
 
-证据状态：作者原文核心机制、算法和消融已核；源码、融合系数更新及严格评价待核。Pattern Recognition 179 (2026), 113714，DOI [10.1016/j.patcog.2026.113714](https://doi.org/10.1016/j.patcog.2026.113714)，2026-04-13在线。[作者全文](https://gcatnjust.github.io/ChenGong/paper/wan_pr26.pdf)。B-R5实际复读Fig1、§4.1–4.4 Eq2–10、Alg1、Eq22–24及Table5/9；复用[W001历史阅读](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/W001_GROUP_ORGANIZED_CONTRASTIVE_TASKS_2026-11-27.md)。没有取得可确认官方代码。
+证据状态：作者原文核心机制、算法和消融已核；源码、融合系数更新及严格评价待核。Pattern Recognition 179 (2026), 113714，DOI [10.1016/j.patcog.2026.113714](https://doi.org/10.1016/j.patcog.2026.113714)，2026-04-13在线。[作者全文](https://gcatnjust.github.io/ChenGong/paper/wan_pr26.pdf)。实际复读Fig1、§4.1–4.4 Eq2–10、Alg1、Eq22–24及Table5/9；复用。没有取得可确认官方代码。
 
 ## 完整学习框架
 出发点为图结构关系存在不可靠边及不同关系范围，作者不以逐对识别假负为核心。原始属性X送两个独立MLP，分别按一阶和二阶图关系构造学习目标，不是两路GCN聚合或普通增强。每路按图关系计算带符号目标：
@@ -16,7 +16,7 @@ Eq9称融合α可学习，然而印刷Eq10=Eq7+λEq8没有O或α；更新规则�
 ## 可发展认识
 关系本身可组织不同表示的学习目标，同时保留真实节点负，而非先给每个节点评估同类概率。对比SGCL平方目标、IFL加权正要求、GraphECL跨模型关系任务及RELGCL相对比较，NeRS给出区别于单调负权的实际学习行为。适配时必须检查同一关系任务之间的冲突、真实负作用、固定与多路融合读出、相同容量与普通实例目标等合理控制。不把不同跳数或负数标签直接当创新；保留学习思想而非默认新方案。
 
-## R3-6前序关系补充（2026-11-30）
+## 补充核查前序关系补充（2026-11-30）
 
 作者在正式论文中将相关研究归纳为结构感知增强、图结构学习/同配关系改善、频率感知滤波，以及异配图中的二跳关系利用。现有材料支持这些是NeRS的研究背景与比较方向，不能据此建立对某一篇方法的直接算法继承。
 
