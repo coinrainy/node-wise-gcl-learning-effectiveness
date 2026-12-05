@@ -1,5 +1,5 @@
 # MCGRL — Multi-topology contrastive graph representation learning
-Yu Xie, Jie Jia, Chao Wen, Deyu Li, Ming Li. Science China Information Sciences 69(2), 122102 (2026)，2025-09-19 online. [DOI](https://doi.org/10.1007/s11432-024-4467-3)、[正式11页PDF](https://files.sciengine.com/pdfs/1674-733X/F6C03DD2381C499DBBD5A88D4B115304.pdf)。W005-E R5。**完整论文核心学习机制已核（§3 Eq1–16/Fig1–2、§4 Tables2–3、Fig3–6；实现、附录及读出细节待核）。** 正文可读，截图索引2–5、7–8实核。主文无GitHub链接，按题名/SIoU/作者定向检索未找到可确认官方代码；Springer页面可检索到附录入口但直接打开失败，未取得附录A–C。未运行作者代码/新实验。
+Yu Xie, Jie Jia, Chao Wen, Deyu Li, Ming Li. Science China Information Sciences 69(2), 122102 (2026)，2025-09-19 online. [DOI](https://doi.org/10.1007/s11432-024-4467-3)、[正式11页PDF](https://files.sciengine.com/pdfs/1674-733X/F6C03DD2381C499DBBD5A88D4B115304.pdf)。**完整论文核心学习机制已核（§3 Eq1–16/Fig1–2、§4 Tables2–3、Fig3–6；实现、附录及读出细节待核）。** 正文可读，截图索引2–5、7–8实核。主文无GitHub链接，按题名/SIoU/作者定向检索未找到可确认官方代码；Springer页面可检索到附录入口但直接打开失败，未取得附录A–C。未运行作者代码/新实验。
 ## 研究目的与完整框架（论文）
 作者在多拓扑表示学习上区分整图节点表示与局部群体相关表示，并使用跨拓扑群体对应目标。和[LS-GCL](LS_GCL.md)围绕每个中心的PPR子图不同，MCGRL按每个拓扑的全局表示聚类、修订邻接，再形成细粒度节点向量；不是已确认LS-GCL的直接后继。
 1. 输入同节点集合的三拓扑：原结构边扰动G1、属性余弦top-m近邻G2、PPR扩散G3；图裁剪批训练和特征mask（§3.3），具体crop起始索引及batch负池细节未核。共享online GNN_theta（GNN层+线性）在各拓扑获得H^k，EMA target GNN_xi得Zhat^k，Fig1 target stop-gradient。不是三套完全独立encoder。
@@ -19,4 +19,4 @@ Table2 full Cora84.6±.1、CiteSeer75.2±.2、PubMed82.5±.1；GRACE81.9±.4/71.
 | 完整 |84.6|75.2|82.5|
 在作者配方中SIoU相对去SIoU有0.8/0.6/0.7pp，增加局部模块相对同时去除两项也有线索；未提供完整同容量读出/无真实类数对照，非任意群体匹配普适收益。Fig5 eta最优约.8；不把其他作者曲线当项目实测。论文群体形成影响局部图、群体匹配影响H、H参与实际融合和实例目标，群体作用不只是额外loss。
 ## 可继承的学习方式
-[DPCAC](DPCAC.md)用不同分区的共同归属指导节点负，MCGRL跨拓扑对应整个群体并对比，在真实节点任务之外学习群体关系；[DCMSL](DCMSL.md)固定同一个分区比较跨视图群体，MCGRL允许不同分区、匹配依赖真实成员身份重叠，三者有实质联系与区别。LS-GCL的不同范围中心/摘要比较则不需全图划分。可研究不同观察下群体关系怎样匹配并服务于个体区别，而不默认组均值、重叠度或伪类正确。原方法含图修订与传播，按D001和用户偏好只借鉴有价值的学习组织，不以改传播/增强作为主线。不因真实类数或代码缺口否定宽泛方向，但不可直接作为合规基线或主张新方法。无新实验。
+[DPCAC](DPCAC.md)用不同分区的共同归属指导节点负，MCGRL跨拓扑对应整个群体并对比，在真实节点任务之外学习群体关系；[DCMSL](DCMSL.md)固定同一个分区比较跨视图群体，MCGRL允许不同分区、匹配依赖真实成员身份重叠，三者有实质联系与区别。LS-GCL的不同范围中心/摘要比较则不需全图划分。可研究不同观察下群体关系怎样匹配并服务于个体区别，而不默认组均值、重叠度或伪类正确。原方法含图修订与传播，按D001和用户偏好只借鉴有价值的学习组织，不以改传播/增强作为主线。不因真实类数或代码缺口否定宽泛方向，但不可直接作为合规基线或主张新方法。
