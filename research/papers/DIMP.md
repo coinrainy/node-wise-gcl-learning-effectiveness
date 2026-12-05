@@ -4,7 +4,7 @@
 
 - Liang Yang et al., *Self-Supervised Graph Neural Networks via Diverse and Interactive Message Passing*, AAAI 2022.
 - 原文：[AAAI PDF](https://cdn.aaai.org/ojs/20353/20353-13-24366-1-2-20220628.pdf)。
-- 公开实现：[chensnail/DIMP](https://github.com/chensnail/DIMP)。本轮静态核对了节点任务的 model、训练与分类器代码；未确认该仓库为作者官方发布版本，因此只作为公开实现证据。
+- 公开实现：[chensnail/DIMP](https://github.com/chensnail/DIMP)。本次核查静态核对了节点任务的 model、训练与分类器代码；未确认该仓库为作者官方发布版本，因此只作为公开实现证据。
 - 证据状态：原文完整；公开实现部分核。
 
 ## 完整学习框架
@@ -37,7 +37,7 @@ DIMP 明确沿用 DGI 的 local-global Infomax 目标：
 - 公开代码的正、负输入通过同一 DIMP encoder 前向计算；代码中还存在未在主 forward 路径使用的备用成员/输入，不能把这些成员误读成额外任务。
 - 未发现预训练使用真实节点标签或真实类别数的证据；但公开实现并非经作者官方仓库确认，不能将静态代码细节直接等同于论文全部实验配方。
 
-## 对 W005-F 的意义
+## 对 的意义
 
 DIMP 展示了一个重要区别：编码器可以通过消息传递本身形成带有群体/社区结构的节点表示，但训练目标仍然只是 DGI 式 node-global 判别。
 
