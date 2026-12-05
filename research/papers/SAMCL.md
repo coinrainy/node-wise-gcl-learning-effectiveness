@@ -100,7 +100,7 @@ This does not make SAMCL a project-compliant node GCL:
 - masked target-feature reconstruction is a core objective, which is outside the project's preferred main path;
 - the final output is an anomaly score, not a reusable node representation evaluated by the project's readout.
 
-## 4. Relation to W005-E methods
+## 4. Relation to related subgraph and group methods
 
 | Method | How the subgraph/group object participates | Difference from SAMCL |
 |---|---|---|
