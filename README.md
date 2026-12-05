@@ -2,7 +2,7 @@
 
 **当前分支：** `phase2/w005-open-gcl`
 
-**当前任务：** 从有依据的 GCL 研究问题出发，利用已有论文资产，持续发展完整、自然且可实现的无监督节点级 GCL 方法。
+**当前任务：** 发展有研究依据、完整且自然的无监督节点级 GCL 方法，改善真实同配属性图上的冻结节点表示。
 
 ## 新对话入口
 
@@ -10,26 +10,24 @@
 1. main：`AGENTS.md`、`research/RESEARCH_TOPIC.md`、`research/DECISIONS.md`、`research/RESEARCH_INTERESTS.md`；
 2. 本分支：`AGENTS.md`、`research/STATE.md`。
 
-按当前问题需要再查：
-- [GCL 研究范围导航](research/method-research/ROUTES.md)
-- [论文使用历史](research/method-research/PAPER_USAGE.md)
-- [阶段1与逐篇论文知识资产](research/knowledge/README.md)
-- B/E/F 对应单篇论文资产。
+其他资料仅在当前研究问题需要时调用。
 
 ## 当前文件职责
 
 | 文件 | 用途 |
 |---|---|
-| `AGENTS.md` | 当前方法研究指导 |
-| `research/STATE.md` | 唯一当前状态 |
-| `research/LOG.md` | 关键研究里程碑 |
-| `research/knowledge/README.md` | 基础知识资产导航 |
-| `research/method-research/ROUTES.md` | 可选研究范围导航 |
-| `research/method-research/PAPER_USAGE.md` | 论文使用历史 |
+| `AGENTS.md` | 当前方法研究规范 |
+| `research/STATE.md` | 唯一当前研究状态 |
+| `research/LOG.md` | 少量关键判断与里程碑 |
+| `research/knowledge/` | 阶段1历史认识与P001–P202首轮文献目录 |
+| B/E/F分支 | 单篇论文研究资产，按需查阅 |
 
-## 当前状态
+## 研究资料的使用边界
 
-- 当前没有正在推进的具体方法方向或正式方法候选。
-- 历史方法草案和旧三入口材料不再作为当前研究背景。
-- 项目约束、用户问题兴趣、当前状态和论文知识资产分别维护。
-- 未经用户明确授权，不修改 Suitable、不启动训练。
+- B/E/F论文资产不是方法候选清单。收录不代表符合本项目无标签、节点级和冻结评价要求。
+- 单篇论文的证据深度不同。全文、代码、作者实验和研究者分析必须区分；摘要级材料不能支持详细机制或梯度结论。
+- P001–P202是首轮论文问题提取目录，不是202篇论文均已完成深度审计，也不能替代原文和单篇资产。
+- 阶段1总体认识是历史知识参考，不是固定研究路线或方法设计模板。
+- 历史日志和归档分支只用于必要追溯，不作为当前研究入口。
+
+未经用户明确授权，不修改 Suitable、不启动训练。
