@@ -125,7 +125,7 @@ The code was statically inspected and not run.
 
 ## 7. Relevance and limitations for this project
 
-ML²-GCL is among the closest direct methods found in R26:
+ML²-GCL is one of the directly relevant methods identified in the literature:
 
 - single attributed graph;
 - no true labels or class count in the described pretraining objective;
