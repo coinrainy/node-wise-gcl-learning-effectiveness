@@ -116,12 +116,12 @@ Important implementation details:
 
 The code was statically inspected and not run.
 
-## 6. Position in C1-C6
+## 6. Method design observations
 
-- **C3:** one shared node representation is optimized directly; there is no separate training-only reference representation.
-- **C4:** the local neighborhood is a candidate set of real nodes, not a pooled subgraph or graph-level representation. The method does not create a separate group-level readout.
-- **C5:** strong direct evidence for per-anchor positive-set organization. Different anchors obtain different reconstruction weights over their own neighbor sets.
-- **C6:** not a dynamic schedule. Positive weights are computed before training and remain fixed; no epoch-level task or sample curriculum is described.
+- One shared node representation is optimized directly; there is no separate training-only reference representation.
+- The local neighborhood is a candidate set of real nodes, not a pooled subgraph or graph-level representation. The method does not create a separate group-level readout.
+- Each anchor obtains its own reconstruction weights over its neighborhood, so the positive-set composition differs by anchor.
+- Positive weights are computed before training and remain fixed; the method does not describe an epoch-level task or sample curriculum.
 
 ## 7. Relevance and limitations for this project
 
@@ -137,4 +137,4 @@ Its main contribution is a specific positive-sample organization: graph structur
 
 It does not introduce independent node/local/global tasks, and its negative weights remain uniform. The paper's manifold assumption also deserves care: first-order neighbors on a homophilous graph are not automatically equally semantically valid, and the local linear reconstruction weights are not guaranteed to identify same-class neighbors.
 
-**Current judgment:** a strong direct C5 method and an important baseline for positive-sample organization. It is not a multi-task method and does not by itself address the full C3/C4 task-organization question.
+**Current judgment:** an important direct method and baseline for positive-sample organization. It is not a multi-task method and does not by itself address the full task-organization question.
