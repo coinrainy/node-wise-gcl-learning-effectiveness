@@ -81,7 +81,7 @@ The method is useful for understanding:
 
 However, because the view roles are selected using true-label homophily, the reported method is not a project-compliant unsupervised pretraining method.
 
-## 6. Position in W005-F C1-C6
+## 6. Position in C1-C6
 
 - **C3:** two representation sources have asymmetric priority/supporting roles; the final readout combines both.
 - **C4:** the global priority propagation is part of a node representation pathway, not a separate graph-summary contrastive task.
