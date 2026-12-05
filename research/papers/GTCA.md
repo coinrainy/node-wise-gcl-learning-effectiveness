@@ -1,7 +1,7 @@
 # GTCA — GNN-Transformer Cooperative Architecture for Trustworthy Graph Contrastive Learning
 
 ## 身份与证据
-Jianqing Liang, Xinkai Wei, Min Chen, Zhiqiang Wang, Jiye Liang. AAAI 2025，[正式 PDF](https://ojs.aaai.org/index.php/AAAI/article/download/34054/36209)，[作者托管正式版](https://cicip.sxu.edu.cn/docs/2025-03/5286d98f64454324806f7cd3795c553d.pdf)。历史、既有负样本对照 R16 已有原文证据，补充核查 Eq.5–12、Algorithm 1、Table3/4、Fig4 和实际代码；不混用 arXiv:2412.16218v1 的题录作者/版本。
+Jianqing Liang, Xinkai Wei, Min Chen, Zhiqiang Wang, Jiye Liang. AAAI 2025，[正式 PDF](https://ojs.aaai.org/index.php/AAAI/article/download/34054/36209)，[作者托管正式版](https://cicip.sxu.edu.cn/docs/2025-03/5286d98f64454324806f7cd3795c553d.pdf)。既有负样本对照研究已整理相关原文证据，补充核查 Eq.5–12、Algorithm 1、Table3/4、Fig4 和实际代码；不混用 arXiv:2412.16218v1 的题录作者/版本。
 [作者代码 635898bee41b73fa12026935c2978482dbee6b62](https://github.com/a-hou/GTCA/tree/635898bee41b73fa12026935c2978482dbee6b62)。完整框架与核心代码已核；未运行验证。与 B 的 GCL-GT（DOI10.3233/FAIA251521）、E 的 CL-GCL 并非同一论文。
 
 ## 完整学习框架
