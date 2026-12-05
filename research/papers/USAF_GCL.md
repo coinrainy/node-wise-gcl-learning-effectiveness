@@ -22,11 +22,11 @@ The abstract and publisher-indexed method text describe:
 
 This makes USAF-GCL relevant to the question of how global and local semantic information can jointly shape node representations without relying on the usual edge-drop/feature-mask view construction.
 
-## 2. Position in W005-F
+## 2. Method design observations
 
-- **C3:** the framework combines structural information, neighborhood information and embedding-feature consistency. The exact separation and sharing of representation branches are not visible in the abstract.
-- **C4:** global and local semantics are explicitly used to construct contrastive views. It is not yet clear whether they form independent learning tasks or two sources for a shared contrastive objective.
-- **C5/C6:** the abstract does not establish per-node task routing or training-time task scheduling.
+- The framework combines structural information, neighborhood information and embedding-feature consistency. The abstract does not reveal the exact separation and sharing of representation branches.
+- Global and local semantics are explicitly used to construct contrastive views. It is unclear whether they form independent learning tasks or two sources for a shared contrastive objective.
+- The abstract does not establish per-node task routing or training-time task scheduling.
 
 ## 3. Important unresolved label question
 
