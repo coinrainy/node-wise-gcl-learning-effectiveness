@@ -1,5 +1,5 @@
 # RGRL — Relational Self-Supervised Learning on Graphs
-Lee, Hyun, Lee, Park. CIKM 2022, DOI 10.1145/3511808.3557428. [正式作者稿 v2](https://arxiv.org/pdf/2208.10493), [官方代码](https://github.com/Namkyeong/RGRL/tree/fdff426213dabf6ff8fb77ee5931f8d2f7948f15)。状态：完整机制已核（同配单图原文§4–6，图3、6–9与表3/4，核心训练、评价、参数脚本静态检查）；未运行，不审计所有异构/大图路径。2026-11-28 F-R2。
+Lee, Hyun, Lee, Park. CIKM 2022, DOI 10.1145/3511808.3557428. [正式作者稿 v2](https://arxiv.org/pdf/2208.10493), [官方代码](https://github.com/Namkyeong/RGRL/tree/fdff426213dabf6ff8fb77ee5931f8d2f7948f15)。状态：完整机制已核（同配单图原文§4–6，图3、6–9与表3/4，核心训练、评价、参数脚本静态检查）；未运行，不审计所有异构/大图路径。2026-11-28整理。
 
 ## 1. 学习目的与来源
 以BYOL/BGRL式在线/动量目标网络为基础，保留标准图扰动、在线预测头、EMA目标更新；将点对点同节点匹配替换为对真实参考节点的相似性分布一致性。全局学习保留广泛的相对区别，局部学习保留近邻细粒度关系。作者§5有意放弃硬二元正/负身份判断；不是在GRACE上简单增加一个关系损失。
