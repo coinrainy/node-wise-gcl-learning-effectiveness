@@ -1,6 +1,6 @@
 # CDLG — Contrastive Disentangled Learning on Graph for Node Classification
 
-Xiaojuan Zhang, Jun Fu, Shuang Li. IEEE CYBER 2023, pp.23–28, [DOI](https://doi.org/10.1109/CYBER59472.2023.10256657). [作者预印本 arXiv:2306.11344](https://arxiv.org/pdf/2306.11344)、[固定代码32b1c1f](https://github.com/xiaomi4356/CDLG/tree/32b1c1f7750c610f2e351968cc8ef76f809602b6)。W005-E R11。**核心预印本、作者实验及公开主训练/损失代码已核；正式出版社PDF未单独取得，未运行代码。** 复用历史[第三阶段A路线综合](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_SYNTHESIS_2026-11-26.md)及机制索引中的代码疑点，本轮核v1关键截图及真实梯度路径，不算首次发现。
+Xiaojuan Zhang, Jun Fu, Shuang Li. IEEE CYBER 2023, pp.23–28, [DOI](https://doi.org/10.1109/CYBER59472.2023.10256657). [作者预印本 arXiv:2306.11344](https://arxiv.org/pdf/2306.11344)、[固定代码32b1c1f](https://github.com/xiaomi4356/CDLG/tree/32b1c1f7750c610f2e351968cc8ef76f809602b6)。W005-E R11。**核心预印本、作者实验及公开主训练/损失代码已核；正式出版社PDF未单独取得，未运行代码。** 复用历史及机制索引中的代码疑点，本轮核v1关键截图及真实梯度路径，不算首次发现。
 
 ## 完整框架（原文）
 输入普通属性图X,A。依DisenGCN思想，节点属性经各通道线性变换、激活/归一化得初始向量z_{u,k}，每个节点同样的K个通道（K为因素数量，不是真实类数）。对每个邻接关系u→v，按当前接收方通道向量与邻居初始通道向量的相似度沿通道轴softmax，得到p_{uv,k}。式2–3用初始自身表示加权聚合各邻居再归一化、迭代更新通道；不同邻居可以对同一节点的不同通道贡献不同权重。该路由是表示形成机制，不等于从原图发现了K类真实语义。两个随机边/属性mask观察使用共享encoder。
@@ -35,7 +35,7 @@ CDLG沿用neighborhood routing，让邻居表示按不同channel分配权重并�
 - 增加Channel Independence（同一节点不同channel之间作为负关系）；
 - 三类目标共同更新同一个解耦编码器，最终拼接K个channel作为节点表示。
 
-**GRACE/MVGRL/GCA/DGI → CDLG：GCL背景与比较基线，不是直接算法继承。**
+**GRACMVGRL/GCA/DGI → CDLG：GCL背景与比较基线，不是直接算法继承。**
 CDLG使用两次边移除/特征掩码观察，但其正负关系由node specificity与channel independence定义，采用BCE判别形式；不能称为GRACE InfoNCE的简单改版，也不能说它继承MVGRL的local-global目标。
 
 ### 贡献边界与实现证据
