@@ -81,13 +81,13 @@ The method is useful for understanding:
 
 However, because the view roles are selected using true-label homophily, the reported method is not a project-compliant unsupervised pretraining method.
 
-## 6. Position in C1-C6
+## 6. Method design observations
 
-- **C3:** two representation sources have asymmetric priority/supporting roles; the final readout combines both.
-- **C4:** the global priority propagation is part of a node representation pathway, not a separate graph-summary contrastive task.
-- **C5:** no per-node task routing; view roles are assigned at the graph level.
-- **C6:** no epoch-level task curriculum; the view roles are selected before training.
+- Two representation sources have asymmetric priority/supporting roles, and the final readout combines both.
+- Global priority propagation is part of a node representation pathway, not a separate graph-summary contrastive task.
+- View roles are assigned at the graph level rather than routed independently for each node.
+- The view roles are selected before training; the method does not describe an epoch-level task curriculum.
 
 **Terminology warning:** “macro-micro” refers to message-passing direction and self-loop processing, not to separate macro-level and micro-level contrastive tasks.
 
-**Current judgment:** a useful near-direct C3/C4 reference with real-node negatives and frozen linear readout, but excluded from strict project-compliant evidence because of explicit label-derived role selection.
+**Current judgment:** a useful reference for joint representation learning with real-node negatives and frozen linear readout, but excluded from strict project-compliant evidence because of explicit label-derived role selection.
