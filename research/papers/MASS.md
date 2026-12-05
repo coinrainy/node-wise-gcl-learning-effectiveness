@@ -1,7 +1,7 @@
 # MASS — Multi-Semantic Aware Self-Supervised Learning for Multi-Label Node Classification
 
 ## 身份与证据
-Jiayu Zhang, Jitao Zhao, Dongxiao He, Cuiying Huo, Zhiyong Feng. IJCAI 2026, 3205–3213, [正式全文](https://ijcai.org/proceedings/2026/0356.pdf), DOI [10.24963/ijcai.2026/356](https://doi.org/10.24963/ijcai.2026/356)。[作者代码固定提交 d109bc8a](https://github.com/hedongxiao-tju/MASS/tree/d109bc8a90f14943f2b13b6639f60dd79a64a56f)。F-R11 新研究入口，核正式 PDF §4.1–4.3、Eq.1–13、Fig.2、Table 1 及 train.py/model.py/utils.py。多标签邻近研究，**不是合规无监督单标签冻结线性 GCL 基线**。
+Jiayu Zhang, Jitao Zhao, Dongxiao He, Cuiying Huo, Zhiyong Feng. IJCAI 2026, 3205–3213, [正式全文](https://ijcai.org/proceedings/2026/0356.pdf), DOI [10.24963/ijcai.2026/356](https://doi.org/10.24963/ijcai.2026/356)。[作者代码固定提交 d109bc8a](https://github.com/hedongxiao-tju/MASS/tree/d109bc8a90f14943f2b13b6639f60dd79a64a56f)。 新研究入口，核正式 PDF §4.1–4.3、Eq.1–13、Fig.2、Table 1 及 train.py/model.py/utils.py。多标签邻近研究，**不是合规无监督单标签冻结线性 GCL 基线**。
 
 ## 完整机制（原文与代码）
 - GCN 从原属性和图得到 Zf；设置 C 个投影头，每节点有 C 个投影 r_i^c。每个语义头配 K 个可学习 codebook，注意力加权得到一个原型 p_c。节点与其相应原型的 dot score 经 sigmoid 得置信分数，用阈值区分高/低置信节点；高置信最小化 1-cos、低置信最小化 cos。不是用真实节点标签直接监督各投影，也不是传统实例对比。阈值来自模型自身，不能断言对应真实语义；头独立参数不等于学得独立语义。代码对所有头的高/低计数分别聚合后取均值（外加常数 1），与逐头等权汇总有区别。
