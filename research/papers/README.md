@@ -1,6 +1,6 @@
 # GCL 论文知识库
 
-本目录统一保存项目已收集的 **208 篇论文**单篇研究记录。所有论文使用同一索引，不按历史研究分支或研究专题分组。
+本目录统一保存项目已收集的 **208 篇论文**单篇研究记录。所有论文使用同一索引，不按研究方向或方法路线预先分组。
 
 ## 如何使用
 
@@ -59,7 +59,7 @@
 | [CSGCL](CSGCL.md) | 原文及固定代码已有核查记录；目前出版社原文访问受限 |
 | [CTAug](CTAug.md) | WWW2024原文HTML与固定节点主代码；真实节点负保持、GRACE uniform绕过权重及test选择边界 |
 | [CueGCL（v2；v1题名 CEGCL）](CueGCL.md) | arXiv:2311.11073v2；medoid伪监督＋DEC式聚类空间对齐＋节点级对比；正文公式/作者代码/K设定/冻结线性协议未核，部分机制来自架构图及二手说明 |
-| [CurGL](CurGL.md) | 正式原文核心任务转换、聚类结果已核；代码、k选择待核；非项目合规源框架 |
+| [CurGL](CurGL.md) | 正式原文核心任务转换及聚类结果已核；代码、k选择待核；以聚类任务为目标，非冻结线性节点分类方法 |
 | [DAENS](DAENS.md) | 2024论文主张与官方训练代码已核；只使用跨视图其他真实节点负样本，不使用同视图负项，也未生成额外负样本表示；作者test选择协议有问题 |
 | [DCGCL](DCGCL.md) | Neural Networks2026 online摘要/章节预览，双通道生成负及后期动态注入；全文公式/代码/真实节点负边界待核 |
 | [DCL](DCL.md) | 跨域基础，NeurIPS2020原文/作者代码已核，整体去偏及实际梯度，严格先验/评价边界 |
@@ -77,10 +77,10 @@
 | [DNGCL](DNGCL.md) | 可检索正文片段/消融/算法，正式全文入口及代码缺口，腐化负邻近 |
 | [DPCAC](DPCAC.md) | 部分已核：正式预览及公开主训练/群体形成/损失/评价代码，原文全文与消融缺失 |
 | [E²GCL](E2GCL.md) | 代表节点与任务覆盖；正式全文与作者消融，实际负池/权重实现、补充报告待核 |
-| [E2Neg](E2Neg.md) | 复用历史、原文与059c5baa主代码；训练图/中心身份、谱和增强alias边界 |
+| [E2Neg](E2Neg.md) | 原文与059c5baa主代码已核；训练图/中心身份、谱和增强alias边界 |
 | [FB-GCL](FB_GCL.md) | 原文/主代码已核，任务适配边界 |
 | [FCGL](FCGL.md) | Chaos, Solitons & Fractals 2026正式摘要/引言/框架片段；模糊成员矩阵、fuzzy Jaccard加权对比、成员感知增强和多任务；负池/K/代码/冻结读出未核，重叠社区检测任务 |
-| [FD4GCL](FD4GCL.md) | 历史英文原文核查+同作者中文正文；阈值矛盾，完整分母、读出及代码待核 |
+| [FD4GCL](FD4GCL.md) | 英文原文与同作者中文正文交叉核对；阈值矛盾，完整分母、读出及代码待核 |
 | [FNC](FNC.md) | 跨领域视觉SSL；正式原文及adf5da5d目标，公开attraction+multi-crop与论文消融区别 |
 | [FOSSIL](FOSSIL.md) | 原文/主模型、损失、训练、评估代码已核，实际融合梯度/FGWD及测试评估边界 |
 | [G-Zoom](G_Zoom.md) | TNNLS2024；完整原文、作者消融已核，未找到作者官方代码 ／ 单图节点级 micro/meso/macro 三任务；仅 micro 保留真实节点负样本，meso/macro 使用 corruption |
@@ -163,7 +163,7 @@
 | [MS-CIA](MS_CIA.md) | 摘要及正式题录；子图/图/节点三粒度；二级survey同时列InfoNCE节点实例与JS节点—图判别线索，原文公式/负池/代码/冻结读出待核 |
 | [MSCH](MSCH_ASOC2026.md) | ASOC2026；摘要、Highlights、Introduction及框架概述，完整公式/代码未取得 ／ graph-to-node与node-to-node任务，伪簇hard mining，先graph-to-node后加入node-to-node与clustering；负池/K/读出待核 |
 | [MSSGCL](MSSGCL.md) | IJCAI2023正式全文，图级local/global子图三种不同关系任务，非节点级直接方法 |
-| [MTGCL](MTGCL.md) | 历史机制补核正式原文与作者实验，保留真实跨视图负，树边/代码及读出待核 |
+| [MTGCL](MTGCL.md) | 正式原文与作者实验已核，保留真实跨视图负，树边/代码及读出待核 |
 | [MUL](MUL.md) | 特征学习；原文框架、跨图真实负及消融已核；图内公式、实际读出/冻结及源码待核 |
 | [MUSE](MUSE.md) | CIKM2023题录+预印本原文、三项节点级实例对比及融合控制器，与FOSSIL实际引用和比较；正式全文/源码待核 |
 | [MUX-GCL](MUX_GCL.md) | Electronics2025；正式全文、消融和作者代码静态核查；代码缺失依赖/配置，默认权重及test-selection存在边界 ／ 最终层与所有中间层跨视图比较；真实节点负样本按拓扑patch affinity软加权；中间层只承担训练职责 |
@@ -189,13 +189,13 @@
 | [RCLG](RCLG_IJCAI2026.md) | IJCAI2026正式全文与作者链接代码静态核查；代码快照早于正式版 ／ 多尺度local attention与cluster prototype global attention；真实节点InfoNCE，但代码用真类数K并含邻接BCE |
 | [RELGCL](RELGCL.md) | 完整原文核心目标/消融已核，官方代码及实际选参待核 |
 | [RGC](RGC_MM2023.md) | ACM MM2023正式论文与作者代码静态核查 ／ RL选择有界K，真实node InfoNCE + cluster KL + cluster-state/reward；聚类评价，代码NMI选择best K |
-| [RGRL](RGRL.md) | 完整原文/同配图主代码已核，KL方向与代码评价模式边界、项目教师反例 |
+| [RGRL](RGRL.md) | 完整原文/同配图主代码已核，KL方向与代码评价模式边界、固定教师输入对照未改善分类 |
 | [ROSEN](ROSEN.md) | WWW2024原文及关键截图，ego整体关系与实际局部正负，真类数搜索及源码/读出缺口 |
 | [S3-CL](S3_CL.md) | 正式原文核心机制/公开主代码已核，主脚本不对应完整论文机制；补核其真实节点负样本按不同DPMM伪原型筛选，兼有未知K与node-prototype语义对比 |
 | [SAGCL（AAAI2026）](SAGCL_AAAI2026.md) | AAAI2026；正式全文与不完整作者代码静态核查 ／ TAG中NodeMoE逐节点专家融合、FT/FP/LLM阶段任务及shuffle真实节点负 |
 | [SAMCL](SAMCL.md) | IEEE TNNLS2025摘要＋论文链接代码静态核查；非对齐子图EMD/Sinkhorn、节点—子图判别及masked reconstruction；GAD任务，子图负而非完整节点负，重构核心，代码存在梯度/负筛选疑点，未运行 |
 | [SCGAT](SCGAT_2026.md) | Chaos, Solitons & Fractals 2026；出版社摘要、Highlights、引言与框架片段；完整公式/作者代码未取得 ／ ICP/ICD节点InfoNCE、节点—社区中心CE、hub正则；K、真实负池与冻结线性读出待核 |
-| [SGCL](SGCL.md) | 原文及固定338e3646代码，项目历史pilot；相似目标/实现差异 |
+| [SGCL](SGCL.md) | 原文及固定338e3646代码，项目单seed试运行记录，非作者结果复现；相似目标/实现差异 |
 | [SIGNA](SIGNA.md) | 及PHASES引用链，作者稿与固定3436157核心实现复核；近邻角色学习，非直接难负挖掘 |
 | [SimGRL](SimGRL.md) | 比较要求；正式原文triplet/真实节点采样及实验已核；代码、排除自身、归一及评价待核 |
 | [SLGGCL](SLGGCL.md) | EAAI2025摘要/引言，local subgraph+global diffusion的node分类邻近，公式/负池待核 |
@@ -205,7 +205,7 @@
 | [Sp2GCL](Sp2GCL.md) | 原文/既有节点代码已核 |
 | [SPAN](SPAN.md) | ICLR2023；完整原文与作者代码 ／ 谱增强视图上的对称 node-global MI；代码负样本来自 corruption，主要贡献是视图增强 |
 | [SPGCL](SPGCL.md) | ICML2026全文及作者同配代码静态核查；Dirichlet energy分工与低能量特征引导邻边Bernoulli正样本，其他真实节点为负；论文冻结线性/无类别数，代码评价与论文有差异；pair-level质量，非群体成员可靠性 |
-| [SR-SPG](SR_SPG.md) | S3.2主题一；Neural Networks 2026；EMA原型引导与时间平滑自训练目标；仅摘要/预览级，负池、K、代码和冻结读出待核 |
+| [SR-SPG](SR_SPG.md) | Neural Networks 2026；EMA原型引导与时间平滑自训练目标；仅摘要/预览级，负池、K、代码和冻结读出待核 |
 | [SSD](SSD.md) | TKDE2026正式摘要、公开56e1da63主代码；共享教师学生、真实节点竞争及在线MSE，正式全文/消融和其他入口待核 |
 | [STAR](STAR.md) | 原文、核心代码和少样本评价已核，任务适配/读出边界 |
 | [Str-GCL](Str_GCL.md) | 原文、主代码/规则/实际读出已核，整体匹配与节点对应区别 |
