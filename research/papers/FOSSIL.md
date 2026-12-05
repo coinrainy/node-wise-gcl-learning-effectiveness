@@ -1,5 +1,5 @@
 # FOSSIL — A Fused Gromov-Wasserstein Approach to Subgraph Contrastive Learning
-Sangare, Dunou, Giraldo, Malliaros，TMLR 2025-03。[正式原文](https://openreview.net/pdf?id=J7cY9Jr9WM)、[arXiv:2502.20885](https://arxiv.org/pdf/2502.20885)、[官方代码@d4703a6](https://github.com/sangaram/FOSSIL/tree/d4703a62e721fa370b325c6364f14791841b4205)。W005-E R2。**完整机制已核（论文§4–5、Fig1、Eq5–15、Tables2–6、主训练/模型/损失/评估代码；未运行，部分替代消融实现及所有日志未重核）**。OpenReview多页截图触发验证，原文文本可读；成功核第8页公式及arXiv索引5、8、11页（框架、融合损失、消融表）。直接前身[GSC](GSC.md)，不要与其他同名方法混同。
+Sangare, Dunou, Giraldo, Malliaros，TMLR 2025-03。[正式原文](https://openreview.net/pdf?id=J7cY9Jr9WM)、[arXiv:2502.20885](https://arxiv.org/pdf/2502.20885)、[官方代码@d4703a6](https://github.com/sangaram/FOSSIL/tree/d4703a62e721fa370b325c6364f14791841b4205)。**完整机制已核（论文§4–5、Fig1、Eq5–15、Tables2–6、主训练/模型/损失/评估代码；未运行，部分替代消融实现及所有日志未重核）**。OpenReview多页截图触发验证，原文文本可读；成功核第8页公式及arXiv索引5、8、11页（框架、融合损失、消融表）。直接前身[GSC](GSC.md)，不要与其他同名方法混同。
 
 ## 研究思想及完整学习框架
 作者继承GSC的局部子图采样和可学习生成，发展联合属性/结构匹配、节点级真实负和适应不同图的解耦编码。不是新造全框架。
@@ -19,4 +19,4 @@ Sangare, Dunou, Giraldo, Malliaros，TMLR 2025-03。[正式原文](https://openr
 
 ## 作者实验及独立评价
 Table2 FOSSIL作者统一协议：Cora 80.02（GRACE80.86，GSC79.29）；CiteSeer68.24（65.86，54.56）；PubMed79.76（79.84，76.98）；CoAuthor-CS94.49（93.01，90.16）。FOSSIL在四个同配图相对GRACE两优两劣；GSC原论文84.6/73.7/82.1是另一协议，不横向比较。Table3匹配结构/表示任务作者消融（FGWD-only→FGWD+Lnode）Cora75.19→80.02、CiteSeer65.22→68.24、PubMed77.59→79.76、CS94.61→94.49；CS略降，不能按作者文字称全部提升。Cora mean pooling+cosine only 66.04、+Lnode78.00；CiteSeer对应61.32/69.14，后者高于完整68.24；CS cosine+node94.80也高于完整94.49。Table3没有仅Lnode的同架构对照；不能证明子图项相对节点任务自身的独立收益。Table4普通GCN完整损失Cora74.72、CiteSeer61.35、PubMed74.11、CS90.12，解耦架构对应80.02/68.24/79.76/94.49，说明架构/读出重要，不能归功于FGWD一项。Table6无度信息Cora80.24、CS95.04，高于有度的80.02/94.49；门控的degree非普适关键。Table5同配四图GAT-E均高于random，但未隔离其他组件。
-独立判断：该方法明确证明节点任务和子图任务在作者配方中存在可比较的协同空间，却没有证明昂贵成员匹配比简单池化+节点对比普适优越。尤其缺同一架构node-only的关键增量比较，和W004自身辅助近似收益、历史读出效应相联系。对本项目最值得保留的是成员集合共同承担任务且保留节点实例对比中的其他真实节点负样本竞争、明确门控和编码训练职责；后续可研究更自然的成员关系任务、重叠群体角色与最终节点表示，非继续复杂FGWD公式或增强作为主方向。待验证假设：结构可比模式可能帮助学习跨群体复用的判别特征，也可能只是放大同类子图排斥或结构身份，须分类验证。未新增Suitable数据、未选题。
+独立判断：该方法明确证明节点任务和子图任务在作者配方中存在可比较的协同空间，却没有证明昂贵成员匹配比简单池化+节点对比普适优越。尤其缺同一架构node-only的关键增量比较，和既有辅助目标对照自身辅助近似收益、历史读出效应相联系。对本项目最值得保留的是成员集合共同承担任务且保留节点实例对比中的其他真实节点负样本竞争、明确门控和编码训练职责；后续可研究更自然的成员关系任务、重叠群体角色与最终节点表示，非继续复杂FGWD公式或增强作为主方向。待验证假设：结构可比模式可能帮助学习跨群体复用的判别特征，也可能只是放大同类子图排斥或结构身份，须分类验证。
