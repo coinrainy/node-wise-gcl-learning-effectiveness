@@ -1,7 +1,7 @@
 # MDGCL — Debiased Graph Contrastive Learning with Knowledge of Model Discrepancy
 
 ## 证据范围
-[OpenReview匿名公开稿](https://openreview.net/attachment?id=V403aPMHM3&name=pdf)，[论坛入口](https://openreview.net/forum?id=DimPeeCxKO)。文档注明 Under review as submission to TMLR，未确认发表、作者身份或官方源码。R8 实际读§3–5、Eq6–10、Algorithm1、Table2/Fig6–7；第6/7页截图遇访问验证，依据文本，非已发表成熟论文。核心原文已核，公式边界与实现待核。
+[OpenReview匿名公开稿](https://openreview.net/attachment?id=V403aPMHM3&name=pdf)，[论坛入口](https://openreview.net/forum?id=DimPeeCxKO)。文档注明 Under review as submission to TMLR，未确认发表、作者身份或官方源码。已核§3–5、Eq6–10、Algorithm1、Table2/Fig6–7；第6/7页截图遇访问验证，依据文本，非已发表成熟论文。核心原文已核，公式边界与实现待核。
 
 ## 学习方式
 每轮构造T1,T2,T3三次属性/结构随机增强；两套独立两层GCN f、g分别在(1,2)、(2,3)视图进行GRACE式对比，同身份正与其他真实节点的同/跨视图负竞争。共享的是一幅输入增强图及关系判断，不是编码器参数。作者示例实际比较f第一视图与g第二视图内部关系，故“模型差异”也可能包含观察差异。
