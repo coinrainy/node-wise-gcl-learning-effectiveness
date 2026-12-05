@@ -45,7 +45,7 @@ L_{mmi}=\frac1n\sum_i
 - 因此公开代码评价路径存在 test-selection 问题，不能把该实现的结果当作严格测试隔离的冻结线性评价证据。
 - 代码推理阶段取 feature、topology、common 三种节点表示的平均，与论文公式一致。
 
-## 对 W005-F 的意义
+## 对 的意义
 
 MVMI-FT 是一个多任务组织实例：两种来源的跨视图 local-global MI、common representation 的 local-global MI、邻接重构和表示差异约束共同训练，最后再把三种节点表示融合。
 
