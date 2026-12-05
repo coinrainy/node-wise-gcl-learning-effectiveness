@@ -1,6 +1,6 @@
 # IFND — Incremental False Negative Detection for Contrastive Learning
 
-Tsai-Shien Chen, Wei-Chih Hung, Hung-Yu Tseng, Shao-Yi Chien, Ming-Hsuan Yang. ICLR 2022。[正式公开原文](https://openreview.net/pdf?id=dDjSKKA5TP1)，[arXiv v6](https://arxiv.org/abs/2106.03719v6)，[作者代码入口](https://github.com/tsaishien-chen/IFND)本轮访问404，不能声称代码已核。**跨领域视觉SSL，核心原文已核**，R8读§3.1–3.3/4.1/4.4 Eq1–5、Table6、附录反馈说明。无本项目训练。
+Tsai-Shien Chen, Wei-Chih Hung, Hung-Yu Tseng, Shao-Yi Chien, Ming-Hsuan Yang. ICLR 2022。[正式公开原文](https://openreview.net/pdf?id=dDjSKKA5TP1)，[arXiv v6](https://arxiv.org/abs/2106.03719v6)，[作者代码入口](https://github.com/tsaishien-chen/IFND)本次核查访问404，不能声称代码已核。**跨领域视觉SSL，核心原文已核**，R8读§3.1–3.3/4.1/4.4 Eq1–5、Table6、附录反馈说明。无本项目训练。
 
 ## 完整学习方式
 ResNet50、三层128维projector、通常同图像两增强为正、其他实际实例负。ImageNet主实验基于MoCo v2及PCL、动量feature bank；§4.3消融用无memory的SimCLR实现。逐epoch以当前全部图像encoder表示做k-means，最接近中心产生伪标签；以该中心相似度指数占各中心指数和计算每个样本置信度（Eq2使用z而聚类处写f(i)，具体投影位置需源码）。仅对置信度最高的预定比例接受伪标签，其余赋各自独特的实例身份（不是把它们视作一个unknown组）。
