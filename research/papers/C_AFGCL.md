@@ -1,7 +1,7 @@
 # C-AFGCL — Graph contrastive learning with multiple information fusion
 
 ## 身份与证据
-Xiaobao Wang, Jun Yang, Zhiqiang Wang, Dongxiao He, Jitao Zhao, Yuxiao Huang, Di Jin. Expert Systems with Applications 268 (2025), Article 126129, DOI [10.1016/j.eswa.2024.126129](https://doi.org/10.1016/j.eswa.2024.126129)，[ScienceDirect正式出版页面](https://www.sciencedirect.com/science/article/pii/S0957417424029968)。，2026-11-28；既有题录/摘要记录已存在，本次核查补充正式出版方摘要、引言、框架概述、实验设置及结论索引片段，**不是首次发现**。ScienceDirect全文访问403；本次核查未取得可读完整方法公式、作者算法代码或数值表，GitHub题名/作者定向检索未找到可确认官方代码。**证据状态：部分已核；不能将以下描述冒充完整方法复现。**
+Xiaobao Wang, Jun Yang, Zhiqiang Wang, Dongxiao He, Jitao Zhao, Yuxiao Huang, Di Jin. Expert Systems with Applications 268 (2025), Article 126129, DOI [10.1016/j.eswa.2024.126129](https://doi.org/10.1016/j.eswa.2024.126129)，[ScienceDirect正式出版页面](https://www.sciencedirect.com/science/article/pii/S0957417424029968)。已核出版方摘要、引言、框架概述、实验设置及结论索引片段。ScienceDirect全文访问403；本次核查未取得可读完整方法公式、作者算法代码或数值表，GitHub题名/作者定向检索未找到可确认官方代码。**证据状态：部分已核；不能将以下描述冒充完整方法复现。**
 
 ## 作者提出的完整框架意图
 作者把传统GCL的信息损失分成三类：随机增强可能损失拓扑；仅用一阶邻居可能忽略高阶/全局关系；节点过度分享给正邻居可能损失自身信息。对应设计三个分支：
@@ -23,4 +23,4 @@ Xiaobao Wang, Jun Yang, Zhiqiang Wang, Dongxiao He, Jitao Zhao, Yuxiao Huang, Di
 - 与ASP2023/AMPGCL不同：后者多个对比目标主要是不同表示之间的同ID节点比较，真实异节点负保留；C-AFGCL按local/global/self-information分工，正关系和辅助任务都发生变化。
 - 与Str-GCL不同：Str-GCL有主身份InfoNCE、辅助表示自对比和矩匹配；C-AFGCL的节点自信息分支是属性重建，而不是已确认的辅助节点InfoNCE。
 - 与MHGCL-HA不同：MHGCL-HA作者代码默认把同一个身份InfoNCE施加于多跳表示对，属于多视图/多表示下的同任务比较；C-AFGCL明确提出不同信息职责分支。
-C-AFGCL是值得保留的直接节点级GCL多任务先例，尤其说明真实节点负可以与邻居正、全局关系补全及自身信息辅助共同出现；但它的完整任务权重、实际负池、重建路径及最终分类证据尚不足，当前不作为可直接移植的完整合规基线，也不以属性重建作为本项目主线。未运行、未复现、未设计新方法。
+C-AFGCL是值得保留的直接节点级GCL多任务先例，说明真实节点负可以与邻居正、全局关系补全及自身信息辅助共同出现；但完整任务权重、实际负池、重建路径及最终分类证据尚不足，不能视为可直接采用的完整合规基线。属性重建分支也不符合本项目的核心预训练任务边界。未运行、未复现。
