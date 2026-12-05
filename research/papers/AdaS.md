@@ -1,6 +1,6 @@
 # AdaS — Boosting Graph Contrastive Learning via Adaptive Sampling
 
-证据状态：作者全文核心机制、实验及公式已核；未取得可确认官方代码，严格无标签先验设置、实际负权梯度和数值实现待核。TNNLS 35(11), 15971–15983, 2024，DOI 10.1109/TNNLS.2023.3291358；[作者接受稿](https://gcatnjust.github.io/ChenGong/paper/wan_tnnls23.pdf)。复用[历史方向发现](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE2_DIRECTION_DISCOVERY.md)，B-R5实际复读 §III C–E Eq3–8、Alg1、Fig3、TableIII/VII/VIII及设置。不是论文复现。
+证据状态：作者全文核心机制、实验及公式已核；未取得可确认官方代码，严格无标签先验设置、实际负权梯度和数值实现待核。TNNLS 35(11), 15971–15983, 2024，DOI 10.1109/TNNLS.2023.3291358；[作者接受稿](https://gcatnjust.github.io/ChenGong/paper/wan_tnnls23.pdf)。复用，实际复读 §III C–E Eq3–8、Alg1、Fig3、TableIII/VII/VIII及设置。不是论文复现。
 
 ## 研究目的与完整框架
 原有实例对比只区分同节点/其他节点，单调困难采样会强化潜在同类假负。作者发展非单调采样分布和极化正则，使当前编码器学习与后续采样互相影响，而非另建真实类别分类器。GRACE版本：原图两次增强、共享原编码框架、同节点跨视图正、同/跨视图其余真实节点负，双方向合并；保留基础模型表示形成和原图冻结读出。论文 f 表示比较用编码结果，具体 projection、分批实现待代码确认；另有 MVGRL 版本，节点—图判别职责不同，不能与GRACE的真实节点竞争机制混同。
@@ -62,6 +62,6 @@ ProGCL和AUGCL是本次独立交叉比较，并非AdaS原文明确引用的前�
 
 **独立理论检查：** 论文Eq.(12)的MI下界推导使用“λLpr>0”，但Eq.(4)本身不保证PoR非负：若所有负样本D>α，分子为N，分母大于N，因此Lpr<0。故该下界至少需要额外条件；不能从现有公式推出其对任意训练状态成立。这不否定实验表现，但应收窄理论保证的表述。
 
-完整逐篇分析见[W005 R6-4报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_ALL_PAPERS_R6_04_B_P005_ADAS_2026-11-29.md)。代码未运行。
+完整逐篇分析见。代码未运行。
 
-**后续发展比较（非AdaS前序）：** NML-GCL（IJCAI 2025）进一步将负关系度量交给可训练网络，与图编码器交替优化；AdaS则使用解析形式的qα和PoR，不训练单独的负度量网络。两者都改变负向比较的作用，但一个是全局α控制的非单调采样，一个是数据驱动的逐anchor负度量。详见[W005 R6-4报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-open-gcl/research/W005_STAGE1_ALL_PAPERS_R6_04_B_P005_ADAS_2026-11-29.md)。
+**后续发展比较（非AdaS前序）：** NML-GCL（IJCAI 2025）进一步将负关系度量交给可训练网络，与图编码器交替优化；AdaS则使用解析形式的qα和PoR，不训练单独的负度量网络。两者都改变负向比较的作用，但一个是全局α控制的非单调采样，一个是数据驱动的逐anchor负度量。详见。
