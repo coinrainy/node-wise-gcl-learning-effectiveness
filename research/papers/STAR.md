@@ -1,5 +1,5 @@
 # STAR — Enhancing Unsupervised Graph Few-shot Learning via Set Functions and Optimal Transport
-Yonghao Liu et al., KDD 2025 pp.871–882, DOI 10.1145/3690624.3709208. [原文](https://arxiv.org/pdf/2501.05635) v1, [作者代码@ebae63ef](https://github.com/KEAML-JLU/STAR/tree/ebae63ef41d135aeb6042032531b7c5728b4fd38). F-R3 2026-11-28。**完整机制已核（原文§3–4、Algorithm1、Fig2/Table6、同图公开主训练/损失/集合函数/评价静态核查；未运行，完整发表配方和代码可运行性未核）**。PDF截图索引3、4、7。
+Yonghao Liu et al., KDD 2025 pp.871–882, DOI 10.1145/3690624.3709208. [原文](https://arxiv.org/pdf/2501.05635) v1, [作者代码@ebae63ef](https://github.com/KEAML-JLU/STAR/tree/ebae63ef41d135aeb6042032531b7c5728b4fd38). 2026-11-28整理。**完整机制已核（原文§3–4、Algorithm1、Fig2/Table6、同图公开主训练/损失/集合函数/评价静态核查；未运行，完整发表配方和代码可运行性未核）**。PDF截图索引3、4、7。
 
 ## 学习目的及完整框架
 针对图少样本分类中集合特征与support/query分布差异，作者继承普通双视图真实节点实例对比，额外以相似成员的两个子集作为对比对象。不是社区中心预测，也不是直接把近邻全部设成节点正样本。
