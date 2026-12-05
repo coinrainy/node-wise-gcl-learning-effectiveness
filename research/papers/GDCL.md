@@ -1,6 +1,6 @@
 # GDCL：Graph Debiased Contrastive Learning with Joint Representation Clustering
 ## 来源与证据
-IJCAI 2021，[正式全文](https://www.ijcai.org/proceedings/2021/0473.pdf) §3.2–3.3 Eq1–8、Algorithm1、§4 Table3；本轮新纳入，正式原文及页图、[官方仓库](https://github.com/hzhao98/GDCL) train.py 静态核查（blob 45ff18d48c8eb0b2b94cbcc743a51957fdfcdeef）。不运行，不确认公开脚本与论文实验完全对应。
+IJCAI 2021，[正式全文](https://www.ijcai.org/proceedings/2021/0473.pdf) §3.2–3.3 Eq1–8、Algorithm1、§4 Table3；此次纳入，正式原文及页图、[官方仓库](https://github.com/hzhao98/GDCL) train.py 静态核查（blob 45ff18d48c8eb0b2b94cbcc743a51957fdfcdeef）。不运行，不确认公开脚本与论文实验完全对应。
 ## 完整学习框架（论文）
 原图及随机特征掩蔽的视图通过共享 GCN gθ。anchor 和同身份增强表示形成正对，其他节点是真实负候选，随机采样 M 个。作者引入可学习聚类层，从当前原图 H 产生 Student-t 软分配 Q，Eq4 以 q²/簇质量做 sharpening 和频率校正后归一化目标 P；KL(P||Q) 训练聚类及编码器，P 每 T 次更新，不是每次随梯度变化。使用 argmax 伪标签更新候选集合，只从不同伪簇的实际节点随机采负。联合实例对比 L_cl+αL_clus，编码器与簇中心优化，形成“表示学习→聚类→负关系→表示”的反馈；聚类也作为下游结果。论文 §4.2 用 DGI 协议评估节点分类，另有聚类/图分类，作者表格并非本项目结果。
 ## 公开代码：与论文和项目条件的重要差异
