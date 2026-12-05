@@ -1,6 +1,6 @@
 # ACGA — Adversarial Contrastive Graph Augmentation with Counterfactual Regularization
 
-AAAI-25, *Proceedings of the AAAI Conference on Artificial Intelligence*, 39(18), 19086–19094. [AAAI正式论文](https://ojs.aaai.org/index.php/AAAI/article/view/34101)。作者公开代码：[longtao-09/ACGA](https://github.com/longtao-09/ACGA)，固定commit \`e9c8ab3046a7be880c706a68de0b1ec7f6a68535\`。  
+AAAI-25, *Proceedings of the AAAI Conference on Artificial Intelligence*, 39(18), 19086–19094. [AAAI正式论文](https://ojs.aaai.org/index.php/AAAI/article/view/34101)。作者公开代码：[longtao-09/ACGA](https://github.com/longtao-09/ACGA)，固定commit \`e9c8ab3046a7be880c706a68de0b1ec7f6a68535\`。 
 证据状态：论文方法与主要公式已核；官方代码的节点分类主路径已静态核查；未运行代码。
 
 ## 1. 论文的完整学习组织
@@ -84,4 +84,4 @@ ACGA不是简单地把其他真实节点挑出来作为负样本，而是生成�
 
 **研究定位：** ACGA是非混合式正/负图视图生成的相关节点级方法，但其论文中的跨图负对象与节点间负样本应分别理解；官方代码还存在目标与监督协议差异。可作为图结构生成机制的参考，不能据公开代码宣称其满足本项目预训练约束。
 
-本轮未运行、未复现、未启动实验。
+本次核查未运行、未复现、未启动实验。
