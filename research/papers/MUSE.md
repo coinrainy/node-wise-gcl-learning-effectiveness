@@ -1,6 +1,6 @@
 # MUSE — Multi-View Contrastive Learning for Heterophilic Graphs
 
-Mengyi Yuan, Minjie Chen, Xiang Li. CIKM 2023 pp.3094–3103，[DOI](https://doi.org/10.1145/3583780.3614985)；正式题名含“via Information Reconstruction”，见[DBLP](https://dblp.org/rec/conf/cikm/YuanCL23)。本轮实核为[作者预印本 arXiv:2307.16026v1](https://arxiv.org/pdf/2307.16026)（2023-07-29），正式ACM全文访问受限。**预印本核心学习方式已核，正式版差异和源码未核。** 原文§4–5、Eq3–18、Table2、Fig2/3，截图索引2–7。[匿名代码入口](https://anonymous.4open.science/r/MUSE-BD4B)不可访问，不宣称作者未发布代码或已复现。W005-E14-M1：覆盖审查发现的实际遗漏，是FOSSIL特征/结构分离及融合控制器的直接相关先例和作者比较对象；主要服务F专题，同时作为成员集合任务之外的表示学习对照。不是群体级对比论文。
+Mengyi Yuan, Minjie Chen, Xiang Li. CIKM 2023 pp.3094–3103，[DOI](https://doi.org/10.1145/3583780.3614985)；正式题名含“via Information Reconstruction”，见[DBLP](https://dblp.org/rec/conf/cikm/YuanCL23)。本次核查实核为[作者预印本 arXiv:2307.16026v1](https://arxiv.org/pdf/2307.16026)（2023-07-29），正式ACM全文访问受限。**预印本核心学习方式已核，正式版差异和源码未核。** 原文§4–5、Eq3–18、Table2、Fig2/3，截图索引2–7。[匿名代码入口](https://anonymous.4open.science/r/MUSE-BD4B)不可访问，不宣称作者未发布代码或已复现。14-M1：覆盖审查发现的实际遗漏，是FOSSIL特征/结构分离及融合控制器的直接相关先例和作者比较对象；主要服务F专题，同时作为成员集合任务之外的表示学习对照。不是群体级对比论文。
 
 ## 完整学习组织（以下以v1为准）
 语义视图使用同一GNN f(X,I)，只学习节点自身属性；全图共享随机列mask得到f(X~,I)。结构（作者称contextual）视图f(X,A)，固定X、随机边mask得到f(X,A~)，与属性视图共享encoder参数；两层GCN及两层MLP投影。
@@ -13,10 +13,9 @@ Mengyi Yuan, Minjie Chen, Xiang Li. CIKM 2023 pp.3094–3103，[DOI](https://doi
 v1 Table2 ACC% Cora/CiteSeer/PubMed：MUSE82.24/71.14/82.90，GRACE80.08/71.41/80.15，DSSL83.06/73.51/82.98。MUSE相对GRACE非全面优势，在这三个同配图也未超过DSSL。作者主要研究异配，不将异配优越性外推普通同配图；GRACE、DSSL等基线数值部分来自原论文报告，不是全部在同一实现下重跑，故表内差异只能作为作者报告的配方比较，不作严格控制结论。Fig3四图（含Cora）删除任一表示/融合对比均下降，Cora去自身属性目标下降最明显；固定λ=1较完整略低，图中未列精确值不抄估计数值。支持作者配方中学习职责/读出作用，不证明每个成员集合的结构语义。
 FOSSIL Table2在其不同统一协议下报告MUSE Cora62.52/CiteSeer58.05/PubMed79.08/CS54.32，FOSSIL80.02/68.24/79.76/94.49；前者是FOSSIL作者比较的MUSE结果，非MUSE原始Table2。FOSSIL Table3未提供同架构仅节点NCE对照，不能把与MUSE差距当作子图目标独立增益；CiteSeer、CS作者简单pooling+node配置还有优于完整FGWD+node的反例。见[FOSSIL](FOSSIL.md)。不预设MUSE为新底座、不恢复传播/增强主方向、不开展实验。可保留**学习最终使用的融合表示、个体和邻域信息的独立/共同职责**作为后续机制证据。
 
+## 补充核查：与AlignGate v3的梯度路径对照及同配图适配边界（2026-12-01）
 
-## R8：与AlignGate v3的梯度路径对照及同配图适配边界（2026-12-01）
-
-本轮重新逐式核对作者预印本Eq.11–18、训练策略及Fig.3消融，补充以下边界：
+重新逐式核对作者预印本Eq.11–18、训练策略及Fig.3消融，补充以下边界：
 
 - MUSE的控制器参数由独立的 \(L_\phi\) 更新，目标是节点自身/上下文表示余弦相似度与全图权重约束；它不是由融合InfoNCE直接训练的门控。因而AlignGate v3针对“融合InfoNCE的uniformity梯度偏置门控”的诊断，不能直接认定为MUSE已经存在的问题。
 - MUSE在编码器更新阶段固定控制器参数，但 \(\lambda_i=\psi_\phi(h_i^s,h_i^c,d_i)\) 仍是输入表示的函数。论文未说明计算 \(L_{contrast}\) 时是否对控制器输出或其输入detach，因此不能仅凭“固定控制器”断言融合损失不会沿 \(\lambda_i\) 对输入表示回传。若无detach，除融合表示中上下文分支的直接 \(\lambda_i\)-加权梯度外，还可能有经控制器输入的梯度路径；具体实现未核。
