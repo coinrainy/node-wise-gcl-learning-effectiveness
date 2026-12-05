@@ -96,7 +96,6 @@
 - `research/LOG.md`：少量重要研究判断与里程碑。
 - `research/papers/`：统一论文知识库，单篇论文一份主记录。
 - `research/knowledge/`：阶段1总体认识和 P001–P202 首轮文献目录，按需查阅。
-- `research/archive/`：历史审查材料，不作为当前研究入口。
 - 实验代码和结果位于 Suitable；未经用户明确授权，不修改或启动实验。
 
 新对话默认只需恢复本文件、`research/RESEARCH_TOPIC.md`、`research/DECISIONS.md`、`research/RESEARCH_INTERESTS.md` 和 `research/STATE.md`。论文及历史资料按当前问题定向查阅。
