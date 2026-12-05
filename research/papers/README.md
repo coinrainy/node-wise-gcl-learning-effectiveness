@@ -52,6 +52,7 @@
 | [CL-GCL](CL_GCL.md) | ICML2026摘要＋固定同名公开实现部分核；全文与作者最终版本待核，标量权重退化及社区负 |
 | [CL-OND](CL_OND.md) | Neurocomputing 2025正式全文Eq1–13及消融；相邻快照多正样本邻居对比、非邻居真实节点负；动态非重叠社区、类别数依赖、非冻结线性 |
 | [COIN](COIN.md) | 多模块职责；正式全文及部分固定代码已核，实际梯度detach/缺失类/真实类数输入及test选参疑点，作者表待核 |
+| [COLES](COLES.md) | NeurIPS2021；正关系图与随机负关系图共同训练，block-contrastive、负样本几何平均及固定SSGC代码已核；少样本评价，非项目统一协议 |
 | [Community-CL](Community_CL.md) | Entropy2023正式全文、成员分配列对比；社区检测/真实类数/重构边界，非直接合规节点方法 |
 | [ConCur](ConCur.md) | 部分已核：出版社摘要/引言、三路及课程记忆库意图；全文/实际负目标/源码待核 |
 | [Contrast-Reg](Contrast_Reg.md) | 辅助判别；TMLR正式全文及作者消融已核，官方实现、具体基础方法集成和选参待核 |
@@ -93,6 +94,7 @@
 | [GCN-MLP](GCN_MLP.md) | arXiv:2509.25742v4全文；无增强/无负样本，GCN与MLP对齐；冻结LR结果在同配图较弱，视图互补收益主要面向异配图 |
 | [GCNSS](GCNSS.md) | Information Sciences2022作者代码已核；半监督CE+预测top-k筛负，明确不符合无监督约束 |
 | [gCooL](gCooL.md) | WWW2022论文与固定作者代码已有完整核查记录；节点实例对比、DeCA社区分配、节点—社区对比三目标，K与代码梯度/评价边界需注意 |
+| [GLEN](GLEN.md) | NeurIPS2022；总散度与图近似类内散度的LogDet秩差目标；理论条件较强，作者代码训练入口未取得 |
 | [GDCL](GDCL.md) | 正式全文及公开train.py，真实标签checkpoint、类数/test选择不符合项目协议 |
 | [GGD](GGD.md) | NeurIPS2022正式全文及官方citation代码；原/腐化来源组BCE，不是语义成员集合，无真实节点负 |
 | [GLPACO](GLPACO.md) | ESWA2026出版社摘要；多通道子图扰动、三通道表示、local/global提取、自适应loss calibration、linear-probe节点分类；正文/负池/K/冻结协议/代码未核 |
@@ -198,6 +200,7 @@
 | [SAGCL（AAAI2026）](SAGCL_AAAI2026.md) | AAAI2026；正式全文与不完整作者代码静态核查 ／ TAG中NodeMoE逐节点专家融合、FT/FP/LLM阶段任务及shuffle真实节点负 |
 | [SAMCL](SAMCL.md) | IEEE TNNLS2025摘要＋论文链接代码静态核查；非对齐子图EMD/Sinkhorn、节点—子图判别及masked reconstruction；GAD任务，子图负而非完整节点负，重构核心，代码存在梯度/负筛选疑点，未运行 |
 | [SCGAT](SCGAT_2026.md) | Chaos, Solitons & Fractals 2026；出版社摘要、Highlights、引言与框架片段；完整公式/作者代码未取得 ／ ICP/ICD节点InfoNCE、节点—社区中心CE、hub正则；K、真实负池与冻结线性读出待核 |
+| [SCE](SCE.md) | KDD2020；图平滑隐式提供正向关系，负样本对组成稀疏图并共同最大化整体距离；固定传播＋可训练线性映射 |
 | [SGCL](SGCL.md) | 原文及固定338e3646代码，项目单seed试运行记录，非作者结果复现；相似目标/实现差异 |
 | [SIGNA](SIGNA.md) | 及PHASES引用链，作者稿与固定3436157核心实现复核；近邻角色学习，非直接难负挖掘 |
 | [SimGRL](SimGRL.md) | 比较要求；正式原文triplet/真实节点采样及实验已核；代码、排除自身、归一及评价待核 |
@@ -224,6 +227,7 @@
 | [UGCL（ICDM2022）](UGCL_2022.md) | 正式题录及作者稿v1、固定训练/读出代码，IEEE最终全文与测试隔离未认证；与UGCL（IJCAI2025）为不同论文，按发表年份与来源区分 |
 | [UGCL（IJCAI2025）](UGCL_IJCAI2025.md) | IJCAI2025；正式全文与公式已核；未找到作者代码 ／ 同一pair uncertainty控制增强边与真实节点负权重；K-means簇数待核 |
 | [UGT-GCL](UGT_GCL.md) | TKDE2024；摘要级，未取得全文/作者代码 ／ augmentation-free Graph Transformer、nearest-neighbor正样本、多尺度表示 |
+| [URGC](URGC.md) | Information Sciences2026；无增强、负样本主导的均匀性自对比；节点实验使用未训练GNN，完整公式/代码未取得 |
 | [USAF-GCL](USAF_GCL.md) | Pattern Recognition2024；摘要级，未取得全文/作者代码 ／ global/local语义视图与pseudo-homology；真实标签含义和负池待核 |
 | [WCL](WCL.md) | 跨领域，原文两编码器相对难度及线性结果已核；源码/梯度边界待核 |
 | [WLGCL](WLGCL.md) | 可读稿及固定7cd958dc实现，最终稿/实际依赖与真实类数输入边界 |
