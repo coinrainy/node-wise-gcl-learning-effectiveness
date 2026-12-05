@@ -1,6 +1,6 @@
 # DAENS — Heterogeneous Data Augmentation in Graph Contrastive Learning for Effective Negative Samples
 
-Adnan Ali, Jinlong Li, Huanhuan Chen. *Computers & Electrical Engineering*, 118 Part A, 109304 (August 2024). [DOI: 10.1016/j.compeleceng.2024.109304](https://doi.org/10.1016/j.compeleceng.2024.109304)。[出版社全文页](https://www.sciencedirect.com/science/article/pii/S0045790624002325)，[作者官方代码](https://github.com/mhadnanali/DAENS)，固定main代码快照对应树SHA \`4db4d71efe3485818bf2e88c31ccec3f1645b35b\`。  
+Adnan Ali, Jinlong Li, Huanhuan Chen. *Computers & Electrical Engineering*, 118 Part A, 109304 (August 2024). [DOI: 10.1016/j.compeleceng.2024.109304](https://doi.org/10.1016/j.compeleceng.2024.109304)。[出版社全文页](https://www.sciencedirect.com/science/article/pii/S0045790624002325)，[作者官方代码](https://github.com/mhadnanali/DAENS)，固定main代码快照对应树SHA \`4db4d71efe3485818bf2e88c31ccec3f1645b35b\`。 
 证据状态：论文摘要、引言与作者主要代码路径已核；未运行代码。出版社全文页未能完整读取，公式级论文细节仍以可见代码为主。
 
 ## 1. 论文的完整学习思路
@@ -78,4 +78,4 @@ DAENS是直接节点级GCL研究，预训练主路径不读取真实标签，且
 
 但不能将它描述为生成额外负样本，也不能据作者结果断言减少同视图负项必然提升冻结表示。作者代码的test选择协议不符合本项目要求；实际2D特征选择也不是学习到的feature importance。项目若调用其学习思想，需把“负样本来源限制”与“异质增强改变跨视图相似度”分开验证。
 
-本轮未运行、未复现、未启动训练。
+本次核查未运行、未复现、未启动训练。
