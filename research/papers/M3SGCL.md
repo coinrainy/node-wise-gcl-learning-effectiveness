@@ -28,7 +28,7 @@ Rende Hong, Kaibiao Lin, Binsheng Hong, Zhaori Guo, Fan Yang. *Applied Soft Comp
 
 ## 3. 对MERIT与MPGCL的引用交叉核查
 
-M3SGCL引言把Jin et al. (2021)的Siamese工作写作“MEIRT”，很可能指[MERIT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/w005-f-task-organization/research/w005_methods/MERIT.md)；但完整参考文献表未取得，暂记为高置信度对应，而非已核实排印错误。
+M3SGCL引言把Jin et al. (2021)的Siamese工作写作“MEIRT”，很可能指[MERIT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/MERIT.md)；但完整参考文献表未取得，暂记为高置信度对应，而非已核实排印错误。
 
 **MERIT（IJCAI 2021）**的完整原文已在F分支研究。它使用online/target Siamese结构，但并非完全去除负样本：跨网络InfoNCE和跨视图对比仍包含其他真实节点作为负样本。Siamese自举路径与真实节点负样本竞争可以并存。M3SGCL对MERIT的描述强调了减少对负样本的依赖，但不能把这句话读成MERIT不使用负样本。M3SGCL对target网络“信息过时/被忽略”的批评属于作者动机，MERIT原文实际直接使用target表示作为对比目标，是否存在作者所说的问题须结合完整公式和消融判断。
 
