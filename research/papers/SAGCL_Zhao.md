@@ -1,6 +1,6 @@
 # Unsupervised Structure-Adaptive Graph Contrastive Learning
 
-Han Zhao, Xu Yang, Cheng Deng, Dacheng Tao. IEEE TNNLS 35(10), 13728–13740, 2024（2023 online）。[DOI](https://doi.org/10.1109/TNNLS.2023.3271140) · [作者高校PDF](https://see.xidian.edu.cn/faculty/chdeng/Welcome%20to%20Cheng%20Deng%27s%20Homepage_files/Papers/Journal/TNNLS2023_Han.pdf)。历史 INDEX.csv C1-077 未读，B10-F2 补核可读正文 §III、Eq1–10、Alg1、§IV；页图截图404，未取得确认作者代码，不使用未核图表数值。“SAGCL_Zhao”仅仓库文件名。
+Han Zhao, Xu Yang, Cheng Deng, Dacheng Tao. IEEE TNNLS 35(10), 13728–13740, 2024（2023 online）。[DOI](https://doi.org/10.1109/TNNLS.2023.3271140) · [作者高校PDF](https://see.xidian.edu.cn/faculty/chdeng/Welcome%20to%20Cheng%20Deng%27s%20Homepage_files/Papers/Journal/TNNLS2023_Han.pdf)。既有索引未核；补充核查可读正文 §III、Eq1–10、Alg1、§IV；页图截图404，未取得确认作者代码，不使用未核图表数值。“SAGCL_Zhao”仅仓库文件名。
 
 ## 原方法完整机制
 原 A/X 经两层 GCN，输出 Z 及中间 H；学习适应性中间图 A_int，编码可写为 Z=Â_int ReLU(Â_int X W1) W2。原方法不是仅改变负权。Eq2 节点对比以随机特征遮蔽的同节点为正，k-means 当前 Z 产生伪簇，从其他簇采 N 个真实节点负（N远小于全体节点数）。明确引用同第一作者 GDCL [54]，同时引用 DCL [55]；其他簇筛负是 GDCL 的继承，不能冒称另一种全新假负估计。Eq3 在中间表示 H 也组织节点对比；精确采样是否共用同一组索引、参数共享细节、投影/归一化、batch实现未核。
