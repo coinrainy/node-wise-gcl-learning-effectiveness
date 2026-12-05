@@ -9,8 +9,8 @@ Yafang Li, Wenbo Wang, Guixiang Ma, Baokai Zu. KSEM 2023, LNCS 14117, pp. 300–
 Springer摘要确认作者提出MEDC，使用Siamese网络对增强图视图中的节点表示进行对比学习，并加入deep clustering layer。该层学习潜在community structure，再利用群体结构指导positive/negative node sample selection。作者在三个真实数据集上进行实验。
 
 Springer参考文献表还明确列出两条相关工作：
-- Jin et al. (2021), *Multi-Scale Contrastive Siamese Networks for Self-Supervised Graph Representation Learning*，即F分支已有完整主文档的[MERIT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/MERIT.md)。
-- Zhao et al. (2021), *Graph Debiased Contrastive Learning with Joint Representation Clustering*，即B分支已有主文档的[GDCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/GDCL.md)。
+- Jin et al. (2021), *Multi-Scale Contrastive Siamese Networks for Self-Supervised Graph Representation Learning*，即训练组织相关研究已有完整主文档的[MERIT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/MERIT.md)。
+- Zhao et al. (2021), *Graph Debiased Contrastive Learning with Joint Representation Clustering*，即负样本学习相关研究已有主文档的[GDCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/GDCL.md)。
 
 这表明MEDC至少处在Siamese节点对比与聚类辅助样本选择两条研究脉络的交汇处；引用关系本身不等于它直接复用了两篇论文的具体损失或代码。
 
@@ -30,9 +30,9 @@ Springer摘要中关于positive/negative similarity的英文句子存在语义�
 
 ## 3. 与MERIT、GDCL的关系
 
-**MERIT（F分支）**证明Siamese结构不等于去除传统负样本。其online/target网络除自举式跨网络关系外，还使用跨网络InfoNCE及跨视图对比，其他真实节点进入负样本竞争。不能把MEDC中的Siamese一词解释为negative-free。
+**MERIT（训练组织相关研究）**证明Siamese结构不等于去除传统负样本。其online/target网络除自举式跨网络关系外，还使用跨网络InfoNCE及跨视图对比，其他真实节点进入负样本竞争。不能把MEDC中的Siamese一词解释为negative-free。
 
-**GDCL（B分支）**提供了聚类参与节点负样本组织的完整对照：节点表示聚类用于调整负样本候选，节点级对比目标仍存在，并与聚类目标共同训练。GDCL的类别数依赖、评价和代码边界已记录在B分支，不在此重复建档。
+**GDCL（负样本学习相关研究）**提供了聚类参与节点负样本组织的完整对照：节点表示聚类用于调整负样本候选，节点级对比目标仍存在，并与聚类目标共同训练。GDCL的类别数依赖、评价和代码边界已记录在负样本学习相关研究，不在此重复建档。
 
 因此，MEDC值得继续核查的不是“是否用了聚类”这一表面差异，而是它究竟怎样把潜在community membership转化为正负节点关系，以及它是否在保留普通节点竞争的同时增加了群体层面的共同学习。正文缺失时，这些仍是待核问题，不应写成论文事实。
 
