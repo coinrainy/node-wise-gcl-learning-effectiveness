@@ -78,7 +78,7 @@ The paper reports that DCL-GFD is best on three of four datasets and second on T
 
 These are author-reported fraud-detection results under partial supervision, not unsupervised frozen node classification results.
 
-## 4. Relation to W005-E assets
+## 4. Relation to assets
 
 | Method | Node-subgraph relation role | Difference from DCL-GFD |
 |---|---|---|
