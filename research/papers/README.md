@@ -203,6 +203,7 @@
 | [RGRL](RGRL.md) | 完整原文/同配图主代码已核，KL方向与代码评价模式边界、固定教师输入对照未改善分类 |
 | [ROSEN](ROSEN.md) | WWW2024原文及关键截图，ego整体关系与实际局部正负，真类数搜索及源码/读出缺口 |
 | [S3-CL](S3_CL.md) | 正式原文核心机制/公开主代码已核，主脚本不对应完整论文机制；补核其真实节点负样本按不同DPMM伪原型筛选，兼有未知K与node-prototype语义对比 |
+| [SACL](SACL.md) | TNNLS2025全文及优化算法已核；多投影头对同一对实例学习不同稀疏度的距离矩阵，共享编码器联合更新；正文详述图节点实验缺失，作为跨领域方法参照 |
 | [SAGCL（AAAI2026）](SAGCL_AAAI2026.md) | AAAI2026；正式全文与不完整作者代码静态核查 ／ TAG中NodeMoE逐节点专家融合、FT/FP/LLM阶段任务及shuffle真实节点负 |
 | [SAMCL](SAMCL.md) | IEEE TNNLS2025摘要＋论文链接代码静态核查；非对齐子图EMD/Sinkhorn、节点—子图判别及masked reconstruction；GAD任务，子图负而非完整节点负，重构核心，代码存在梯度/负筛选疑点，未运行 |
 | [SCGAT](SCGAT_2026.md) | Chaos, Solitons & Fractals 2026；出版社摘要、Highlights、引言与框架片段；完整公式/作者代码未取得 ／ ICP/ICD节点InfoNCE、节点—社区中心CE、hub正则；K、真实负池与冻结线性读出待核 |
