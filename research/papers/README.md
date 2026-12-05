@@ -129,6 +129,7 @@
 | [HyperGCL.md](HyperGCL.md) | *HyperGCL: Multi-Modal Graph Contrastive Learning via Learnable Hypergraph Views*（IJCNN 2025） ／ 完整 arXiv 原文 ／ 三项跨视图节点级对比任务；但总目标含真实标签交叉熵，不符合严格无监督约束 |
 | [ID-MixGCL](ID_MixGCL.md) | v2正文/算法与作者实验已核，源码与严格冻结评价待核 |
 | [IDEAL](IDEAL.md) | TKDE2024题录摘要与99c4b284转导主代码；共同边二元关系目标，结构重构型邻近，正式全文/消融及PPI待核 |
+| [IOT-CL](IOT_CL.md) | ICML2023跨域CL；IOT三种边缘约束、InfoNCE等价、负匹配均匀化已核 ／ 先于Neg-MMIOT的全局点集匹配框架；无图节点实验 |
 | [IFL-GCL](IFL_GCL.md) | 原文及固定4ebb358c代码，完整分母、加权归一、方向缓存与评价差异 |
 | [IFM](IFM.md) | 特征学习；跨域，原文及MoCo核心目标已核；统一margin等价分析，公开脚本可运行性与严格评估待核 |
 | [IFND](IFND.md) | 跨领域视觉SSL；正式原文及Table6，伪标签渐进接受/真实K限制，源码404 |
