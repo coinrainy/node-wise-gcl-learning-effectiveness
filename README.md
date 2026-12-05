@@ -7,7 +7,7 @@
 - [研究协作规范](AGENTS.md)：如何开展文献研究、方法构思、整体设计和证据审查。
 - [研究目标与边界](research/RESEARCH_TOPIC.md)：任务定义、正式决策和用户研究偏好。
 - [当前研究状态](research/STATE.md)：当前阶段、有效认识和研究进展。
-- [GCL 论文知识库](research/papers/README.md)：208 篇单篇论文记录及其证据状态。
+- [GCL 论文知识库](research/papers/README.md)：223 篇单篇论文记录及其证据状态。
 
 ## 仓库组织
 
