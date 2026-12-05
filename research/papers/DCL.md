@@ -1,6 +1,6 @@
 # DCL — Debiased Contrastive Learning
 
-NeurIPS 2020, Chuang et al. [论文](https://arxiv.org/abs/2007.00224) · [v3 正文](https://arxiv.org/html/2007.00224v3) · [作者代码固定版本](https://github.com/chingyaoc/DCL/tree/7d6345f6a2e4e2615e63f39966ad0dad3f54f954)。B10-F2 核原文 §3–5、Eq5–8 及 main.py/model.py/linear.py；跨领域基础机制，不计作新的节点级 GCL 方法。
+NeurIPS 2020, Chuang et al. [论文](https://arxiv.org/abs/2007.00224) · [v3 正文](https://arxiv.org/html/2007.00224v3) · [作者代码固定版本](https://github.com/chingyaoc/DCL/tree/7d6345f6a2e4e2615e63f39966ad0dad3f54f954)。补充核查 核原文 §3–5、Eq5–8 及 main.py/model.py/linear.py；跨领域基础机制，不计作新的节点级 GCL 方法。
 
 ## 完整机制
 原图像框架保留同实例两次增强、共享 ResNet50、归一化投影、同实例正样本及其他实例真实负样本。原始采样分布被看作真负与潜在同类混合；用正类先验 π=τ+ 和正样本期望估计修正整体负指数质量，不需要判断哪个负样本是假负。单正、M=1 实现：P=exp(l+)，S=Σ_j exp(l_j)，N 为负数，温度 t，G=max((S−NπP)/(1−π), N exp(−1/t))，L=log(P+G)−log P。下界来自单位归一化相似度。理论另允许 M 个正样本估计，不能把单正代码等同所有理论设定。π 为同类先验而非温度；其值及正分布代理的可靠性是迁移到图时的实际前提，不可用真实类别数设置本项目先验。
