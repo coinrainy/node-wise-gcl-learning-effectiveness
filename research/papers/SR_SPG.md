@@ -41,7 +41,7 @@ The publisher preview lists six attributed-graph clustering datasets: Cora, ACM,
 
 The accessible abstract and institutional notice report improved clustering effectiveness and robustness, but the detailed result tables and component ablations were not available for this review. No exact gain or independent contribution is recorded here.
 
-## 4. Relation to E-branch group-formation methods
+## 4. Relation to existing group-based GCL methods
 
 | Method | What changes over time | What is stabilized or matched |
 |---|---|---|
@@ -68,6 +68,6 @@ This comparison distinguishes temporal smoothing from cross-view agreement. Agre
 
 **Important distinction:** temporal consistency is not the same as assignment correctness. Smoothing can reduce abrupt changes, but it can also preserve an earlier incorrect assignment or delay adaptation when the representation improves. This is an analysis of the mechanism, not a reported failure of SR-SPG.
 
-SR-SPG is therefore a useful adjacent reference for E-S3.2 theme one, especially the stability dimension. It is not currently a verified project-compliant GCL baseline.
+SR-SPG is therefore a useful adjacent reference for studying how prototype updates and assignment smoothing affect the training-time stability of cluster assignments in graph clustering methods. It is not currently a verified project-compliant GCL baseline.
 
 No author code was located or run. No experiments were conducted in this review.
