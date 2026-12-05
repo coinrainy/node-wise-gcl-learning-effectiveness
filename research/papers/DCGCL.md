@@ -1,6 +1,6 @@
 # DCGCL — Dual-channel hard negative sample generation for graph contrastive learning（部分已核）
 
-Jianghui Cai et al. *Neural Networks* 204, Article 109277 (2026；2026-06-19 online article date，期刊卷期标注2026年12月). [正式DOI/出版社摘要及方法章节预览](https://doi.org/10.1016/j.neunet.2026.109277)，[PubMed记录](https://pubmed.ncbi.nlm.nih.gov/42349279/)。  
+Jianghui Cai et al. *Neural Networks* 204, Article 109277 (2026；2026-06-19 online article date，期刊卷期标注2026年12月). [正式DOI/出版社摘要及方法章节预览](https://doi.org/10.1016/j.neunet.2026.109277)，[PubMed记录](https://pubmed.ncbi.nlm.nih.gov/42349279/)。 
 证据状态：正式题录、摘要、引言及章节预览已核；未取得可读完整公式、作者代码或完整实验表，不能声称核心算法已精读。
 
 ## 1. 已确认的框架轮廓
@@ -42,4 +42,4 @@ DCGCL是2026年近期直接GCL研究线索，补充了“训练后期主动注�
 
 本项目若后续需要调用该方法，应优先取得完整正文和作者实现，核对生成对象单位、anchor/正/负角色、原真实节点负池、共同分母、梯度路径及冻结节点读出。未取得这些证据前，只将其作为部分证据的动态生成负对象入口。
 
-本轮未运行、未复现、未正式选题。
+本次核查未运行、未复现、
