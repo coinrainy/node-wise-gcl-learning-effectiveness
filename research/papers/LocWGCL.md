@@ -1,5 +1,5 @@
 # LocWGCL — 局部假困难负识别（部分已核）
-Xin Liu, Biao Qian, H. Liu, D. Guo, Y. Wang, M. Wang, Seeking False Hard Negatives for Graph Contrastive Learning, IEEE TCSVT 34(8), 7454–7466 (2024). [DOI](https://doi.org/10.1109/TCSVT.2024.3370149)。原始摘要/题录与作者后续正式论文已核；原始全文、源码、原作者主实验和精确实现仍未取得。历史W001已记录相关线索；H2建立独立部分证据入口，不新增全文精读计数。
+Xin Liu, Biao Qian, H. Liu, D. Guo, Y. Wang, M. Wang, Seeking False Hard Negatives for Graph Contrastive Learning, IEEE TCSVT 34(8), 7454–7466 (2024). [DOI](https://doi.org/10.1109/TCSVT.2024.3370149)。原始摘要/题录与作者后续正式论文已核；原始全文、源码、原作者主实验和精确实现仍未取得。历史既有负样本对照已记录相关线索；H2建立独立部分证据入口，不新增全文精读计数。
 ## 可核证据
 [同第一作者后续 GA-GCC](https://happyisac.github.io/PersonHomePage/paper/PR_2026_LiuXin.pdf)，Pattern Recognition 176 (2026) 113157，[DOI](https://doi.org/10.1016/j.patcog.2026.113157)，引用[20]明确指向原LocWGCL。实际核§3.2–3.3、Eq.3–5与PDF第5页截图；另核§3.4–3.6及第6页截图以区分后续新增任务，不把后续论文公式视为已核2024原文。
 - 后续作者重述：一阶邻居对比两增强视图的表示相似，用1减两者平均作为减权；一阶候选为两个视图邻居并集。二阶候选先经相似度过滤并求视图交集；对共同一阶邻居经过的消息用RWR计算相似证据，结合表示相似，按两种信号sigmoid相对值调节混合系数，得到二阶负权。详细消息相似计算仍指回2024原文，不能补写其实现。
