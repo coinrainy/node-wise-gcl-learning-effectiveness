@@ -40,7 +40,7 @@ L=L_{\mathrm{classification}}+\mu L_{\mathrm{contrast}}.
 
 这是一种基于训练反馈的增强强度更新，不是不同任务之间的切换，也不是节点级任务分配。README 将 par 描述为 Node-IB loss ratio，但公开训练文件中 par 直接乘以 JSD-style contrastive loss；当前代码没有提供一个可独立识别的 Node-IB 模块来完整验证其与论文公式的对应关系。完整论文不可读时，不进一步推断。
 
-## 4. 对 W005-F 的定位
+## 4. 对 的定位
 
 AdaGCL+可以作为以下问题的邻近参考：
 - 子图粒度对比如何与节点分类目标共同训练；
