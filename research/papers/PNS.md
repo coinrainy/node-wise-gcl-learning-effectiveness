@@ -1,6 +1,6 @@
 # Probing Negative Sampling for Contrastive Learning to Learn Graph Representations（PNS）
 Shiyi Chen, Ziao Wang, Xinni Zhang, Xiaofeng Zhang, Dan Peng；ECML PKDD 2021, LNCS 12976, pp.434–449，DOI 10.1007/978-3-030-86520-7_27。本项目沿用PNS简称，不声称作者正式命名如此。
-**证据状态：核心框架已核，部分实现待核。** 2026-11-28 W005-B R2。正式[出版题录](https://link.springer.com/book/10.1007/978-3-030-86520-7?page=2)核实身份；[公开会议稿](https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/former-websites/2021/wp-content/uploads/2021/07/sub_704.pdf) §3–5、Algorithm1、Table2/3，截图PDF索引5/8/11。正式章节全文直开受限；未取得可确认作者代码，不能证明不存在。实际方法细节与结果按公开稿，不推断最终版逐字一致。
+**证据状态：核心框架已核，部分实现待核。** 2026-11-28。正式[出版题录](https://link.springer.com/book/10.1007/978-3-030-86520-7?page=2)核实身份；[公开会议稿](https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/former-websites/2021/wp-content/uploads/2021/07/sub_704.pdf) §3–5、Algorithm1、Table2/3，截图PDF索引5/8/11。正式章节全文直开受限；未取得可确认作者代码，不能证明不存在。实际方法细节与结果按公开稿，不推断最终版逐字一致。
 
 ## 问题及学习思想
 普通节点实例对比一方面可能把潜在同类排斥，另一方面对某一密集区域的重复负样本有过强排斥。作者将三个不同问题分开：负角色适合性（软边界判别），集合内部多样性（DPP），实际难度作用（加权）。与仅从已有表示逐对挑难负不同，选择单位是整个负集合，并将其接入完整GCL。密集区域未必都没有判别价值；这是作者研究动机，不是对分类的理论保证。
@@ -34,4 +34,4 @@ DPP在PNS中用于从过滤后的负样本集合选择子集；Eq.4的节点级�
 
 ## 独立研究认识与可发展资产
 与[ProGCL](ProGCL.md)的可靠困难负组织形成联系：可靠性先限制候选，再用集合多样性选择，最后决定作用强度，而不是把三种分数混为一个评分。与[NegAmplify](NegAmplify.md)的难度覆盖不同，PNS的多样性目标在单次集合内部。与AdNGCL的跨epoch身份刷新也不同。值得研究的是表示/局部观察、候选选择和实际对比的共同组织；不把DPP、重复度、覆盖本身当创新。
-[Suitable W001 R25](https://github.com/coinrainy/Suitable/blob/90178214d6fd5531de994a5447bd0c04b26d1128/reports/w001_negative_set/report.md)在相同K64/背景32/候选256下，三个预训练种子开发验证：随机82.7654、质量83.0000、简单去重复83.0864、facility82.9012；条件quality-DPP贪心MAP仅seed0 83.0741（对应随机83.7407）。这是另一训练框架与选择方式，不是PNS复现。它约束的是复杂选择算子在本项目的额外贡献，不能否定源方法或负集合研究。若发展此入口，应明确同时采样的成员是否提供不同判别作用，结合原框架、同预算随机/难度分层/简单多样性及实际表示读出比较。
+[Suitable 既有负样本对照 R25](https://github.com/coinrainy/Suitable/blob/90178214d6fd5531de994a5447bd0c04b26d1128/reports/w001_negative_set/report.md)在相同K64/背景32/候选256下，三个预训练种子开发验证：随机82.7654、质量83.0000、简单去重复83.0864、facility82.9012；条件quality-DPP贪心MAP仅seed0 83.0741（对应随机83.7407）。这是另一训练框架与选择方式，不是PNS复现。它约束的是复杂选择算子在本项目的额外贡献，不能否定源方法或负集合研究。若发展此入口，应明确同时采样的成员是否提供不同判别作用，结合原框架、同预算随机/难度分层/简单多样性及实际表示读出比较。
