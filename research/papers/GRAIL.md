@@ -1,5 +1,5 @@
 # GRAIL — Graph contrastive learning with balanced negative sampling
-Xu, Wang, Chen, Chen, Li, Pan. Information Processing & Management 62(5), 104211 (2025). [正式DOI](https://doi.org/10.1016/j.ipm.2025.104211)、[出版社预览](https://www.sciencedirect.com/science/article/pii/S0306457325001529)。**部分已核：作者摘要/引言/方法预览和公开外围训练、编码、评价；关键选择和balanced loss缺失，全文未取得。** B-R6实质新增：原链接xushucheng-coder/GRAIL API返回Moved Permanently，仓库ID970406988元数据确认迁至[ccxu0226/GRAIL](https://github.com/ccxu0226/GRAIL/tree/a1e1f24dab7d44ac5bd55edeeb884042312dcf8d)，当前可见唯一commit a1e1f24d。历史[覆盖复核](../W005_B_COVERAGE_REASSESSMENT_2026-11-28.md)及W004的访问限制得到部分解决，不声称读到了缺失的核心实现。
+Xu, Wang, Chen, Chen, Li, Pan. Information Processing & Management 62(5), 104211 (2025). [正式DOI](https://doi.org/10.1016/j.ipm.2025.104211)、[出版社预览](https://www.sciencedirect.com/science/article/pii/S0306457325001529)。**部分已核：作者摘要/引言/方法预览和公开外围训练、编码、评价；关键选择和balanced loss缺失，全文未取得。** 实质新增：原链接xushucheng-coder/GRAIL API返回Moved Permanently，仓库ID970406988元数据确认迁至[ccxu0226/GRAIL](https://github.com/ccxu0226/GRAIL/tree/a1e1f24dab7d44ac5bd55edeeb884042312dcf8d)，当前可见唯一commit a1e1f24d。历史及既有辅助目标对照的访问限制得到部分解决，不声称读到了缺失的核心实现。
 
 ## 学习问题与作者完整思想（已知部分）
 作者针对不均衡图，认为大类负节点占据较多排斥作用；平衡anchor不足以解决此问题。出版社正式文章预览进一步明确：在增强视图表示上聚类得到伪标签；多头相似度同时考虑anchor—candidate及candidate—cluster centroid关系，并结合维度元素相关的混合概率分布；从每个非anchor伪簇等量选择hard negatives。正样本侧另用WL子图结构相似度结合特征相似度扩展多个高正确率正样本；最终采用balanced contrastive loss。作者声称该损失用于平衡不同负类别的梯度贡献。
@@ -21,11 +21,11 @@ Xu, Wang, Chen, Chen, Li, Pan. Information Processing & Management 62(5), 104211
 - 默认仅Amazon-Computers YAML，CLI num_clusters=10（与该图真实类别数一致）、top_pos=10/top_neg=70、hidden2048、lambda=.7/tau=.2；多数实际读取CLI，YAML的tau=.7/epochs1000等不是一定使用。不能断言作者预训练独立选K；严格任务适配待核。eval.py原图H detach后L2归一，随机10/90、训练集内5折C搜索，20次探针；训练每20epoch打印test，未见显式test-based encoder selection，但作者最终选择和全部协议未知。未运行。
 
 ## 研究分析与可发展认识
-假设每个区域取同样数量m，单个统一InfoNCE下组质量D_g=sum_{j∈g}exp(l_ij)，该组logit梯度份额D_g/(P+sum D_g)依然取决于分数分布。组内均值或分组独立目标也并不等同；这里是一般比较，不是补写GRAIL的balanced loss。若作者实际损失额外均衡组质量，应从原文核实。其重要资产是不同负区域的学习职责，可对比ImGCL整体参与均衡、DPCAC同组负降权、DCMSL节点/群体共同任务、RELGCL分组比较，以及W001简单覆盖/等预算反例。现有证据不支持基于GRAIL创新断言或严格合规结论，仍需后续全文/完整代码。
+假设每个区域取同样数量m，单个统一InfoNCE下组质量D_g=sum_{j∈g}exp(l_ij)，该组logit梯度份额D_g/(P+sum D_g)依然取决于分数分布。组内均值或分组独立目标也并不等同；这里是一般比较，不是补写GRAIL的balanced loss。若作者实际损失额外均衡组质量，应从原文核实。其重要资产是不同负区域的学习职责，可对比ImGCL整体参与均衡、DPCAC同组负降权、DCMSL节点/群体共同任务、RELGCL分组比较，以及既有负样本对照简单覆盖/等预算反例。现有证据不支持基于GRAIL创新断言或严格合规结论，仍需后续全文/完整代码。
 
-## 2026-12-01 R04补充核查：作者主分支实际文件、标签路径与线性评价
+## 2026-12-01 补充核查：作者主分支实际文件、标签路径与线性评价
 
-本轮通过作者迁移后的[ccxu0226/GRAIL固定主分支](https://github.com/ccxu0226/GRAIL/tree/a1e1f24dab7d44ac5bd55edeeb884042312dcf8d)重新检查文件树和核心脚本，补充以下事实：
+本次核查通过作者迁移后的[ccxu0226/GRAIL固定主分支](https://github.com/ccxu0226/GRAIL/tree/a1e1f24dab7d44ac5bd55edeeb884042312dcf8d)重新检查文件树和核心脚本，补充以下事实：
 
 1. **作者论文主张：** 从增强视图聚类得到伪标签；多头相似度同时考虑候选节点与当前节点的相似度、候选节点与群体中心的相似度；从每个非当前伪簇等量选择困难负样本。作者另提出balanced contrastive loss，目标是平衡不同负伪簇对节点表示梯度的贡献。正样本侧使用WL子图核和特征相似度选择多个正样本。
 2. **核心代码仍不完整：** 当前固定主分支中sel_pos.py和sel_neg.py均为0字节；loss.py中的cont_loss调用未定义的bal_loss。train.py确实调用两种选择模块并将选择结果送入损失，但当前代码不能恢复其实际选择算法或balanced loss。不能自行补写一个分组CE后称为作者实现。
