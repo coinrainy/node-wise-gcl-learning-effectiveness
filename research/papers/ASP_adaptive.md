@@ -12,7 +12,7 @@ AAAI 2023 ASP的完整机制是属性保持、结构保持和跨模块节点对�
 历史原文报告同配图（Cora/CiteSeer/PubMed/CS/Photo）冻结线性分类与互信息现象，未在重新取得完整2025消融表，故不填未经本次核查核查的数值；正式摘要确认聚合视图、多尺度结构与自适应扩展。代码差异不否定论文整体学习思想，不将代码问题宣称作者实验必然错误。直接相关[MUL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/MUL.md)学习动态图和跨图/图内任务、[FB-GCL](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/FB_GCL.md)最终融合直接学习，[ASPECT](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/main/research/papers/ASPECT.md)按节点任务证据组织融合。可发展的是多来源/多尺度的真实学习职责及最终读出配合，非多分支、加权函数、图增强或传播本身。无训练/选题。
 
 ## 补充核查（$1）
-重新取得2025正式版[公开全文文字镜像](https://www.researchgate.net/publication/390072625_Unifying_Attribute_and_Structure_Preservation_for_Enhanced_Graph_Contrastive_Learning)，补核§III–V、Eq8–13、Fig1/3/5文字及评价协议。未单独取得出版社PDF的图像页或图5精确消融数值，不声称全部视觉表格重核。沿用R7固定a6db067主代码证据，不重复建档、不运行。
+重新取得2025正式版[公开全文文字镜像](https://www.researchgate.net/publication/390072625_Unifying_Attribute_and_Structure_Preservation_for_Enhanced_Graph_Contrastive_Learning)，补核§III–V、Eq8–13、Fig1/3/5文字及评价协议。未单独取得出版社PDF的图像页或图5精确消融数值，不声称全部视觉表格重核。沿用固定a6db067主代码证据，不重复建档、不运行。
 - **修正两篇论文的关系描述**：AAAI 2023 ASP的AP已经将Ho与属性图项相加形成Ha再对比；TNNLS 2025论文自己的ASP也使用视图聚合，并在其ASP-adaptive版本中增加逐节点自适应组合和多尺度结构聚合。2025论文在可读参考文献中未发现对AAAI 2023 ASP的引用，故不能把两者写成已确认的直接继承链。2025 Eq10为AP+λSP；实际代码参数形参错序，l1作用属性项，tau2未用（见上）。
 - 2025原文Eq11的w即线性预测，未写sigmoid/clip，故无界w不只是公开代码单独差异，不能默认凸组合；理论论述的权重条件与实际forward分开。Eq12各尺度权重独立，不保证总和1；原文求和索引与实际0..10有边界。可读文字的Eq9跨节点分母存在索引重复，未取得出版社公式图像，不能据抽取字面判定实际错误；固定代码实际包含真实异节点。理论中的真实类别变量不等于训练输入。
 - §IV Fig1 Cora/CiteSeer作者改变组合权重后估计共享信息与分类性能，性能随共享信息近似倒U形，非单调增益。只说明作者设置下有适当组合点，不推广到所有图、不据此设计重统计目标。Fig3作者报告不同节点权重范围，非真实语义已验证；Fig5文字报告去AP/去SP性能下降，无精确柱值不填。期刊§实验称1:1:8、十次及Logistic Regression；与公开eval语法错误及embed未eval分开，实际严格评估待核。
