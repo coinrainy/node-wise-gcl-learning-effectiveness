@@ -104,4 +104,4 @@ CGWD provides a clear recent example of distinct node-level and cluster-level co
 - centroid identity across views with other-centroid negatives;
 - weight decorrelation as a parameter regularizer.
 
-It is not a direct project-compliant method because it uses a category-count-sized cluster head, replaces traditional node negatives with centroids, and evaluates clustering rather than frozen linear classification. The public implementation also has a likely high-confidence selection defect. Its value is as a C2/C3/C4 neighboring method and a precise counterexample to the assumption that “two-level contrast” necessarily preserves traditional node negatives.
+It is not a direct project-compliant method because it uses a category-count-sized cluster head, replaces traditional node negatives with centroids, and evaluates clustering rather than frozen linear classification. The public implementation also has a likely high-confidence selection defect. Its value is as a neighboring method for cluster-aware comparison and a precise counterexample to the assumption that “two-level contrast” necessarily preserves traditional node negatives.
