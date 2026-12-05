@@ -1,6 +1,6 @@
 # CCGC — Generating Compressed Counterfactual Hard Negative Samples for Graph Contrastive Learning
 
-Haoran Yang et al. *CAAI Transactions on Intelligence Technology*, first published 2026-02-09. [DOI: 10.1049/cit2.70102](https://doi.org/10.1049/cit2.70102)。[Wiley全文](https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cit2.70102)。  
+Haoran Yang et al. *CAAI Transactions on Intelligence Technology*, first published 2026-02-09. [DOI: 10.1049/cit2.70102](https://doi.org/10.1049/cit2.70102)。[Wiley全文](https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cit2.70102)。 
 证据状态：论文全文与核心公式已核；未取得可核实作者代码。
 
 ## 1. CCGC相对CGC的主要变化
