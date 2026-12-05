@@ -10,7 +10,7 @@
 
 ## 单篇论文文档
 
-共 84 份。
+共 85 份。
 
 | 论文/方法 | 内容摘要与证据提示 |
 |---|---|
@@ -40,6 +40,7 @@
 | [G-Zoom](G_Zoom.md) | TNNLS2024；完整原文、作者消融已核，未找到作者官方代码 ／ 单图节点级 micro/meso/macro 三任务；仅 micro 保留真实节点负样本，meso/macro 使用 corruption |
 | [GCL-GATH](GCL_GATH.md) | IJMLC2025；正式摘要、Figure1/2和Algorithm1预览；作者仓库仅见ZIP，源码未检查 ／ 拓扑与属性共同选择邻居正样本，边级自适应增强；负池、标签/类数和冻结读出待核 |
 | [GCL-LRR](GCL_LRR.md) | 实例/原型/整体约束与读出；UAI题录、arXiv v2及固定公开代码差异已核；正式全文、联合实现及类数待核 |
+| [GCN-MLP](GCN_MLP.md) | arXiv:2509.25742v4全文；无增强/无负样本，GCN与MLP对齐；冻结LR结果在同配图较弱，视图互补收益主要面向异配图 |
 | [GMI / GMI++](GMI.md) | TPAMI2023；完整原文与 GMI-mean 代码 ／ node-support graph 的细粒度 MI；GMI++用PPMI将全局共现写入局部权重；含结构重构 |
 | [GradGCL](GradGCL.md) | 正式全文及节点消融/比较已核，表示梯度可微路径、Eq.19正项及实际代码待核 |
 | [GraphECL](GraphECL.md) | 原文/主代码已核，采样等价待核 |
