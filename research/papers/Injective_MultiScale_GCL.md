@@ -29,7 +29,7 @@ The method is evaluated on four real-world datasets for node classification, acc
 - The datasets, numerical results and component ablations.
 - Author code and implementation fidelity.
 
-## 4. Relation to existing W005-E assets
+## 4. Relation to existing assets
 
 The paper is relevant to E4 and E2 because it combines subgraph, graph-global and node-local learning. It differs conceptually from:
 - **GL-GCL:** GL-GCL uses original and globally augmented graph levels, with four named node/node-subgraph/subgraph-subgraph perspectives; the TKDE abstract describes injective node augmentation and three granularity objectives.
