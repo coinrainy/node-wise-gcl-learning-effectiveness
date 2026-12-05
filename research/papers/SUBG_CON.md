@@ -1,6 +1,6 @@
 # SUBG-CON — Sub-graph Contrast for Scalable Self-Supervised Graph Representation Learning
 
-Yizhu Jiao, Yun Xiong, Jiawei Zhang, Yao Zhang, Tianqi Zhang, Yangyong Zhu. ICDM 2020. [原文 arXiv:2009.10273](https://arxiv.org/pdf/2009.10273)、[作者正式会议稿](https://par.nsf.gov/servlets/purl/10228177)、[作者代码@8b66f25](https://github.com/yzjiao/Subg-Con/tree/8b66f2527bf565f1f7b65d0fea54cb02661e153b)。W005-E R5。**完整核心机制已核（原文§III–IV、Fig2、Eq1–2、Alg1、Table IV–V；公开Planetoid主训练/采样/模型/评价路径）。** PDF截图索引3、4、5、7实核；未运行代码，未审大图其他版本及期刊扩展。传统节点实例对比中的其他真实节点负样本机制缺失，邻近机制参照而非项目合规底座。
+Yizhu Jiao, Yun Xiong, Jiawei Zhang, Yao Zhang, Tianqi Zhang, Yangyong Zhu. ICDM 2020. [原文 arXiv:2009.10273](https://arxiv.org/pdf/2009.10273)、[作者正式会议稿](https://par.nsf.gov/servlets/purl/10228177)、[作者代码@8b66f25](https://github.com/yzjiao/Subg-Con/tree/8b66f2527bf565f1f7b65d0fea54cb02661e153b)。2026-11-28整理。**完整核心机制已核（原文§III–IV、Fig2、Eq1–2、Alg1、Table IV–V；公开Planetoid主训练/采样/模型/评价路径）。** PDF截图索引3、4、5、7实核；未运行代码，未审大图其他版本及期刊扩展。传统节点实例对比中的其他真实节点负样本机制缺失，邻近机制参照而非项目合规底座。
 
 ## 学习目的及完整流程
 作者希望在不编码完整大图的条件下，利用中心节点和区域结构的关联训练共享编码器。固定PPR相关性排序预取每个中心节点的top-k相关节点及诱导子图（k为规模而非类别数），各子图可重叠。每轮抽取一批中心及其子图，分别编码；取中心向量h_i、子图成员平均摘要s_i。同中心(h_i,s_i)为正，其他中心对应摘要作为负。对比以sigmoid点积和margin组织，考虑不同子图可能重叠，无须将每个异子图无限排斥。中心端与成员平均端都可反传至共享GNN；一个实际节点在不同子图出现时经不同局部编码共同训练参数。最终读取各节点自身子图中的中心表示，子图摘要不直接拼接读出；冻结后逻辑回归。论文Alg1无真实标签或类别数用于预训练；负候选为摘要，不能等同真实节点实例负。不是普通节点级InfoNCE附加群体项。
