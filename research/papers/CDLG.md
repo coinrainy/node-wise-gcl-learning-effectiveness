@@ -1,6 +1,6 @@
 # CDLG — Contrastive Disentangled Learning on Graph for Node Classification
 
-Xiaojuan Zhang, Jun Fu, Shuang Li. IEEE CYBER 2023, pp.23–28, [DOI](https://doi.org/10.1109/CYBER59472.2023.10256657). [作者预印本 arXiv:2306.11344](https://arxiv.org/pdf/2306.11344)、[固定代码32b1c1f](https://github.com/xiaomi4356/CDLG/tree/32b1c1f7750c610f2e351968cc8ef76f809602b6)。W005-E R11。**核心预印本、作者实验及公开主训练/损失代码已核；正式出版社PDF未单独取得，未运行代码。** 复用历史及机制索引中的代码疑点，本轮核v1关键截图及真实梯度路径，不算首次发现。
+Xiaojuan Zhang, Jun Fu, Shuang Li. IEEE CYBER 2023, pp.23–28, [DOI](https://doi.org/10.1109/CYBER59472.2023.10256657). [作者预印本 arXiv:2306.11344](https://arxiv.org/pdf/2306.11344)、[固定代码32b1c1f](https://github.com/xiaomi4356/CDLG/tree/32b1c1f7750c610f2e351968cc8ef76f809602b6)。**核心预印本、作者实验及公开主训练/损失代码已核；正式出版社PDF未单独取得，未运行代码。** 本次核查核v1关键截图及真实梯度路径，不算首次发现。
 
 ## 完整框架（原文）
 输入普通属性图X,A。依DisenGCN思想，节点属性经各通道线性变换、激活/归一化得初始向量z_{u,k}，每个节点同样的K个通道（K为因素数量，不是真实类数）。对每个邻接关系u→v，按当前接收方通道向量与邻居初始通道向量的相似度沿通道轴softmax，得到p_{uv,k}。式2–3用初始自身表示加权聚合各邻居再归一化、迭代更新通道；不同邻居可以对同一节点的不同通道贡献不同权重。该路由是表示形成机制，不等于从原图发现了K类真实语义。两个随机边/属性mask观察使用共享encoder。
@@ -17,9 +17,9 @@ Xiaojuan Zhang, Jun Fu, Shuang Li. IEEE CYBER 2023, pp.23–28, [DOI](https://do
 
 ## 作者证据及研究价值
 arXiv v1 Table II：Cora/CiteSeer/PubMed CDLG82.5/73.6/81.5，GRACE80.0/71.7/79.5，MVGRL82.9/72.6/79.4。作者提供通道数、负采样及可视化分析，但未取得NS/CI各自去除的匹配消融；不是同容量严格隔离通道目标的因果证据，公开CI路径还存在上述实现差异。不能声称通道独立性已被作者结果充分证明。
-可继承的研究思想是同一个节点的各表示通道可组织不同关系、节点区别与通道区别可由不同任务承担。与SMDGCL各通道共享节点关系、ASPECT的节点门控、MHGCL-HA的不同hop配对不同；需验证最终分类，而非将独立/低相关或更复杂路由本身当贡献。保留真实传统节点负及任务边界，不默认重启传播、增强或纯几何正则研究。无新实验/选题。
+可继承的研究思想是同一个节点的各表示通道可组织不同关系、节点区别与通道区别可由不同任务承担。与SMDGCL各通道共享节点关系、ASPECT的节点门控、MHGCL-HA的不同hop配对不同；需验证最终分类，而非将独立/低相关或更复杂路由本身当贡献。保留真实传统节点负及任务边界，不默认重启传播、增强或纯几何正则研究。/选题。
 
-## R3-6 R7：DisenGCN编码器继承与GCL目标边界（2026-11-30）
+## 补充核查：DisenGCN编码器继承与GCL目标边界（2026-11-30）
 
 arXiv v1全文Related Work明确区分两条前序：
 - GCL方面：GRACE、MVGRL、GCA、DGI分别作为节点—节点或节点—全局/子图对比的代表方法；
