@@ -1,6 +1,6 @@
 # GGD — Rethinking and Scaling Up Graph Contrastive Learning: An Extremely Efficient Approach with Group Discrimination
 
-Yizhen Zheng, Shirui Pan, Vincent CS Lee, Yu Zheng, Philip S. Yu. NeurIPS 2022. [正式论文PDF](https://proceedings.neurips.cc/paper_files/paper/2022/file/46027e3de0db3617a911f1a647def3bf-Paper-Conference.pdf)、[arXiv:2206.01535](https://arxiv.org/abs/2206.01535)、[作者官方代码固定7cf72db](https://github.com/zyzisastudyreallyhardguy/Graph-Group-Discrimination/tree/7cf72db392a758f041031c24207c747a496a5683)。E14-M2。**原文§2–3、§5–6、关键公式和表格已核；官方citation实现主要训练/推理代码已静态核。** 未运行。该方法是重要的group-discrimination先例，但不是语义社区成员共同学习，也不保留传统真实节点实例负样本。
+Yizhen Zheng, Shirui Pan, Vincent CS Lee, Yu Zheng, Philip S. Yu. NeurIPS 2022. [正式论文PDF](https://proceedings.neurips.cc/paper_files/paper/2022/file/46027e3de0db3617a911f1a647def3bf-Paper-Conference.pdf)、[arXiv:2206.01535](https://arxiv.org/abs/2206.01535)、[作者官方代码固定7cf72db](https://github.com/zyzisastudyreallyhardguy/Graph-Group-Discrimination/tree/7cf72db392a758f041031c24207c747a496a5683)。补充核查。**原文§2–3、§5–6、关键公式和表格已核；官方citation实现主要训练/推理代码已静态核。** 未运行。该方法是重要的group-discrimination先例，但不是语义社区成员共同学习，也不保留传统真实节点实例负样本。
 
 ## 1. 作者提出的“group”究竟是什么
 GGD重审DGI/MVGRL中summary向量经sigmoid后接近常数的问题，并提出Group Discrimination（GD）。这里positive group表示从原始/增强图得到的节点样本集合，negative group表示从节点特征置换/图腐化得到的节点样本集合。**group指样本来源的二元集合，不是社区、群体语义、多个真实节点的聚合表示，也不是群体之间相似度比较。**
@@ -25,4 +25,4 @@ L_GD=-(1/(2N)) sum_{i=1}^{2N}[y_i log sigmoid(ŷ_i)+(1-y_i)log(1-sigmoid(ŷ_i))]
 
 ## 5. 作者结果及研究边界
 原文Table5节点分类ACC（作者报告）：GGD Cora83.9±0.4、CiteSeer73.0±0.6、PubMed81.3±0.8、Amazon Computers90.1±0.9、Photo92.5±0.6；GRACE对应80.0±0.4、71.7±0.6、79.5±1.1、71.8±0.4、81.8±1.0。作者说明部分基线来自先前工作，Amazon使用10/10/80随机划分；不能视为同一代码统一复现。大图OGB上作者报告极快训练和较高分类性能，研究目标主要是效率/规模化，不是群体语义成员关系。
-作者§7明确将“二元GD扩展到多组”作为未来问题，反而说明本论文没有研究多个真实语义群体之间的竞争。可继承的只是：通过不同来源的整组样本形成廉价的自监督判别任务；若未来借鉴，必须另行保留真实节点实例负并明确group代表真实成员关系，而不是照搬原/腐化来源分类。无新训练或选题。
+作者§7明确将“二元GD扩展到多组”作为未来问题，反而说明本论文没有研究多个真实语义群体之间的竞争。可继承的只是：通过不同来源的整组样本形成廉价的自监督判别任务；若未来借鉴，必须另行保留真实节点实例负并明确group代表真实成员关系，而不是照搬原/腐化来源分类。或选题。
