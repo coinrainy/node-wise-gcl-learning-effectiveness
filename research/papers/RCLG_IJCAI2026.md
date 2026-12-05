@@ -66,4 +66,4 @@ RCLG is not directly compliant because the public implementation uses the true c
 - **cluster centers as attention context** that alter the node representation pathway; and
 - **cluster centers as explicit contrastive objects** that enter a node-to-prototype or prototype-to-prototype loss.
 
-These are different task organizations. RCLG should be kept as a C3/C4 neighboring method, not as a direct project baseline.
+These are different task organizations. RCLG is a useful neighboring method for comparing representation roles and learning objects, not a direct project baseline.
