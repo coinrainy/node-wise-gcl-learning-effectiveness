@@ -1,14 +1,14 @@
 # Graph Contrastive Representation Learning with Input-aware and Cluster-aware Regularization（ECML-PKDD 2023）
 
-日期：2026-11-30  
-归属：W005跨方向研究资产，关联E（群体/原型比较）与F（多任务组织）。  
+日期：2026-11-30 
+归属：跨方向研究资产，关联E（群体/原型比较）与F（多任务组织）。 
 状态：**正式论文主体方法与作者实验已核；作者代码、独立附录和K的无标签确定方式未核。**
 
 ## 1. 论文与证据来源
 
 Jin Li, Bingshi Li, Qirong Zhang, Xinlong Chen, Xinyang Huang, Longkun Guo, Yang-Geng Fu, *Graph Contrastive Representation Learning with Input-aware and Cluster-aware Regularization*, ECML-PKDD 2023, LNCS 14170, pp.666–682. [正式出版信息](https://doi.org/10.1007/978-3-031-43415-0_39) · [作者提供的会议预印本PDF](https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/preprints/2023/research/lncs14170673.pdf)。
 
-本次阅读范围：可访问PDF的摘要、引言、§3.2、§4.1–4.5、§5.1–5.2及Table 1/5，并视觉检查PDF第8页的Cluster-GLMIMax公式。论文正文说明另有Appendix存于Google Drive，但本轮未能取得该附件。针对论文题名、方法名和作者进行了定向代码检索，没有找到可核实的作者实现；因此不把论文公式直接写成已验证代码路径。
+本次阅读范围：可访问PDF的摘要、引言、§3.2、§4.1–4.5、§5.1–5.2及Table 1/5，并视觉检查PDF第8页的Cluster-GLMIMax公式。论文正文说明另有Appendix存于Google Drive，但本次核查未能取得该附件。针对论文题名、方法名和作者进行了定向代码检索，没有找到可核实的作者实现；因此不把论文公式直接写成已验证代码路径。
 
 ## 2. 完整学习过程
 
