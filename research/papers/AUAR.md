@@ -2,7 +2,7 @@
 
 Rong Yan, Peng Bao, Xiao Zhang, Zhongyi Liu, Hui Liu. WSDM 2024, pp.873–881. DOI: [10.1145/3616855.3635789](https://doi.org/10.1145/3616855.3635789). [Official WSDM proceedings](https://www.sigweb.sigweb.hosting.acm.org/toc/wsdm24.html) · [Accessible full-text copy](https://www.researchgate.net/publication/378732158_Towards_Alignment-Uniformity_Aware_Representation_in_Graph_Contrastive_Learning).
 
-**Evidence status: full main-paper text and core equations/experiments checked; supplementary appendix B.1 and confirmed author implementation not obtained.** This document expands the earlier AUAR mechanism note in the [2026-11-26 experiment–literature cross-integration report](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE4_EXPERIMENT_LITERATURE_CROSS_INTEGRATION_2026-11-26.md). It does not claim a new discovery of AUAR.
+**Evidence status: full main-paper text and core equations/experiments checked; supplementary appendix B.1 and confirmed author implementation not obtained.** This document expands the earlier AUAR mechanism note in the . It does not claim a new discovery of AUAR.
 
 ## 1. Research problem and framework
 
