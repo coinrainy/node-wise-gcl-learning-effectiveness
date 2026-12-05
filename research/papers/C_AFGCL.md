@@ -1,7 +1,7 @@
 # C-AFGCL — Graph contrastive learning with multiple information fusion
 
 ## 身份与证据
-Xiaobao Wang, Jun Yang, Zhiqiang Wang, Dongxiao He, Jitao Zhao, Yuxiao Huang, Di Jin. Expert Systems with Applications 268 (2025), Article 126129, DOI [10.1016/j.eswa.2024.126129](https://doi.org/10.1016/j.eswa.2024.126129)，[ScienceDirect正式出版页面](https://www.sciencedirect.com/science/article/pii/S0957417424029968)。，2026-11-28；旧C1-?线索及题录/摘要已存在，本次核查补充正式出版方摘要、引言、框架概述、实验设置及结论索引片段，**不是首次发现**。ScienceDirect全文访问403；本次核查未取得可读完整方法公式、作者算法代码或数值表，GitHub题名/作者定向检索未找到可确认官方代码。**证据状态：部分已核；不能将以下描述冒充完整方法复现。**
+Xiaobao Wang, Jun Yang, Zhiqiang Wang, Dongxiao He, Jitao Zhao, Yuxiao Huang, Di Jin. Expert Systems with Applications 268 (2025), Article 126129, DOI [10.1016/j.eswa.2024.126129](https://doi.org/10.1016/j.eswa.2024.126129)，[ScienceDirect正式出版页面](https://www.sciencedirect.com/science/article/pii/S0957417424029968)。，2026-11-28；既有题录/摘要记录已存在，本次核查补充正式出版方摘要、引言、框架概述、实验设置及结论索引片段，**不是首次发现**。ScienceDirect全文访问403；本次核查未取得可读完整方法公式、作者算法代码或数值表，GitHub题名/作者定向检索未找到可确认官方代码。**证据状态：部分已核；不能将以下描述冒充完整方法复现。**
 
 ## 作者提出的完整框架意图
 作者把传统GCL的信息损失分成三类：随机增强可能损失拓扑；仅用一阶邻居可能忽略高阶/全局关系；节点过度分享给正邻居可能损失自身信息。对应设计三个分支：
