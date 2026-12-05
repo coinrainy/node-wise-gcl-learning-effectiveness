@@ -1,6 +1,6 @@
 # SUGRL — Simple Unsupervised Graph Representation Learning
 
-Yujie Mo, Liang Peng, Jie Xu, Xiaoshuang Shi, Xiaofeng Zhu. AAAI 2022, 36(7), 7797–7805. [正式论文](https://ojs.aaai.org/index.php/AAAI/article/view/20748)，[PDF](https://cdn.aaai.org/ojs/20748/20748-13-24761-1-2-20220628.pdf)，[固定作者代码 367271f7](https://github.com/YujieMo/SUGRL/tree/367271f73770f759d70fe6f41d15e84b9365397b)。W005-B R9，2026-11-28。**论文核心机制及同配小图公开主训练/模型/参数/读出已核，未运行。** 核 Eq1–12、Fig2/3、Table1–3；PDF页图索引2、3、5。实际代码 train.py（ca880e97…）86–158、169–352，models/model_SUGRL.py（12cf1cfa…），args.yaml，data_unit/utils.py。未审全OGB训练/链路预测/聚类分支。 
+Yujie Mo, Liang Peng, Jie Xu, Xiaoshuang Shi, Xiaofeng Zhu. AAAI 2022, 36(7), 7797–7805. [正式论文](https://ojs.aaai.org/index.php/AAAI/article/view/20748)，[PDF](https://cdn.aaai.org/ojs/20748/20748-13-24761-1-2-20220628.pdf)，[固定作者代码 367271f7](https://github.com/YujieMo/SUGRL/tree/367271f73770f759d70fe6f41d15e84b9365397b)。2026-11-28整理。**论文核心机制及同配小图公开主训练/模型/参数/读出已核，未运行。** 核 Eq1–12、Fig2/3、Table1–3；PDF页图索引2、3、5。实际代码 train.py（ca880e97…）86–158、169–352，models/model_SUGRL.py（12cf1cfa…），args.yaml，data_unit/utils.py。未审全OGB训练/链路预测/聚类分支。 
 
 ## 完整学习方式
 作者用较低成本的多重距离比较替代双增强和学习判别器。论文MLP对原属性X产生anchor H；GCN(A,X)与MLP共享W，产生同节点结构正H^+；采样一阶邻居的H均值构成第二正H~^+。按行置换H生成真实节点负H^-，不是重新编码一张打乱属性图或混合负。以相同anchor、不同正关系建立两个triplet目标，共用随机真实负集合；结构正目标另有相对距离上界。论文Eq8/9为平方L2距离，Eq11为负距过大时的hinge（同结构正的相对间隔）。总L=ω1 L_S+ω2 L_N+L_U。无真实标签/类数参与所读原文目标；latent classes仅为理论语义说明。作者使用DGI式线性评价。
