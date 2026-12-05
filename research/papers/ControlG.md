@@ -1,7 +1,7 @@
 # ControlG — Feedback Control for Multi-Objective Graph Self-Supervision
 
 ## 身份及证据
-Karish Grover, Theodore Vasiloudis, Han Xie, Sixing Lu, Xiang Song, Christos Faloutsos. ICML 2026, PMLR306:36834–36867。[正式题录](https://proceedings.mlr.press/v306/grover26a.html)，[公开作者稿](https://arxiv.org/pdf/2602.05036)。F-R14补旧C1-026。正式PDF raw链接返回unsupported content-type，作者稿34页全文可读，核§4 Eq2–11、Alg1/2、§5 Table1/2及App.D.1/D.3，截图4/5/6/24。**作者稿完整核心及作者消融已核；正式最终全文逐项一致性、源码未核。** 非本项目直接合规GCL：任务池包含预测与重建、无普通真实节点身份负对比。保留为训练任务组织的成熟邻近方式，不默认控制理论或历史梯度研究路线。
+Karish Grover, Theodore Vasiloudis, Han Xie, Sixing Lu, Xiang Song, Christos Faloutsos. ICML 2026, PMLR306:36834–36867。[正式题录](https://proceedings.mlr.press/v306/grover26a.html)，[公开作者稿](https://arxiv.org/pdf/2602.05036)。补既有文献线索。正式PDF raw链接返回unsupported content-type，作者稿34页全文可读，核§4 Eq2–11、Alg1/2、§5 Table1/2及App.D.1/D.3，截图4/5/6/24。**作者稿完整核心及作者消融已核；正式最终全文逐项一致性、源码未核。** 非本项目直接合规GCL：任务池包含预测与重建、无普通真实节点身份负对比。保留为训练任务组织的成熟邻近方式，不默认控制理论或历史梯度研究路线。
 
 ## 完整训练组织
 共享GCN或GAT encoder，五个固定预训练任务（App.D.1 Eq13–19）：
@@ -27,4 +27,4 @@ Karish Grover, Theodore Vasiloudis, Han Xie, Sixing Lu, Xiang Song, Christos Fal
 | ControlG |81.92|66.48|84.24|96.14|
 Table2：去planner（uniform f）78.52/62.86/80.86/94.56；去controller（按f独立随机）80.28/64.96/82.96/95.52；去谱需求80.14/64.72/82.68/95.42；去干扰80.86/65.34/83.42/95.78；去两state信号77.86/61.92/79.94/94.18。作者同step预算及backbone family、验证选probe，完整方法在这几图有增益，但WikiCS Uniform80.48>ControlG80.45，Squirrel GRACE54.06>53.18，非全图最好。GRACE作者Cora68.88较许多其他研究低，不能将绝对提升外推。相同step预算不等于同总计算或累计任务曝光；App.Table9 Cora Random8.08ms/RoundRobin8.66/ControlG24.03/Uniform32.24每step，不能笼统声称分时节约全部资源。未获得代码/正式版实验一致性，不称复现。
 ## 关联认识与边界
-与F-R4 CurGL节点任务转换、gCooL预定课程、F-R5温度日程和MERIT联合任务不同，ControlG的实际创新位置是共享编码器上任务级时间资源分配。其作者消融同时提供简单随机、轮换、去反馈比较，比只展示控制器loss曲线更有价值。任务池并非本项目GCL合规框架，真实节点identity负不在原五项中，且预测重建属于不做的核心任务。仅借鉴真实学习任务时间组织这一成熟思想，不能从作者数据声称GCL专用分时方案有效，不恢复历史梯度候选或预设复杂控制器。
+与 CurGL节点任务转换、gCooL预定课程、温度日程和MERIT联合任务不同，ControlG的实际创新位置是共享编码器上任务级时间资源分配。其作者消融同时提供简单随机、轮换、去反馈比较，比只展示控制器loss曲线更有价值。任务池并非本项目GCL合规框架，真实节点identity负不在原五项中，且预测重建属于不做的核心任务。仅借鉴真实学习任务时间组织这一成熟思想，不能从作者数据声称GCL专用分时方案有效，不恢复历史梯度候选或预设复杂控制器。
