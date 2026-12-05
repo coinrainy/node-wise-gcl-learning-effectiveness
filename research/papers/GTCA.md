@@ -1,8 +1,8 @@
 # GTCA — GNN-Transformer Cooperative Architecture for Trustworthy Graph Contrastive Learning
 
 ## 身份与证据
-Jianqing Liang, Xinkai Wei, Min Chen, Zhiqiang Wang, Jiye Liang. AAAI 2025，[正式 PDF](https://ojs.aaai.org/index.php/AAAI/article/download/34054/36209)，[作者托管正式版](https://cicip.sxu.edu.cn/docs/2025-03/5286d98f64454324806f7cd3795c553d.pdf)。既有负样本对照研究已整理相关原文证据，补充核查 Eq.5–12、Algorithm 1、Table3/4、Fig4 和实际代码；不混用 arXiv:2412.16218v1 的题录作者/版本。
-[作者代码 635898bee41b73fa12026935c2978482dbee6b62](https://github.com/a-hou/GTCA/tree/635898bee41b73fa12026935c2978482dbee6b62)。完整框架与核心代码已核；未运行验证。与 B 的 GCL-GT（DOI10.3233/FAIA251521）、E 的 CL-GCL 并非同一论文。
+Jianqing Liang, Xinkai Wei, Min Chen, Zhiqiang Wang, Jiye Liang. AAAI 2025，[正式 PDF](https://ojs.aaai.org/index.php/AAAI/article/download/34054/36209)，[作者托管正式版](https://cicip.sxu.edu.cn/docs/2025-03/5286d98f64454324806f7cd3795c553d.pdf)。已核相关原文证据；另核查 Eq.5–12、Algorithm 1、Table3/4、Fig4 和实际代码。题录按正式出版版记录，不混用 arXiv:2412.16218v1 的作者/版本。
+[作者代码 635898bee41b73fa12026935c2978482dbee6b62](https://github.com/a-hou/GTCA/tree/635898bee41b73fa12026935c2978482dbee6b62)。完整框架与核心代码已核；未运行验证。GTCA 与 GCL-GT（DOI 10.3233/FAIA251521）及 CL-GCL 是不同论文。
 
 ## 完整学习框架
 - 相同原图 A,X 输入两套参数不共享的编码器：GCN 负责局部图聚合；NodeFormer 负责全局关系建模。无额外图增强步骤，不等同无 dropout 或随机注意力。
@@ -32,5 +32,5 @@ Table4：
 | GTCA |82.5|69.7|92.5|79.2|90.5|
 NCLA 的 WikiCS 和 Computers 更高，Photo 与 SUGRL 持平。作者正确正样本比例随 k 变化（Fig4），不能说始终超过80%。同类比例用真实标签作后验诊断；理论中交集质量/分布假设与损失界不能自动证明真实语义正确。替换编码器改变容量、传播、采样关系和最终融合，不是单一关系判断的匹配因果消融。无项目新增实验。
 
-## F 关联认识
-不同编码器既共同构造任务又共同被任务更新，比仅在最终层拼接更完整。与 CaliGCL 的额外判别器交替校准不同，与 ASPECT 根据任务损失确定融合门控不同，与 GraphECL 跨 GNN/MLP 最终只读 MLP 不同。保留真实异节点负及两模型协作思想；实际训练分块、关系自包含/空集合及选参边界需要单独补核，不能把修代码当论文新贡献。不定题、不自动转为正样本选择专题。
+## 与相关方法的关系
+不同编码器既共同构造任务又共同被任务更新，比仅在最终层拼接更完整。与 CaliGCL 的额外判别器交替校准不同，与 ASPECT 根据任务损失确定融合门控不同，与 GraphECL 跨 GNN/MLP 最终只读 MLP 不同。保留真实异节点负及两模型协作的完整设计事实；实际训练分块、关系自包含/空集合及选参边界仍需单独核查。不能把修正代码当作论文新贡献。
