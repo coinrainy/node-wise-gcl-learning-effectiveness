@@ -1,7 +1,7 @@
 # BalanceGCL — Graph Contrastive Learning with Balanced Hard Negatives and Fine-grained Semantic-aware Positives
 
-Hongshan Pu, Haoxu Zhang, Ye Liu, Hongmin Cai. AAAI-26. [正式论文PDF](https://ojs.aaai.org/index.php/AAAI/article/download/39674/43635)，[作者代码](https://github.com/YeLiu-Lab/BalanceGCL)。  
-证据状态：正式论文全文方法已核；本轮未核作者代码。
+Hongshan Pu, Haoxu Zhang, Ye Liu, Hongmin Cai. AAAI-26. [正式论文PDF](https://ojs.aaai.org/index.php/AAAI/article/download/39674/43635)，[作者代码](https://github.com/YeLiu-Lab/BalanceGCL)。 
+证据状态：正式论文全文方法已核；本次核查未核作者代码。
 
 ## 1. 负样本对象与生成方式
 
