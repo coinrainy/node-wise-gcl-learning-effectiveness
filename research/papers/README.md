@@ -53,6 +53,7 @@
 | [CL-OND](CL_OND.md) | Neurocomputing 2025正式全文Eq1–13及消融；相邻快照多正样本邻居对比、非邻居真实节点负；动态非重叠社区、类别数依赖、非冻结线性 |
 | [COIN](COIN.md) | 多模块职责；正式全文及部分固定代码已核，实际梯度detach/缺失类/真实类数输入及test选参疑点，作者表待核 |
 | [COLES](COLES.md) | NeurIPS2021；正关系图与随机负关系图共同训练，block-contrastive、负样本几何平均及固定SSGC代码已核；少样本评价，非项目统一协议 |
+| [PamC](PamC.md) | Neurocomputing2023；软聚类meta-node代理全部负样本组合，正边稀疏比较＋meta-node负比较；图聚类方法，K预设、AE初始化，非直接合规节点GCL |
 | [Community-CL](Community_CL.md) | Entropy2023正式全文、成员分配列对比；社区检测/真实类数/重构边界，非直接合规节点方法 |
 | [ConCur](ConCur.md) | 部分已核：出版社摘要/引言、三路及课程记忆库意图；全文/实际负目标/源码待核 |
 | [Contrast-Reg](Contrast_Reg.md) | 辅助判别；TMLR正式全文及作者消融已核，官方实现、具体基础方法集成和选参待核 |
