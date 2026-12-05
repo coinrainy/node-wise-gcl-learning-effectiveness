@@ -1,6 +1,6 @@
 # Community-CL — An Enhanced Community Detection Algorithm Based on Contrastive Learning
 
-Huang, Xu, Zhuo. Entropy 2023, 25(6):864. [DOI](https://doi.org/10.3390/e25060864)、[正式出版PDF镜像](https://pdfs.semanticscholar.org/3f8d/94dae46eee2d37ae41158b7685c04654b94e.pdf)。W005-E14-M1。**邻近机制：社区检测而非冻结节点分类；使用真实类别数确定社区头维度。** 本轮核原文§3.1–3.5、Algorithm1/2、Table4及PDF截图索引4–8、11–12。正式网页PDF下载不可读时使用上述正式版镜像；未取得作者实现，未运行。
+Huang, Xu, Zhuo. Entropy 2023, 25(6):864. [DOI](https://doi.org/10.3390/e25060864)、[正式出版PDF镜像](https://pdfs.semanticscholar.org/3f8d/94dae46eee2d37ae41158b7685c04654b94e.pdf)。14-M1。**邻近机制：社区检测而非冻结节点分类；使用真实类别数确定社区头维度。** 本次核查核原文§3.1–3.5、Algorithm1/2、Table4及PDF截图索引4–8、11–12。正式网页PDF下载不可读时使用上述正式版镜像；未取得作者实现，未运行。
 
 ## 完整学习方式
 作者明确继承视觉 Contrastive Clustering（AAAI2021）列向量对比思想，而非将社区成员简单平均为中心。作者参考文献42列gCooL（WWW2022），两者不同：gCooL的community目标为节点—社区中心，Community-CL比较社区成员分配向量。
@@ -18,4 +18,4 @@ Table4 NMI（作者社区检测，不是分类accuracy）：
 |Amazon-Photo|.7140|.3824|.5752|
 |Amazon-Computers|.5506|.4678|.4804|
 |Coauthor-CS|.7519|.6432|.7243|
-作者报告四图双头均优于去除任一头的变体；仅节点路径改用k-means读出，与完整argmax不同，不能视为严格相同最终读出的机制隔离。Cora ARI仅社区.4051高于仅节点.3847，与正文笼统称节点较好不能完全等同。Table3不同增强参数的NMI与Table4 Cora值并不相同，不跨配置拼接。作者未提供严格未知真实类数、冻结节点线性分类或本项目直接结果；代码待核，实际分母、温度及熵公式边界保留。可发展资产是**群体成员关系本身成为群体比较对象**，不是预设复用GAE增强、真类数、均衡聚类目标或视觉聚类方法。无新实验。
+作者报告四图双头均优于去除任一头的变体；仅节点路径改用k-means读出，与完整argmax不同，不能视为严格相同最终读出的机制隔离。Cora ARI仅社区.4051高于仅节点.3847，与正文笼统称节点较好不能完全等同。Table3不同增强参数的NMI与Table4 Cora值并不相同，不跨配置拼接。作者未提供严格未知真实类数、冻结节点线性分类或本项目直接结果；代码待核，实际分母、温度及熵公式边界保留。可发展资产是**群体成员关系本身成为群体比较对象**，不是预设复用GAE增强、真类数、均衡聚类目标或视觉聚类方法。
