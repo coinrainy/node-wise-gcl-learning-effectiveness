@@ -1,6 +1,6 @@
 # MUSE — Multi-View Contrastive Learning for Heterophilic Graphs
 
-Mengyi Yuan, Minjie Chen, Xiang Li. CIKM 2023 pp.3094–3103，[DOI](https://doi.org/10.1145/3583780.3614985)；正式题名含“via Information Reconstruction”，见[DBLP](https://dblp.org/rec/conf/cikm/YuanCL23)。本次核查实核为[作者预印本 arXiv:2307.16026v1](https://arxiv.org/pdf/2307.16026)（2023-07-29），正式ACM全文访问受限。**预印本核心学习方式已核，正式版差异和源码未核。** 原文§4–5、Eq3–18、Table2、Fig2/3，截图索引2–7。[匿名代码入口](https://anonymous.4open.science/r/MUSE-BD4B)不可访问，不宣称作者未发布代码或已复现。14-M1：覆盖审查发现的实际遗漏，是FOSSIL特征/结构分离及融合控制器的直接相关先例和作者比较对象；主要服务F专题，同时作为成员集合任务之外的表示学习对照。不是群体级对比论文。
+Mengyi Yuan, Minjie Chen, Xiang Li. CIKM 2023 pp.3094–3103，[DOI](https://doi.org/10.1145/3583780.3614985)；正式题名含“via Information Reconstruction”，见[DBLP](https://dblp.org/rec/conf/cikm/YuanCL23)。本次核查实核为[作者预印本 arXiv:2307.16026v1](https://arxiv.org/pdf/2307.16026)（2023-07-29），正式ACM全文访问受限。**预印本核心学习方式已核，正式版差异和源码未核。** 原文§4–5、Eq3–18、Table2、Fig2/3，截图索引2–7。[匿名代码入口](https://anonymous.4open.science/r/MUSE-BD4B)不可访问，不宣称作者未发布代码或已复现。该论文是FOSSIL特征/结构分离及融合控制器的直接相关先例和作者比较对象，同时可作为成员集合学习之外的表示学习对照。它不是群体级对比论文。
 
 ## 完整学习组织（以下以v1为准）
 语义视图使用同一GNN f(X,I)，只学习节点自身属性；全图共享随机列mask得到f(X~,I)。结构（作者称contextual）视图f(X,A)，固定X、随机边mask得到f(X,A~)，与属性视图共享encoder参数；两层GCN及两层MLP投影。
