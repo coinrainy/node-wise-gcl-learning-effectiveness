@@ -1,6 +1,6 @@
 # UGCL — Uncertainty-guided Graph Contrastive Learning from a Unified Perspective
 
-证据状态：正式论文主文核心机制、结果及消融已核；附录、官方实现、K的实际选择、反馈梯度/读出等未认证。IJCAI 2025，[正式PDF](https://ijcai.org/proceedings/2025/0629.pdf)，DOI 10.24963/ijcai.2025/629。B-R5作为不确定性同时参与关系形成和负目标的关联补充，读取§3 Eq5–17、Fig1、Table2及消融，不是依据摘要建档。
+证据状态：正式论文主文核心机制、结果及消融已核；附录、官方实现、K的实际选择、反馈梯度/读出等未认证。IJCAI 2025，[正式PDF](https://ijcai.org/proceedings/2025/0629.pdf)，DOI 10.24963/ijcai.2025/629。不确定性同时参与关系形成和负目标，读取§3 Eq5–17、Fig1、Table2及消融；该记录基于正文而非仅凭摘要。
 
 ## 完整学习方式
 原图A、X经共享两层GCN得到Z，K-means中心用于计算各节点到全部中心距离的标准差σ_j；作者将较小标准差解释为中心归属不确定。Eq7式的成对量U_ij=exp(−||z_i−z_j||σ_j/C)，C=1。它结合距离与节点不确定性，具有方向性，不能当成真负概率；乘积为0即可U=1，不要求两个因子同时很小，正文部分σ索引有歧义。
