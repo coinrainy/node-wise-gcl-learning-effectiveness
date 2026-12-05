@@ -115,12 +115,12 @@ Reported accuracy:
 
 These are author-reported results, not a reproduction in this project.
 
-## 7. Position in W005-F C1-C6
+## 7. Method design observations
 
-- **C3:** one shared node representation; no separate training-only reference readout.
-- **C4:** no independent group/global representation task; the multiple views remain views of the same node-level objective.
-- **C5:** pair uncertainty changes how each anchor treats its real negative nodes.
-- **C6:** the same uncertainty measure jointly controls edge retention in view construction and negative weights during training. This is a cross-component coordination mechanism, not an epoch-level curriculum.
+- The method uses one shared node representation and no separate training-only reference readout.
+- It does not introduce an independent group/global representation task; the multiple views remain views of the same node-level objective.
+- Pair uncertainty changes how each anchor treats its real negative nodes.
+- The same uncertainty measure jointly controls edge retention in view construction and negative weights during training. This is a cross-component coordination mechanism, not an epoch-level curriculum.
 
 ## 8. Relevance and limitations
 
@@ -133,4 +133,4 @@ UGCL is a strong cross-W asset for both F and B:
 
 The cluster-count choice remains unresolved, and the formula/text mismatch in U_ij should be preserved rather than silently corrected. Its main contribution is the coordination of augmentation and negative weighting, not multi-task learning in the strict sense.
 
-**Current judgment:** a valuable C5/C6 method and a useful bridge to W005-B negative-learning research. It should be reused across B/F rather than interpreted as a separate semantic multi-task framework.
+**Current judgment:** a useful method for studying how pair uncertainty coordinates view construction and real-negative weighting. Its contribution is not a separate semantic multi-task framework.
