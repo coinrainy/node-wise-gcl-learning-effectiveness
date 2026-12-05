@@ -1,6 +1,6 @@
 # AMPGCL — Learning from Feature and Global Topology: Adaptive Multi-View Parallel Graph Contrastive Learning
 
-Yumeng Song, Xiaohua Li, Fangfang Li, Ge Yu. Mathematics 2024, 12(14), 2277 (2024-07-21). [DOI](https://doi.org/10.3390/math12142277)、[正式HTML](https://www.mdpi.com/2227-7390/12/14/2277)、[固定作者代码f90ca32](https://github.com/yumengs-exp/AMPGCL/tree/f90ca3210f27120c1f99f5946b106080f655fbfd)。W005-E R13。**正式原文§4–5、Eq14–23、Tables2/5和公开主训练/模型/工具代码已核；未运行。** 与[ASP2023](ASP_2023.md)组织相近，公开代码README也提及ASP；不声称已证实代码历史继承。预测辅助不是本项目默认核心路线。
+Yumeng Song, Xiaohua Li, Fangfang Li, Ge Yu. Mathematics 2024, 12(14), 2277 (2024-07-21). [DOI](https://doi.org/10.3390/math12142277)、[正式HTML](https://www.mdpi.com/2227-7390/12/14/2277)、[固定作者代码f90ca32](https://github.com/yumengs-exp/AMPGCL/tree/f90ca3210f27120c1f99f5946b106080f655fbfd)。**正式原文§4–5、Eq14–23、Tables2/5和公开主训练/模型/工具代码已核；未运行。** 与[ASP2023](ASP_2023.md)组织相近，公开代码README也提及ASP；不声称已证实代码历史继承。预测辅助不是本项目默认核心路线。
 
 ## 完整原文机制
 原图与固定cosine属性KNN图。以局部拓扑、原图多hop全局特征序列的H-Transformer表示以及属性图表示作为不同来源。局部拓扑Z2与全局拓扑项组合成Z1；原图属性模块Z3与属性KNN传播项组合成Z4。Eq14–19分别对(Z1,Z2)、(Z3,Z4)、(Z2,Z3)做节点级实例对比；文字明确其他真实节点为负，实际代码亦保留真实异节点。原文部分对比分母字面将候选写成j,j配对而非anchor i与j，不能把印刷式当正确实现。
@@ -15,10 +15,7 @@ Yumeng Song, Xiaohua Li, Fangfang Li, Ge Yu. Mathematics 2024, 12(14), 2277 (202
 ## 作者结果
 Table2 ASP→AMPGCL Cora82.48→84.54、CiteSeer70.76→74.72、PubMed79.29→83.37、Computers87.89→88.30、Photo93.62→93.82。作者表是完整框架比较，H-Transformer、属性/结构组合和辅助目标同时变化。Table5 lambda=0/.2/.4/1：Cora83.78/83.68/83.53/84.54，CiteSeer73.83/74.37/74.20/74.19，PubMed83.04/83.28/83.52/83.22；Cornell64.59/75.68/71.62/66.80。Table2与Table5配置/表值分别保留，不拼接成同次试验，不以测试表选项目超参。Fig8文字比较多视图loss及去feature-topology辅助目标，作者指出异配收益更明显。不能从作者配方推断预测头的节点特异性贡献、或实际分类增益必由关系差异造成。
 
-## 可发展资产
-ASP以共同原图表示连接模块，AMPGCL保留这种组织并利用两类成员关系的差异提供额外学习信号，ASP-adaptive则取消直接跨模块目标并改变组合。与F的GTCA共同判断关系证据、ASPECT的节点条件融合、FB-GCL直接训练融合表示不同。值得研究来源不一致是互补信息还是需要协调的关系，并考虑作用于不同实际任务；不预设采用Jaccard、预测器、Transformer、额外传播、谱/重理论或多个模块。真实传统节点负、未知真类数及严格冻结测试边界保持。无实验。
-
-## R3-6 R7：与ASP、HomoGCL的前序关系及贡献边界（2026-11-30）
+## 补充核查：与ASP、HomoGCL的前序关系及贡献边界（2026-11-30）
 
 MDPI正式全文的Related Work明确将ASP与HomoGCL列为针对图同配/异配问题的GCL方法，并在§2.2、§2.3讨论二者；作者在§2.2指出，feature与structural topology独立学习会忽略两类分布差异，并提出AMPGCL通过多视图自适应组合特征分布和拓扑分布。
 
