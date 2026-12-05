@@ -1,6 +1,6 @@
 # HBNM / HCL — Contrastive Learning with Hard Negative Samples
 
-ICLR 2021, Robinson et al. [论文](https://arxiv.org/abs/2010.04592) · [v2 正文](https://arxiv.org/html/2010.04592v2) · [作者代码固定版本](https://github.com/joshr17/HCL/tree/7b4647fac271c78a2a9d619fe3f2929ecfaf33df)。B10-F2 核 §3.1、§5–6、附录B 及 image/main.py、graph/deepinfomax.py、graph/losses.py。跨领域基础；原论文图实验为图级 InfoGraph，不是无监督节点级分类。
+ICLR 2021, Robinson et al. [论文](https://arxiv.org/abs/2010.04592) · [v2 正文](https://arxiv.org/html/2010.04592v2) · [作者代码固定版本](https://github.com/joshr17/HCL/tree/7b4647fac271c78a2a9d619fe3f2929ecfaf33df)。补充核查 核 §3.1、§5–6、附录B 及 image/main.py、graph/deepinfomax.py、graph/losses.py。跨领域基础；原论文图实验为图级 InfoGraph，不是无监督节点级分类。
 
 ## 完整机制
 图像实现保留共享 ResNet 编码器、两增强、归一化投影、同实例正及其他真实实例负。困难分布 qβ∝exp(βl)p；对正分布也作相应倾斜，以重要性采样估计目标，再扣除潜在同类质量。β控制困难程度，β=0在匹配先验及实现下回到 DCL。image/main.py criterion 28–54 行：令 z_j=exp(l_j)，a_j=exp(βl_j)/Σexp(βl_k)，M=Σa_j z_j，H=N M（sum(imp*neg)/mean(imp)），G=max((H−NπP)/(1−π),N exp(−1/t))，L=log(P+G)−log P。无 detach；并非先选 top-k 难负或固定负权。代码 estimator=easy 为普通负和；可选向下 anneal。理论混合关系的先验与重要性权归一需区分，不能不经验证就移植到图相关候选。默认 τ+=.1、β=1、t=.5；训练读取真实标签只用于评价/类别数打印，不能据此认证先验完全独立于真实类别数。图像预训练每100轮报告测试 kNN、保存；严格选参隔离未核。
