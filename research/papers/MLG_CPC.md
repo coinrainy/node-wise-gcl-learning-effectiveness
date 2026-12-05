@@ -8,7 +8,7 @@
 - **Official paper:** https://www.ijcai.org/proceedings/2023/0513.pdf
 - **Evidence status:** Full paper, method equations, algorithm, experimental setup and ablations checked. No author code repository was found in the current search. This is an adjacent graph-clustering method, not a confirmed node-classification GCL method.
 
-> **Name disambiguation:** MLG-CPC is distinct from the E-branch asset MLGCL (*Multi-level Graph Contrastive Learning*, Neurocomputing 2024). Their titles and learning organizations differ; do not merge the two documents.
+> **Name disambiguation:** MLG-CPC is distinct from the separately documented MLGCL (*Multi-level Graph Contrastive Learning*, Neurocomputing 2024). Their titles and learning organizations differ; do not merge the two documents.
 
 ## 1. Research motivation and framework
 
