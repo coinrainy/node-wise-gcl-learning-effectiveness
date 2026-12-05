@@ -37,7 +37,7 @@ The following are therefore unverified:
 
 CGKS is a strong conceptual reference for cross-scale graph-view interaction, but it cannot yet be counted as direct evidence that ordinary homophilous attributed-graph node GCL can preserve the project's real-node negative objective and frozen linear evaluation.
 
-## 5. Relation to existing W005-E assets
+## 5. Relation to existing assets
 
 - **StructComp / IGCL-CS:** use graph coarsening or community partitions to alter the training object; CGKS's available abstract emphasizes a graph pyramid and pairwise interactions between coarse graph views.
 - **HPoolGCL:** learns cross-granularity graph representations using hierarchical pooling; CGKS instead emphasizes topology-aware coarsening and pairwise cross-scale synergy.
