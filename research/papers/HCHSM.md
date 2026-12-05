@@ -1,6 +1,6 @@
 # HCHSM — Hierarchically Contrastive Hard Sample Mining for Graph Self-supervised Pre-training
 
-Wenxuan Tu, Sihang Zhou, Xinwang Liu, Chunpeng Ge, Zhiping Cai, Yue Liu. *IEEE Transactions on Neural Networks and Learning Systems* 35(11), 16748–16761 (November 2024). [DOI](https://doi.org/10.1109/TNNLS.2023.3297607). [作者论文PDF](https://lab-ant.github.io/Papers/2024/Hierarchically_Contrastive_Hard_Sample_Mining_for_Graph_Self-Supervised_Pretraining.pdf)，[作者代码仓库](https://github.com/WxTu/HCHSM)。W005-B R15/R16，2026-11-28。**论文方法框架及公开仓库中主要训练、模型、判别器代码已静态核查；未运行。仓库README称完整代码将后续发布，当前文件不等于完整复现包。**
+Wenxuan Tu, Sihang Zhou, Xinwang Liu, Chunpeng Ge, Zhiping Cai, Yue Liu. *IEEE Transactions on Neural Networks and Learning Systems* 35(11), 16748–16761 (November 2024). [DOI](https://doi.org/10.1109/TNNLS.2023.3297607). [作者论文PDF](https://lab-ant.github.io/Papers/2024/Hierarchically_Contrastive_Hard_Sample_Mining_for_Graph_Self-Supervised_Pretraining.pdf)，[作者代码仓库](https://github.com/WxTu/HCHSM)。/R16，2026-11-28。**论文方法框架及公开仓库中主要训练、模型、判别器代码已静态核查；未运行。仓库README称完整代码将后续发布，当前文件不等于完整复现包。**
 
 ## 1. 完整学习方式
 
@@ -41,8 +41,7 @@ HCHSM采用多层次互信息判别任务，并逐级筛选困难节点。它不
 - **任务协同**：全局图、局部子图、节点个体三种比较任务有嵌套样本范围和不同参照对象，三个损失共同更新两路编码器；它提供了“任务间共享表示、逐级聚焦不同难度对象”的完整实例。
 - **局限**：其负样本类型与本项目核心节点级实例竞争不同；公开实现与论文/实验协议尚未完成逐项复现核查；不能据此声称对冻结线性分类有可直接迁移的增益。
 
-本轮仅静态核查论文与公开代码，不运行训练、不使用Suitable结果、不正式选题。
-
+本次核查仅静态核查论文与公开代码，不运行训练、不使用Suitable结果、不正式选题。
 
 ## 5. 作者层次任务消融的具体结果（主题四第三轮补核）
 
@@ -66,4 +65,4 @@ HCHSM采用多层次互信息判别任务，并逐级筛选困难节点。它不
 
 **项目边界仍然不变：** 上述结果支持作者的层次判别与困难节点选择配方，但HCHSM负对象主要是特征行打乱形成的corrupted views，损失为BCE而非传统真实节点InfoNCE。它是多粒度任务组织的邻近参考，不是保留传统节点负样本的直接候选。
 
-来源：[作者正式论文PDF](https://lab-ant.github.io/Papers/2024/Hierarchically_Contrastive_Hard_Sample_Mining_for_Graph_Self-Supervised_Pretraining.pdf)，Table II、Table IV、Fig.4。公开代码仍不是完整复现包；本轮未运行。
+来源：[作者正式论文PDF](https://lab-ant.github.io/Papers/2024/Hierarchically_Contrastive_Hard_Sample_Mining_for_Graph_Self-Supervised_Pretraining.pdf)，Table II、Table IV、Fig.4。公开代码仍不是完整复现包；本次核查未运行。
