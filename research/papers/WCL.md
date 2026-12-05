@@ -1,5 +1,5 @@
 # WCL — Difficulty-Based Sampling for Debiased Contrastive Representation Learning
-Taeuk Jang, Xiaoqian Wang, CVPR 2023, pp.24039–24048. DOI 10.1109/CVPR52729.2023.02302. [正式原文](https://openaccess.thecvf.com/content/CVPR2023/papers/Jang_Difficulty-Based_Sampling_for_Debiased_Contrastive_Representation_Learning_CVPR_2023_paper.pdf)。F-R5 2026-11-28。**原文核心机制已核、实际代码未核**，跨领域图像/表格对比学习资产，非GCL论文。核§4、§5.2、Fig2、Alg1、§6.1及Table1，PDF截图索引3、4成功，索引5返回403。定向检索题名/作者/WCL未定位可确认官方实现，不声称未发布。未运行。
+Taeuk Jang, Xiaoqian Wang, CVPR 2023, pp.24039–24048. DOI 10.1109/CVPR52729.2023.02302. [正式原文](https://openaccess.thecvf.com/content/CVPR2023/papers/Jang_Difficulty-Based_Sampling_for_Debiased_Contrastive_Representation_Learning_CVPR_2023_paper.pdf)。2026-11-28整理。**原文核心机制已核、实际代码未核**，跨领域图像/表格对比学习资产，非GCL论文。核§4、§5.2、Fig2、Alg1、§6.1及Table1，PDF截图索引3、4成功，索引5返回403。定向检索题名/作者/WCL未定位可确认官方实现，不声称未发布。未运行。
 ## 学习目的与完整框架
 作者借鉴去偏对比DCL、困难负重要性采样HCL以及监督去偏中相对难度的思想。与只用主编码器当前相似度度量困难不同，刻意训练一个倾向容易负对象的辅助编码器Eb，用其当前距离与主编码器Ed的距离对比，影响主编码器的真实负竞争。两编码器同结构、随机初始化、并行更新，不是EMA或两来源观察。
 - 输入mini-batch真实图像，anchor的增强为正，其他真实实例为负，两编码器接收相同身份对象，分别在自身空间编码。§4.1设单位球/温度尺度；论文将编码器输出统一记E，具体projection结构未取得代码核实。
