@@ -93,7 +93,7 @@ CGWD does **not** retain the traditional other-real-node embedding negative pool
 |---|---|---|---|
 | **CGWD** | Other pseudo-cluster centroids | Yes, cluster-centroid contrast across views and within view | Node and cluster tasks have distinct anchors/negative objects, but no traditional node negatives |
 | **S3-CL (E)** | Other real nodes selected by different DPMM pseudo-prototypes | Node-to-prototype semantic contrast | Retains real node negatives and adds a separate prototype objective |
-| **HALO (F-R29)** | Other real nodes in the cross-view denominator, weighted by assignment discrepancy | Swapped assignment consistency, not centroid contrast | Cluster relation changes pair weights while retaining node negatives |
+| **HALO ()** | Other real nodes in the cross-view denominator, weighted by assignment discrepancy | Swapped assignment consistency, not centroid contrast | Cluster relation changes pair weights while retaining node negatives |
 | **gCooL (E)** | Other real nodes | Node-to-community objective | Node and group objectives coexist, but original K settings are category-dependent |
 | **IGCL-CS (E)** | Community centroids replace node negatives | Community-level competition | Group-level comparison unit replaces the node negative pool |
 
