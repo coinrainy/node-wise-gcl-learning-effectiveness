@@ -1,6 +1,6 @@
 # FNC — Boosting Contrastive Self-Supervised Learning with False Negative Cancellation
 
-Tri Huynh, Simon Kornblith, Matthew R. Walter, Michael Maire, Maryam Khademi. WACV 2022。[CVF原文](https://openaccess.thecvf.com/content/WACV2022/papers/Huynh_Boosting_Contrastive_Self-Supervised_Learning_With_False_Negative_Cancellation_WACV_2022_paper.pdf)，[固定实现 adf5da5d](https://github.com/google-research/fnc/tree/adf5da5d0b9e62a090c0bbf7db52e6195dc6daad)。**跨领域视觉SSL**，R8核§3.2/4.1 Eq2–3、Fig4–5/Table1/3及objective.py/run.py/README。不是GCL效果。原文两策略与公开默认代码区分。
+Tri Huynh, Simon Kornblith, Matthew R. Walter, Michael Maire, Maryam Khademi. WACV 2022。[CVF原文](https://openaccess.thecvf.com/content/WACV2022/papers/Huynh_Boosting_Contrastive_Self-Supervised_Learning_With_False_Negative_Cancellation_WACV_2022_paper.pdf)，[固定实现 adf5da5d](https://github.com/google-research/fnc/tree/adf5da5d0b9e62a090c0bbf7db52e6195dc6daad)。**跨领域视觉SSL**，核§3.2/4.1 Eq2–3、Fig4–5/Table1/3及objective.py/run.py/README。不是GCL效果。原文两策略与公开默认代码区分。
 
 ## 学习方式
 SimCLR v2式ResNet50、3层MLP投影，随机图像裁剪、颜色及模糊；同图像两个主观察为正，不同真实图像为负。为anchor同一图像生成额外support crops，以当前表示的最大或平均余弦相似度评分真实负。按top-k/阈值或交集选F。每批随当前编码器重新选择，没有持久的未知关系标签。
