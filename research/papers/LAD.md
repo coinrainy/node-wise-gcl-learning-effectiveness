@@ -1,6 +1,6 @@
 # LAD — Local augmentation and debiasing for graph contrastive learning
 
-Shihao Gao, Lingling Li, Zhongwei Xiong, Taisong Jin. *Neurocomputing* 661, Article 131954 (14 January 2026). [DOI: 10.1016/j.neucom.2025.131954](https://doi.org/10.1016/j.neucom.2025.131954)，[出版社页面](https://www.sciencedirect.com/science/article/pii/S0925231225026268)。  
+Shihao Gao, Lingling Li, Zhongwei Xiong, Taisong Jin. *Neurocomputing* 661, Article 131954 (14 January 2026). [DOI: 10.1016/j.neucom.2025.131954](https://doi.org/10.1016/j.neucom.2025.131954)，[出版社页面](https://www.sciencedirect.com/science/article/pii/S0925231225026268)。 
 证据状态：正式摘要、引言和可见方法章节入口已核；完整方法公式、Algorithm 1内容、作者代码和完整实验协议未取得。不能将摘要/引言线索升级为精确损失或实现事实。
 
 ## 1. 已核的学习思路
@@ -40,8 +40,8 @@ Shihao Gao, Lingling Li, Zhongwei Xiong, Taisong Jin. *Neurocomputing* 661, Arti
 
 ## 4. 对本项目的适配判断
 
-LAD是直接节点级GCL的相关工作，其负样本机制与视图生成有紧密联系，值得纳入B方向知识地图。但项目不以图增强为默认创新入口；更重要的是，当前证据尚不能判断它具体如何改变InfoNCE分母、真实节点负样本保留方式和编码器梯度。
+LAD是直接节点级GCL的相关工作，其负样本机制与视图生成有紧密联系，值得纳入负样本学习方向知识地图。但项目不以图增强为默认创新入口；更重要的是，当前证据尚不能判断它具体如何改变InfoNCE分母、真实节点负样本保留方式和编码器梯度。
 
 因此当前将其记为**直接相关、关键损失机制部分已核**，不作为已完整理解或可直接复现的方法底座。若未来某个方法发展确实依赖局部假负关系与视图生成的联动，再定向取得全文公式/代码，优先确认真实节点负池、负项权重和梯度路径。
 
-本轮未运行、未复现。
+本次核查未运行、未复现。
