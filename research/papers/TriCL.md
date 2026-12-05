@@ -1,6 +1,6 @@
 # TriCL — I'm Me, We're Us, and I'm Us: Tri-directional Contrastive Learning on Hypergraphs
 
-Dongjin Lee, Kijung Shin. AAAI 2023, 37(7), 8456–8464. [正式原文](https://ojs.aaai.org/index.php/AAAI/article/download/26019/25791)、[DOI](https://doi.org/10.1609/aaai.v37i7.26019)、[固定作者代码22ecbc2](https://github.com/wooner49/TriCL/tree/22ecbc2d9df59fd39cbc09d0f6dfa7d7f134a4c5)。W005-E R8。**完整核心机制已核（正式原文§3–4、Eq1–7、Fig1、Table2–3与公开主训练、编码、投影、损失和冻结评价代码）；未运行。** 原文截图索引2/3/6成功，5受网页验证限制，Table2以可读正文核查；复用[历史H²CL/TriCL对照](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_H2CL_MECHANISM_REVIEW_2026-11-26.md)。与[H²CL](H2CL.md)有实际代码继承关系。超图任务是邻近机制，不把共引Cora-C当Planetoid Cora或直接外推普通图。
+Dongjin Lee, Kijung Shin. AAAI 2023, 37(7), 8456–8464. [正式原文](https://ojs.aaai.org/index.php/AAAI/article/download/26019/25791)、[DOI](https://doi.org/10.1609/aaai.v37i7.26019)、[固定作者代码22ecbc2](https://github.com/wooner49/TriCL/tree/22ecbc2d9df59fd39cbc09d0f6dfa7d7f134a4c5)。2026-11-28整理。**完整核心机制已核（正式原文§3–4、Eq1–7、Fig1、Table2–3与公开主训练、编码、投影、损失和冻结评价代码）；未运行。** 原文截图索引2/3/6成功，5受网页验证限制，Table2以可读正文核查；与H²CL存在实际代码继承关系，具体机制差异见本文件后文。与[H²CL](H2CL.md)有实际代码继承关系。超图任务是邻近机制，不把共引Cora-C当Planetoid Cora或直接外推普通图。
 
 ## 端到端机制
 输入真实超图关联H、节点属性X。一个超边e是可以包含多个节点的原生群体；一个节点可以属于多个群体，非互斥社区。原文§2比较gCooL，指出社区划分与原生重叠群体的信息组织不同。两视图独立mask原始关联及属性维度；共享hypergraph encoder由节点→群体及群体→节点两次聚合形成P、Q，式2/3默认按接收对象均值、独立W_E/W_V、PReLU；默认单层。节点和群体分别经独立的两层ELU投影头得Z/Y。
@@ -16,4 +16,4 @@ Dongjin Lee, Kijung Shin. AAAI 2023, 37(7), 8456–8464. [正式原文](https://
 - 固定epochs、默认5个预训练seed，每encoder 20个划分；原始图model.eval、evaluation detach、独立线性头固定轮数并计算train/val/test，未见默认test选择预训练checkpoint；完整外部选参未核。真标签及类别数仅用于评价/聚类，训练仅X/H。作者§4普通图基线使用超图clique expansion，不能将其结果视为同一普通图原始数据比较。
 
 ## 作者实验、研究价值
-正式稿Table2 Cora-C/CiteSeer/DBLP：仅节点80.23/70.28/90.88；仅群体79.69/71.02/88.60；仅成员76.76/63.98/63.95；节点+群体81.45/71.38/90.94；完整81.57/72.02/91.12。全三项在7图中6图最佳，NTU2012仅节点+群体75.25略优完整75.23；成员项增量有些较小，不称普遍显著。Table3 TriCL-Sub随机k=2平均性能下降0.65%（作者定义平均相对下降），仅此任务和配方证据，非一般困难负无价值。作者数据是超图。与gCooL节点到互斥社区中心、DCMSL固定组均值对比、FOSSIL子图整体匹配的实际区别：成员作为独立跨类型关系对象、可以重叠，群体经encoder参与节点表示，三种实际比较职责共同训练。不把额外成员目标或超图构造直接当项目新方法；历史W004自身辅助近似收益及局部竞争反例仍需保留，发展时明确实际任务互补和严格同读出对照。无新增训练。
+正式稿Table2 Cora-C/CiteSeer/DBLP：仅节点80.23/70.28/90.88；仅群体79.69/71.02/88.60；仅成员76.76/63.98/63.95；节点+群体81.45/71.38/90.94；完整81.57/72.02/91.12。全三项在7图中6图最佳，NTU2012仅节点+群体75.25略优完整75.23；成员项增量有些较小，不称普遍显著。Table3 TriCL-Sub随机k=2平均性能下降0.65%（作者定义平均相对下降），仅此任务和配方证据，非一般困难负无价值。作者数据是超图。与gCooL节点到互斥社区中心、DCMSL固定组均值对比、FOSSIL子图整体匹配的实际区别：成员作为独立跨类型关系对象、可以重叠，群体经encoder参与节点表示，三种实际比较职责共同训练。不把额外成员目标或超图构造直接当项目新方法；既有自身属性辅助对照和局部竞争反例也应作为基线参照，发展时明确实际任务互补和严格同读出对照。无新增训练。
