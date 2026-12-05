@@ -52,7 +52,7 @@ L=L_{mp\leftrightarrow mp\_aggregate}+L_{sc\leftrightarrow mp\_aggregate}.
 
 但公开代码的验证流程有明显测试集泄漏：validate 每个预训练 epoch 都计算 validation 和 test 指标；主脚本再用 metric.sum()（包含 test macro-F1、micro-F1 和 AUC）选择最佳预训练 epoch。故不能把该代码的结果当作严格 test-isolated 的冻结线性评价证据。
 
-## 4. 对 W005-F 的价值与边界
+## 4. 对 的价值与边界
 
 NHGMI 对 F 的主要价值是提供一个明确的**节点级候选样本集合按节点相似度定制**的实例：
 - 与 CurGL 不同，它没有把不同节点分配给不同训练任务，而是在同一对比目标中为每个节点分别选择正负样本；
