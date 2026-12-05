@@ -1,6 +1,6 @@
 # GRAPE — 关系发现与正负学习职责
 WWW 2024，DOI 10.1145/3589334.3645327。状态：作者公开核心训练/目标/读出代码已核；H2补得带WWW2024出版信息的作者全文、Eq.8–14与Table1/2；ACM原始下载仍受限，OpenReview截图验证页阻塞，正文可读。论文与公开代码机制有差异，未运行。2026-11-28更新。
-来源：[正式题录](https://doi.org/10.1145/3589334.3645327)、[作者代码](https://github.com/zz-haooo/WWW24-GRAPE)、[B-R1 §3.4](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/4819ef29015c0f2407ccb4c31e794acf03d2b6d2/research/W005_B_R1_NEGATIVE_SUITABILITY_HARDNESS_UTILIZATION_2026-11-28.md)。所读blob：main.py a9e60698、model.py 68d35102、utils.py d9f49d26、hyper_para.py c039d579。
+来源：[正式题录](https://doi.org/10.1145/3589334.3645327)、[作者代码](https://github.com/zz-haooo/WWW24-GRAPE)、。所读blob：main.py a9e60698、model.py 68d35102、utils.py d9f49d26、hyper_para.py c039d579。
 
 ## 研究问题与机制
 仅用逐对相似度判断节点关系不一定充分；自表达通过其他节点共同解释某一节点表示的能力发现相关关系，然后选择改变正项或负项。识别关系与利用关系分别组织。
@@ -12,8 +12,8 @@ WWW 2024，DOI 10.1145/3589334.3645327。状态：作者公开核心训练/目�
 ## 证据与发展边界
 主训练代码计算true_Y但已读损失路径未使用；类别数进入分类器，不能据加载标签断言训练使用，也不能全面认证未核加载/选参。线性评价逐轮打印val/test、返回末轮，项目需测试隔离。作者原始结果/消融现已从H2作者全文核对（见下文），不使用NML论文表格替代。可继承周期性关系学习与两种利用方式；与Node Similarity原图静态关系、ProGCL软负权、HomoGCL可微关系反馈比较。重要对照为同关系降权、增正、两者组合与原完整目标；自表达不自动保证语义正确或分类收益。
 
-## B10-H2 作者全文补核（2026-11-28）
-来源：[作者全文（含ACM WWW24题录与DOI）](https://openreview.net/pdf?id=gBxlePWolR)，§3、§4、Appendix A；与上文已核代码blob逐项比对，本轮重新读取main.py、model.py、utils.py，blob未变。截图访问被OpenReview验证页拦截；公式、表格从可读取全文获取，未认证ACM下载版本逐字相同。
+## 补充核查 作者全文补核（2026-11-28）
+来源：[作者全文（含ACM WWW24题录与DOI）](https://openreview.net/pdf?id=gBxlePWolR)，§3、§4、Appendix A；与上文已核代码blob逐项比对，重新读取main.py、model.py、utils.py，blob未变。截图访问被OpenReview验证页拦截；公式、表格从可读取全文获取，未认证ACM下载版本逐字相同。
 
 **完整学习过程（论文）**：共享两层GCN处理原图和随机边/特征增强的两视图；原图各层表示辅助估计关系（Eq.8，多个层共用自表达系数，分层归一化的平方残差与elastic-net），对比目标仍是编码器的主要训练信号。周期性重估关系：先在原候选集拟合，依据各层残差与候选节点的内积合成g(k)，用|g(k)|>lambda*mu更新支持，继而再拟合；允许候选增加或删除，搜索范围可限于K-hop，并非每个anchor无条件全图搜索。论文实验每5轮更新，K在1–5内选择；C经绝对值的softmax或线性缩放截断并对称化为S。Eq.12 mask：按S概率选出节点ID，其同/跨视图两项从负分母移除；Eq.13 pos：按S概率扩充正节点ID，原始身份正和新增两视图指数项共同构成分子，原全比较分母保留（MIL-NCE型，不是逐正log-softmax）；二者是不同方案，不是默认同时使用。双向平均更新共享编码器，训练结束原图表示用于L2正则logistic regression。原论文Algorithm1关系重估与编码器训练交替；无须显式类别数或真实标签的主算法输入。作者数据划分Citation 20/class train、500 val、1000 test；其他10/10/80；100 epoch，512/256两层、边删.4与特征mask .1；报告10随机seed均值。严格checkpoint与搜索隔离仍待确认。
 
