@@ -1,7 +1,7 @@
 # GALE — Equivalence is All: A Unified View for Self-supervised Graph Learning
 
 ## 来源
-ICML 2025，[PMLR 267](https://proceedings.mlr.press/v267/wang25ez.html)，[可读论文PDF](https://openreview.net/pdf?id=ZAlII9wL5i)，[固定官方实现 b2fd32bf](https://github.com/fulowl/GALE/tree/b2fd32bf2a10261fda47c98af6cec50ba1a5736d)。B-R7读论文核心定义、Eq4–6及§8、Table6/8，正式网页确认发表，截图验证受阻但正文可读；核Run_Net.py、utils/loss.py及评价路径。不运行。
+ICML 2025，[PMLR 267](https://proceedings.mlr.press/v267/wang25ez.html)，[可读论文PDF](https://openreview.net/pdf?id=ZAlII9wL5i)，[固定官方实现 b2fd32bf](https://github.com/fulowl/GALE/tree/b2fd32bf2a10261fda47c98af6cec50ba1a5736d)。读论文核心定义、Eq4–6及§8、Table6/8，正式网页确认发表，截图验证受阻但正文可读；核Run_Net.py、utils/loss.py及评价路径。不运行。
 
 ## 学习思想与完整节点级实现
 用结构等价及属性等价决定应该对齐的对象，而非把数据增强后的同一实例作为唯一正。结构等价为图自同构orbit；近似方案PageRank相等并不是自同构等价的充要条件。原始属性距离阈值在非零epsilon下不必传递，不能把所有阈值邻近关系叫严格等价。正关系取两条件交集，其余节点对作负。论文主推单原图GNN与带符号内积比较，后续softplus版本调整直接线性目标；并非一个标准InfoNCE。
@@ -14,7 +14,7 @@ ICML 2025，[PMLR 267](https://proceedings.mlr.press/v267/wang25ez.html)，[可�
 ## 可发展认识
 GALE保留真实异节点对的负向约束，但不是双视图身份竞争；不能无条件认作本项目直接底座，也不以没有augmentation排除其研究价值。与FD4GCL、WLGCL不同证据组合的对象利用、NeRS/SGCL独立关系目标以及RELGCL真实集合任务具有实质联系。可考虑原本节点负竞争与额外关系判别要求的自然配合，不预设组合。关键是哪个节点对、何种关系、什么比较任务，以及对冻结H形成的实际影响，而不只更换结构相似分数。
 
-## R3-6前序关系补充（2026-11-30）
+## 补充核查前序关系补充（2026-11-30）
 
 作者的统一框架建立在图结构等价/自同构关系与属性等价关系之上，并将传统GCL的节点身份对应解释为等价类仅含单个节点的特殊情形。应把这一点标记为作者的统一视角，不是已有GCL方法直接继承关系。
 
