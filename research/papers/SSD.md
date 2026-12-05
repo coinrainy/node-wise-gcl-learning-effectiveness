@@ -1,7 +1,7 @@
 # SSD — Self-Supervised Distillation for Heterophilic Graph Representation Learning
 
 ## 身份与证据
-Yuan Gao, Yuchen Li, Bingsheng He, Hezhe Qiao, Guoguo Ai, Hui Yan. IEEE TKDE 38(1), 631–644 (2026-01; online 2025), [DOI](https://doi.org/10.1109/TKDE.2025.3621758)，[作者机构题录/摘要](https://ink.library.smu.edu.sg/sis_research/11069/)，[同名公开实现](https://github.com/gaocodecell/DCGRL/tree/56e1da630c9e0c81352da3e5db614f2da39e24d1) README题名与论文一致。F-R13，2026-11-28；R12摘要入口补深。**部分已核：正式摘要、公开examples/main.py/models.py的完整主路径；正式全文、作者数值/消融、代码是否最终作者版本未确认，不从代码反推全部论文公式。** README列Cora/CiteSeer/PubMed/Computers/Photo及五异配图，另有hetemain/DualModel、GNNtoMLP路径，本轮未全核。
+Yuan Gao, Yuchen Li, Bingsheng He, Hezhe Qiao, Guoguo Ai, Hui Yan. IEEE TKDE 38(1), 631–644 (2026-01; online 2025), [DOI](https://doi.org/10.1109/TKDE.2025.3621758)，[作者机构题录/摘要](https://ink.library.smu.edu.sg/sis_research/11069/)，[同名公开实现](https://github.com/gaocodecell/DCGRL/tree/56e1da630c9e0c81352da3e5db614f2da39e24d1) README题名与论文一致。2026-11-28整理并补充核查。**部分已核：正式摘要、公开examples/main.py/models.py的完整主路径；正式全文、作者数值/消融、代码是否最终作者版本未确认，不从代码反推全部论文公式。** README列Cora/CiteSeer/PubMed/Computers/Photo及五异配图，另有hetemain/DualModel、GNNtoMLP路径，本轮未全核。
 
 ## 作者思想（摘要级）
 TIB与FIB两个蒸馏块分别学习结构及特征不变性，各有teacher/student；正向匹配同节点，负向区分其他teacher/student及隐藏表示，交叉蒸馏连接任务，旨在缓解异配图表示坍缩。作者报告10图节点分类，未得原表，不能填数值或声称实际全部目标对应下列代码。
