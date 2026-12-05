@@ -1,7 +1,7 @@
 # PARETOGNN — Multi-Task Self-Supervised Graph Neural Networks Enable Stronger Task Generalization
 
 ## 身份与证据
-Mingxuan Ju, Tong Zhao, Qianlong Wen, Wenhao Yu, Neil Shah, Yanfang Ye, Chuxu Zhang. ICLR 2023，[正式OpenReview论文](https://openreview.net/forum?id=1x3Lfb6wRn)、[PDF](https://openreview.net/pdf?id=1x3Lfb6wRn)；[作者代码固定提交e6092b0a](https://github.com/jumxglhf/ParetoGNN/tree/e6092b0a3db0b93342482cfcc295162ae284d0c3)。F-R16，2026-11-28。核原文§2.1–2.3、Eq1–5、Table1/2、§3.1–3.2及Appendix B/G；代码pretrain_model_pareto.py、src/model.py、data_train.py、options.py、evaluator.py和homophilic数据脚本。**正式原文及作者主要任务/梯度代码已核；未运行。** 这是一般图多任务SSL框架，含一项真正节点级对比任务，不是完整单一GCL方法。
+Mingxuan Ju, Tong Zhao, Qianlong Wen, Wenhao Yu, Neil Shah, Yanfang Ye, Chuxu Zhang. ICLR 2023，[正式OpenReview论文](https://openreview.net/forum?id=1x3Lfb6wRn)、[PDF](https://openreview.net/pdf?id=1x3Lfb6wRn)；[作者代码固定提交e6092b0a](https://github.com/jumxglhf/ParetoGNN/tree/e6092b0a3db0b93342482cfcc295162ae284d0c3)。，2026-11-28。核原文§2.1–2.3、Eq1–5、Table1/2、§3.1–3.2及Appendix B/G；代码pretrain_model_pareto.py、src/model.py、data_train.py、options.py、evaluator.py和homophilic数据脚本。**正式原文及作者主要任务/梯度代码已核；未运行。** 这是一般图多任务SSL框架，含一项真正节点级对比任务，不是完整单一GCL方法。
 
 ## 五个预训练任务与完整框架
 一张图输入，共享一个GNN encoder θ_g，各任务有自己的数据采样/增强和task-specific projection/decoder θ_k；所有任务在同一训练过程中作用于共享表示。作者将五任务分成三种SSL philosophy：
