@@ -42,4 +42,4 @@ InfoGraph 面向由许多独立图组成的数据集，例如分子图和社交�
 - 但其最终对象是图表示，数据单位是多张图，不能直接计为本项目所要求的单图节点级真实节点负样本方法；
 - 它与 DGI、MVGRL、G-Zoom、SubG-Con 的任务单位不同：局部节点表示在这里是 graph-level objective 的局部 patch，而非最终要评价的节点 embedding。
 
-**研究价值判断：** InfoGraph 是 R21 区分单图节点任务与多图图级任务的基准性参考。不能因为它使用 node embeddings 就将其误归为 node-level GCL。
+**研究价值判断：** InfoGraph 是区分单图节点任务与多图图级任务的基准性参考。不能因为它使用 node embeddings 就将其误归为 node-level GCL。
