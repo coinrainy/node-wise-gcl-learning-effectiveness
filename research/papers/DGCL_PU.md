@@ -1,6 +1,6 @@
 # DGCL-PU：Debiased graph contrastive learning based on positive and unlabeled learning
 ## 来源及范围
-Zhiqiang Li, Jie Wang, Jiye Liang, International Journal of Machine Learning and Cybernetics 15:2527–2538 (2024；2023在线)。[DOI](https://doi.org/10.1007/s13042-023-02046-7)，[大学作者全文](https://cicip.sxu.edu.cn/docs/2025-03/61ca6ef5520b42009a6a2ba18673975d.pdf)。本轮新纳入，核 Fig1、§3.2 Eq3–14、Algorithm1、§4.2–4.8 Table2/Fig3（正文与页图）。未确认公开官方代码。方法主要机制已核，严格任务合规待核。
+Zhiqiang Li, Jie Wang, Jiye Liang, International Journal of Machine Learning and Cybernetics 15:2527–2538 (2024；2023在线)。[DOI](https://doi.org/10.1007/s13042-023-02046-7)，[大学作者全文](https://cicip.sxu.edu.cn/docs/2025-03/61ca6ef5520b42009a6a2ba18673975d.pdf)。此次纳入，核 Fig1、§3.2 Eq3–14、Algorithm1、§4.2–4.8 Table2/Fig3（正文与页图）。未确认公开官方代码。方法主要机制已核，严格任务合规待核。
 ## 问题与完整框架
 作者认为仅按增强视图相似度选难负不能区分潜在同类。保留随机删边和特征掩蔽、共享两层GCN、投影与对称节点实例对比。与 ProGCL 的当前表示 BMM 相比，作者先在原始视图进行 K-means（Algorithm1 显示在训练循环之前只做一次），把 anchor 所在伪簇的节点当作已知正关系、其他簇作为未标注候选，逐簇使用 PU SVM 概率估计器得到负倾向 e=1−p(y=1|x)。这个标记服务于负度量估计，不等于对比损失增加跨节点正例。在线增强视图计算 anchor 与其它节点的余弦相似度 s；与原视图倾向融合、归一化再赋给真实负对象。对比目标优化编码器，Algorithm1 输出 f(X,A)，即原图 H。
 ## 具体目标与更新
@@ -10,5 +10,5 @@ Table2 ACC：GCA 在 Cora/CiteSeer/PubMed/Computers/Photo 为84.1/72.5/86.8/87.5
 ## 可复用认识
 原图预计算负倾向与训练中的实际难度是两个不同量，保留真实负样本的角色、改变其作用。相比 GDCL 的伪簇硬排除，DGCL-PU 将簇信息用于学习倾向；相比 IFL 的额外匹配，直接重分配负分母。对 B 是直接方法资产，但不将重统计推导/PU 算法设为研究默认方向。未来只在实际需要时补实现、标签/类数边界及公平对照，不声称新颖性或项目增益。
 
-## B10-F2 复核（2026-11-28）
+## 补充核查 复核（2026-11-28）
 重读作者高校PDF §4.2 及Algorithm1页图：原始视图的K-means/按簇PU倾向估计在训练循环之前；在线相似度与倾向共同进入行归一负权。§4.2报告80%训练、10%验证、10%测试，并提及标记数据中20%的标记样本用于估计；未确认该估计环节的标签指称完全排除真实标签，也未确认K独立于真实类数。不同于DCL整体减去同类指数质量，DGCL-PU估计逐候选倾向并重分配实际真实负权。参考[DCL](DCL.md)、[HBNM](HBNM.md)的完整原始实现与梯度分析，不将PU推导的相似性当作机制等价。未新增实验或合规认证。
