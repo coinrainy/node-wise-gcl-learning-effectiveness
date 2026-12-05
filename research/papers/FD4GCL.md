@@ -1,7 +1,7 @@
 # FD4GCL：False Negative Sample Detection for Graph Contrastive Learning
 ## 身份、来源与证据范围
 - Binbin Zhang, Li Wang, Tsinghua Science and Technology 29(2), 529–542, 2024. [正式 DOI](https://doi.org/10.26599/TST.2023.9010043)；[出版页](https://www.sciopen.com/article/10.26599/TST.2023.9010043)。
-- 同作者中文版本《基于伪负样本检测的图对比学习框架》（2023 年网络首发）：[全文](https://tyutjournal.tyut.edu.cn/tools/download.ashx?id=2001&site=tylgxb)。本轮读取其第2–3节的文本及表格；PDF 截图请求返回404。英文正式 PDF 访问受限，沿用整合分支 [既有原文核查 §3.1](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/integrated-review/research/PHASE3_A_B_VERIFICATION_2026-11-25.md)。两个版本不视为逐公式、逐表完全相同。未确认官方代码。
+- 同作者中文版本《基于伪负样本检测的图对比学习框架》（2023 年网络首发）：[全文](https://tyutjournal.tyut.edu.cn/tools/download.ashx?id=2001&site=tylgxb)。本轮读取其第2–3节的文本及表格；PDF 截图请求返回404。英文正式 PDF 访问受限，沿用整合分支 。两个版本不视为逐公式、逐表完全相同。未确认官方代码。
 - 证据等级：核心关系识别与用途已核；完整多正样本目标、实现、读出细节待补。
 ## 研究问题与完整框架
 传统节点实例对比把非同节点都当负样本，作者关注图上的错误排斥。不是先聚类或构造新负对象，而是对原有候选重新判断。中文版本采用随机删边与特征掩蔽获得两个视图，由图编码器及映射头提取对比表示（文中分别记 GCN 参数 θ、φ 和 MLP 参数 α、β；是否共享参数、英文实现是否相同待核）。同节点跨视图是基础正关系。属性相似矩阵 M 与原图 PPR 结构关系共同决定额外正关系；两侧均达到阈值才被判定为潜在假负并转正，其余实际节点继续充当负样本。优化图编码器，预训练后冻结表示进行逻辑回归。最终原图两路具体读出或融合未核。
