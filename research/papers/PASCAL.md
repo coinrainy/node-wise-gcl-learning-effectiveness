@@ -1,5 +1,5 @@
 # PASCAL — Subgraph Adaptive Structure-Aware Graph Contrastive Learning
-Zhikui Chen, Yin Peng, Shuo Yu, Chen Cao, Feng Xia. Mathematics 10(17), 3047, 2022-08-24. [正式开放全文](https://www.mdpi.com/2227-7390/10/17/3047)、[DOI](https://doi.org/10.3390/math10173047)。W005-E R8。**原文核心机制及作者实验已核（HTML §4.1–4.5 Eq1–10、Alg1–4、Tables4–6），未找到可确认官方代码，严格冻结、停止/选参实现待核。** 原文HTML而非PDF分析；无运行、无新实验。为普通属性图高阶成员关系提供不同学习组织参照；不是已确认TriCL直接前身或后续。作者明确以GRACE为基础。
+Zhikui Chen, Yin Peng, Shuo Yu, Chen Cao, Feng Xia. Mathematics 10(17), 3047, 2022-08-24. [正式开放全文](https://www.mdpi.com/2227-7390/10/17/3047)、[DOI](https://doi.org/10.3390/math10173047)。**原文核心机制及作者实验已核（HTML §4.1–4.5 Eq1–10、Alg1–4、Tables4–6），未找到可确认官方代码，严格冻结、停止/选参实现待核。** 原文HTML而非PDF分析；无运行、为普通属性图高阶成员关系提供不同学习组织参照；不是已确认TriCL直接前身或后续。作者明确以GRACE为基础。
 
 ## 完整学习机制（论文）
 真实普通属性图(A,X)。针对每个中心i，预先枚举包含i的结构模式(motif)实例，论文使用5种三/四节点motif及普通边作为第6种（二阶），将所有相关实例节点/边联合定义子图，而非全图互斥聚类。固定统计P_tij为节点j在包含i的t类motif中出现次数，Q_ti为含i的t类实例数。
