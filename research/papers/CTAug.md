@@ -1,6 +1,6 @@
 # CTAug — Graph Contrastive Learning with Cohesive Subgraph Awareness
 
-WWW 2024, DOI [10.1145/3589334.3645470](https://doi.org/10.1145/3589334.3645470). [作者稿 v2 HTML](https://arxiv.org/html/2401.17580v2)，[固定公开代码00c5fe1](https://github.com/wuyucheng2002/CTAug/tree/00c5fe11a4b2e370587a54afdc2fa443c89ab145)。W005-E R12。**原文核心和作者节点实验、固定节点路径主代码已核；原文PDF访问受限，依据HTML；未运行，未逐项审计图级实验或对应作者运行版本。**
+WWW 2024, DOI [10.1145/3589334.3645470](https://doi.org/10.1145/3589334.3645470). [作者稿 v2 HTML](https://arxiv.org/html/2401.17580v2)，[固定公开代码00c5fe1](https://github.com/wuyucheng2002/CTAug/tree/00c5fe11a4b2e370587a54afdc2fa443c89ab145)。**原文核心和作者节点实验、固定节点路径主代码已核；原文PDF访问受限，依据HTML；未运行，未逐项审计图级实验或对应作者运行版本。**
 
 ## 完整学习组织
 作者主要研究图级GCL中的凝聚子图结构保留，同时验证在普通属性图节点级GCL中的适用性。k-core要求子图节点度至少k；k-truss要求子图边参与至少k−2个三角形。由原图最高阶及其邻近层次的凝聚子图统计节点/边的参与程度，形成固定结构重要性。它们可以嵌套、重叠，不是互斥的语义类别。原文§3.1 Eq3–8在原始增强策略基础上按凝聚程度降低删除概率（节点分数由参与高阶结构次数归一，边由两端分数形成），另有扩散增强和结构标识的编码器。图级路径与节点级插件需分别判断。
