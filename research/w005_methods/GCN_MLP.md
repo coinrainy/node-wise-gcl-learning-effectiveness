@@ -38,7 +38,7 @@ The paper reports 10 random seeds, frozen linear evaluation, and hyperparameter 
 | CiteSeer | 70.12 ± 0.44 | GraphACL 73.63 ± 0.22 |
 | PubMed | 79.00 ± 0.03 | GraphACL 82.02 ± 0.15 |
 | Amazon-Computers | 87.65 ± 1.10 | SDMG 90.40 ± 0.20 |
-| Amazon-Photo | 93.41 (see paper table) | SDMG 93.70 ± 0.20 |
+| Amazon-Photo | 93.41 ± 0.88 | SDMG 94.10 ± 0.20 |
 
 The authors describe the homophilic accuracy gains as less pronounced, while emphasizing efficiency, scalability and robustness. The paper also reports stronger performance on selected difficult nodes near class boundaries, but that subset is defined using labels for evaluation and cannot be used in this project's pretraining.
 
@@ -48,7 +48,7 @@ The authors describe the homophilic accuracy gains as less pronounced, while emp
 
 **Why it is not a current method candidate:**
 
-- Its reported homophilic node-classification accuracy is substantially below strong GCL baselines on Cora, CiteSeer and PubMed, which are central to this project.
+- Its reported homophilic node-classification accuracy is substantially below strong GCL baselines on Cora, CiteSeer, PubMed and Computers; on Photo it is also below SDMG.
 - The method has no explicit inter-node negative competition or other variance/decorrelation term. A constant nonzero representation shared by both encoders would minimize the stated cosine-mean objective if the encoders can represent it; the objective itself therefore does not rule out collapse. This is an objective-level observation, not a claim that the authors' reported runs collapsed.
 - The paper's own motivation explains why the method is less advantageous in homophilic graphs: the two views are less complementary when structural and feature signals already align.
 
