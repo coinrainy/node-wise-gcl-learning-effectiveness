@@ -1,6 +1,6 @@
 # PMGCL — Positive mining in graph contrastive learning
 
-Guodong Zheng, Yongli Cheng，International Journal of Machine Learning and Cybernetics 17, Article 98 (2026-02-16)，[正式 DOI](https://doi.org/10.1007/s13042-025-02924-2)。历史C1-157已见摘要及Algorithm 1，非首次发现。**正式版部分已核：摘要/出版信息与Algorithm 1图；另外找到同名匿名审稿稿，完整目标来自该稿，不能将稿件公式和数字直接认证为正式版。** [匿名ICLR2025审稿稿](https://openreview.net/pdf/6753ab13c28315103230ec8b96aa4344180c217d.pdf)（题名、PMGCL/BMM、算法与正式页高度对应，但作者身份及最终版本对应未独立验证，PDF截图访问验证页阻塞，可读正文）。[正式算法图](https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs13042-025-02924-2/MediaObjects/13042_2025_2924_Figa_HTML.png)。正式全文订阅受限，官方代码未确认。
+Guodong Zheng, Yongli Cheng，International Journal of Machine Learning and Cybernetics 17, Article 98 (2026-02-16)，[正式 DOI](https://doi.org/10.1007/s13042-025-02924-2)。既有文献线索已见摘要及Algorithm 1，**正式版部分已核：摘要/出版信息与Algorithm 1图；另外找到同名匿名审稿稿，完整目标来自该稿，不能将稿件公式和数字直接认证为正式版。** [匿名ICLR2025审稿稿](https://openreview.net/pdf/6753ab13c28315103230ec8b96aa4344180c217d.pdf)（题名、PMGCL/BMM、算法与正式页高度对应，但作者身份及最终版本对应未独立验证，PDF截图访问验证页阻塞，可读正文）。[正式算法图](https://media.springernature.com/m312/springer-static/image/art%3A10.1007%2Fs13042-025-02924-2/MediaObjects/13042_2025_2924_Figa_HTML.png)。正式全文订阅受限，官方代码未确认。
 
 ## 机制
 正式Algorithm 1：每epoch两增强t1/t2，使用共享f得到H1/H2，epoch=E进行BMM条件概率计算；E前InfoNCE，E起选择k正集合、Eq12联合目标训练。正式摘要确认二分量Beta模型识别潜在真实正对。两类分量为正/负关系而非真实节点类别。真实标签/类别数不在该算法图输入中，不据此保证完整实际实现。
@@ -10,7 +10,7 @@ Guodong Zheng, Yongli Cheng，International Journal of Machine Learning and Cybe
 ## 关联与证据
 与ProGCL相同家族估计器，但ProGCL主要按可靠真负×困难度赋权/构造难负，PMGCL将潜在假负转为联合正质量；与FD4GCL静态双信号额外正、GRAPE-pos联合质量、IFL逐正log-softmax软目标不同。并非全新BMM思想，不把转正当唯一研究方向。匿名稿§4.1称10/90下游划分与20次平均，未明验证隔离、独立encoder seed及严格冻结；正式版主表未得，不用匿名稿结果冒充期刊实验。后续重点核正式Eq9–12、实际关系刷新、消融与读出。无项目新训练。
 
-## R3-6 R6前序关系与正式版本补充（2026-11-30）
+## 补充核查前序关系与正式版本补充（2026-11-30）
 
 ### 正式发表信息与作者引用前序
 
@@ -36,7 +36,7 @@ NCLA以拓扑邻居作为额外正样本；PMGCL依靠跨视图相似度分布�
 
 正式Springer页面的Algorithm 1图像支持BMM在指定epoch拟合、后续用于正样本选择；正式正文付费墙阻止完整公式和逐项消融核验。具体损失公式、阈值/Top-k细节和最终读出仍以匿名稿为机制线索，不升级为正式版已逐式确认。未找到作者公开代码。不能把整体作者结果全部归因于BMM正样本选择，也不能把BMM后验称为真实类别概率。
 
-## R3-6 R6：正式期刊版本与前序关系复核（2026-11-30）
+## 补充核查：正式期刊版本与前序关系复核（2026-11-30）
 
 ### 正式版本可确认的内容
 
