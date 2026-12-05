@@ -61,4 +61,4 @@ The following points require the full paper or implementation:
 - whether any class-count or label-derived information is used;
 - whether the final node embedding is evaluated with a frozen linear classifier.
 
-**Current judgment:** UGT-GCL is a promising C3/C5 candidate because it combines multi-scale representations with augmentation-free positive/negative construction. It remains an abstract-level lead and is not counted as a fully verified project-compliant method.
+**Current judgment:** UGT-GCL is a promising method because it combines multi-scale representations with augmentation-free positive/negative construction. It remains an abstract-level lead and is not counted as a fully verified project-compliant method.
