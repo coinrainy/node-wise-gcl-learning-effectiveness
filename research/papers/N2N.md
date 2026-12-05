@@ -1,7 +1,7 @@
 # N2N — Node-to-Neighbourhood Alignment（CVPR 2022 → TPAMI 2024）
 会议版：Wei Dong, Junsheng Wu, Yi Luo, Zongyuan Ge, Peng Wang, *Node Representation Learning in Graph via Node-to-Neighbourhood Mutual Information Maximization*, CVPR 2022. [正式原文](https://openaccess.thecvf.com/content/CVPR2022/html/Dong_Node_Representation_Learning_in_Graph_via_Node-to-Neighbourhood_Mutual_Information_Maximization_CVPR_2022_paper.html)。
 期刊版：Wei Dong, Dawei Yan, Peng Wang, *Self-Supervised Node Representation Learning via Node-to-Neighbourhood Alignment*, TPAMI 46(6), 2024. [DOI](https://doi.org/10.1109/TPAMI.2024.3358541)、[正式全文公开副本](https://openreview.net/pdf/05663bc21779a3b5f80fb53d0368c86a81bf0bfe.pdf)、[arXiv 2302.04626](https://arxiv.org/pdf/2302.04626)、[固定代码 d3df730](https://github.com/dongwei156/n2n/tree/d3df730eb060b569a71758baf17caf1d30eeec25)。
-W005-E R9。**期刊/会议核心框架、实际旧版URL训练和TAPS已核，正式PDF正文可读但截图验证受阻；作者预印本截图补核（索引3/4/5/10）。期刊完整复现代码未单独确认。** 复用[历史direction-2比较](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/MECHANISM_COMPARISON.md)及[群体关系报告](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/phase2/direction-2/research/phase2/direction-2/GROUP_RELATION_REVIEW.md)，纠正将JL、URL、NF混用或将TAPS-1视为多成员的风险。未运行。
+。**期刊/会议核心框架、实际旧版URL训练和TAPS已核，正式PDF正文可读但截图验证受阻；作者预印本截图补核（索引3/4/5/10）。期刊完整复现代码未单独确认。** 复用及，纠正将JL、URL、NF混用或将TAPS-1视为多成员的风险。未运行。
 ## 机制及版本
 - 输入普通属性图X,A；节点编码MLP，不要求在每层做图传播。TAPS用两个邻接指示行的二元联合概率/互信息估计结构依赖，仅在已有相邻节点对中排序，离线确定邻居；TAPS-1选择一个，TAPS-k选多个，N2N使用全邻域。k是邻居数不是类别数。
 - 原文§III surrogate InfoNCE：同层节点h_i与所选邻域表示a_i比较，分子exp(sim(h_i,a_i)/τ)，分母Σ_j exp(sim(h_i,h_j)/τ)，包括自身。其他真实节点负样本竞争保留，但不是常规双视图同一节点跨视图正样本项；聚合a_i甚至不一定作为独立key进入分母。TAPS-1时选中的正邻居也进入分母。与NCLA先比较每个成员再求和不同，N2N在表示层形成一个组合对象。
@@ -16,4 +16,4 @@ W005-E R9。**期刊/会议核心框架、实际旧版URL训练和TAPS已核，�
 ## 作者证据（明确版本）
 arXiv 2302.04626 Table2 URL Micro-F1（%）：Cora/CiteSeer/Photo，随机1=82.50/75.06/86.07；TAPS-1=84.66/77.44/89.40；TAPS-3=87.96/78.36/90.61；全邻域=88.20/79.54/91.08。PubMed TAPS-5 89.88，高于全邻域89.30；不称邻居越多越好。作者划分与普通项目10%/验证协议未匹配，公开脚本真实类数及期刊实验代码对应仍待核。作者标签一致性/平滑分析为诊断，不当训练依据。正式PDF截图受阻，以上精确表值按预印本，不冒充终版逐表视觉确认。
 ## 研究价值
-保留节点级异节点竞争时，可以将真实局部成员的组合表示作为学习对象，而非简单给多个节点同时设正关系；需区别单邻居、多个成员、实际共享encoder路径和最终读出。历史H/Z正关系组合、FOSSIL集合匹配、NCLA多成员分别比较均有实际联系而非同一种机制。历史W001局部负集中与W004自身辅助近似收益提示，不预设邻域群体必然提供独立收益。无新训练或选题。
+保留节点级异节点竞争时，可以将真实局部成员的组合表示作为学习对象，而非简单给多个节点同时设正关系；需区别单邻居、多个成员、实际共享encoder路径和最终读出。历史H/Z正关系组合、FOSSIL集合匹配、NCLA多成员分别比较均有实际联系而非同一种机制。历史既有负样本对照局部负集中与既有辅助目标对照自身辅助近似收益提示，不预设邻域群体必然提供独立收益。或选题。
