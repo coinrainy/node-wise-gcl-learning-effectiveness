@@ -1,5 +1,5 @@
 # ImGCL — Revisiting Graph Contrastive Learning on Imbalanced Node Classification
-Liang Zeng, Lanqing Li, Ziqi Gao, Peilin Zhao, Jian Li. AAAI 2023, 11138–11146. [DOI](https://doi.org/10.1609/aaai.v37i9.26319)、[正式PDF](https://ojs.aaai.org/index.php/AAAI/article/download/26319/26091)。**核心原文已核，官方实现与完整附录尚未核；训练使用真实类数，不直接适配项目。** §3.1–3.4 Eq2–5/Alg1/Fig2，§5.1/Table1，PDF截图索引3/4/5。B-R6以区域平衡直接相关思想纳入，与GRAIL负侧均衡比较，不是替代其缺失代码。历史索引已提到，非首次发现。
+Liang Zeng, Lanqing Li, Ziqi Gao, Peilin Zhao, Jian Li. AAAI 2023, 11138–11146. [DOI](https://doi.org/10.1609/aaai.v37i9.26319)、[正式PDF](https://ojs.aaai.org/index.php/AAAI/article/download/26319/26091)。**核心原文已核，官方实现与完整附录尚未核；训练使用真实类数，不直接适配项目。** §3.1–3.4 Eq2–5/Alg1/Fig2，§5.1/Table1，PDF截图索引3/4/5。以区域平衡直接相关思想纳入，与GRAIL负侧均衡比较，不是替代其缺失代码。历史索引已提到，
 
 ## 完整学习方式
 作者针对训练图类别分布严重不平衡而测试平衡的场景。框架本身是GCL参与组织插件，不限定编码、增强或对比损失。每轮双观察，共享GNN（按所选base如GRACE等实际架构），先获取全图两视图节点表示U/V；每B轮用当前表示做带最小簇大小约束的K-means生成伪标签，K明确等于真实下游类别数。逐渐由按伪簇规模比例抽样过渡到簇均衡抽样：p_j^PB=α n_j/N+(1−α)/K，α=1−t/T。预计算原图PageRank节点重要性，Eq5按簇抽样率乘归一中心性并设概率下限，归一后选取参与节点m（Alg1要求||m||=N*l，默认l=10%，正文称独立采样，与严格固定数的实现需核）。
