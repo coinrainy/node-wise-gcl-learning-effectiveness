@@ -35,7 +35,7 @@ I(h_i;G_i)=\sum_{j\in N_i}w_{ij}I(h_i;x_j).
 
 代码中的负样本通过随机抽取其他节点的特征行近似 product-of-marginals，不是其他节点的干净 embedding 作为传统 InfoNCE 负样本。邻接重构使用边/非边节点对，但这是结构预测目标。
 
-本轮只核实 GMI-mean 代码主路径，不能把它直接等同于 GMI++ 的全部论文公式。
+本次核查只核实 GMI-mean 代码主路径，不能把它直接等同于 GMI++ 的全部论文公式。
 
 ## 评价边界
 
@@ -44,7 +44,7 @@ I(h_i;G_i)=\sum_{j\in N_i}w_{ij}I(h_i;x_j).
 - 代码中的分类器训练过程使用 test set 指标选择训练 epoch，未严格以独立 validation 完成 checkpoint 选择。因此该代码评价不能视为严格 test-isolated 的冻结线性证据。
 - 结构重构是完整目标的重要部分，且没有传统节点级 InfoNCE 负样本池。
 
-## 对 W005-F 的意义
+## 对 的意义
 
 GMI 将 DGI 的“节点—全图摘要”转向“节点—support graph”的细粒度关系；GMI++ 再把更远距离的全局共现信息加入局部关系权重。这是一个重要的 node-neighborhood 学习脉络。
 
