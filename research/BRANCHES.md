@@ -17,7 +17,7 @@
 | [E](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-e-group-learning) | 群体、成员、集合关系和多粒度学习 | 按当前问题查阅 |
 | [F](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/tree/phase2/w005-f-task-organization) | 不同学习对象、表示来源和训练组织 | 按当前问题查阅 |
 
-B/E/F是资料存放视角，不是当前研究路线，也不要求组合。部分论文在多个分支有不同角度的补充记录；相同论文名不代表多篇独立工作。查阅时选择证据最完整的主记录，只有存在明确补充内容时才查其他副记录，避免重复阅读和重复引用。
+B/E/F是资料存放视角，不是当前研究路线，也不要求组合。当前发现有7篇论文在多个分支出现同名记录：DNGCL、LCN、gCooL、CDLG、DCMSL、SUBG-CON、Str-GCL；其中LCN有三份记录。这些是同一论文的不同角度/深度笔记，不是额外独立论文。查阅时先选证据最完整的主记录，只有存在明确补充内容时才查其他副记录；不得把重复记录当作多份独立证据或多篇文献。
 
 ## 历史归档分支
 
