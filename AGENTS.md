@@ -93,4 +93,4 @@
 - `research/method-research/PAPER_USAGE.md`：论文使用历史，不是偏好排序或黑名单。
 - B/E/F 分支：单篇论文知识资产，按需调用，不按分支限制研究范围。
 
-新对话默认恢复 main 的 `AGENTS.md`、`research/RESEARCH_TOPIC.md`、`research/DECISIONS.md`、`research/RESEARCH_INTERESTS.md)，以及 W005 的本文件和 `research/STATE.md`。其余资料按研究需要调用，不重新进行全量综述。
+新对话默认恢复 main 的 `AGENTS.md`、`research/RESEARCH_TOPIC.md`、`research/DECISIONS.md`、`research/RESEARCH_INTERESTS.md`，以及 W005 的本文件和 `research/STATE.md`。其余资料按研究需要调用，不重新进行全量综述。
