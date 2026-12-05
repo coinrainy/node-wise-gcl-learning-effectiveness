@@ -1,5 +1,5 @@
 # M-Mix — Generating Hard Negatives via Multi-sample Mixing for Contrastive Learning
-KDD 2022，DOI 10.1145/3534678.3539248。状态：完整核心原文和作者node主路径静态核查；论文与公开代码训练组织不同，其他数据集/GRACE适配入口和实验复现待核。2026-11-28 新增作者代码核查，继承历史R1/R2。
+KDD 2022，DOI 10.1145/3534678.3539248。状态：完整核心原文和作者node主路径静态核查；论文与公开代码训练组织不同，其他数据集/GRACE适配入口和实验复现待核。2026-11-28新增作者代码核查，并结合已有对照分析。
 来源：[正式PDF](https://sherrylone.github.io/assets/KDD22_M-Mix.pdf) §3.2–3.3 Eq2、5–10，§4.1/4.4 Table2/7/8，截图索引3/4/5/7；[作者仓库固定版本](https://github.com/Sherrylone/m-mix/tree/f853f4845d3bde3f77c93e4afa6c7e503d9107ef)，node/model.py blob 9f3cf70779ac29c0e5943b56e0ee1e70b2d3c9f5，node/main.py blob 265fc1b3387320a52f5ae97d177daa0bf88cced3。未运行。历史、。
 
 ## 学习问题与作者方法
