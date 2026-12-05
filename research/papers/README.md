@@ -78,6 +78,7 @@
 | [DIMP](DIMP.md) | AAAI2022；完整原文与公开实现部分核 ／ 编码器采用互动式、通道差异消息传递；训练目标仍为 DGI 式 node-global，不另设社区任务 |
 | [DKGCCL](DKGCCL.md) | AAAI2026原文/扩展附录与同配主代码；个体群体核实际贡献、类数选参/蒸馏/test边界，非传统实例任务 |
 | [DNGCL](DNGCL.md) | 可检索正文片段/消融/算法，正式全文入口及代码缺口，腐化负邻近 |
+| [EA-MGCL](EA_MGCL.md) | Neurocomputing2025摘要/引言/框架片段已核；node、node-community、community三级对比，density/pooling社区任务；公式、K、负池、读出与代码未核 |
 | [DPCAC](DPCAC.md) | 部分已核：正式预览及公开主训练/群体形成/损失/评价代码，原文全文与消融缺失 |
 | [E²GCL](E2GCL.md) | 代表节点与任务覆盖；正式全文与作者消融，实际负池/权重实现、补充报告待核 |
 | [E2Neg](E2Neg.md) | 原文与059c5baa主代码已核；训练图/中心身份、谱和增强alias边界 |
