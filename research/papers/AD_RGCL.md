@@ -1,6 +1,6 @@
 # AD-RGCL — Robust graph representation learning with asymmetric debiased contrasts
 
-Wen Li, Wing W.Y. Ng, Hengyou Wang, Jianjun Zhang, Cankun Zhong. *Expert Systems with Applications* 269, Article 126345 (15 April 2025). [DOI: 10.1016/j.eswa.2024.126345](https://doi.org/10.1016/j.eswa.2024.126345)，[出版社页面](https://www.sciencedirect.com/science/article/abs/pii/S0957417424032123)。作者仓库线索[klapop-wq/AdRGCL](https://github.com/klapop-wq/AdRGCL)当前只有README占位，未见可核训练源码。  
+Wen Li, Wing W.Y. Ng, Hengyou Wang, Jianjun Zhang, Cankun Zhong. *Expert Systems with Applications* 269, Article 126345 (15 April 2025). [DOI: 10.1016/j.eswa.2024.126345](https://doi.org/10.1016/j.eswa.2024.126345)，[出版社页面](https://www.sciencedirect.com/science/article/abs/pii/S0957417424032123)。作者仓库线索[klapop-wq/AdRGCL](https://github.com/klapop-wq/AdRGCL)当前只有README占位，未见可核训练源码。 
 证据状态：正式摘要、引言及方法章节入口已核；完整方法公式、作者实现和完整读出协议未取得。
 
 ## 1. 作者提出的两个相互作用问题
@@ -47,10 +47,9 @@ AD-RGCL是直接节点级GCL相关研究，值得保留为“对抗视图身份�
 
 但由于全文公式和作者训练代码未取得，目前无法确认其是否保留传统真实节点级负样本、是否满足纯无监督预训练边界，也无法确认其冻结编码器读出协议。当前仅作为**直接相关、部分证据**，不作为已完整核实或可直接复现的方法底座。
 
-本轮未运行、未复现。
+本次核查未运行、未复现。
 
-
-## R6补充核查：前序方法中的视图系数与负样本去偏边界（2026-11-29）
+## 补充核查：前序方法中的视图系数与负样本去偏边界（2026-11-29）
 
 进一步回到作者公开可读的前序论文，发现需要收窄“已有RGCL将普通视图和对抗视图完全等同处理”这一表述：
 
