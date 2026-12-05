@@ -1,6 +1,6 @@
 # SMDGCL — 基于样本语义匹配的解耦图对比学习方法
 
-梁鸿翔（Hong-Xiang Liang）、王文俊（Wen-Jun Wang）、焦鹏飞（Peng-Fei Jiao）、李天鹏（Tian-Peng Li）、赵东岩（Dong-Yan Zhao），《软件学报》，2026-09-18在线发表，[DOI](https://doi.org/10.13328/j.cnki.jos.007722)、[正式可读PDF](https://rjxb.alljournals.cn/jos/article/pdf/7722)。W005-E R11 新核。**原文完整核心机制及实验已核（§3.1–3.3、算法1、Fig1、Eq3–9、Tables3/5/6/7，关键页截图5/6/7/8/10/11/12）；未找到可确认官方源码，样本匹配完整实现及冻结评价仍待核。** 不冒称代码复现。与CDLG同用DisenGCN类思想但并非确认直接继承。
+梁鸿翔（Hong-Xiang Liang）、王文俊（Wen-Jun Wang）、焦鹏飞（Peng-Fei Jiao）、李天鹏（Tian-Peng Li）、赵东岩（Dong-Yan Zhao），《软件学报》，2026-09-18在线发表，[DOI](https://doi.org/10.13328/j.cnki.jos.007722)、[正式可读PDF](https://rjxb.alljournals.cn/jos/article/pdf/7722)。2026-11-28补充核查。**原文完整核心机制及实验已核（§3.1–3.3、算法1、Fig1、Eq3–9、Tables3/5/6/7，关键页截图5/6/7/8/10/11/12）；未找到可确认官方源码，样本匹配完整实现及冻结评价仍待核。** 不冒称代码复现。与CDLG同用DisenGCN类思想但并非确认直接继承。
 
 ## 真实学习组织
 输入普通属性图A/X，生成两种随机增强观察：属性mask时尽可能保留各节点至少一个非零值，删边后增补等数量边（作者描述）。共享两层解耦GNN生成K个子空间表示，K为因素数（Cora3/CiteSeer7/PubMed3/Computers3/Photo4/CS3），非真实类别数条件。Eq3先线性变换、激活、L2归一，Eq4每条节点关系按K通道相似度softmax，Eq5将初始自身z与对应通道加权邻居和归一化；迭代路由使成员对不同通道贡献不同。作者称总维度D=512；某些K不整除512，实际分块取整、参数量和计算差异未核。每通道另非线性投影。
