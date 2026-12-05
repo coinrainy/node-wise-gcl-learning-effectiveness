@@ -31,11 +31,11 @@ The abstract reports three relevant design elements:
 
 These statements indicate that the method changes both the representation sources being compared and the way positive/negative candidates are formed.
 
-## 2. Position in W005-F
+## 2. Method design observations
 
-- **C3:** different-scale representations participate in learning; the exact layer roles and final readout are not available in the abstract.
-- **C5:** nearest-neighbor positive construction is a candidate form of node-wise sample participation. It is not evidence of node-wise task assignment.
-- **C4:** multi-scale representations are mentioned, but the abstract does not establish a node-to-community, node-to-subgraph or node-to-global task.
+- Different-scale representations participate in learning; the abstract does not specify the exact layer roles or final readout.
+- Nearest-neighbor positive construction changes which samples participate for each node; it is not evidence of node-wise task assignment.
+- Multi-scale representations are mentioned, but the abstract does not establish a node-to-community, node-to-subgraph or node-to-global task.
 
 ## 3. Project-constraint checks
 
