@@ -1,6 +1,6 @@
 # AlignGate — Why Node-wise Gates Fail Without Labels: A Bias–Variance Analysis of Spectral Graph Contrastive Learning (arXiv v3, 2026-11-26)
 
-Zhuolong Li, Boxue Yang, Haopeng Chen. arXiv:2604.01878v3, 2026-11-26. [v3正式HTML](https://arxiv.org/html/2604.01878v3)、[v3 PDF镜像](https://borowiecki.dev/pdf/2604.01878)。**v3完整方法、主要实验、消融及关键机制已核；作者代码未取得/未核，本轮未运行。** 同一arXiv编号的v2题为[ASPECT: Node-Level Adaptive Spectral Fusion for Graph Contrastive Learning](https://arxiv.org/html/2604.01878v2)，不能把v2/v3公式和实验混用。v3是预印本，未确认同行评审发表状态。
+Zhuolong Li, Boxue Yang, Haopeng Chen. arXiv:2604.01878v3, 2026-11-26. [v3正式HTML](https://arxiv.org/html/2604.01878v3)、[v3 PDF镜像](https://borowiecki.dev/pdf/2604.01878)。**v3完整方法、主要实验、消融及关键机制已核；作者代码未取得/未核，本次核查未运行。** 同一arXiv编号的v2题为[ASPECT: Node-Level Adaptive Spectral Fusion for Graph Contrastive Learning](https://arxiv.org/html/2604.01878v2)，不能把v2/v3公式和实验混用。v3是预印本，未确认同行评审发表状态。
 
 ## 1. 研究问题与前一版本
 
@@ -23,9 +23,9 @@ v3重新定位研究问题：**在无标签GCL中，节点级门控虽然比全�
 - 两个观察分别经过低频和高频Chebyshev滤波器；两路使用共享投影网络 \(f_\theta\)，滤波参数分别学习。
 - 对节点 \(v\)，两路形成 \(z_{L,v}\) 与 \(z_{H,v}\)。
 - 节点级门控MLP从原图两路表示预测 \(m_v\)，融合表示为
-  \[
-  z_v(m_v)=m_v z_{L,v}+(1-m_v)z_{H,v}
-  \]
+ \[
+ z_v(m_v)=m_v z_{L,v}+(1-m_v)z_{H,v}
+ \]
 - 同一个节点门控系数在原图和增强图之间共享，不允许两种观察分别选择不同通道。
 
 ### 2.2 通道各自承担节点身份对比
