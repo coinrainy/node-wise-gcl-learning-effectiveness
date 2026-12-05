@@ -62,7 +62,7 @@ The public training objective is \`infoNEC + loss_adj + lambda_pq * pq_loss\`. T
 
 ### 3.4 Project assessment
 
-RCLG is not directly compliant because the public implementation uses the true class count, includes adjacency BCE reconstruction, and evaluates clustering rather than frozen linear classification. Its value for F is the distinction between:
+RCLG is not directly compliant because the public implementation uses the true class count, includes adjacency BCE reconstruction, and evaluates clustering rather than frozen linear classification. Its methodological relevance is the distinction between:
 - **cluster centers as attention context** that alter the node representation pathway; and
 - **cluster centers as explicit contrastive objects** that enter a node-to-prototype or prototype-to-prototype loss.
 
