@@ -1,6 +1,6 @@
 # NDSCL — Node classification in complex networks based on multi-view debiased contrastive learning
 
-Zhe Li et al., Complex & Intelligent Systems 10, 5683–5701 (2024). [正式全文](https://link.springer.com/article/10.1007/s40747-024-01441-z)。**历史索引C1-179已有摘要记录；本轮补核正式全文方法，属于半监督节点分类，不能作为本项目合规预训练方法。**
+Zhe Li et al., Complex & Intelligent Systems 10, 5683–5701 (2024). [正式全文](https://link.springer.com/article/10.1007/s40747-024-01441-z)。**历史索引已有摘要记录；补充核查正式全文方法，属于半监督节点分类，不能作为本项目合规预训练方法。**
 
 ## 完整学习框架
 两视图通过原图及图扩散增强生成，GNN+projection提取节点表示。分类器用少量真实标注节点监督训练，并为无标签节点产生伪标签；同伪标签节点不构成负样本，不同伪标签节点作为负样本。每轮只抽样部分节点参加对比以控制成本。作者还用强/弱扰动分支修正伪标签分布偏差，避免伪类别长尾和确认偏差。总目标同时包含有标签节点分类CE、抽样节点对比损失和自适应margin损失。伪标签类别数C与真实类别体系相连，分类器及CE显式使用真实训练标签。
