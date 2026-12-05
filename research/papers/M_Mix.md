@@ -1,6 +1,6 @@
 # M-Mix — Generating Hard Negatives via Multi-sample Mixing for Contrastive Learning
-KDD 2022，DOI 10.1145/3534678.3539248。状态：完整核心原文和作者node主路径静态核查；论文与公开代码训练组织不同，其他数据集/GRACE适配入口和实验复现待核。2026-11-28新增作者代码核查，并结合已有对照分析。
-来源：[正式PDF](https://sherrylone.github.io/assets/KDD22_M-Mix.pdf) §3.2–3.3 Eq2、5–10，§4.1/4.4 Table2/7/8，截图索引3/4/5/7；[作者仓库固定版本](https://github.com/Sherrylone/m-mix/tree/f853f4845d3bde3f77c93e4afa6c7e503d9107ef)，node/model.py blob 9f3cf70779ac29c0e5943b56e0ee1e70b2d3c9f5，node/main.py blob 265fc1b3387320a52f5ae97d177daa0bf88cced3。未运行。历史、。
+KDD 2022，DOI 10.1145/3534678.3539248。状态：完整核心原文和作者node主路径静态核查；论文与公开代码训练组织不同，其他数据集/GRACE适配配置和实验复现待核。作者代码已静态核查，并与相关方法作了对照。
+来源：[正式PDF](https://sherrylone.github.io/assets/KDD22_M-Mix.pdf) §3.2–3.3 Eq2、5–10，§4.1/4.4 Table2/7/8，截图索引3/4/5/7；[作者仓库固定版本](https://github.com/Sherrylone/m-mix/tree/f853f4845d3bde3f77c93e4afa6c7e503d9107ef)，node/model.py blob 9f3cf70779ac29c0e5943b56e0ee1e70b2d3c9f5，node/main.py blob 265fc1b3387320a52f5ae97d177daa0bf88cced3。未运行。
 
 ## 学习问题与作者方法
 作者希望以更少但具有挑战性的负对象改善对比学习。与随机双节点插值不同，M-Mix按当前表示相似度选多成员并决定系数；mo-mix使用原表示归一化点积的行softmax，并限制中心节点自身份额C（默认.2），mp-mix使用两组可学习线性变换计算相似度，以负平方距离的diversity目标促使两个变换后的同节点向量不同、降低自混合倾向。wp利用邻接关系限制候选，op无拓扑先验而用相似度阈值。原文系数式(7)和候选屏蔽后的归一细节有排版/解释边界，不据此补写源码。
@@ -12,4 +12,5 @@ node/model.py中局部GCN与扩散GCN参数独立，各自处理原X。局部先
 
 ## 作者证据及独立评价
 Table7 MVGRL、binary-mix、mo-mix-op、mo-mix-wp依次：Cora84.3/84.9/85.4/85.9，CiteSeer73.1/74.1/75.1/75.8，PubMed80.1/81.4/82.6/82.9。Table8 DBLP GRACE复现83.8、i-mix84.6、mp-mix w/o div85.2、mp-mix85.6。Table2原MVGRL Cora86.8、复现84.1、mp-mix85.9，不能把不同表协议的数字合成同一增益。原作者比较支持多成员与图先验，但未证明共同语义提取或新负对象独立收益。
-可继承的学习方式：改变节点表示形成而非只加合成负，混合表示可以承担身份query/其他节点的key职责。与ProGCL额外负分母、ID-MixGCL软身份、HNGCL可学习共享负库、F的跨表示任务对照。历史群混合方案并；不能把多成员/邻接先验/注意力本身当创新。若发展，以普通GCL及同容量简单聚合、不同读出/任务的匹配控制判断具体价值，不默认沿用旧候选。
+## 与相关工作的关系和贡献边界
+M-Mix的关键学习组织是先对多个节点表示进行混合，再将混合表示作为query参与节点级对比；它不同于ProGCL把混合结果作为额外负key，也不同于ID-MixGCL同时混合query和身份目标。作者论文与公开node代码在负样本分区和损失组织上并不完全一致，必须分别理解。其效果不能简单归因于多成员混合、邻接约束或注意力中的任一项；应在同一编码器、预算和读出下，与原身份对比、简单均值混合及随机混合等方式区分比较。
