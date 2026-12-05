@@ -1,6 +1,6 @@
 # ID-MixGCL — Identity Mixup for Graph Contrastive Learning
 IEEE Big Data 2023；[作者预印本v2](https://arxiv.org/html/2304.10045v2)，arXiv:2304.10045v2，2024-01-17，作者Gehang Zhang等。状态：完整原文核心方法/Algorithm1/主要结果已核；正式发表版逐项差异、官方代码与冻结评价细节未核。2026-11-28。
-来源：v2 §III-B–F Eq8–19、Alg1，§IV-B–D TableIII/IV/VII、Fig5；[IEEE会议程序](https://bigdataieee.org/BigData2025/files/BigData2023_ProgramSchedule.pdf)列为regular BigD333；[W004 R7原文记录](https://github.com/coinrainy/node-wise-gcl-learning-effectiveness/blob/b829864243e9dfaef7245a56f22740ebae77555b/research/W004_SHARED_MEMBER_CONTRAST_DEVELOPMENT_R7_2026-11-28.md)、[W005历史R2](../W005_R2_SHARED_COMPETITOR_TASKS_2026-11-28.md)。本轮无版本号HTML/PDF及指定PDF访问失败，成功取得v2 HTML；未获得可认证作者实现，不声称已审计代码。
+来源：v2 §III-B–F Eq8–19、Alg1，§IV-B–D TableIII/IV/VII、Fig5；[IEEE会议程序](https://bigdataieee.org/BigData2025/files/BigData2023_ProgramSchedule.pdf)列为regular BigD333；、。本次核查无版本号HTML/PDF及指定PDF访问失败，成功取得v2 HTML；未获得可认证作者实现，不声称已审计代码。
 
 ## 作者问题与学习组织
 作者认为图扰动可能改变语义，硬身份学习并不一定总适合增强后的对象；采用输入表示与身份目标同步混合，避免将混合对象强制对应单一身份。目标是更细粒度的节点/图表示，身份软目标不是真实类别概率。
@@ -11,4 +11,4 @@ Eq19以混合侧投影为query，对另一视图N个真实节点归一softmax，
 TableIII GRACE与ID-MixGCL分别为Cora83.3/87.1、CiteSeer72.1/75.4、PubMed86.7/88.2；TableIV Photo92.53/95.69，Computers87.80/88.40。作者§IV-B3明确基线数字引自原论文而非统一复现；不可当同配方增益。TableVII双观察/单观察Cora87.1/84.9、CiteSeer75.4/74.7，表明观察组织也有影响，不是仅软标签消融。Fig5/历史原文核：Cora LocalMixup较好、CiteSeer RandomMixup较好；近邻混合不普适占优。v2 §IV-B2说预训练表示+L2逻辑分类，但又使用fine-tune措辞，未明确编码器参数完全冻结、读出H还是Z及完整划分/验证选择；无代码不作严格认证。无真实标签/类数参与算法1，真实负机制保留；评价需重新核或按项目协议实现。没有新训练。
 
 ## 可继承资产
-这是将负角色与比较任务共同改变的直接成熟GCL先例，区别M-Mix单一硬身份与ProGCL额外负key。W005历史R2混合query/软身份已被此工作直接覆盖其基础机制，保留H/Z组合差异但不恢复旧候选或声称近邻混合身份首创。研究空间可以是不同真实关系在不同任务中承担不同要求，不必使用混合；若从此框架发展，需与原身份、随机混合、局部混合及等容量任务比较，而非只改系数或额外损失。
+这是将负角色与比较任务共同改变的直接成熟GCL先例，区别M-Mix单一硬身份与ProGCL额外负key。历史R2混合query/软身份已被此工作直接覆盖其基础机制，保留H/Z组合差异但不恢复旧候选或声称近邻混合身份首创。研究空间可以是不同真实关系在不同任务中承担不同要求，不必使用混合；若从此框架发展，需与原身份、随机混合、局部混合及等容量任务比较，而非只改系数或额外损失。
