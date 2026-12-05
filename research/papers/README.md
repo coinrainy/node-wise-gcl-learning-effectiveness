@@ -173,6 +173,7 @@
 | [NCLA](NCLA.md) | 普通图多头邻居对比，原文及固定主代码/消融已核，改变实例负关系边界 |
 | [NDSCL](NDSCL.md) | 正式全文已核；监督伪标签，明确不符合无监督约束 |
 | [NegAmplify](NegAmplify.md) | v1原文、固定主代码已核；补记作者反对过度清除假负的反向立场 |
+| [Neg-MMIOT-CL](Neg_MMIOT_CL.md) | arXiv2026跨域对比学习；完整三元组MMOT与PushPull算法、UCL设置/视觉实验已核 ／ 全局anchor-positive-negative耦合；非GCL，图节点适配与计算效率待研究 |
 | [NeRS](NeRS.md) | 作者全文signed目标/双关系任务，融合更新/严格线性待核 |
 | [NHGMI](NHGMI.md) | Knowledge-Based Systems2024；正式摘要/可检索方法片段与作者模型、样本掩码、训练/评价代码已核；get_hybrid_sim外部依赖缺失 ／ 异构图node-wise样本集合选择；按节点相似度选多正与真实节点负，meta-path/schema inter-intra联合；schema训练分支不进入最终读出，验证代码有test-selection泄漏 |
 | [NML-GCL](NML_GCL.md) | IJCAI2025原文/算法/实验及官方32b6013代码已静态核；代码的pairwise度量参数化、E更新输入梯度和单预训练seed与论文描述/10次运行需区分，未运行 |
