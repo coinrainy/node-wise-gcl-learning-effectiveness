@@ -1,7 +1,7 @@
 # E²GCL — Efficient and Expressive Contrastive Learning on Graph Neural Networks
 
 - 论文：Haoyang Li, Shimin Di, Lei Chen, Xiaofang Zhou. ICDE 2024, pp. 859–873. DOI: [10.1109/ICDE60146.2024.00071](https://doi.org/10.1109/ICDE60146.2024.00071)。[作者公开全文](https://sdiaa.github.io/papers/ICDE2024-haoyang.pdf)。
-- 来源：旧文献 C1-070（此前仅题录）；F-R10 实际核对全文 §II–V、算法1–2、Eq.3–16 与 Table IV–VII。未获得补充技术报告 [94]（https://anonymous.4open.science/r/ICDE_E2GCL_Technique_Report/）及可核实的作者实现。证据为原文核心机制与作者实验，非完整代码复现。
+- 来源：旧文献 （此前仅题录）； 实际核对全文 §II–V、算法1–2、Eq.3–16 与 Table IV–VII。未获得补充技术报告 [94]（https://anonymous.4open.science/r/ICDE_E2GCL_Technique_Report/）及可核实的作者实现。证据为原文核心机制与作者实验，非完整代码复现。
 
 ## 完整学习框架与研究问题
 
