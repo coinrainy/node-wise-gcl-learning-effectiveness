@@ -1,7 +1,7 @@
 # ArieL — Adversarial Graph Contrastive Learning
 
-ACM Transactions on Knowledge Discovery from Data, 18(4), Article 82, published 2024-02-12. DOI: [10.1145/3638054](https://doi.org/10.1145/3638054).  
-论文：[PMC全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12012824/)；作者[官方实现](https://github.com/Shengyu-Feng/ARIEL)，固定commit \`e761cb824199967bc66d860928a590df50e5a267\`。  
+ACM Transactions on Knowledge Discovery from Data, 18(4), Article 82, published 2024-02-12. DOI: [10.1145/3638054](https://doi.org/10.1145/3638054). 
+论文：[PMC全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC12012824/)；作者[官方实现](https://github.com/Shengyu-Feng/ARIEL)，固定commit \`e761cb824199967bc66d860928a590df50e5a267\`。 
 证据状态：节点级论文方法、损失与官方node_cls主要训练/攻击/评价路径已核；未运行代码。
 
 ## 1. 完整节点级GCL学习方式
@@ -113,8 +113,7 @@ ArieL不是“生成负图作为负样本”，而是“生成对抗图视图，
 
 因此，ArieL是目前主题三中任务适配较好的非混合式图/特征扰动方法，也是与HiTCo-GCL、ACGA和DCGCL比较时的重要参照。它证明了扰动生成不必把整张图标记为负样本；生成视图可以通过节点身份在同一对比损失中承担不同角色。
 
-本轮未训练、未复现、未正式选题。
-
+本次核查未训练、未复现、
 
 ## 6. 作者消融与课程日程证据（主题四第三轮补核）
 
@@ -124,4 +123,4 @@ Fig.4在Amazon-Photo上考察信息正则 \(\epsilon_2\)：作者报告不使用
 
 **论文—代码差异：** 论文Algorithm 1使用 \(\gamma=1.1,T=20\) 周期更新 \(\epsilon_1\)；固定公开node代码README说明当前版本移除了该课程更新，相当于固定权重。公开配置中Cora、CiteSeer、Amazon-Computers、Amazon-Photo等多数据集默认 \(\lambda_I=0\)，Coauthor-CS配置启用信息正则。因此作者论文消融、论文课程与当前代码默认训练不能混写。
 
-来源：[ArieL正式全文§4.5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12012824/)。本轮未运行作者代码。
+来源：[ArieL正式全文§4.5](https://pmc.ncbi.nlm.nih.gov/articles/PMC12012824/)。本次核查未运行作者代码。
