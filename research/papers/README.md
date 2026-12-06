@@ -133,6 +133,10 @@
 | [HCHSM](HCHSM.md) | TNNLS2024论文及公开训练/模型/判别器代码已静态核；多粒度任务与动态困难节点选择，但负样本为corrupted views，属邻近参考 |
 | [HCL](HCL.md) | 正式原文与消融已核，代码及具体读出待核，腐化负邻近参照 |
 | [HAUL](HAUL.md) | Neurocomputing 2026；出版社摘要、引言和方法概述已核 ／ anchor、PPR diffusion、局部增强三视图；动量双分支；节点/社区/图级对齐＋uniformity，无显式负样本；公式、代码、类别数与冻结读出待核 |
+| [CHCC](CHCC.md) | JKSUCIS 2026全文已核；节点身份正＋不包含锚点的超边群体负对象，另有超边—K-means原型目标；K/超图聚类任务，不是冻结节点分类 |
+| [CGEN](CGEN_Entropy2026.md) | Entropy 2026全文已核；属性混淆负＋第二近伪簇原型负进入同一InfoNCE，按训练阶段调整权重；依赖伪簇/K与聚类任务 |
+| [DualCL](DualCL.md) | JKSUCIS 2026全文已核；原超图/对偶超图两对象域，节点与群体跨域对应正样本，随机负采样；另含关联重构目标 |
+| [HyFi](HyFi.md) | arXiv 2025完整预印本已核；共享群体成员为弱正样本，按共同超边数加权，并联合群体级对比；正式发表版本/代码未核 |
 | [HCGC](HCGC_TMM2026.md) | IEEE TMM 2026 Early Access；已核题录/摘要；单步多阶 Laplacian filtering＋层次感知对比学习，属性图聚类任务；全文公式/负池/K/冻结读出/代码未核 |
 | [HDMI](HDMI.md) | WWW2021；完整原文与作者主要代码已核 ／ 节点—全局、节点—属性、节点—联合对象三种 MI；负样本均由 corruption 构造；HDMI 扩展 multiplex 层融合 |
 | [HeGCL](HeGCL.md) | TNNLS2024；摘要及作者 ACM/Molecule 代码已核，完整正文待补 ／ 异构图 outline-node 与 meta-path-node 匹配，负样本为其他真实节点错配；graph-level 是下游读出而非独立 graph contrast |
