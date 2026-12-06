@@ -204,6 +204,7 @@
 | [QARe](QARe.md) | 跨域视觉集合正则，原文/实际SimCLR及线性评价已核，非GCL实证 |
 | [RCLG](RCLG_IJCAI2026.md) | IJCAI2026正式全文与作者链接代码静态核查；代码快照早于正式版 ／ 多尺度local attention与cluster prototype global attention；真实节点InfoNCE，但代码用真类数K并含邻接BCE |
 | [RELGCL](RELGCL.md) | 完整原文核心目标/消融已核，官方代码及实际选参待核 |
+| [SCGAT](SCGAT.md) | Chaos, Solitons & Fractals 2026摘要/方法片段；node InfoNCE、伪社区中心对齐与hub角色正则；社区检测任务，完整公式/负池/K/冻结读出待核 |
 | [RGC](RGC_MM2023.md) | ACM MM2023正式论文与作者代码静态核查 ／ RL选择有界K，真实node InfoNCE + cluster KL + cluster-state/reward；聚类评价，代码NMI选择best K |
 | [RGRL](RGRL.md) | 完整原文/同配图主代码已核，KL方向与代码评价模式边界、固定教师输入对照未改善分类 |
 | [ROSEN](ROSEN.md) | WWW2024原文及关键截图，ego整体关系与实际局部正负，真类数搜索及源码/读出缺口 |
