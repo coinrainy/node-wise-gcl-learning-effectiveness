@@ -66,7 +66,7 @@ s_{ij}^{1\to2}
 \operatorname{sim}(z_i^{(1)},z_j^{(2)}).
 \]
 
-在该社区中选出相似度最高的前 \(\rho\) 比例节点，记为：
+在该社区中选出相似度最高的前 \(\rho\) 比例节点，具体取 \(\lceil\rho|\mathcal N_{ig}|\rceil\) 个；候选数不足时全部选取。记为：
 
 \[
 \mathcal H_{ig}^{1\to2}
