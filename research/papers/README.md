@@ -79,6 +79,8 @@
 | [DIMP](DIMP.md) | AAAI2022；完整原文与公开实现部分核 ／ 编码器采用互动式、通道差异消息传递；训练目标仍为 DGI 式 node-global，不另设社区任务 |
 | [DKGCCL](DKGCCL.md) | AAAI2026原文/扩展附录与同配主代码；个体群体核实际贡献、类数选参/蒸馏/test边界，非传统实例任务 |
 | [DNGCL](DNGCL.md) | 可检索正文片段/消融/算法，正式全文入口及代码缺口，腐化负邻近 |
+| [Dynamic Division GCL](Dynamic_Division_GCL.md) | Knowledge-Based Systems 2024；结构/属性共同划分正负样本与fuzzy zone，并通过easy-to-difficult curriculum逐步扩展；完整公式/代码/冻结读出待核 |
+| [Fuzzy Boundaries (ICML 2025)](Fuzzy_Boundary_ICML2025.md) | GAE属性重建预训练、K-means原型、Gaussian模糊边界构造与prototype contrastive contraction；不是节点级fuzzy negative方法，且重建任务不符合本项目边界 |
 | [EA-MGCL](EA_MGCL.md) | Neurocomputing2025摘要/引言/框架片段已核；node、node-community、community三级对比，density/pooling社区任务；公式、K、负池、读出与代码未核 |
 | [DPCAC](DPCAC.md) | 部分已核：正式预览及公开主训练/群体形成/损失/评价代码，原文全文与消融缺失 |
 | [E²GCL](E2GCL.md) | 代表节点与任务覆盖；正式全文与作者消融，实际负池/权重实现、补充报告待核 |
