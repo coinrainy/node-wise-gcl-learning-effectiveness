@@ -68,3 +68,18 @@ MSCH is a valuable partial-evidence example of local/global task organization an
 - complete method equations and author code were not obtained.
 
 Retain MSCH as a partial evidence asset. Revisit only if a new accessible full text, supplement or verified author implementation becomes available; do not repeatedly retry the inaccessible publisher page.
+
+
+## 2026-12-07 补充：出版社可检索方法章节片段
+
+本次定向检索获得出版社页面中比此前摘要更完整的引言与方法章节片段，补充确认：
+
+- MSCH 的高置信伪标签来自节点表示与聚类中心的相似度，并通过阈值确定；它们用于指导正、负样本选择。
+- 随后使用样本权重调节函数，根据聚类难度提高困难样本权重、降低容易样本权重。
+- MSCH 包含 graph-to-node 与 node-to-node 两种对比任务，分别承担全局图表示与局部节点表示学习。
+- 训练组织不是从一开始同时启用所有任务：早期先训练 graph-to-node 对比；后期再加入 node-to-node 对比和自监督聚类。作者明确将此设计解释为降低早期不可靠伪标签对正负样本构造的影响。
+- 作者还使用堆叠 Laplacian filter 聚合邻域节点特征；不同聚类中心作为负向对象的具体使用位置，仍需完整公式确认。
+
+**证据边界：** 以上来自出版社可检索的引言和方法章节片段，不是完整论文逐式核查；负样本分母是否保留全部真实节点、伪簇数如何确定、各损失准确公式、冻结节点线性分类读出及作者代码仍未核实。MSCH的主要任务是属性图聚类，不将其作者聚类结果当作本项目冻结分类证据。
+
+**对当前研究的影响：** MSCH进一步说明，cluster-aware hard sample mining 已经与高置信伪簇、难度权重和多粒度任务结合。当前候选不能以“在每个群体中找困难负样本”作为充分贡献。更需要说明：固定无标签结构社区作为候选组织单位，如何通过集合级负向分数改变真实节点共同参与比较的方式；同时必须证明它没有把社区伪装成类别标签，也没有放大同配图中的假负样本。
