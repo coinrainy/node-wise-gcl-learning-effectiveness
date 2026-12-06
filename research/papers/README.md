@@ -95,6 +95,7 @@
 | [GCL-GT](GCL_GT.md) | 部分已核：2026在线全文多参照/真实负意图；关键公式、表值、严格读出/实现待核 |
 | [GCL-LRR](GCL_LRR.md) | 实例/原型/整体约束与读出；UAI题录、arXiv v2及固定公开代码差异已核；正式全文、联合实现及类数待核 |
 | [GCLPS](GCLPS.md) | Applied Soft Computing2026出版社摘要/方法片段；原图一跳邻居与k-hop子图核语义正样本取交集，剩余节点对为负；node-node目标而非subgraph contrast，全文/分母/类数/冻结读出/代码未核 |
+| [GCLS²](GCLS2.md) | CIKM2025正式题录/摘要与作者mini-training路径已核；三角形支持边形成高层结构正关系图；mini路径后续含监督分类且输出维度使用真实类别数，正式全文及large-training待核 |
 | [GCN-MLP](GCN_MLP.md) | arXiv:2509.25742v4全文；无增强/无负样本，GCN与MLP对齐；冻结LR结果在同配图较弱，视图互补收益主要面向异配图 |
 | [GCNSS](GCNSS.md) | Information Sciences2022作者代码已核；半监督CE+预测top-k筛负，明确不符合无监督约束 |
 | [gCooL](gCooL.md) | WWW2022论文与固定作者代码已有完整核查记录；节点实例对比、DeCA社区分配、节点—社区对比三目标，K与代码梯度/评价边界需注意 |
