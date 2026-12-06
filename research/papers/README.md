@@ -92,6 +92,7 @@
 | [FNC](FNC.md) | 跨领域视觉SSL；正式原文及adf5da5d目标，公开attraction+multi-crop与论文消融区别 |
 | [FOSSIL](FOSSIL.md) | 原文/主模型、损失、训练、评估代码已核，实际融合梯度/FGWD及测试评估边界 |
 | [GBGCL (TPAMI 2026)](GBGCL_TPAMI2026.md) | 正式题录/摘要已核；异配图上的自适应粒球多粒度正负样本组织；全文公式/代码/负池/冻结读出未核 |
+| [GBNS-GCL (CISAT 2026)](GBNS_GCL_CISAT2026.md) | 第三方题录/摘要转述；粒球级＋节点级对比、跨视图粒球一致性及边界感知难负；原文/公式/类别数/冻结读出未核 |
 | [G-Zoom](G_Zoom.md) | TNNLS2024；完整原文、作者消融已核，未找到作者官方代码 ／ 单图节点级 micro/meso/macro 三任务；仅 micro 保留真实节点负样本，meso/macro 使用 corruption |
 | [GALE](GALE.md) | 正式身份/原文及固定b2fd32bf节点实现；原图关系目标非普通身份分母 |
 | [GCL-CCSE](GCL_CCSE.md) | 官方题录/作者页＋二手摘要；community partition与subgraph sampling线索；全文、目标组织和负池未核 |
