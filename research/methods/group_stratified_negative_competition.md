@@ -204,7 +204,7 @@ r_{ig}^{1\to2}
 
 ### 6.2 群体分数真正改变了什么
 
-令 (m_{ig}=|\mathcal H_{ig}|)，群体竞争概率为：
+令 \\(m_{ig}=|\\mathcal H_{ig}|\\)，群体竞争概率为：
 
 \[
 q_{ig}
@@ -213,7 +213,7 @@ q_{ig}
 {\exp(s_{ii}/\tau)+\sum_h\exp(r_{ih}/\tau)}.
 \]
 
-对被选中的成员 (j\in\mathcal H_{ig})，其相似度在当前损失中的直接作用为：
+对被选中的成员 \\(j\\in\\mathcal H_{ig}\\)，其相似度在当前损失中的直接作用为：
 
 \[
 \frac{\partial\ell_i}{\partial s_{ij}}
@@ -247,7 +247,7 @@ q_{ig}
   r_{ig}=\tau\log\left(\frac{1}{|\mathcal N_{ig}|}
   \sum_{j\in\mathcal N_{ig}}e^{s_{ij}/\tau}\right).
   ]
-  将它放入外层分母，等价于对每个群体内的节点负项乘 (1/|\mathcal N_{ig}|) 后求和。这是按群体大小归一化的 InfoNCE，而不是当前 top-k 平均 logit 的集合级竞争目标。
+  将它放入外层分母，等价于对每个群体内的节点负项乘 \\(1/|\\mathcal N_{ig}|\\) 后求和。这是按群体大小归一化的 InfoNCE，而不是当前 top-k 平均 logit 的集合级竞争目标。
 
 当前不提前认定哪一种最好。它们对应不同的完整学习行为，后续应围绕实际目的比较，而不是只比较公式形式。
 
