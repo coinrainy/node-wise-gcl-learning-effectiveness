@@ -96,6 +96,7 @@
 | [GCL-CCSE](GCL_CCSE.md) | 官方题录/作者页＋二手摘要；community partition与subgraph sampling线索；全文、目标组织和负池未核 |
 | [GCL-GATH](GCL_GATH.md) | IJMLC2025；正式摘要、Figure1/2和Algorithm1预览；作者仓库仅见ZIP，源码未检查 ／ 拓扑与属性共同选择邻居正样本，边级自适应增强；负池、标签/类数和冻结读出待核 |
 | [GCL-GT](GCL_GT.md) | 部分已核：2026在线全文多参照/真实负意图；关键公式、表值、严格读出/实现待核 |
+| [G2CL](G2CL.md) | Neural Networks 2026；已核出版社摘要/引言片段；梯度动态捕获、语义与拓扑假负策略、信息素消息传递；全文与公式未核 |
 | [GCL-LRR](GCL_LRR.md) | 实例/原型/整体约束与读出；UAI题录、arXiv v2及固定公开代码差异已核；正式全文、联合实现及类数待核 |
 | [GCLPS](GCLPS.md) | Applied Soft Computing2026出版社摘要/方法片段；原图一跳邻居与k-hop子图核语义正样本取交集，剩余节点对为负；node-node目标而非subgraph contrast，全文/分母/类数/冻结读出/代码未核 |
 | [GCLS²](GCLS2.md) | CIKM2025正式题录/摘要与作者mini-training路径已核；三角形支持边形成高层结构正关系图；mini路径后续含监督分类且输出维度使用真实类别数，正式全文及large-training待核 |
@@ -205,6 +206,7 @@
 | [PyGCL困难负统一基准](PyGCL_Negative_Benchmark.md) | NeurIPS D&B2021正文/补充、固定早期/当前代码；基准证据而非新算法，具体论文实验路径未确认 |
 | [QARe](QARe.md) | 跨域视觉集合正则，原文/实际SimCLR及线性评价已核，非GCL实证 |
 | [RCLG](RCLG_IJCAI2026.md) | IJCAI2026正式全文与作者链接代码静态核查；代码快照早于正式版 ／ 多尺度local attention与cluster prototype global attention；真实节点InfoNCE，但代码用真类数K并含邻接BCE |
+| [ReGCL](ReGCL.md) | AAAI2024正式全文已核；输入特征梯度分析消息传递冲突，GGSL调整图结构，GW-NCE调整正负样本贡献；代码未核 |
 | [RELGCL](RELGCL.md) | 完整原文核心目标/消融已核，官方代码及实际选参待核 |
 | [SCGAT](SCGAT.md) | Chaos, Solitons & Fractals 2026摘要/方法片段；node InfoNCE、伪社区中心对齐与hub角色正则；社区检测任务，完整公式/负池/K/冻结读出待核 |
 | [RGC](RGC_MM2023.md) | ACM MM2023正式论文与作者代码静态核查 ／ RL选择有界K，真实node InfoNCE + cluster KL + cluster-state/reward；聚类评价，代码NMI选择best K |
