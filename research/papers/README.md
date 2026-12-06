@@ -47,6 +47,7 @@
 | [CCGC](CCGC.md) | CAAI Transactions 2026全文已核；压缩后的counterfactual图级负样本，仍为图级InfoNCE |
 | [CDLG](CDLG.md) | IEEE CYBER2023题录、预印本及固定32b1c1f代码；实际通道负累加差异，正式PDF/独立目标证据边界 |
 | [CGC](CGC.md) | WWW2023论文全文已核；生成结构扰动/特征mask图级负样本，非节点级负样本 |
+| [CGC（WWW 2022）](CGC_Community_Clustering_WWW2022.md) | 社区发现任务；节点特征、邻居同配与多粒度社区中心三类对比目标，周期性更新聚类；使用腐化负样本和预设聚类数，非冻结节点分类方法 |
 | [CGDS](CGDS.md) | 部分已核：预处理关系排序与课程扩参与，全文目标/日程待核 |
 | [CGKS](CGKS.md) | KDD2023官方会议/作者摘要；graph pyramid、拓扑感知coarsening扩展Laplacian Eigenmaps、粗图视图pairwise synergy；ACM全文/代码、任务单位、节点负池及读出未核 |
 | [CGWD](CGWD_KBS2026.md) | KBS2026；出版社方法片段和作者代码静态核查 ／ node-level same-node positive/other-cluster centroid negatives + cluster-level centroid contrast；无传统节点负；K预设；代码high-confidence index疑似只选一个节点 |
