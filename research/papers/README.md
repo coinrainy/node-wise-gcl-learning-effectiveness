@@ -234,6 +234,7 @@
 | [STAR](STAR.md) | 原文、核心代码和少样本评价已核，任务适配/读出边界 |
 | [Str-GCL](Str_GCL.md) | 原文、主代码/规则/实际读出已核，整体匹配与节点对应区别 |
 | [StructComp](StructComp.md) | ICLR2024原文/GRACE固定代码已核；社区替代真实节点实例、原图推理与评价边界 |
+| [Structural Entropy GCL](Structural_Entropy_GCL.md) | Intelligent Data Analysis 2026；已核出版社摘要/题录；结构熵编码树视图＋注意力边重加权视图，graph-tree contrastive loss；全文公式/负池/冻结读出/代码未核 |
 | [Structure-Adaptive GCL（Zhao）](SAGCL_Zhao.md) | TNNLS2024；原文核心机制已核，截图/代码/真实K与协议仍待核 |
 | [SUBG-CON](SUBG_CON.md) | 原文与固定Planetoid代码已核，margin/采样/读出差异；缺传统节点负，邻近参照 |
 | [SUGAR](SUGAR.md) | WWW2021；完整原文与作者代码已核 ／ graph-level subgraph-global MI，但主任务和 RL reward 使用标签，整体是监督图分类，不能算无监督节点级 GCL |
