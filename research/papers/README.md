@@ -51,7 +51,7 @@
 | [CGDS](CGDS.md) | 部分已核：预处理关系排序与课程扩参与，全文目标/日程待核 |
 | [CGKS](CGKS.md) | KDD2023官方会议/作者摘要；graph pyramid、拓扑感知coarsening扩展Laplacian Eigenmaps、粗图视图pairwise synergy；ACM全文/代码、任务单位、节点负池及读出未核 |
 | [CGWD](CGWD_KBS2026.md) | KBS2026；出版社方法片段和作者代码静态核查 ／ node-level same-node positive/other-cluster centroid negatives + cluster-level centroid contrast；无传统节点负；K预设；代码high-confidence index疑似只选一个节点 |
-| [CL-GCL](CL_GCL.md) | ICML2026摘要＋固定同名公开实现部分核；全文与作者最终版本待核，标量权重退化及社区负 |
+| [CL-GCL](CL_GCL.md) | ICML2026正式摘要＋同名公开实现静态核查 ／ 群体锚点—成员正向集合—其他群体锚点负向比较；摘要声称在温和条件下近似节点级对比损失，理论细节/论文与代码逐项对应待核 |
 | [CL-OND](CL_OND.md) | Neurocomputing 2025正式全文Eq1–13及消融；相邻快照多正样本邻居对比、非邻居真实节点负；动态非重叠社区、类别数依赖、非冻结线性 |
 | [COIN](COIN.md) | 多模块职责；正式全文及部分固定代码已核，实际梯度detach/缺失类/真实类数输入及test选参疑点，作者表待核 |
 | [COLES](COLES.md) | NeurIPS2021；正关系图与随机负关系图共同训练，block-contrastive、负样本几何平均及固定SSGC代码已核；少样本评价，非项目统一协议 |
