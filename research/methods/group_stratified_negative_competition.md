@@ -52,7 +52,7 @@ Z^{(2)}=f_\theta(X^{(2)},A^{(2)}).
 \mathcal N_{ig}=G_g\setminus\{i\}.
 \]
 
-若 (i\notin G_g)，则 (mathcal N_{ig}=G_g)。
+若 \(i\notin G_g\)，则 \(\mathcal N_{ig}=G_g\)。
 
 因此，锚节点面对的是多个不同社区提供的负样本集合，而不是一个没有内部组织的全局负样本池。
 
