@@ -10,6 +10,10 @@
 
 见 [research/RESEARCH_FOCUS.md](research/RESEARCH_FOCUS.md)。该文件记录已确认的研究兴趣，不预设具体方法或技术路线。
 
+## 专题调研
+
+[群体、负样本与对比目标：专题调研与机制梳理](research/GROUP_NEGATIVE_CONTRASTIVE_SURVEY.md) 汇总群体及成员学习、负样本组织、困难负样本、假负样本处理和对比目标，并梳理它们之间的联系。该文档是研究认识，不代表已确定方法或技术路线。
+
 ## 论文资料
 
 [research/papers/README.md](research/papers/README.md) 是论文索引和证据状态入口。论文资料按需检索，不要求在开始研究时全部阅读。
