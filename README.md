@@ -6,9 +6,9 @@
 
 见 [PROJECT_SCOPE.md](PROJECT_SCOPE.md)。
 
-## 研究兴趣
+## 当前研究重点
 
-当前研究兴趣仍在讨论中，暂不在仓库中预设固定表述。
+见 [research/RESEARCH_FOCUS.md](research/RESEARCH_FOCUS.md)。该文件记录已确认的研究兴趣，不预设具体方法或技术路线。
 
 ## 论文资料
 
