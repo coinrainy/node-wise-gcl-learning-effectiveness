@@ -6,9 +6,9 @@
 
 见 [PROJECT_SCOPE.md](PROJECT_SCOPE.md)。
 
-## 当前状态
+## 研究兴趣
 
-见 [research/STATE.md](research/STATE.md)。当前没有正在推进的工作性方法。
+当前研究兴趣仍在讨论中，暂不在仓库中预设固定表述。
 
 ## 论文资料
 
