@@ -4,7 +4,7 @@
 - 中文名称：层次群体条件下的节点对比学习
 - 版本：实现稿 v1.1
 - 状态：待 Cora、Amazon Photo 实验验证；不是已验证有效的方法
-- 配套实验文档：本文档同目录下的 \`HGC_NCL_CORA_PHOTO_EXPERIMENT.md\`
+- 配套实验文档：本文档同目录下的 `HGC_NCL_CORA_PHOTO_EXPERIMENT.md`
 
 ---
 
