@@ -5,7 +5,7 @@
 - 下游划分：两个数据集均采用 1:1:8（10% train / 10% validation / 80% test）
 - 目标：检验 HGC-NCL 的群体关系组织、成员筛选和困难负样本学习是否能改善冻结节点表示
 - 执行者：Codex
-- 配套方法文档：\`research/HGC_NCL_METHOD.md\`
+- 配套方法文档：`research/HGC_NCL_METHOD.md`
 
 ---
 
